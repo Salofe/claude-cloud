@@ -686,3 +686,7 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Fix: watcher poll cut to 20 s (prize_kit/mon/watch_statements.sh). Fire the fork Action the instant a READY line lands.
 - Open question: our original proof PR #16648 (older number) may still score if it was never verdicted (batch checker
   judges unverdicted PRs against current main, P15); check its verdict at the next check-in.
+- 14:53-14:54: a Dugongue statement batch merged. JamesSlash beat our snipe re-files by 22 s (A071713, #33147 vs #33157)
+  and 10 s (A094076, #33156 vs #33158); we were alone on A087553, A396102, A165372. READY events queue while the main
+  session is inside a tool call, so never block on a confirm-the-PR polling loop after a trigger: fire triggers, end the
+  turn, confirm URLs in bulk at the check-in.
