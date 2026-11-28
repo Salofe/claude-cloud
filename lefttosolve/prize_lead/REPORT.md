@@ -284,11 +284,14 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   cores (Elekes–Szabó type incidence statements). Fallback provers restarted on the four reductions whose steps
   DPS0340 pre-filed (#39973, #40837, #41413, #41725); first fallback accepted: Erdos101.erdos_101.R2.H1.R1.H1.R2.H1
   (to be filed only if the rival file is invalid).
-- New own files accepted and sent to the main session: reduction Erdos1052.erdos_1052.R1.H2.R1.H2.R3 (parent
-  merged, 19 points, R3 slot free at 21:04) with its H1 proof (finitely many unitary perfect numbers with at most
-  k prime factors); proof of Erdos643.erdos_643.parts.ii.R3.H2.R1.H1 (charge double counting), waiting on #40718.
-- Lost slot: Erdos1052.erdos_1052.R1.H2.R3. DPS0340 filed the R3 slot at 20:50:46 (#42725, own H1 proof #42767),
-  saientropy at 20:54 (#42844); ours was accepted locally at 20:49 but not filed in time.
+- New own file accepted and sent to the main session: proof of Erdos643.erdos_643.parts.ii.R3.H2.R1.H1 (charge
+  double counting), waiting on #40718. (A 1052 reduction sent at the same time was withdrawn, see below.)
+- CORRECTION (21:13 UTC): Erdos1052.erdos_1052.R1.H2.R3 was not a lost race. The main session had decided at
+  21:02 not to file it (its note reached me late): the lemma H1 is the named theorem finite_card_primeFactors of
+  the merged ancestor reduction R1, so it is a one-liner for every account and would look like farming. The
+  reduction Erdos1052.erdos_1052.R1.H2.R1.H2.R3 that I forwarded at 21:06 has the same H1; I checked the
+  ancestor's theorem list and withdrew it. Two rivals did file that R3 slot (#42725, #42844).
+  New gate before forwarding any reduction: H1 must not be a named theorem of an ancestor module.
 - Because that rival PR came one minute after our push and the record repo Salofe/claude-cloud is PUBLIC, I
   compared the rival files with ours: 2%, 1% and 0% identical substantive lines. Independent work, no copying.
   The risk stays in principle: every accepted file is public from the moment it is pushed.
