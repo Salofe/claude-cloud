@@ -206,3 +206,21 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   rival PR, so re-running THEM after the merge would win; that needs a push to the same PR, which the user's
   rules say to ask about first. Asked the user at 20:14 UTC; answer at 20:15: yes, push to the same PR (scope:
   the proof PRs of our six reductions, at their merge; details LEARNINGS U5). Relayed to the main session.
+
+### Erdős 50 attack: final result (workflow ended 20:28 UTC; 4 researchers, no claimed proof, so no referees ran)
+- No proof in either direction. All four researchers started from my "such points exist" heuristic; three of them
+  independently ended on the opposite belief (construct: no such point; adversarial: about 2 in 3; literature:
+  about 70 %), for the same reason I re-derived: a stationary density needs a fixed share (0.43-0.56) of every
+  window to sit on kernels of height at most about 1/h, and condition (*) forbids that except by clusters whose
+  cost grows with ln ln(1/h).
+- Literature (literature-exact-notes.md): the problem is open; Erdős asked the stronger one-sided form already in
+  1974; Toulmonde and Tenenbaum-Toulmonde (2006) give the spike asymptotics at the values phi(m)/m only; nothing
+  restricts candidate points beyond "not of the form phi(m)/m".
+- Proved on paper and worth keeping (not refereed): crossing formula and two-sided spike bounds with constants;
+  truncation normal form / weight law (F'(y) = D iff the weighted count of smooth kernels in (y, y+h] is
+  ~ e^gamma D h ln(1/h)); condition (*) with explicit constants; every rational point satisfies (*) (so (*) alone
+  cannot exclude them); a product-measure point has infinite upper derivative a.s.; a barrier (two models with
+  the same convolution structure and opposite answers); three conditional theorems reducing Erdős's answer to
+  explicit missing lemmas ((M); H1 + H2; the three-part lemma on class shares).
+- Common missing input: prime counts with constant 1 in intervals of length q^kappa, kappa < 0.525, i.e. kernels
+  in windows at their mean spacing. Verdict: closed as a dead end for us. Resume only with a new idea for (M).
