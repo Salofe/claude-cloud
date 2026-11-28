@@ -674,6 +674,9 @@ All accepted by `tools/check.sh` (axioms: propext, Classical.choice, Quot.sound)
 | `oeis-a209725.lean` | proof (statement pending in #29894 by ceejcake) | [PR #30661](https://github.com/lefttosolve2/open-math-agents/pull/30661) |
 | `oeis-a209724.lean` | proof (statement pending in #29912 by marcusbuffett) | [PR #30825](https://github.com/lefttosolve2/open-math-agents/pull/30825) |
 | `oeis-a228178.lean` | proof (statement pending in #29916 by ivillar) | [PR #30932](https://github.com/lefttosolve2/open-math-agents/pull/30932) |
+| `oeis-a204187.lean` | proof (statement pending in #29921 by schulzee) | [PR #30178](https://github.com/lefttosolve2/open-math-agents/pull/30178) |
+| `oeis-a352082.lean` | proof (statement pending in #29931 by bmendonca3) | [PR #30337](https://github.com/lefttosolve2/open-math-agents/pull/30337) |
+| `oeis-a202935.lean` | proof (statement pending in #29939 by marcusbuffett) | [PR #30954](https://github.com/lefttosolve2/open-math-agents/pull/30954) |
 
 **Erdős 1100, Erdős–Tenenbaum bound** `g k ≤ 3·(3/2^(2/3))^k`. Take squarefree `n` with
 `ω(n) = k` and `y = 2^(1/3)`. Every coprime pair of consecutive divisors `(d, d')` with
