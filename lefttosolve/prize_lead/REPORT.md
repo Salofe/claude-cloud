@@ -388,3 +388,19 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   it without the proof costs the lemma. Only pairs that are complete within a minute or two are safe.
 - Checked again for copying (the rival's PR came minutes after our push, for the second time with this
   account): 0% and 4% identical lines. Independent work.
+
+### 22:00 UTC: Erdős 142 designer finished; corrected cost of the 396 witness search
+- Erdős 142 designer: tree saturated (another account fills free slots within minutes). Delivered three
+  reductions with proofs: #43705 filed (its lemma then went to a rival, see above); the colouring transfer lost
+  its slot; the two-step density increment (target R1.H2.R1.H1.R2.H2, 11 points) lost slot R2 by 17 seconds
+  (DPS0340 #44198 at 21:53:00) and was renamed by me to R3, re-checked (accepted) and sent as a complete pair at
+  21:54. Two further built reductions lost their slots before delivery.
+- Open-steps attacker (cx): triage of 236 steps, 186 unsolved: no unsolved step worth 3 points or more is
+  provable in a session; the trees consist of open cores (Elekes–Szabó type statements for 101, bounds beyond
+  Green–Tao and Leng–Sah–Sawhney for 142, generalisations of Graham's theorem for 1052). It confirmed the 396
+  search numbers independently and showed that 7 split shifts is the maximum for any quadratic family.
+- CORRECTION of my 21:40 estimate for the 396 witness search (I had used a per-candidate probability that was
+  about twice too high): both agents now put one expected 18-factor witness at 23 to 45 core-days of this
+  machine (c396: about 2e6 core-seconds; cx: 35 to 45 core-days). That is 6 to 11 days on all 4 cores here and
+  1 to 2 days on a 16-thread desktop. The Lean side is ready: the certificate generator was tested on the known
+  17-factor record (compiles in 15 s) and on a 9-factor witness of size 1.5e26 found by the new sieve.
