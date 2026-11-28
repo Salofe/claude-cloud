@@ -184,13 +184,13 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 | Reduction (ours) | Split | Step value | Reduction | H1 proof |
 |---|---|---|---|---|
 | Erdos396.erdos_396.R3 | Kummer carry criterion + arithmetic core | 37 | filed #40138 | filed #40272, on watcher |
-| Erdos1052.erdos_1052.R3 | Subbarao-Warren finiteness for bounded exponent of 2 + the bound | 39 | sent 19:46 | accepted 19:48 (277 lines), sent |
-| Erdos643.erdos_643.parts.ii.R3 | star lower bound + asymptotic upper bound | 34 | sent 19:47 | accepted 19:48 (60 lines), sent |
-| Erdos396.erdos_396.R1.H2.R3 | refined Kummer criterion (small and large primes apart) + core for k >= 5 | 18 | sent 19:51 | accepted 19:52 (90 lines), sent |
+| Erdos1052.erdos_1052.R3 | Subbarao-Warren finiteness for bounded exponent of 2 + the bound | 39 | filed #40713 | filed #41143, on watcher |
+| Erdos643.erdos_643.parts.ii.R3 | star lower bound + asymptotic upper bound | 34 | filed #40718 | filed #41142, on watcher |
+| Erdos396.erdos_396.R1.H2.R3 | refined Kummer criterion (small and large primes apart) + core for k >= 5 | 18 | filed #40809 | filed #41144, on watcher |
 | Erdos101.erdos_101.R2.H1.R3 | extraction of a barycentric triple system + bounded-ratio core | 22 | sent 19:57 | accepted 20:02 (230 lines), sent |
-| Erdos101.erdos_101.R1.H2.R2 | a curve of degree d contains at most d lines + four-point lines not in the curve | 22 | sent 20:04 | in progress |
+| Erdos101.erdos_101.R1.H2.R2 | a curve of degree d contains at most d lines + four-point lines not in the curve | 22 | sent 20:04 | accepted 20:11 (209 lines), sent |
 
-- PR numbers for rows 2-6 come from the main session (it files); not yet confirmed to me.
+- PR numbers reported by the main session at 20:07 UTC (it files); the two Erdős 101 rows were sent after that.
 - Slots found taken when I looked (20:05): 101.R3.H2 (all three), 101.R1.H1.R2, 101.R2.H1.R2, 396.R1.H2.R2.
 - Speed facts: the default-model Lean workers proved these lemmas in 6-11 minutes each; free reduction slots
   were taken by other accounts within minutes (396 root R2 at 19:27, 396.R1.H2.R2 at 19:31, 101.R2.H1.R2 at
@@ -198,3 +198,9 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Checked and dropped: rival proof of Erdos101.erdos_101.R3.H1 (45 pts) is valid in our checker; Erdős 396
   k = 17 witness search (not feasible); splits that only peel off a trivial parameter range (not honest
   enough); a 1052.R1.H2 split whose lemma is already a named theorem in an imported ancestor reduction.
+- 20:13 UTC observation on races: fresh steps get 5-8 rival proof PRs within a minute of the reduction merging
+  (lower.R2.H1.R2.H1: reduction merged 19:57, rival PRs at 19:57:11, 19:57:40, 19:58:05, ours 19:58:15; one rival
+  had pre-filed at 17:52). So for our own six steps a fresh re-file wins perhaps one race in four. The older PR
+  number is what decides: our deterrent proof PRs (#40272, #41142-#41144, ...) are older than any post-merge
+  rival PR, so re-running THEM after the merge would win; that needs a push to the same PR, which the user's
+  rules say to ask about first. Asked the user at 20:14 UTC.
