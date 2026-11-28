@@ -6,3 +6,4 @@
    H1: carries_p(p^v m + i) = carries_p(m) when 2i < p, v >= 1 (digit shift). H2: carry inequality at p <= 2k, and for p > 2k
    factor by factor: v_p(n-i) <= carries_p((n-i)/p^v). Main: a prime p > 2k divides at most one n-i, then H1. H2 is
    equivalent to the target via H1 (not stronger).
+- Erdos396.erdos_396.R3.H2.R3 (target 37, steps ~18): H1 = for each prime p and k<n, the carry inequality at p is equivalent to k+1+s_p(n-k-1)+s_p(2n) <= 3 s_p(n) (Legendre + Kummer); H2 = for every k some n>k satisfies the digit-sum inequality at all primes. Equivalent to the target given H1, so not stronger. Reduction ACCEPTED ~21:25 UTC, marker WAIT 40138 (R2 was taken by a sibling at 21:17; this is the last slot). Tested: 0 mismatches in 30000 random (n,k,p).

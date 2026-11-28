@@ -873,3 +873,11 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Erdős 643 (ii) upper bounds: not provable in a session (Zhang, arXiv:2610.34038, 17 pages of discharging; a
   rival needed 511 KB of Lean for t = 3; Huang-Ma-Yang, arXiv:2609.37744, needs Baranyai and Hilton-Milner,
   neither in Mathlib). Lemma lists for a later attempt: lefttosolve/event142/creative/notes-c643.md.
+- E17 (high, 28 Nov 21:12-21:22 UTC, operations): SendMessage to an agent that is RUNNING inside a Workflow does
+  not just deliver the message: it resumes the agent from its transcript as a second, independent copy
+  ("Resuming agent ..."), while the original keeps working without the message. Result here: two copies of each
+  splitter for 8 minutes; the unbriefed copy rebuilt a reduction I had just ruled out (marker withdrawn before
+  anything was forwarded) and the two copies of the other splitter took slots R2 and R3 of the same target
+  without knowing they were the same agent. TaskStop on the workflow interrupts one tool call of the copies but
+  does not end them; stop a copy with TaskStop on its agent id. Rule: to change a running workflow agent's
+  brief, stop the workflow and relaunch with the new brief; message an agent only after it has handed back.
