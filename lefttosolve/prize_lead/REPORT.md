@@ -487,3 +487,21 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   37 + 39 + 18 = 94. The site's step pages still showed the last two as open at 22:32 (display lag).
 - Merged at 22:31:44: reductions #41293 (Erdos101.erdos_101.R2.H1.R3) and #41297 (Erdos101.erdos_101.R1.H2.R2);
   their lemma proofs #41424 and #41646 (22 points each) are next. #42012 is still in the queue.
+
+### 22:47 UTC check-in
+- All seven of our event reductions have merged (#42012 last, 22:46:09). Lemma proofs merged so far, each the
+  older PR in its race: #40272 (37), #41143 (39), #41144 (18), #41424 (22, merged 22:38:24), #41646 (22, merged
+  22:39:26). Event points from these five: 138. #42200 (22) was re-run at the merge of #42012; verdict pending.
+  #41142 (643, 34) merged too, but that problem was solved 12 minutes earlier, so it probably earns nothing.
+  The main session's #41664 (Erdős 142 R4.H2, 30) merged at 22:39:46; two rivals had older proofs of that step,
+  so whether ours was first is not known from here.
+- Filed and waiting for their reductions to merge (ours is the only filing on each slot as far as the search
+  shows): 1052 core pairs #45050/#45053 and #45067/#45069 (19 + 19); 396 core R1.H2.R3.H2 pairs
+  #45237/#45321 and #45236/#45326 (9 + 9); main session's 396.R1.H2.R2.H2.R1 pair #44875/#44876 (9), its 142
+  pair #45186/#45203 and its earlier 101 and 1052 pairs. Contested: 396.R3.H2.R1 #44836/#44838 (rival's
+  #44834 is 12 s older).
+- Rules re-read (join.txt, 22:47): payout sentence unchanged (points of accepted work on #142, #1052, #396, #101
+  and, still listed, #643 ii; PRs opened during the event; duplicates, already solved steps, rejected PRs and
+  trivial reductions earn nothing). New to me: the page asks entrants to name their model in the Model: line
+  and says three named models are preferred. Our PRs say Model: unknown by the user's standing rule; left as is.
+- 396 search: four workers running, no witness.

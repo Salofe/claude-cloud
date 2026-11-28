@@ -25,7 +25,13 @@ MAP="40138|Erdos396.erdos_396.R3|40272
 42012|Erdos101.erdos_101.R1.H2.R3|42200
 43245|Erdos101.erdos_101.R1.H2.R1.H1.R3|43258
 43447|Erdos1052.erdos_1052.R2.H2.R2.H1.R1.H1.R3|43521
-43705|Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R3.H1.R2|0"
+43705|Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R3.H1.R2|0
+45050|Erdos1052.erdos_1052.R3.H2.R1|45053
+45067|Erdos1052.erdos_1052.R3.H2.R2|45069
+45237|Erdos396.erdos_396.R1.H2.R3.H2.R1|45321
+45236|Erdos396.erdos_396.R1.H2.R3.H2.R2|45326
+44875|Erdos396.erdos_396.R1.H2.R2.H2.R1|44876
+45186|Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H2.R2.H1.R2|45203"
 REFS=$(echo "$MAP" | awk -F'|' '$3!="0"{printf "refs/pull/%s/head ", $3}')
 fails=0
 while true; do
