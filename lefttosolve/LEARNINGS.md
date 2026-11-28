@@ -935,3 +935,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   checked against the rival parent file (blob pinned), staged in pairs_at_merge.txt; the watcher prints PAIRREADY when
   that exact blob lands on main; fire_pair.sh picks the free slot, renames, lints, pushes; then the Action fires.
   9 pairs staged by 23:20 (prize session 5, ours 4). Rank #8 / 10,349 at 23:26; event steps merged ~183 pts.
+
+## U11 Non-trivial work for the prize (user, prize session, 28 Nov 23:29 UTC), confidence high on the words
+- User's words: "Keep in mind to go for non trivial ones as well so they count towards the price". Context: I had
+  just reported six prebuilt pairs, three graded solid (certificate splits, 738-762 line proofs) and three thin
+  (digit lemmas, 40-66 lines), and the event rules say trivial reductions earn nothing.
+- My interpretation (mine, not the user's words): keep the current pipeline, but make sure substantial lemmas
+  are part of it; grade every reduction honestly as solid or thin, prefer solid ones when capacity is short.
+- First action on it: classification lemmas for Erdős 1052 on our own node (no unitary perfect number with
+  exactly 4 prime factors; exactly 5 gives only 87360), both checked by exhaustive search before any Lean.

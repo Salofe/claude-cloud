@@ -239,6 +239,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   formalization-gap disproofs (pending asks: LEARNINGS.md U4).
 - PRs are opened autonomously (user does not want to click links). "Burn my limits" when asked.
 - Target choice: not the stalled easiest; rank what AI is good at; overnight, harder problems that won't fall hourly.
+- Prize/event work must include NON-TRIVIAL lemmas, not only thin splits (user, 28 Nov 23:29 UTC: "go for non trivial ones as
+  well so they count towards the price"; the rules pay nothing for trivial reductions). Grade every reduction solid/thin.
 - User is usually on a phone, clock UTC-6: convert times, keep messages short, give exact URLs for settings.
 
 ## Parallel sessions
