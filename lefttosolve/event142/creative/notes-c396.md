@@ -96,3 +96,16 @@ Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Sea
   Arguments of the binary: y_start y_end prefix [K=18] [measure=0] [cmask=7] [log2 segment=16; use 19 above 2e12].
   s = 2y+1 runs over both pentagonal families; n = (s^2-1)/24 + c.  Witness lines start with WITNESS.
 - Ranges covered so far are listed in COVERAGE-c396.md (written at the end of the session).
+
+## Cross-checks (21:50-21:56 UTC)
+- Sibling agent cx measured the same family independently (notes-cx.md section 2: split joint 7.2e-4..7.9e-4,
+  generic product 1.56e-11, density ~1e-14) and showed by search (apsq.py) that 7 squares is the maximum in any
+  18-term arithmetic progression, so no better quadratic family exists. cx also measured the triangular family
+  n = (m^2-1)/8 on the same sieve: 57% extra yield per sieved integer. I did NOT add it: its stage-1 survivors are
+  4.5x more numerous and each is ~10x less likely to be a witness, so with the present stage-2 cost (6-17
+  microseconds per candidate) it would roughly double the run time for +57% yield.
+- Stage 1 of v3 at y = 3e13: survivor set on 6e4 consecutive y identical to the exact Python computation (43
+  values of s); counts on 4e7 y identical to the v1 reference (28570 survivors, 3520 after the cheap filter).
+- Small primes (verified only in the final exact check): fraction of candidates that pass the final check after
+  passing everything else: 234/265 = 0.88 at n ~ 7e19 and 23/24 at n ~ 1.5e26 (K = 9 runs). So p0 gets a
+  factor ~0.9 (assumed similar for K = 18; not measured there).
