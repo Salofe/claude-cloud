@@ -1,6 +1,7 @@
 #!/bin/bash
 # refile_batch.sh <list file: "id origPR" per line> <out file>
-# For each id: skip if a proof is on main or another account has an open PR titled exactly id; take our proof from the
+# For each id: skip if a proof is on main or another account opened a PR titled exactly id in the last 30 min (older
+# rival PRs were checked before the statement merged and were rejected, like ours); take our proof from the
 # fork branch oma/<id>; push it as a fresh commit on oma/<id>-p2 (or -p3 if -p2 exists). Writes "id branch origPR".
 SP=/tmp/claude-0/-home-user-claude-cloud/bd3d433e-a40c-5862-83a1-d99ab03e0074/scratchpad
 F=/home/user/open-math-agents; PRR=$SP/open/prrepo; LIST=$1; OUT=$2; : > $OUT
@@ -10,7 +11,7 @@ while read -r id orig; do
   [ -z "$id" ] && continue
   if git -C $PRR cat-file -e refs/mon/head:proofs/$id.lean 2>/dev/null; then echo "SKIP $id: proof on main"; continue; fi
   if ! git -C $PRR cat-file -e refs/mon/head:statements/$id.lean 2>/dev/null; then echo "SKIP $id: statement not on main"; continue; fi
-  riv=$(gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title $id" --jq "[.items[] | select(.title==\"$id\" and .user.login!=\"Salofe\") | \"#\(.number) \(.user.login)\"] | join(\" \")" 2>/dev/null); sleep 2.1
+  riv=$(gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title $id" --jq "[.items[] | select(.title==\"$id\" and .user.login!=\"Salofe\" and ((.created_at | fromdateiso8601) > (now - 1800))) | \"#\(.number) \(.user.login)\"] | join(\" \")" 2>/dev/null); sleep 2.1
   if [ -n "$riv" ]; then echo "SKIP $id: rival open PR $riv"; continue; fi
   git -C $F fetch -q origin "oma/$id" 2>/dev/null || { echo "SKIP $id: no fork branch oma/$id"; continue; }
   src=$(git -C $F show FETCH_HEAD:proofs/$id.lean 2>/dev/null) || { echo "SKIP $id: no proofs/$id.lean on oma/$id"; continue; }

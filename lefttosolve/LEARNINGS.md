@@ -690,3 +690,10 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   and 10 s (A094076, #33156 vs #33158); we were alone on A087553, A396102, A165372. READY events queue while the main
   session is inside a tool call, so never block on a confirm-the-PR polling loop after a trigger: fire triggers, end the
   turn, confirm URLs in bulk at the check-in.
+- 15:00 audit of the 8 snipe re-files the watcher skipped for a rival PR: 6 were right (rival re-filed 38-60 s after the
+  statement merged: jleguina A251269, Mapika A396722, Dariusthedoggie A183624; or a rival proof already merged: A215191,
+  A267068, mo-134513). A077625 was wrong: rexmhall09 #30404 predates the statement merge (dead), so we re-filed it.
+  refile_batch.sh now only counts rival PRs opened in the last 30 min (valid while the 20 s watcher runs continuously;
+  for a late bulk run compare rival created_at with the statement PR's closed_at instead).
+- WIN via batch checker: A267539 our pre-statement proof PR #16663 (filed 01:08, never verdicted in the lag era) merged
+  at 14:08, 29 min after alkrssve's statement merged. Old unverdicted proof PRs stay live; do not write them off.
