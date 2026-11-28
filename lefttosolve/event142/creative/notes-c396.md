@@ -53,3 +53,46 @@ Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Sea
   (2 candidates per y).  Stage 1 (sieve + scan) is ~78% of the time, stage 2 ~22%.
 - => cost of one expected witness: about 5e13 y * 60-80 ns = 3e6 .. 4e6 core-seconds on this VM (35-45 core-days).
   This session has ~1.5e4 core-seconds => chance of a witness here well under 1%.
+
+## Rates at the size where a witness is expected (measured 21:40 UTC, y = 3e13, n ~ 1.5e26)
+- stage-1 survival 1.06e-3 per s; generic pass rate 0.108 per shift (12765 candidates; histogram 0..5 passes:
+  3566 4886 2998 1015 272 28); pair ratio 0.973 +- 0.011 (consistent with the 0.9927 measured at n ~ 4e18).
+- p0 ~ 1.06e-3 * 0.67 * 0.108^11 ~ 1.7e-14 per (s,c); 2 candidates per y => 3.3e-14 per y at this size,
+  ~2.2e-14 per y near y = 5e9.  Integrated from y = 3.4e8: one expected witness by y ~ 3e13..4.5e13
+  (s ~ 6e13..9e13, n ~ 1.5e26..3.5e26).  This is an estimate from measured factors, not a guarantee.
+- v3 throughput at y = 3e13: 72 ns per y with segment 2^19 (stage 1 ~65%, stage 2 ~35%); 46 ns at y = 1e11.
+- Total cost of one expected witness: ~2e6 core-seconds of this VM (about 23 core-days).
+  Exhaustive search (1e8 n/s per thread, witness density ~0.2*0.121^18 = 6e-18): ~1.6e9 core-seconds.
+  The structured search is roughly 500-1000 times cheaper, but still far above this session's budget.
+
+## Lean side is ready (tested 21:42 UTC)
+- gen396_18.py N K OUT [test] writes the proof file: Kummer lemma + full factorization of the product +
+  carry positions; primes < 2e7 by norm_num, larger primes by Lucas certificates (Mathlib lucas_primality)
+  with modular powers computed by an own fuel-based binary exponentiation (erdos396_pm) evaluated by
+  decide +kernel.  (norm_num alone fails above ~1e9: kernel deep recursion.)
+- Tests (standalone theorem "exists n, descFactorial n K | centralBinom n", import Mathlib only):
+  * K = 17, n = 20021368432952099 (the known record): compiles in 15 s, 74 primes, 5 Lucas certificates.
+  * K = 9, n = 150000012801725273140271626 (found by pent396v3 in 1 s; confirmed by cert396.py and by
+    verify396.py): compiles in 9 s, 40 primes up to 13635118631899, 20 Lucas certificates;
+    axioms: propext, Classical.choice, Quot.sound.  File kept: test-K9-n1.5e26.lean.
+  * A mock file with the real step header passes tools/lint.py (ok: true, target
+    OMA.R_Erdos396_erdos_396_R1_H2_R1.H2).  check.sh was NOT run on a real proof (no witness yet).
+- When a witness N is found:  python3 verify396.py N 18 ;
+  python3 gen396_18.py N 18 /root/oma/proofs/Erdos396.erdos_396.R1.H2.R1.H2.lean ; then lint + check.sh.
+  Marker line for READY file: 0 Erdos396.erdos_396.R1.H2.R1
+
+## Operational lesson (cost me the logs of the first runs)
+- Files inside the git work tree get replaced by the orchestrator's periodic commit/sync (identical mtimes on
+  several files; a process holding an open stdout/stderr then writes into a dead inode). The first v1 run and
+  parts of the v2/v3 logs were lost that way. Fix: the program now re-opens PREFIX.log / PREFIX.wit for every
+  write, also appends witnesses to $WITFILE and $WITFILE2, and the runs live outside the git tree.
+
+## How to resume / run elsewhere
+- Run directory (this machine): /root/oma/.oma/scratch-c396/run  (worker.sh, binary pent396_v3r, *.ckpt, *.log).
+  Stop: pkill -f worker.sh ; pkill -f pent396_v3r .  Restart: re-run the same worker.sh command lines
+  (finished ranges return at once, unfinished ones resume from PREFIX.ckpt).
+- Any Linux x86-64 box:  gcc -O2 -march=native -o pent396_v3 pent396v3.c -lm ;
+  cp pent396_v3 run/ ; run/launch.sh NPROC START STEP NCHUNKS   (one process per hardware thread).
+  Arguments of the binary: y_start y_end prefix [K=18] [measure=0] [cmask=7] [log2 segment=16; use 19 above 2e12].
+  s = 2y+1 runs over both pentagonal families; n = (s^2-1)/24 + c.  Witness lines start with WITNESS.
+- Ranges covered so far are listed in COVERAGE-c396.md (written at the end of the session).
