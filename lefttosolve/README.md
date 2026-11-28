@@ -832,3 +832,4 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `oeis-a298793` | disproof | [PR #36922](https://github.com/lefttosolve2/open-math-agents/pull/36922) |
 | `oeis-a269103` | proof | [PR #37112](https://github.com/lefttosolve2/open-math-agents/pull/37112) |
 | `oeis-a389535` | proof | [PR #37239](https://github.com/lefttosolve2/open-math-agents/pull/37239) |
+| `oeis-a257948.lean` | proof (statement pending in #35076 by jleguina; s2 n < n for n >= 10^4, kernel bitmask check that every n < 12288 reaches the 141 periodic points within 70 steps, s2^[840] = id on them) | [PR #37456](https://github.com/lefttosolve2/open-math-agents/pull/37456) |
