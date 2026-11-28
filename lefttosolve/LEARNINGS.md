@@ -827,3 +827,7 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   (done/pr.$PR.$SHA), rejected.txt only hides PRs from the site pending list. Our older PR number is judged first among completed runs.
 - Implementation: open/mon/samepr.sh (one commit appending a comment line to proofs/<id>.lean on oma/<id>, never force), wired first
   into watch_statements.sh (own, snipe, step) and rebuild_waits.sh (missed re-files); -p2 fallback kept. Adapted ids keep -p2.
+- **E9** The event rules page changes during the event (28 Nov: 19:45 Paris steps restricted and four problems
+  added; 21:20 Paris Erdős 643 (ii) withdrawn as settled in the literature, 17 min after we filed a reduction on
+  it). Re-read lefttosolve.com/join.txt at every check-in and before investing in an event node; before splitting
+  an "open" node, check that it is not already a published theorem.

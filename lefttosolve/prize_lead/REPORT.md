@@ -229,3 +229,18 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   code (CI runs on every push to the PR branch; the merger keeps one verdict per PR and commit; the older number
   wins among finished runs, so a likely win, not a certain one). It will not push to existing PRs on my relay
   alone: it has asked the user to confirm in its own session, and keeps the new-PR re-file until then.
+
+### Round 2 and rule changes (20:30 UTC)
+- Erdos101.erdos_101.R1.H2.R3 (points on line components + core; child value 22): reduction accepted on my checker
+  and filed by the main session as #42012; its H1 proof is compiling.
+- Erdos396.erdos_396.R3.H2.R1 (k <= 16 by a carry certificate for the public witness + k >= 17; child value 18):
+  reduction accepted locally, to be filed when #40138 merges; certificate proof compiling.
+- Same-PR re-run: the user also confirmed it in the main session ("If you think that will secure most points
+  possible in the future then yes do it"); live in the watcher since 20:33 (record: LEARNINGS U10, U10a, U10b).
+- join.txt changed at 20:20 UTC: Erdős 643 (ii) was withdrawn from the event as settled in the literature
+  (arXiv:2609.37744, arXiv:2610.34038). Our 643 reduction #40718 was filed about 20:03 UTC; it still earns site
+  points if merged, but may not count for the pot (the payout sentence still names 643). Event potential without
+  it: 138 points from round 1, plus 22 + 18 from round 2.
+- Asked by the user whether the pot is certain: it is a published promise in the site rules (not conditional on
+  the problem being solved), which I cannot verify beyond the text; the same page says the site itself pays
+  nothing. Told the user exactly that.
