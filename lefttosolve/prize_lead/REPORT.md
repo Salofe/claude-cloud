@@ -341,3 +341,23 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   reformulations): first the missing H1 proof of Erdos396.erdos_396.R3.H2.R2 (digit shift lemma); then at most
   two more sub-reductions (candidate: Erdos1052.erdos_1052.R3.H2.R2, finiteness for a bounded number of prime
   factors, which in our own subtree is not available from an ancestor).
+
+### 21:40 UTC: own cores exhausted, Erdős 142 result, the 396 witness search in numbers
+- Own-cores round 3 finished: proof of Erdos396.erdos_396.R3.H2.R2.H1 (digit shift, 96 lines) accepted and
+  queued; sub-reduction Erdos1052.erdos_1052.R3.H2.R2 (finiteness for a bounded number of prime factors; the file
+  also proves that its H2 follows from the step, so H2 is checked not to be stronger) with its 254-line proof,
+  sent to the main session with the grading "decent". The three Erdős 101 cores of ours admit no honest
+  sub-lemma (Elekes–Szabó type). Nothing more to do on our own cores.
+- Erdős 142: reduction Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R3.H1.R2 filed by the main session as
+  #43705 (lifting progressions from Z/pZ to the integers; 5 points per step), its 111-line H1 proof accepted and
+  sent. The 142 tree is nearly saturated as well: all steps worth 22 or 45 have three reductions.
+- Potential if everything of ours merges (event-eligible, own estimate): about 250 points
+  (root-level lemma proofs 37 + 39 + 18 + 22 + 22 + 22, main session's 11 + 4, 142: 5, sub-reductions
+  18 + 18 + 19 + 19), plus 45 site-only points on Erdős 643. Nothing has merged yet (21:15 UTC).
+- 396 witness search (18 consecutive factors, would be the first known example beyond OEIS A375077): the agent
+  built a sieve over the pentagonal family n = t(3t-1)/2 + c in which 7 of the 18 shifts factor. Measured:
+  success probability about 1.8e-14 per candidate, about 2e7 sieve positions per second per core. My reading:
+  an expected 8 to 16 core-days, so about a week on the 2 cores it has here, about a day on a 16-thread
+  desktop. Preliminary until the agent's final report. A GPU does not help (the program is a CPU sieve).
+- New watcher: lefttosolve/prize_kit/mon/watch_event_steps.py reports new or newly solved steps worth 15+ in
+  the event trees (new valuable steps appear only when a reduction merges, ours included).

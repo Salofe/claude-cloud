@@ -1,6 +1,6 @@
 # notes-c396 — witness search for Erdos396.erdos_396.R1.H2.R1.H2 (18 consecutive factors)
 
-Goal: n with n(n-1)...(n-17) | C(2n,n). Status: IN PROGRESS (started 28 Nov ~20:45 UTC).
+Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Search running in creative/run (see 'How to resume').
 
 ## Facts checked
 - OEIS A375077 fetched 28 Nov: last term a(16) = 20021368432952099 (17 factors). No a(17) known.
@@ -34,3 +34,22 @@ Goal: n with n(n-1)...(n-17) | C(2n,n). Status: IN PROGRESS (started 28 Nov ~20:
   (prime cofactor > sqrt(2n) => reject), then bounded Brent rho rounds (128-bit Montgomery), exact Kummer check
   of every prime found, final full verification of all 18 shifts and all primes (verify_full).
 - Validation: K=6 on y in [3e5,1.3e6): 113 witnesses, identical to the Python brute force (bf.py + fac.py).
+
+## Results after the first engineering pass (21:20-21:40 UTC)
+- pent396.c = v1 (reference), pent396v2.c (2x faster), pent396v3.c (current; another 20%). All three give identical
+  counts on test ranges. Validation of v3: K=6 witness list on y in [3e5,1.3e6) identical to brute force (113);
+  stage-1 survivor set on y in [1e7,1.015e7) identical to an exact Python computation (134 values of s).
+- Stage-1 survival (all 14 split factors pass for primes >= 1024): 9.5e-4 .. 1.07e-3 per s (y = 1e9 .. 3e13).
+  By class of s mod 12: 11 -> 1.84e-3, 1 -> 8.3e-4, 7 -> 8.8e-4, 5 -> 3.4e-4 (8, 7, 7, 6 friendly factors).
+- Exact generic statistics among stage-1 survivors (measure mode, y = 5e9, n ~ 4e18, 383433 (s,c) candidates):
+  mean pass rate 0.1052 per generic shift; histogram of number passing (0..7): 112440 146365 86110 30346 7008
+  1030 118 16 (binomial would give 112890 145980 85820 30268 7117 1171 138 11.6).
+  Pairwise ratio P(j and j')/(P(j)P(j')) = 0.9927 overall (231602 pairs) -> under a pairwise model the joint
+  probability of all 11 is about 0.9927^55 = 0.67 times the product: 0.67 * 0.1052^11 = 1.2e-11.
+  (Same effect explains why the known least witnesses are 3-7x later than 0.121^-K.)
+- => p0 = P(witness) per candidate (s,c) ~ 1e-3 * 1.2e-11 ~ 1.1e-14 at n ~ 4e18, somewhat less for larger n.
+  One witness expected per ~1e14 candidates, i.e. y up to ~5e13 (s ~ 1e14, n ~ 4e26).
+- Throughput of v3 on this VM (one core, machine loaded): 46 ns per y at y = 1e11, 52 ns at 3e12, 79 ns at 3e13
+  (2 candidates per y).  Stage 1 (sieve + scan) is ~78% of the time, stage 2 ~22%.
+- => cost of one expected witness: about 5e13 y * 60-80 ns = 3e6 .. 4e6 core-seconds on this VM (35-45 core-days).
+  This session has ~1.5e4 core-seconds => chance of a witness here well under 1%.
