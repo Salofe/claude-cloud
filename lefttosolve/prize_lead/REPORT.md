@@ -479,3 +479,11 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   went to the rival. Erdős 643: pairs were filed but the problem is solved, so they are worth nothing.
 - Operational: with four search workers running (even at nice 15) two official checks took 4 minutes each;
   pausing the workers (SIGSTOP) let them finish in seconds. Pause the search before any urgent check.
+
+### 22:33 UTC: two more lemma proofs merged
+- Merged at 22:29:14 UTC: #41143 (Erdos1052.erdos_1052.R3.H1, Subbarao–Warren finiteness, 39 points) and #41144
+  (Erdos396.erdos_396.R1.H2.R3.H1, refined Kummer criterion, 18 points); also #41142 (Erdős 643 R3.H1; the
+  problem was already solved, so its 34 points may not count). Event points from merged lemma proofs so far:
+  37 + 39 + 18 = 94. The site's step pages still showed the last two as open at 22:32 (display lag).
+- Merged at 22:31:44: reductions #41293 (Erdos101.erdos_101.R2.H1.R3) and #41297 (Erdos101.erdos_101.R1.H2.R2);
+  their lemma proofs #41424 and #41646 (22 points each) are next. #42012 is still in the queue.
