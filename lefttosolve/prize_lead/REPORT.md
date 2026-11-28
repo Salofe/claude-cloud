@@ -520,3 +520,8 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   (#44912) is the same kind of pure reformulation the main session declined to file for us. Whether the site's
   reviewers accept them decides whether these nodes exist at all.
 - Two of the four search workers are paused while the builds run.
+
+### 22:59 UTC: sixth lemma proof merged, all six event lemma races won
+- #42200 (Erdos101.erdos_101.R1.H2.R3.H1, at most 4d points on line components, 22 points) merged at 22:53:21,
+  7 minutes after its reduction; the rival's #42390 is still open. All six event lemma proofs behind our own
+  reductions are merged first: 37 + 39 + 18 + 22 + 22 + 22 = 160 event points.
