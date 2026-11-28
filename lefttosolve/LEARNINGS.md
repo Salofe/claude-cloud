@@ -697,3 +697,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   for a late bulk run compare rival created_at with the statement PR's closed_at instead).
 - WIN via batch checker: A267539 our pre-statement proof PR #16663 (filed 01:08, never verdicted in the lag era) merged
   at 14:08, 29 min after alkrssve's statement merged. Old unverdicted proof PRs stay live; do not write them off.
+
+## 15:30 UTC check-in: usage guard tripped
+- get_session rate_limit_info.status = allowed_warning (seven_day). Stopped formalize wvbt9wpkf, snipes wtb803oqv and
+  w933oues3, and the statement watcher; scheduled nothing new. Two accepted pairs (A233252, A233163) were not yet
+  filed: saved in lefttosolve/ready_to_file/ with filing steps.
+- 14:40-15:30 re-files opened (statement merges caught by the watcher): A273408, A074915, A207402, A273789, A087553,
+  A396102, A071713, A094076, A165372, A049980, A273766, A077625, A082382, A084199, A282289, A072061, A130091,
+  A183897, A184540, A252505, A219810, A207390, A208065; adapted A223616 (#32790). Rivals beat us on A273789,
+  A071713, A094076 by 10-73 s.
