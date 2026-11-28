@@ -841,3 +841,4 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `oeis-a247335-statement` | statement | [PR #37030](https://github.com/lefttosolve2/open-math-agents/pull/37030) |
 | `oeis-a247335` | proof | [PR #37044](https://github.com/lefttosolve2/open-math-agents/pull/37044) |
 | `Erdos142.erdos_142.variants.lower.R1.H2.R4.H2` | proof | [PR #37633](https://github.com/lefttosolve2/open-math-agents/pull/37633) |
+| `oeis-a229750.lean` | proof (statement #35153 by Volkopat, pending; 140-state row automaton (last row, used values, mistakes), kernel tables, vector recurrence (x^2-1)^3(x^2-4)^3 from 5 rows, closed form and g.f.) | [PR #38925](https://github.com/lefttosolve2/open-math-agents/pull/38925) |
