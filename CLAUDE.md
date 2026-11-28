@@ -74,6 +74,7 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - File accepted results yourself the moment they pass; never leave them waiting for a queued submit agent.
 - Desk lease API is optional and often unavailable; `Lease: none (<reason>)` is fine.
 - Pushing a real fix to the SAME rejected PR keeps its older number; ask the user before doing this.
+  (U5, 28 Nov: user said yes for the proof PRs of our own six event reductions at their merge, one push each; ask again elsewhere.)
 
 ## Lean / checker rules
 - Proof file `proofs/<decl id>.lean`: first non-comment line `import <module>` (guillemets, e.g. `«1129»`), then
