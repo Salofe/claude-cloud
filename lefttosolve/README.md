@@ -753,3 +753,72 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `mo-107599.lean` | DISPROOF (statement #35287 by MMexicann, pending; MathOverflow question with no answers; counterexample: clopen algebra of the one-point compactification of N (finite sets avoiding 0, cofinite sets containing 0) is countable and standard by finiteness of disjoint decompositions; Dirac(n+1) -> Dirac(0) on the field but not on {0}) | [PR #36151](https://github.com/lefttosolve2/open-math-agents/pull/36151) |
 | `oeis-a058211.lean` | DISPROOF (statement #35292 by Volkopat, already on main; Dirac's strong conjecture: nine integer points (30,10),(30,15),(30,18),(30,30),(20,30),(25,20),(15,30),(45,0),(0,30), each on exactly 4 connecting lines, found as a rational projective configuration and moved to an affine chart; integer bridge plus decide +kernel) | [PR #36305](https://github.com/lefttosolve2/open-math-agents/pull/36305) |
 | `oeis-a386829.lean` | proof (statement #35217 by vivanpoddar, pending; older statement #15977 by Sai-yr differs (a in N) and is still open; a(n) = (2n+1)!/(n!)^2 * L(p^n) with p = 3X+2X^2 and L(X^m) = 1/(m+1); L(f') = f(1)-f(0) applied to (p' p^n)' = (8n+4)p^n + 9n p^(n-1) gives (8n+4)L(p^n) + 9n L(p^(n-1)) = 7*5^n; eliminate 5^n) | [PR #36345](https://github.com/lefttosolve2/open-math-agents/pull/36345) |
+| `oeis-a273408-p3` | re-file at statement merge | [PR #32730](https://github.com/lefttosolve2/open-math-agents/pull/32730) |
+| `oeis-a074915-p2` | re-file at statement merge | [PR #32781](https://github.com/lefttosolve2/open-math-agents/pull/32781) |
+| `oeis-a223616-p2` | re-file at statement merge | [PR #32790](https://github.com/lefttosolve2/open-math-agents/pull/32790) |
+| `oeis-a207402-p2` | re-file at statement merge | [PR #32880](https://github.com/lefttosolve2/open-math-agents/pull/32880) |
+| `oeis-a273789-p2` | re-file at statement merge | [PR #33094](https://github.com/lefttosolve2/open-math-agents/pull/33094) |
+| `oeis-a087553-p2` | re-file at statement merge | [PR #33138](https://github.com/lefttosolve2/open-math-agents/pull/33138) |
+| `oeis-a396102-p2` | re-file at statement merge | [PR #33140](https://github.com/lefttosolve2/open-math-agents/pull/33140) |
+| `oeis-a071713-p2` | re-file at statement merge | [PR #33157](https://github.com/lefttosolve2/open-math-agents/pull/33157) |
+| `oeis-a094076-p2` | re-file at statement merge | [PR #33158](https://github.com/lefttosolve2/open-math-agents/pull/33158) |
+| `oeis-a165372-p2` | re-file at statement merge | [PR #33178](https://github.com/lefttosolve2/open-math-agents/pull/33178) |
+| `oeis-a049980-p2` | re-file at statement merge | [PR #33209](https://github.com/lefttosolve2/open-math-agents/pull/33209) |
+| `oeis-a273766-p3` | re-file at statement merge | [PR #33361](https://github.com/lefttosolve2/open-math-agents/pull/33361) |
+| `oeis-a082382-p2` | re-file at statement merge | [PR #33443](https://github.com/lefttosolve2/open-math-agents/pull/33443) |
+| `oeis-a084199-p2` | re-file at statement merge | [PR #33447](https://github.com/lefttosolve2/open-math-agents/pull/33447) |
+| `oeis-a282289-p2` | re-file at statement merge | [PR #33452](https://github.com/lefttosolve2/open-math-agents/pull/33452) |
+| `oeis-a077625-p2` | re-file at statement merge | [PR #33471](https://github.com/lefttosolve2/open-math-agents/pull/33471) |
+| `oeis-a072061-p2` | re-file at statement merge | [PR #33505](https://github.com/lefttosolve2/open-math-agents/pull/33505) |
+| `oeis-a130091-p2` | re-file at statement merge | [PR #33513](https://github.com/lefttosolve2/open-math-agents/pull/33513) |
+| `oeis-a183897-p2` | re-file at statement merge | [PR #33535](https://github.com/lefttosolve2/open-math-agents/pull/33535) |
+| `oeis-a184540-p2` | re-file at statement merge | [PR #33539](https://github.com/lefttosolve2/open-math-agents/pull/33539) |
+| `oeis-a252505-p2` | re-file at statement merge | [PR #33590](https://github.com/lefttosolve2/open-math-agents/pull/33590) |
+| `oeis-a219810-p2` | re-file at statement merge | [PR #34014](https://github.com/lefttosolve2/open-math-agents/pull/34014) |
+| `oeis-a207390-p2` | re-file at statement merge | [PR #34099](https://github.com/lefttosolve2/open-math-agents/pull/34099) |
+| `oeis-a208065-p2` | re-file at statement merge | [PR #34101](https://github.com/lefttosolve2/open-math-agents/pull/34101) |
+| `oeis-a188148-p2` | re-file at statement merge | [PR #35052](https://github.com/lefttosolve2/open-math-agents/pull/35052) |
+| `oeis-a202785-p2` | re-file at statement merge | [PR #35053](https://github.com/lefttosolve2/open-math-agents/pull/35053) |
+| `oeis-a219768-p2` | re-file at statement merge | [PR #35061](https://github.com/lefttosolve2/open-math-agents/pull/35061) |
+| `oeis-a219846-p2` | re-file at statement merge | [PR #35062](https://github.com/lefttosolve2/open-math-agents/pull/35062) |
+| `oeis-a220147-p2` | re-file at statement merge | [PR #35066](https://github.com/lefttosolve2/open-math-agents/pull/35066) |
+| `oeis-a220033-p2` | re-file at statement merge | [PR #35074](https://github.com/lefttosolve2/open-math-agents/pull/35074) |
+| `oeis-a220198-p2` | re-file at statement merge | [PR #35082](https://github.com/lefttosolve2/open-math-agents/pull/35082) |
+| `oeis-a220932-p2` | re-file at statement merge | [PR #35083](https://github.com/lefttosolve2/open-math-agents/pull/35083) |
+| `oeis-a082207-p2` | re-file at statement merge | [PR #35141](https://github.com/lefttosolve2/open-math-agents/pull/35141) |
+| `oeis-a075885-p2` | re-file at statement merge | [PR #35282](https://github.com/lefttosolve2/open-math-agents/pull/35282) |
+| `oeis-a309291-p2` | re-file at statement merge | [PR #35288](https://github.com/lefttosolve2/open-math-agents/pull/35288) |
+| `oeis-a072944-p2` | re-file at statement merge | [PR #35310](https://github.com/lefttosolve2/open-math-agents/pull/35310) |
+| `oeis-a077624-p2` | re-file at statement merge | [PR #35317](https://github.com/lefttosolve2/open-math-agents/pull/35317) |
+| `opg-funcolidal-products-inside-an-inward-reloid-p2` | re-file at statement merge | [PR #35322](https://github.com/lefttosolve2/open-math-agents/pull/35322) |
+| `oeis-a340061-p2` | re-file at statement merge | [PR #35336](https://github.com/lefttosolve2/open-math-agents/pull/35336) |
+| `oeis-a191150-p2` | re-file at statement merge | [PR #35393](https://github.com/lefttosolve2/open-math-agents/pull/35393) |
+| `oeis-a233163-statement` | statement | [PR #35476](https://github.com/lefttosolve2/open-math-agents/pull/35476) |
+| `oeis-a233163` | proof | [PR #35493](https://github.com/lefttosolve2/open-math-agents/pull/35493) |
+| `oeis-a238580` | proof | [PR #35560](https://github.com/lefttosolve2/open-math-agents/pull/35560) |
+| `oeis-a088500-p2` | re-file at statement merge | [PR #35645](https://github.com/lefttosolve2/open-math-agents/pull/35645) |
+| `oeis-a365498-p2` | re-file at statement merge | [PR #35658](https://github.com/lefttosolve2/open-math-agents/pull/35658) |
+| `oeis-a233252-statement` | statement | [PR #35667](https://github.com/lefttosolve2/open-math-agents/pull/35667) |
+| `oeis-a004485` | proof | [PR #35677](https://github.com/lefttosolve2/open-math-agents/pull/35677) |
+| `oeis-a233252` | proof | [PR #35678](https://github.com/lefttosolve2/open-math-agents/pull/35678) |
+| `oeis-a236326-statement` | statement | [PR #35764](https://github.com/lefttosolve2/open-math-agents/pull/35764) |
+| `oeis-a236326` | proof | [PR #35770](https://github.com/lefttosolve2/open-math-agents/pull/35770) |
+| `mo-278672-p2` | re-file at statement merge | [PR #35918](https://github.com/lefttosolve2/open-math-agents/pull/35918) |
+| `oeis-a023811-p2` | re-file at statement merge | [PR #35919](https://github.com/lefttosolve2/open-math-agents/pull/35919) |
+| `oeis-a071306-p2` | re-file at statement merge | [PR #35920](https://github.com/lefttosolve2/open-math-agents/pull/35920) |
+| `oeis-a079278-p2` | re-file at statement merge | [PR #35921](https://github.com/lefttosolve2/open-math-agents/pull/35921) |
+| `oeis-a202934-p2` | re-file at statement merge | [PR #35922](https://github.com/lefttosolve2/open-math-agents/pull/35922) |
+| `oeis-a202935-p2` | re-file at statement merge | [PR #35925](https://github.com/lefttosolve2/open-math-agents/pull/35925) |
+| `oeis-a209724-p2` | re-file at statement merge | [PR #35927](https://github.com/lefttosolve2/open-math-agents/pull/35927) |
+| `oeis-a209725-p2` | re-file at statement merge | [PR #35935](https://github.com/lefttosolve2/open-math-agents/pull/35935) |
+| `oeis-a224134-p2` | re-file at statement merge | [PR #35937](https://github.com/lefttosolve2/open-math-agents/pull/35937) |
+| `oeis-a224186-p2` | re-file at statement merge | [PR #35939](https://github.com/lefttosolve2/open-math-agents/pull/35939) |
+| `oeis-a251136-p2` | re-file at statement merge | [PR #35940](https://github.com/lefttosolve2/open-math-agents/pull/35940) |
+| `oeis-a279053-p2` | re-file at statement merge | [PR #35941](https://github.com/lefttosolve2/open-math-agents/pull/35941) |
+| `oeis-a282796-p2` | re-file at statement merge | [PR #35942](https://github.com/lefttosolve2/open-math-agents/pull/35942) |
+| `oeis-a352082-p2` | re-file at statement merge | [PR #35943](https://github.com/lefttosolve2/open-math-agents/pull/35943) |
+| `oeis-a223616-p3` | re-file at statement merge | [PR #36096](https://github.com/lefttosolve2/open-math-agents/pull/36096) |
+| `oeis-a239359-statement` | statement | [PR #36282](https://github.com/lefttosolve2/open-math-agents/pull/36282) |
+| `oeis-a239359` | proof | [PR #36293](https://github.com/lefttosolve2/open-math-agents/pull/36293) |
+| `oeis-a115526` | proof | [PR #36483](https://github.com/lefttosolve2/open-math-agents/pull/36483) |
+| `oeis-a144636` | proof | [PR #36513](https://github.com/lefttosolve2/open-math-agents/pull/36513) |
