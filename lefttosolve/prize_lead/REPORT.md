@@ -203,4 +203,5 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   had pre-filed at 17:52). So for our own six steps a fresh re-file wins perhaps one race in four. The older PR
   number is what decides: our deterrent proof PRs (#40272, #41142-#41144, ...) are older than any post-merge
   rival PR, so re-running THEM after the merge would win; that needs a push to the same PR, which the user's
-  rules say to ask about first. Asked the user at 20:14 UTC.
+  rules say to ask about first. Asked the user at 20:14 UTC; answer at 20:15: yes, push to the same PR (scope:
+  the proof PRs of our six reductions, at their merge; details LEARNINGS U5). Relayed to the main session.

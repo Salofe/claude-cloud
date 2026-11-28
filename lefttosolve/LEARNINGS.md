@@ -801,3 +801,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   mattdorman's R3 by 2 min. mattdorman takes R2 slots on many event nodes within ~30 min of opening.
 - Steps of pending reductions fail CI until the merge (~3 h); they are on step_waits.txt for the 20 s watcher.
 - 19:00 -> 20:15: points 7,520 -> 8,902 (+1,382), merged 271 -> 309, rank #9 -> #10 (connoranderson passed us).
+- **E8** Races on fresh steps (28 Nov 20:00 UTC): 5-8 rival proof PRs within a minute of a reduction merging,
+  the first 3-60 s after it; some rivals pre-file hours earlier. A fresh re-file of ours lands behind 2-4 of
+  them. The PR number decides (oldest first), so the lever is to re-run our early deterrent proof PR, not to
+  open a new one.
+- **U5 (user decision, 28 Nov 20:15 UTC, asked by the prize session in a question dialog)** Question: when one
+  of our six reductions merges, may we re-run our already-filed proof PR by pushing a one-line comment change to
+  it instead of opening a new PR? Answer chosen: "Yes, push to same PR". Scope as asked: the proof PRs of the
+  steps of our own six event reductions (396.R3.H1, 1052.R3.H1, 643(ii).R3.H1, 396.R1.H2.R3.H1, 101.R2.H1.R3.H1,
+  101.R1.H2.R2.H1), at the merge of their reduction, one push each. My interpretation (not the user's words):
+  this does not cover other PRs or later events; ask again before using it elsewhere. The user did not pick the
+  variant that also opens a fresh PR.
