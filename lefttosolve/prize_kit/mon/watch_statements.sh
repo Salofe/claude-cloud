@@ -30,5 +30,5 @@ while true; do
   else
     echo "fetch failed $(date -u +%H:%M)" >&2
   fi
-  sleep 60
+  sleep 20
 done

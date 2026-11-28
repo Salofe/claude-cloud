@@ -679,3 +679,10 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - 2026-11-28 13:00-14:35 UTC: 33 of our PRs merged in the hour to 14:32 (20 snipe re-files from 11:25, own statements and
   re-filed own proofs); formalize round 48-96 filed A222993, A221731, A223719 pairs; A223616 lost the statement race to
   physbuzz #31246 (adapt workflow started); the container restarted at 12:47 (workflows/monitor lost, files survived).
+
+## P16 Re-file latency decides own-statement races (28 Nov 14:52 UTC, high confidence)
+- Our A273789 statement merged around 14:50. justusklocke-cloud opened proof PR #33054 at 14:51:20; our re-file #33094
+  followed at 14:52:33 (watcher poll 60 s + refile push + main-session Action trigger). Rivals watch OUR statements too.
+- Fix: watcher poll cut to 20 s (prize_kit/mon/watch_statements.sh). Fire the fork Action the instant a READY line lands.
+- Open question: our original proof PR #16648 (older number) may still score if it was never verdicted (batch checker
+  judges unverdicted PRs against current main, P15); check its verdict at the next check-in.
