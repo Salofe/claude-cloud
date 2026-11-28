@@ -855,3 +855,4 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `mo-428070-p2` | re-file at statement merge | [PR #38306](https://github.com/lefttosolve2/open-math-agents/pull/38306) |
 | `oeis-a077866-p2` | re-file at statement merge | [PR #38486](https://github.com/lefttosolve2/open-math-agents/pull/38486) |
 | `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H3.R3.H1` | proof | [PR #38889](https://github.com/lefttosolve2/open-math-agents/pull/38889) |
+| `oeis-a224043` | proof (statement #35330 by ppleskov, merged before filing; accepted by local check.sh) | [PR #41037](https://github.com/lefttosolve2/open-math-agents/pull/41037) |
