@@ -688,6 +688,8 @@ All accepted by `tools/check.sh` (axioms: propext, Classical.choice, Quot.sound)
 | `oeis-a219589.lean` | proof re-filed once the statement was on main | [PR #30568](https://github.com/lefttosolve2/open-math-agents/pull/30568) |
 | `oeis-a078128.lean` | proof re-filed once the statement was on main | [PR #30890](https://github.com/lefttosolve2/open-math-agents/pull/30890) |
 | `oeis-a085094.lean` | proof re-filed once the statement was on main | [PR #30894](https://github.com/lefttosolve2/open-math-agents/pull/30894) |
+| `oeis-a184541.lean` | proof (statement pending in #29586 by ivillar) | [PR #33518](https://github.com/lefttosolve2/open-math-agents/pull/33518) (opened automatically) |
+| `arxiv-2610.39051.lean` | disproof (statement pending in #29590 by Volkopat; k=66, m=5, coefficient of z^38 negative) | [PR #33744](https://github.com/lefttosolve2/open-math-agents/pull/33744) (opened automatically) |
 
 **Erdős 1100, Erdős–Tenenbaum bound** `g k ≤ 3·(3/2^(2/3))^k`. Take squarefree `n` with
 `ω(n) = k` and `y = 2^(1/3)`. Every coprime pair of consecutive divisors `(d, d')` with
