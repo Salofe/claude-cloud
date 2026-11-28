@@ -21,25 +21,42 @@ What is proved (Section 2):
 - Proposition 3 [OUTLINE]: sub-resolution flatness. If F'(y) = D then also Q nu_P((y, y+1/Q]) -> D for
   P = Q^theta, every fixed theta in (12/17, 1]. So the largest prime factor of the kernels in the window is
   log-uniform on [Q^{12/17}, Q] with respect to the weights 1/phi.
+- Theorem 2 (conditional, Section 5.1) [PROVED modulo the Missing Lemma and the outline fact (R4)]: three
+  explicit statements about kernels of bounded "class" near y imply that F'(y) is not a positive real number.
+  The proof is a telescoping mass balance in which the unknown o(1) errors of Theorem 1 cancel exactly.
 
-What the adversarial analysis found (Section 3, heuristic):
-- A genuine downward drift exists. In a homogeneous mean-field model of the exact largest-prime recursion,
-  points with no heavy kernels have density decaying like 1/log(1/h) with a Dickman height profile; the
-  stationary equation (constant density) has no solution. This is the best candidate mechanism for Erdős's
-  answer that I found, and it explains the observed c/k decay at Lebesgue-typical points.
-- The drift does not give a proof. It is a statement about averages; the dyadic density is an exact martingale
-  under Lebesgue measure, so in every cell one half gains what the other loses, the required compensation
-  (relative size about 1/log(1/h) per e-fold of scale) is of the size of the natural fluctuations, and
-  differentiability only asks for o(1) flatness. Every one of the mechanisms (a)-(d) reduces to the same
-  missing input: the distribution of the kernels s_m at the scale of their mean spacing.
-- Barrier [PROVED, Section 3.3]: two models with the same convolution structure and the same 1/j mass per
-  dyadic scale have opposite answers (Poissonised continuous model: every y > 0 has a positive finite
-  derivative; lacunary model: no point has one). So no argument using only self-similarity, one-sided spikes
-  and the size of the per-scale weights can decide the question. The arithmetic of {lam_p} must enter.
+What the adversarial analysis found (Section 3; HEURISTIC, with the exact gaps named):
+- A structural mechanism in favour of Erdős's expected answer, which the CONTEXT heuristic misses. Measure
+  every kernel in a window (y, y+h] by its "class" x = phi(m) h. When the window is halved every class halves:
+  mass flows one way, from high classes to low ones, and is re-injected only at very high classes (new
+  largest primes), in proportion to the total density. Balancing this flow shows (Section 3.1): a stationary
+  density requires the kernels of class below 1 (height below 1/h) to carry a fixed positive share of the
+  window (about 0.4; 0.56 for the unconditioned measure, where the identity can be checked exactly), i.e. as
+  much as log(1/h)/log 2 full dyadic classes. But Corollary 1 leaves only about log2 log(1/h) dyadic classes
+  below 1, populated by O(1) kernels each, whose shares must all tend to 0. So the low classes cannot hold
+  the required share, the high-class mass leaks at relative rate about 1/log(1/h) per scale, and the density
+  of the "flat part" decays like a power of 1/log(1/h). At Lebesgue-typical points this gives density
+  c/log(1/h) with a Dickman height profile, which matches the numerics (1.6/k) and an exact Dickman identity.
+- Hence my assessment, opposite to CONTEXT fact 6: Erdős's expected answer is more likely TRUE than not
+  (my own confidence about 2 in 3; this is a judgment about a heuristic that I revised twice). The CONTEXT
+  argument (changes of relative size 1/k, sum 1/k^2 < infinity, so steer) treats the density as a driftless
+  controlled walk. The walk is not driftless once heavy kernels are forbidden, and the steering it relies on
+  (follow the half containing more low-class kernels) is exactly what (*) forbids in the long run: a kernel
+  that is followed doubles its share at each scale and has to be abandoned, giving back all it contributed.
+- This is NOT a proof. It needs three statements about kernels at the scale of their mean spacing, with
+  relative precision 1/log(1/h) (Missing Lemma, Section 5): high classes split evenly between the two halves
+  of a window, the lowest ordinary class is not empty on average, and low classes are not overpopulated.
+  None follows from Theorem 1 (which controls the total to relative precision o(1) only) and none is within
+  reach of Brun-Titchmarsh or the prime number theorem in short intervals: the kernels involved have all
+  their prime factors below h^{-1/2}.
+- Barrier [PROVED, Section 3.3]: two models with the same convolution structure, the same one-sided spikes and
+  the same 1/j mass per dyadic scale have opposite answers (Poissonised continuous model: every y > 0 has a
+  positive finite derivative; lacunary model: none has). So no argument using only those features can decide
+  the question; the arrangement of the jump sizes inside each scale must be used.
 
-My assessment: Erdős's expected answer is probably FALSE (such points probably exist), in agreement with
-CONTEXT.md, but for a sharper reason than "sum 1/k diverges, sum 1/k^2 converges": see 3.1. The exact missing
-lemmas for both directions are stated in Section 5.
+Honesty note. During the work I changed my mind twice (first "points exist, the drift is cheap to offset",
+then the flow accounting). The version below is the one that survived my own checks, including an exact
+check on the unconditioned measure; the earlier cost estimate is recorded in 3.1 as a refuted argument.
 
 ## 1. Setup
 
@@ -78,8 +95,9 @@ Let Q -> infinity, then K -> infinity. ∎
     nu([s_m, s_m + delta]) >= M(Q)/(2 phi(m)) >= 0.18/(phi(m) log Q),   Q = max(P+(m), 4/delta).
 Proof. {Y_Q = s_m} ∩ {T_Q <= delta} is contained in {Y in [s_m, s_m+delta]}; by (1.1) and Lemma 1(a) (where
 max(Q, 4/delta) = Q) its probability is (M(Q)/phi(m)) G_Q(delta) >= M(Q)/(2 phi(m)); Q >= 4 and Mertens. ∎
-[NUMERIC] phi(m) log(4/delta) nu([s_m, s_m+delta]) lies in [0.35, 0.75] for m in {2,3,6,5,30,77,210,13} and
-delta in {1e-2,...,3e-5} (script sanity.py). Known in the literature in sharper form: Erdős 1974
+[NUMERIC] phi(m) log(4/delta) nu([s_m, s_m+delta]) >= 0.35 for m in {2,3,6,5,30,77,210,13} and delta in
+{1e-2,...,3e-5} (values 0.35 to 0.75, one value 1.9 where the interval contains another heavy atom;
+imp_sanity.py). Known in the literature in sharper form: Erdős 1974
 (modulus of continuity), Tenenbaum-Toulmonde 2006 (asymptotic expansion of the spike at phi/n = 1, and the
 statement that the local behaviour at any point is governed by the behaviour at 1).
 
@@ -181,71 +199,91 @@ u = log Q. A kernel m in W with P+(m) <= Q has "class" x = phi(m) h and carries 
 e^{-gamma}/(x D u) of the window's mass D h (by (1.1) and Mertens). (*) says exactly: no kernel of class
 x <= C/u, for every C eventually, i.e. every single share tends to 0. Theorem 1 says: the shares add up to 1.
 
-### 3.1 (a) Does positivity of the density force a heavy kernel? The drift, and why it is not a proof
+### 3.1 (a) Positivity of the density versus (*): the one-way flow of mass through height classes
 
-The mean-field recursion. Let B(u, l) = Q * (nu_Q-mass of W carried by kernels with log phi(m) >= l).
-Lemma 3(ii), applied to kernels of log-height >= l (parents then have log-height >= l - log q), gives exactly
-    nu_Q^{>= l}(W) = sum_{q <= Q} (1/q)(M(Q)/M(q)) nu_{q-}^{>= l - log q}(W - lam_q).
-ASSUME (MF) that the windows W - lam_q, q in (e^{u'}, e^{u'+du'}], sample the measure nu_{q-} in the region at
-distance e^{-u'} to the left of y as a uniform sample would, and that this region has the same height
-statistics as y's own window at scale e^{-u'}. Since sum over those q of (1/q) M(Q)/M(q) = du'/u, this gives
-    B(u, l) = (1/u) * integral_0^u B(u', l - u') du'.                                             (MF)
-"No heavy kernels" ((*) in crude form) is the boundary condition B(u', l') = D(u') := B(u', -inf) for l' <= u'.
-Differentiating D(u) = B(u,u): D'(u) = -beta(u,u), where beta(u, l) dl is the density carried by kernels of
-log-height in dl: the density only ever loses the kernels sitting at the height threshold. Self-similar
-solutions B = u^{-kappa} T(l/u), T = 1 on (-inf, 1], satisfy b T'(b) = (1-kappa) T(b) - T(b-1) for b > 1.
-- kappa = 1: T = Dickman's rho. So mean-field typical points have density c/log(1/h) and Dickman height
-  profile. This matches (i) the measured median density 1.6/k = 1.1/ln(1/h) at Lebesgue-random points
-  (CONTEXT fact 7), and (ii) the theory of integers with dense prime factors / phi-practical numbers
-  (count ~ c x/log x): a configuration whose own chain p_1 < p_2 < ... never has p_{i+1} > phi(p_1...p_i)
-  is exactly a configuration that is never a (*)-violator for its own point, and the nu-probability of
-  that up to Q is of order 1/log Q.
-- kappa = 0 (constant density): the profile density tau = -T' must satisfy b tau(b) = integral_{b-1}^b tau,
-  which with tau = 0 on [0,1) forces tau = 0 identically (Gronwall on [1,2), then inductively). The only
-  stationary solution of b tau(b) = integral_{b-1}^{b} tau is tau = e^{-gamma} rho on [0, infinity), i.e. the
-  unconditioned profile, in which 56% (= e^{-gamma} * integral_0^1 rho) of the mass sits on kernels of height
-  below Q: heavy kernels with shares of order one, forbidden by Corollary 1.
-So: IN THE MEAN-FIELD MODEL, F'(y) = D > 0 IS IMPOSSIBLE. This is the strongest form of Erdős's expectation
-I could produce. It is a real effect, not an artefact: relative to (MF) a differentiability point needs
-an extra kappa/u of mass per e-fold of scale, at every scale, forever.
+Fix y with (hypothetically) F'(y) = D > 0, windows W_k = (y, y + 2^{-k}], Q_k = 2^k, u_k = k log 2. N_k is the
+total weight (sum of 1/phi) of the Q_k-smooth kernels in W_k; by Theorem 1, N_k = e^gamma D 2^{-k} u_k (1+o(1)).
+The class of a kernel m in W_k is x = phi(m) 2^{-k}; its share of N_k is a/(x u_k), a = e^{-gamma}/D.
 
-Why this does not prove anything.
-1. (MF) is rigorous only for q >= Q^{12/17+eps} (Proposition 3); there it holds with total height statistics,
-   and it accounts for 29% of the window's mass. For q < Q^{1/2} the windows W - lam_q are a sparse subset
-   (a fraction q^2/(Q log q)) of the region they sample, and whether they catch more or less than their
-   share of the atoms of nu_q is precisely a statement about kernels at the scale of their spacing.
-   Proposition 3 shows that at a differentiability point they must catch MORE than a uniform sample would:
-   the Q^theta-smooth kernels in (y, y+1/Q] all have height >= Q/(C log Q), yet they must carry the same
-   nu_{Q^theta}-density D as the whole 1/Q^theta-neighbourhood, whose mass also sits on lower kernels.
-2. The deficit is a statement about averages over sub-windows; y's window is one special sub-window.
-   The dyadic density d_k(y) = 2^k nu(I_k(y)) is an exact martingale under Lebesgue measure: the two
-   halves of a cell have densities d(1+xi), d(1-xi). The mean-field loss is the mean of -xi d over the
-   halves that do NOT contain a kernel about to become heavy; it is balanced exactly by the halves that do.
-3. Cost versus entropy [HEURISTIC, Poisson model for kernel positions]. The loss per binary level is the mean
-   share of one dyadic height class, about 0.39/u. It can be offset by kernels just above the allowed
-   threshold: kernels of share about eps occur naturally in a fraction about 1/(eps u) of the cells of a
-   level; a path that meets them at about twice the natural rate (and leaves each before its share exceeds
-   eps) is stationary. The large-deviation cost of doubling the rate of events of probability p is about
-   0.39 p = O(1/(eps u)) nats per level, against ln 2 nats of entropy per level. So the surviving set should
-   be non-empty, of full dimension, with the number of surviving cells at level k about 2^k k^{-c/eps}.
-   (I first believed the cost was constant per level, or even u^{-cC} per level if the compensation had to
-   come from kernels at the (*)-threshold of level C; both were bookkeeping errors: the compensation needed
-   per level is only of relative size 1/u, which one kernel of class about 1, or a rare kernel of share eps,
-   provides.)
-4. Flatness (needed for a derivative, not only for nested-interval densities) asks that all cells of size
-   2^{-k-L} within 2^{L-k} of y have density D(1+o(1)), L -> infinity slowly. In the Poisson model the relative
-   fluctuation between neighbouring cells at depth L is about 2^{L/2}/u, so L <= log2(u) - omega(1) works.
+Four facts at such a point ((R1)-(R3) rigorous, (R4) in outline; y is not a kernel, by Lemma 2):
+(R1) Shares tend to 0: every kernel in W_k has class >= C_k/u_k with C_k -> infinity (Corollary 1).
+(R2) Monotone flow: a kernel of class x in W_k that lies in W_{k+1} has class x/2 there.
+(R3) New kernels are high: a Q_{k+1}-smooth kernel in W_{k+1} with largest prime q > Q_k is m' q with m' within
+     2^{1-k} of y, so by (R1) its class is at least C_k Q_k/(4 u_k). Hence for fixed A and large k
+         Low_{k+1}(A) = Low_k^near(2A)   exactly,
+     where Low_k(A) is the weight of the kernels of class < A in W_k and "near" restricts to W_{k+1}.
+(R4) New kernels are fair: their weight in W_{k+1} is e^gamma D 2^{-k-1} log 2 (1+o(1)). [OUTLINE: Lemma 3(ii)
+     for the single range (2^k, 2^{k+1}]; the windows W_{k+1} - lam_q sweep (y - 2^{-k}, y) with multiplicity about
+     2^k/u_k, ordinary PNT suffices, and Theorem 1(a) gives the density D of nu_q there. It does NOT follow
+     from Theorem 1 at two consecutive scales, whose errors are o(1) relative to N_k, not to N_k/u_k.]
 
-What an impossibility proof along (a) would need is the Rigidity Lemma of Section 5. Corollary 2 shows
-the two requirements ("many kernels in every window" and "none within its heaviness radius of y") are
-individually satisfiable; a contradiction would need a Dirichlet-type principle producing, from the many
-kernels in (y, y+h], one kernel a factor log closer to y than the mean spacing. The only algebraic structure
-available is the partial translation structure (if m1 = a c, m2 = b c lie in the window and b | m3,
-gcd(a, m3) = 1, then m3 a/b is a kernel at s_m3 + s_m1 - s_m2), which produces kernels of the same height
-at ordinary distance, not closer ones. Along the greedy chain m_{i+1} = m_i q_i (q_i the least prime with
-lam_{q_i} <= y - s_{m_i}) one has pi_{m_{i+1}} ~ 2 (q_i - q_i*) pi_{m_i}, q_i* the real solution of
-lam_{q*} = y - s_{m_i}; so the greedy kernels have pi growing like a product of prime-gap fractions, and
-are harmless for generic y. I found no canonical family of approximants that is forced to violate (*).
+The flow identity [HEURISTIC]. ASSUME (LLN): for classes >= 2A, A large, the kernels of W_k are spread over
+W_k so evenly that the near half receives half of their weight, up to o(1/u_k) on average over k. Then, with
+s_k(A) = Low_k(A)/N_k and w_k = s_k(2A) - s_k(A) (the share of the dyadic class [A, 2A)), (R3)-(R4) give
+    s_{k+1}(A) = s_k(A) + w_k - (log 2/u_k) s_k(A) + (errors that sum to o(log k)).                 (3.1)
+(Derivation in Section 5.) So the low classes gain the share of one dyadic class per scale and lose only
+through the normalisation. A stationary state needs s(A) = (u/log 2) w: the classes below A must hold as
+much as u/log 2 dyadic classes at the bottom of the ordinary range. In profile language, with tau(b) db the
+share of kernels of height exponent b = log phi(m)/log Q_k: S := (share at b <= 1) = tau(1+).
+
+Exact check on the unconditioned measure. For nu_Q as a whole the share of kernels with phi(m) <= Q^b tends
+to e^{-gamma} * integral_0^b rho (Dickman; classical). So tau(1+) = e^{-gamma} rho(1) = 0.561 and
+S = e^{-gamma} * integral_0^1 rho = 0.561: the identity S = tau(1+) holds exactly. (Globally the 56% sits on
+heavy kernels with shares of order one or more.)
+
+Mean-field propagation [HEURISTIC]. Lemma 3(ii) by largest prime q = Q^theta: a kernel of exponent b at scale Q
+has a parent of exponent b/theta - 1 at scale Q^theta. If the sparse windows W - lam_q sample the parents'
+region uniformly (rigorous only for theta > 12/17, Proposition 3), then for a density D(u) at scale e^{-u}
+    D(u) tau_u(b) = integral_0^{min(1, b/2)} D(theta u) tau_{theta u}(b/theta - 1) d theta/theta.   (3.2)
+A parent of exponent w feeds the scales theta in (1/(1+w), 1) only (below, its children would be heavy):
+it retains the fraction w/(1+w) of its mass. Consequences of (3.2):
+- Typical points (no low classes, S = 0): self-similar solution D = c/u, tail T(b) = integral_b^inf tau = rho(b)
+  (b T' = (1-kappa) T - T(b-1) with kappa = 1). Consistency is the exact identity
+  integral_0^inf rho(b) db/(1+b) = -integral_1^inf rho'(v) dv = 1. Prediction: Lebesgue-typical density c/log(1/h),
+  observed 1.6/k = 1.1/log(1/h) (CONTEXT fact 7); the profile was checked directly (Section 4).
+  The same count appears in the theory of integers with dense prime factors (phi-practical numbers,
+  count ~ c x/log x): a configuration is never a (*)-violator for its own point iff its primes satisfy
+  p_{i+1} <= phi(p_1...p_i) up to logarithms.
+- Stationary density with S = 0: impossible; tau = 0 is the only solution.
+- Stationary density with a low stock S placed at b = 1: tau(b) = S on [1,2], b tau'(b) = -tau(b-1) beyond
+  (with a jump -S/2 at b = 2), and the normalisation gives S = 0.429 (imp_statprof.py). The solution is
+  unique: no stationary state with a small low stock exists. Non-stationary decay u^{-kappa} has
+  kappa = tau(1+) - S > 0.
+
+Why the low classes cannot hold the stock [HEURISTIC]. By (R2) every kernel of class < A in W_k entered the
+class [A, 2A) of some W_{k-j} and has stayed in the nested windows since; its share has doubled j times. If
+the dyadic class [A, 2A) never holds more than n kernels (its mean-field number is 1.9 A tau(1+) D, and it is
+a Poisson-type count: overpopulating it by a factor F costs about n F log F nats per scale against log 2
+nats of entropy), then
+    s_k(A) <= sum_j n * 2^j * (a/(1.5 A u)) <= 2 n * (largest share present) = O(n a/C_k) -> 0     by (R1).
+This contradicts s_k(A) -> tau(1+) > 0. Equivalently: (3.1) drives the low stock up at rate w_k per scale,
+(R1) caps it at o(1), so w_k = o(1/u) on average, i.e. the bottom of the ordinary range is empty, which by
+(3.2) (tau(1+) is an average of tau against dw/(1+w), and exponents are bounded because kernels of height
+at most Q^2 are numerous in every window of length 1/Q) is impossible.
+
+What this means for the CONTEXT heuristic. The split statistic of a cell is indeed of size 1/k at cells with
+stable density (confirmed numerically, Section 4), and one half does gain what the other loses. But the gain
+of the denser half is carried by specific low-class kernels; following them doubles their share at every
+scale until (*) forces the path to leave them, and then everything they contributed is returned. The part
+of the density that survives is the high-class part, whose evolution is deterministic under (LLN): it loses
+one dyadic class per scale and is refilled in proportion to the total. So "steering" cannot change the
+drift; only a persistent stock of low-class kernels can, and (*) forbids it. A point with bounded positive
+upper and lower densities would need kernels of share bounded below (about 1/(4D)) at a positive proportion
+of scales, hence oscillation of the difference quotient by a fixed factor: the same conclusion as for
+Minkowski's function and the Riesz-Nagy functions ("the derivative, where it exists, is 0 or infinite").
+
+A refuted argument of mine, kept for the record. I first estimated that the drift (relative size about
+0.4/u per scale) could be offset at large-deviation cost O(1/(eps u)) per scale by meeting kernels of share
+eps at twice their natural rate. That counted the gain when such a kernel enters the window and forgot the
+equal loss when it leaves; the stock, not the flux, is what stationarity needs.
+
+Where rigour stops. (LLN), the non-emptiness of the bottom class and the bound n are statements about
+kernels all of whose prime factors are below h^{-1/2}, located in a window of length h, with relative
+accuracy 1/log(1/h). Theorem 1 gives the total with accuracy o(1). Sieve upper bounds (Selberg) would need
+the distribution of the parents in the sparse windows W - lam_n for n in progressions, which is the same
+problem. Second moments over cells reduce to near-coincidences s_a - s_b for coprime a, b, again sporadic.
+I see no way to prove the Missing Lemma with present technology, and it is conceivable (though I do not
+believe it) that special y violate it: the lemma is "true for random kernels", not a known theorem.
 
 ### 3.2 (b) One-sided asymmetry
 
@@ -290,7 +328,10 @@ So in M2 NO point has a positive finite derivative (for dyadic y use the cylinde
 Barrier. M1 and M2 share with nu: independence, self-similarity, right-sided spikes of logarithmic shape,
 and total jump probability about 1/j at scale 2^{-j}. They have opposite answers. Hence no argument that
 uses only these features can settle Erdős 50; the number and the arrangement of the jump sizes inside each
-scale (2^j/j sizes with spacing about j 4^{-j} for the primes) must be used. In particular the CONTEXT
+scale (2^j/j sizes with spacing about j 4^{-j} for the primes) must be used. The flow heuristic of 3.1 passes
+this test: in M1 the mass that (3.2) sends to heights below the threshold is spread continuously over all
+windows (every window W - x is hit, with infinitesimal weight), so nothing leaks; for nu that mass sits on
+rare atoms that a window with no heavy kernel does not see, and the leak is exactly this discreteness. In particular the CONTEXT
 heuristic "relative change 1/k per scale" is a statement about that arrangement (it is false in M2, where
 the change per scale is of order one even though the weights are 1/j).
 
@@ -305,7 +346,140 @@ infinitely often, by an exact algebraic identity (mediants; digit probabilities)
 y. For nu there is no exact identity; the split statistic is governed by the kernels of class about 1 in
 the cell, and for cells whose density has been stable the measured |xi_k| is about 1.8/k (Section 4).
 The statement "infinitely many k with |xi_k| >= c at every y of positive finite density" is equivalent in
-strength to the Rigidity Lemma. I also searched the literature (Erdős 1974 on sigma(n)/n remarks that it is
+strength to the Missing Lemma of Section 5. I also searched the literature (Erdős 1974 on sigma(n)/n remarks that it is
 not known whether the derivative can take any value other than 0; Tenenbaum-Toulmonde 2006 and Toulmonde
 2006 give the local behaviour at the points phi(m)/m; a 2026 arXiv paper on shifted primes proves
 non-differentiability at the points phi(m)/m only). I found nothing on points that are not kernels.
+
+## 4. Numerics [NUMERIC]
+
+Scripts (this folder): imp_sanity.py, imp_tree_test.py, imp_tree_test2.py, imp_profile.py, imp_statprof.py,
+imp_fine_grid.py (builds a CDF on a 1e-7 grid over [0,1.7], primes <= 2e6, 23 min on one core, 140 MB; the
+array was kept in the scratchpad only, regenerate it to rerun the level-17 tests).
+
+4.1 Lemma 2 and Theorem 1 at finite scale: see the [NUMERIC] lines in Section 2.
+
+4.2 Split statistic xi = (m_left - m_right)/(m_left + m_right) of dyadic cells of length 2^-k in [0.4,1.65] whose
+density is in [0.25, 1] and has been stable (within a factor e^0.25) over the three previous levels (fine grid):
+
+     k   stable cells   share of band cells   median k|xi|   90% k|xi|   P(|xi|>0.5)   k * mean xi^2
+    10        56              0.17                1.69          4.9         0.089          0.78
+    12       343              0.29                1.83          5.3         0.055          0.78
+    14      1425              0.34                1.61          5.6         0.032          0.67
+    16      5603              0.38                1.72          5.9         0.025          0.68
+
+So at cells of stable density |xi| is of size about 1.7/k and order-one splits become rarer: the "relative
+change 1/k" of CONTEXT fact 6 is confirmed where it is claimed. This does not discriminate between the two
+heuristics: both predict it; they differ on whether the high-class part of the density leaks (a drift of
+relative size 1/k per level, invisible at k <= 16 against a band of width 4 and a k*mean(xi^2) of 0.7).
+Without the stability condition, 20% of the cells in the band have |xi| > 0.5 at every k from 8 to 12
+(spike-dominated cells). Fixed-band survival counts (imp_tree_test.py) die out for narrow bands and grow
+for wide ones at k <= 13; not informative.
+
+4.3 Height profile (imp_profile.py; all squarefree Q-smooth m with phi(m) <= Q^b enumerated, 6000 random
+windows (y, y+1/Q], y in [0.5,1.5]). Median share of the window's nu_Q-mass on kernels with phi(m) <= Q^b, for
+windows with no kernel of height <= Q/log Q, against the mean-field prediction 1 - rho(b):
+
+      b      Q = 1024   Q = 4096   1 - rho(b)
+     1.25     0.254      0.238       0.223
+     1.50     0.591      0.541       0.405
+     1.75     0.707      0.680       0.560
+     2.00     0.803        -         0.693
+
+The profile is concentrated near the bottom as predicted and moves towards the Dickman values as Q grows;
+the offsets are of relative size 1/log Q, as are all finite-size effects here (the unconditioned share at
+b = 1 is 0.71 and 0.76 in the same samples against the limit 0.561, because a few heavy atoms dominate).
+Window density quantiles 10/50/90% at Q = 4096: 0.03 / 0.125 / 0.79, i.e. median 1.04/log Q.
+
+4.4 Constants (imp_statprof.py): integral_0^inf rho(b)/(1+b) db = 1.0001 (exact value 1); stationary profile
+with low stock: S = tau(1+) = 0.429, integral tau/(1+w) = S/2 to 3 digits.
+
+What numerics cannot do: the leak is a 1/k effect per level on top of fluctuations of the same size, and the
+decisive regime is log log(1/h) >> 1. Nothing at k <= 17 can confirm or refute either heuristic.
+
+## 5. Exact statements of what is missing
+
+### 5.1 Missing Lemma for Erdős's expected answer (no such point), and the conditional theorem
+
+Notation as in 3.1: K_k = {m squarefree: P+(m) <= 2^k, y < s_m <= y + 2^{-k}}, N_k = sum over K_k of 1/phi(m),
+u_k = k log 2, Low_k(A) = sum over m in K_k with phi(m) < A 2^k, High_k(A) = N_k - Low_k(A), the superscript
+"near" restricts to s_m <= y + 2^{-k-1}, s_k(A) = Low_k(A)/N_k, w_k = s_k(2A) - s_k(A),
+delta_k = 2 High_k^near(2A)/High_k(2A) - 1.
+
+MISSING LEMMA. There are A >= 1 and c_0 > 0 such that at every y with F'(y) in (0, infinity):
+ (a) high classes split evenly on average: limsup_K (1/K) sum_{k<=K} u_k max(delta_k, 0) <= c_0/2;
+ (b) the bottom ordinary class is not empty on average: liminf_K (1/K) sum_{k<=K} u_k w_k >= c_0;
+ (c) the low classes carry a vanishing share along some sequence: liminf_k s_k(A) = 0
+     (implied by Corollary 1 if the number of m in K_k with phi(m) < A 2^k stays bounded).
+(In the Poisson model: u_k w_k is about tau(1+) log 2, between 0.3 and 0.7; u_k delta_k has mean zero and
+size about 1/sqrt(A D) even under optimal steering at entropy cost log 2 per level; the count in (c) is O(A D).)
+
+THEOREM 2 (conditional) [PROVED given the Missing Lemma, Theorem 1, Corollary 1 and (R4)]. If (a), (b), (c)
+hold at y, then F'(y) is not a positive real number.
+Proof. Suppose F'(y) = D > 0. Write N_k = e^gamma D 2^{-k} u_k (1 + zeta_k), zeta_k -> 0 (Theorem 1), and
+New_k := N_{k+1} - N_k^near = e^gamma D 2^{-k-1} log 2 (1 + nu_k), nu_k -> 0 ((R4): Lemma 3(ii) for the single
+range (2^k, 2^{k+1}], evaluated as in Proposition 3). By (R3), for large k,
+    Low_{k+1}(A) = Low_k^near(2A) = N_k^near - High_k^near(2A) >= N_k^near - (1/2)(1 + delta_k^+)(N_k - Low_k(2A)).
+Put Lam_k(A) = Low_k(A) 2^k e^{-gamma}/D (so Lam_k = s_k u_k (1+zeta_k)). Since
+N_k^near - N_k/2 = e^gamma D 2^{-k-1} (u_{k+1} zeta_{k+1} - u_k zeta_k - nu_k log 2), multiplying by 2^{k+1} e^{-gamma}/D gives
+    Lam_{k+1}(A) >= Lam_k(A) + u_k w_k (1+zeta_k) + (u_{k+1} zeta_{k+1} - u_k zeta_k) - nu_k log 2 - delta_k^+ u_k (1+zeta_k).
+Sum over k_0 <= k <= K (the zeta-terms telescope):
+    Lam_{K+1}(A) + O(1) >= (1+o(1)) sum u_k w_k + u_{K+1} zeta_{K+1} - log 2 * sum nu_k - (1+o(1)) sum u_k delta_k^+.
+By (b) and (a) the right side is >= (c_0/2 - o(1)) K. But Lam_{K+1}(A) = s_{K+1}(A) u_{K+1} (1+o(1)), which is
+o(K) along the sequence of (c). Contradiction. ∎
+The telescoping is the point: Theorem 1 controls N_k only to relative accuracy o(1), far coarser than the
+1/u_k effects being summed, but the unknown errors zeta_k enter as an exact difference.
+Status of the hypotheses: (a), (b), (c) are unproved and I have no approach. (a) is an upper bound for the
+weight of kernels of class >= 2A in a half window; (b) is a lower bound for the number of kernels at the
+natural distance (class about A) from y; (c) is an upper bound for the number of kernels of class < A.
+All three concern kernels with every prime factor below 2^{k/2} in a window of length 2^{-k}.
+
+### 5.2 Missing lemma for the opposite answer (existence)
+
+FLAT-NEST STATEMENT. There are D > 0, sequences L_k -> infinity, eps_k -> 0 and non-empty finite families G_k of
+dyadic intervals of length 2^{-k} (k >= k_0) such that every I in G_{k+1} lies in some I' in G_k, every I' in G_k
+contains some I in G_{k+1}, and for every I in G_k and every dyadic J of length 2^{-k-L_k} within distance
+2^{L_k-k} of I: | nu(J)/|J| - D | <= eps_k.
+If this holds, compactness gives y in the intersection, and every (y, y+h], (y-h, y] is, up to two cells, a union
+of such J at the level k with 2^{-k-1} < h <= 2^{-k}; so F'(y) = D [PROVED implication]. By Theorem 1 the
+condition can be put on the weighted counts of 2^{k+L_k}-smooth kernels instead. Section 3.1 predicts that this
+statement is false; the CONTEXT heuristic predicts that it is true. A proof of either needs the same input.
+
+### 5.3 A decidable-looking sub-question
+Does there exist y with 0 < liminf nu((y-h,y+h))/h <= limsup nu((y-h,y+h))/h < infinity? Section 3.1 predicts yes
+only with oscillation by a fixed factor (kernels of share >= about 1/(4D) at a positive proportion of scales),
+and that the ratio limsup/liminf is bounded below by a constant > 1 at every such point.
+
+## 6. If someone resumes
+
+- Do not redo: mechanisms (b), (c), (d) as stated in the task (Sections 3.2-3.4) lead only to Corollary 1;
+  the barrier models show why. The rigorous core worth reusing is Theorem 1 (it removes the tail), Lemma 3(ii)
+  and the telescoping proof of Theorem 2.
+- Most promising rigorous target: hypothesis (c) or a weak form of (b). Both are counting problems for
+  squarefree m with phi(m) of size A/h and s_m in a window of length h, i.e. near-solutions of
+  sum of lam_p over a set of primes all below h^{-1/2} = y. A first-moment version over all windows is easy;
+  the difficulty is "for every y". An "almost every window" version (second moment) reduces to counting
+  coprime pairs (a, b) with |s_a - s_b| < h and phi(a) phi(b) about h^{-2}, which may be accessible when the
+  largest prime of ab exceeds h^{-12/17} and needs new ideas otherwise.
+- A cheaper intermediate theorem that looks provable: Proposition 3 with all epsilons, and its corollary that
+  at a differentiability point the largest prime factor of the kernels in the window is log-uniform on
+  [Q^{12/17}, Q]. Under a hypothesis on primes in intervals of length x^eps the range extends to (Q^{1/2}, Q],
+  and then (3.2) is exact for theta > 1/2; the whole problem is the range theta < 1/2.
+- Test the heuristics in a model where they can be decided: replace {lam_p} by a Poisson sample of the
+  intensity dx/(x^2 log(1/x)) on (0, 1/2] (jump x kept with probability x). Annealed this is model M1
+  (derivative positive everywhere); quenched it has the same atoms-and-spikes structure as nu. Section 3.1
+  predicts that quenched, almost surely, no point has a positive finite derivative. A proof there (second
+  moments are computable because the jump sizes are independent) would settle which heuristic is right.
+- Numerics need log log(1/h) >> 1 and are hopeless on grids; the profile test (4.3) is the useful one and
+  could be pushed to Q = 2^16 with a C enumeration to see the offsets from 1 - rho(b) shrink like 1/log Q.
+
+References: P. Erdős, On the distribution of numbers of the form sigma(n)/n and on some related questions,
+Pacific J. Math. 52 (1974); G. Tenenbaum, V. Toulmonde, Sur le comportement local de la répartition de
+l'indicatrice d'Euler, Funct. Approx. 35 (2006); V. Toulmonde, Module de continuité de la fonction de
+répartition de phi(n)/n, Acta Arith. 121 (2006); J. B. Rosser, L. Schoenfeld, Illinois J. Math. 6 (1962);
+M. N. Huxley, On the difference between consecutive primes, Invent. Math. 15 (1972); H. G. Tucker (1962)
+and K. Sato, Lévy processes and infinitely divisible distributions, Thm 27.7; J. Paradís, P. Viader,
+L. Bibiloni, The derivative of Minkowski's ?(x) function, J. Math. Anal. Appl. 253 (2001); A. Dushistova,
+N. Moshchevitin, On the derivative of the Minkowski question mark function (2010); G. Tenenbaum,
+Introduction to analytic and probabilistic number theory (Dickman and Buchstab functions); A. Weingartner
+and C. Pomerance, L. Thompson, A. Weingartner on integers with dense divisors and phi-practical numbers.
