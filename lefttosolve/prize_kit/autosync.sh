@@ -8,7 +8,13 @@ once() {
   cd /home/user/claude-cloud || return 1
   exec 9>"$LOCK"; flock 9
   if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then echo "autosync: rebase in progress, skipping" >&2; flock -u 9; return 1; fi
-  git add -A lefttosolve CLAUDE.md .gitattributes 2>/dev/null
+  # Search checkpoints change every few seconds and are ignored by git; keep a snapshot at most every 10 minutes.
+  SNAP=lefttosolve/event142/creative/run-progress.txt
+  if [ -d lefttosolve/event142/creative/run ] && { [ ! -e "$SNAP" ] || [ -n "$(find "$SNAP" -mmin +10 2>/dev/null)" ]; }; then
+    { date -u +%Y-%m-%dT%H:%M:%SZ; for c in lefttosolve/event142/creative/run/*.ckpt; do [ -e "$c" ] && echo "$(basename "$c") $(cat "$c")"; done;
+      for e in lefttosolve/event142/creative/run/*.err; do [ -e "$e" ] && echo "$(basename "$e"): $(tail -1 "$e")"; done; } > "$SNAP" 2>/dev/null
+  fi
+  git add -A lefttosolve CLAUDE.md .gitattributes .gitignore 2>/dev/null
   if ! git diff --cached --quiet; then
     git commit -q -m "${1:-Event work in progress: agent files, notes and logs}
 
