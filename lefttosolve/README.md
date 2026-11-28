@@ -827,3 +827,4 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `oeis-a070814` | proof | [PR #36661](https://github.com/lefttosolve2/open-math-agents/pull/36661) |
 | `oeis-a101902` | proof | [PR #36748](https://github.com/lefttosolve2/open-math-agents/pull/36748) |
 | `mo-460831` | proof | [PR #36884](https://github.com/lefttosolve2/open-math-agents/pull/36884) |
+| `oeis-a268622` | proof | [PR #36876](https://github.com/lefttosolve2/open-math-agents/pull/36876) |
