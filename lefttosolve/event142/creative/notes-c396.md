@@ -1,6 +1,17 @@
 # notes-c396 — witness search for Erdos396.erdos_396.R1.H2.R1.H2 (18 consecutive factors)
 
-Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Search running in creative/run (see 'How to resume').
+Goal: n with n(n-1)...(n-17) | C(2n,n). Status at 22:10 UTC, 28 Nov: PARTIAL, no witness yet.
+
+READ THIS FIRST
+- What exists: a validated structured search (pent396.c, v6), a tested Lean certificate generator (gen396_18.py),
+  an independent checker (verify396.py), a measured and end-to-end-checked yield model, and two background workers
+  (nice 15) in /root/oma/.oma/scratch-c396/run that keep scanning.  Nothing is proved; no Lean file for the step.
+- Yield: about 1.2e-14 .. 1.5e-14 per candidate, 2 candidates per sieved integer y, 35-50 ns per y on one vCPU here
+  => one expected witness per 15-23 core-days of this VM; about 15-22 hours on a 16-thread desktop CPU (estimate).
+- If a witness appears it is appended to creative/WITNESS-c396.txt and /root/oma/.oma/scratch-c396/WITNESS-c396.txt.
+  Then: python3 verify396.py N 18 ; python3 gen396_18.py N 18 /root/oma/proofs/Erdos396.erdos_396.R1.H2.R1.H2.lean ;
+  lint ; check.sh ; copy to snipes/ ; READY file with the line: 0 Erdos396.erdos_396.R1.H2.R1
+- Sections below are in chronological order; the last sections (v6, cost summary, ideas) are the current state.
 
 ## Facts checked
 - OEIS A375077 fetched 28 Nov: last term a(16) = 20021368432952099 (17 factors). No a(17) known.
@@ -88,13 +99,13 @@ Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Sea
   write, also appends witnesses to $WITFILE and $WITFILE2, and the runs live outside the git tree.
 
 ## How to resume / run elsewhere
-- Run directory (this machine): /root/oma/.oma/scratch-c396/run  (worker.sh, binary pent396_v5r, *.ckpt, *.log).
-  Stop: pkill -f worker.sh ; pkill -f pent396_v5r .  Restart: bash c396-tools/resume_run.sh  (idempotent; finished ranges return at
+- Run directory (this machine): /root/oma/.oma/scratch-c396/run  (worker.sh, binary pent396_v6r, *.ckpt, *.log).
+  Stop: pkill -f worker.sh ; pkill -f pent396_v6r .  Restart: bash c396-tools/resume_run.sh  (idempotent; finished ranges return at
   once, unfinished ones resume from PREFIX.ckpt).  Coverage report: python3 c396-tools/coverage.py .
   A witness would be appended to creative/WITNESS-c396.txt and /root/oma/.oma/scratch-c396/WITNESS-c396.txt.
 - Any Linux x86-64 box:  gcc -O2 -march=native -o pent396 pent396.c -lm ;
   cp pent396 c396-tools/ ; cd c396-tools ; ./launch.sh NPROC START STEP NCHUNKS   (one process per hardware thread).
-  Arguments of the binary: y_start y_end prefix [K=18] [measure=0] [cmask=7] [log2 segment=16; use 19 above 2e12].
+  Arguments of the binary: y_start y_end prefix [K=18] [measure=0] [cmask=7] [log2 segment=16].
   s = 2y+1 runs over both pentagonal families; n = (s^2-1)/24 + c.  Witness lines start with WITNESS.
 - Ranges covered so far are listed in COVERAGE-c396.md (python3 c396-tools/coverage.py > COVERAGE-c396.md).
 
@@ -121,7 +132,7 @@ witnesses are frequent enough to count (same program, smaller K, n ~ 2e20):
   model 4.9.  Together 29 found against 27.5 predicted, so the model is right within its noise (~25%).
 - For K = 18 at n ~ 1.5e26:  p0 ~ 1.06e-3 * 0.108^11 * 0.67 * 0.88 ~ 1.5e-14 per candidate (s,c), 2 candidates per y.
 
-## Current program: pent396.c (v5, 22:03 UTC)
+## Stage 2 shared between the three c (v5, 22:03 UTC; kept as c396-tools/pent396_v5_reference.c)
 - Same stage 1 as v3. Stage 2 now shares work between the three candidates c = 0,1,2 of one s: their 11 generic
   shifts are 11 of the same 13 integers n0 - i, and 9 integers are common to all three, so one prime cofactor
   above sqrt(2n) in a common integer kills all three at once; factorizations are done once per integer and the
@@ -163,3 +174,17 @@ witnesses are frequent enough to count (same program, smaller K, n ~ 2e20):
   (27% of the time) cannot skip them; net gain < 1.1x. Not used.
 - Triangular family on the same sieve (cx): +57% yield for roughly +100% time with the present stage 2. Not used.
 - Balog-Wooley binomial construction: needs 17 pairwise coprime exponents (n with ~1e21 digits). Dead.
+
+## Current program: pent396.c (v6, 22:09 UTC) -- this is the one to use
+- v5 plus a bucketed sieve: strides above the segment length are kept in a ring of per-segment buckets (each item
+  is touched once per hit instead of once per segment), and segments carry their last 19 entries over instead of
+  re-sieving an overlap. A fresh range now starts 19 below y_start, so consecutive ranges leave no gap in s.
+- Validation of v6: K=6 witness list identical to brute force (113); stage-1 survivor sets identical to the exact
+  Python computation at y = 1e7 (134) and y = 3e13 (43); K=18 counters identical to v5 on three ranges and two
+  segment sizes; splitting a range in two, and resuming from a checkpoint, give exactly the same totals.
+- CPU time for 4e7 y, K=18, segment 2^16 (noisy, machine shared): 1.3-1.6 s at y = 1e11 (33-40 ns per y),
+  2.0-2.1 s at y = 3e13 (about 50 ns per y; v5 needed 62-66).
+- With v6 one expected witness costs about 1.3e6 .. 2e6 core-seconds on this VM (15-23 core-days); on a 16-thread
+  desktop (estimated 25x one vCPU of this VM in total) about 15-22 hours, 95% chance within ~3 days.
+- The whole pentagonal range below the start of the main runs, y in [981, 3.4e8) (n below 1.9e16), was also
+  scanned with v6: no witness (as expected from the minimality of the known 17-factor record).
