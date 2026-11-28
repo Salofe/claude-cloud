@@ -924,3 +924,10 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   filing; the same-PR re-run fired within 20 s of the parent merge. Filing pairs within 1 min of a merge works:
   1052.R3.H2.R1/#45050 and .R2/#45067 (+H1 #45053/#45069) uncontested; 396.R3.H2.R1 filed 5.5 min after merge lost by 12 s.
   643 (ii) root closed 22:17 via R1 (marcusbuffett/DPS0340): our 643 R3 subtree is worthless. Score 9,687, rank #9 at 22:30.
+- E21 (22:31 UTC, operations): background CPU jobs at nice 15 still slow the official check badly on this
+  4-core VM (two checks needed 4 minutes each with four search workers running; seconds after SIGSTOP of the
+  workers). Before an urgent Lean check: pkill -STOP -f pent396_v6o, afterwards pkill -CONT -f pent396_v6o.
+- E22 (22:23-22:31 UTC): what worked against the slot sweep: (1) pairs finished BEFORE the parent merges and
+  fired within 90 s of the merge (1052 core: both slots ours); (2) when the parent merges first, send the
+  accepted reductions ahead of their proofs and the proofs minutes later (396 core R1.H2.R3.H2: both slots
+  ours, proofs 90 s behind). A 5.5-minute delay after the merge lost the slot by 12 s (396 core R3.H2).
