@@ -571,3 +571,21 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - The main session's firing list holds 12 staged pairs; its pipeline fired once already (its Erdős 142 pair,
   filed within about 60 s of the parent's merge, uncontested). Its next prebuild round takes only H1s that are
   genuine theorems.
+
+### 23:52 UTC: six-part classification proved; the question "how close is the community"
+- Pair R3 for our node Erdos1052.erdos_1052.R3.H2.R1.H2 accepted and handed over: H1 = a unitary perfect
+  number with 4, 5 or 6 distinct prime factors is 87360 (1,418-line proof). The six-part case uses the same
+  certified search with one more idea from the agent: stop a branch as soon as a new part shares a factor with
+  the product of the earlier parts (sound, because only pairwise coprime solutions matter); 23,114 loop steps
+  instead of 1,932,573, one decide +kernel, 16 s. The main session fires R1 (not 4) and this one at the merge of
+  #45050; the "4 or 5" assembly pair is built but kept in reserve at the main session's request.
+- Seven parts (measured by the agent, not built): 16.5 million loop steps with the pruning, one pairwise
+  coprime integer solution whose last part 8704 = 2^9 * 17 is not a prime power; would need a prime-power test
+  and about 60 split theorems.
+- The user asked how close the community is to solving the problem and whether our chances changed. Answer
+  given, with figures from the site API at 23:49 UTC: none of the four event problems is solved; solved steps
+  1,236 points, open steps 3,510 points; every chain ends in an open half as hard as the problem. Chance of a
+  solution: unchanged, essentially zero. What changed is the share of the points-based pot: of the steps
+  created during the event, 736 points are solved, 175 of them in our reductions (160 from the six lemma
+  proofs of this session, 15 from the main session's two). That is an upper-end rough share (points on older
+  steps are not in the figure, 17 hours remain).

@@ -947,3 +947,10 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   are part of it; grade every reduction honestly as solid or thin, prefer solid ones when capacity is short.
 - First action on it: classification lemmas for Erdős 1052 on our own node (no unitary perfect number with
   exactly 4 prime factors; exactly 5 gives only 87360), both checked by exhaustive search before any Lean.
+- L-1052 (28 Nov 23:30-23:52 UTC, high): finite classification theorems of the type "prod (1 + 1/q_i) = 2 in k
+  pairwise coprime parts" are cheap to certify in Lean: a generic fuel loop over the next part (stop when
+  (q+1)^k * D < N * q^k), nested k-1 levels, last part from the linear equation, soundness lemma per level,
+  decide +kernel. Loop steps: k = 5: about 6,000; k = 6: 1.93 million unpruned, 23,114 when a branch is cut as
+  soon as the new part shares a factor with the earlier ones; k = 7: 16.5 million even with the cut. Always
+  count the loop steps in Python first and check the claim by exhaustive search before writing Lean (33, 674
+  and 39,849 integer solutions for k = 4, 5, 6). Each build took an opus agent 5 to 11 minutes.
