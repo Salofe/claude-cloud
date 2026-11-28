@@ -1,2 +1,4 @@
 Erdos101.erdos_101.R3.H2.R1.H1 | reduction #39800 | SKIPPED_OTHER | true (random 4-colouring rainbow lines 3/32 + low-degree deletion) but a multi-hundred-line probabilistic/averaging formalization with geometry bookkeeping; not feasible in 50 min
 Erdos101.erdos_101.R3.H2.R1.H2 | reduction #39800 | SKIPPED_OPEN_CORE | uniform o(n^2) sparsity of rainbow 4-point lines in anchor-generated sets: the open core of Erdos 101
+Erdos101.erdos_101.R1.H1.R2.H1 | reduction #40105 | ACCEPTED | rainbow 4-partite extraction: averaging over all 4^n colorings S->Fin 4 (fixed coloring of each line's 4 points has 4^(n-4) extensions), eta = delta/256
+Erdos101.erdos_101.R1.H1.R2.H2 | reduction #40105 | SKIPPED_OPEN_CORE | bounded-degree curve capturing linear part of W0 from rainbow 4-rich line config: polynomial-method core of Erdos 101, deep/open
