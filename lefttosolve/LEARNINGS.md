@@ -733,3 +733,8 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   minutes), 14 still free and re-filed at 16:50, 2 already proved (our early PRs won via the batch checker).
 - Fix: rebuild_waits.sh now runs missed_refiles.py and pushes -pN branches for missed ids (READY lines follow).
   Keep the watcher running whenever possible; a pause during a merge wave is expensive.
+
+## 17:00 UTC check-in
+- Usage status allowed_warning (user chose full pipeline). Merged PRs 249 (238 at 16:30); 94 PRs opened since 14:40,
+  57 of them re-files; README now lists all of them (68 rows added). Formalize 240-288 filed A233163, A233252,
+  A236326, A239359 pairs; formalize 288-336 and snipes pool5 0-96/96-192 running; Fable on Erdős 50 (disproof idea).
