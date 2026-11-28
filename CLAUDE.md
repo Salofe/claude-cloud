@@ -34,6 +34,11 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - Expect verdict delays of hours (on 28 Nov the queue lagged ~5,000 PRs, then stalled).
 - The site pays points, not money. Erdős prize money needs a full solution accepted by mathematicians.
 
+- Erdős event (to 17:00 UTC 29 Nov): $10k split by accepted points on #142, #1052, #396, #101, #643(ii) (PRs opened in the
+  event). Best play: our own reduction of a node with a free slot (max 3) whose H1 is a REAL lemma, plus our H1 proof filed
+  right after; slots go within minutes (396.R2 lost by 8 min), title search lags 1-5 min (C2). Steps: /api/problems/<root>.
+- Local lint of a step reduction needs the parent reduction file in oma-check/reductions/ ("unknown reduction target").
+
 ## Submission procedure (details: lefttosolve/prize_kit/README.md)
 - One PR adds exactly ONE file under proofs/, statements/ or reductions/. Build it in a private worktree from
   `origin/oma-base` of the fork clone, branch `oma/<id>` (re-file: a NEW branch, e.g. `oma/<id>-p2`), commit, push.

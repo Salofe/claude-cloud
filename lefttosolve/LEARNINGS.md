@@ -792,3 +792,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   a merged ancestor reduction are therefore usable by name in every descendant step: never design an H1 that
   restates one (one line for every rival). Whether we may call such a rival lemma by name in our own step
   proofs is a question for the user (the no-copying rule): do not do it without asking.
+
+## C2 Erdős event reductions (28 Nov 19:30-20:15 UTC), confidence high
+- Event payout = points of accepted steps/reductions on #142/#1052/#396/#101/#643(ii). Prize session (Fable) wrote reductions with
+  a genuine H1 lemma; main session checked and filed each within ~2 min: 396.R3 #40138 (+H1 #40272), 1052.R3 #40713 (+H1 #41143),
+  643ii.R3 #40718 (+H1 #41142), 396.R1.H2.R3 #40809 (+H1 #41144), 101.R2.H1.R3 #41293 (+H1 #41424), 101.R1.H2.R2 #41297.
+- Slot races: 396.R2 was taken by two accounts at 19:27, 8 min before our file (search lag hid them at 19:35); our R3 beat
+  mattdorman's R3 by 2 min. mattdorman takes R2 slots on many event nodes within ~30 min of opening.
+- Steps of pending reductions fail CI until the merge (~3 h); they are on step_waits.txt for the 20 s watcher.
+- 19:00 -> 20:15: points 7,520 -> 8,902 (+1,382), merged 271 -> 309, rank #9 -> #10 (connoranderson passed us).
