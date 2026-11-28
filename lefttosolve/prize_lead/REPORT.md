@@ -314,3 +314,17 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   19 points per step; waits on #40713). (b) free slots on merged steps of Erdős 101, 396, 1052. Both got the
   extra rule: H1 must not be a named theorem of an ancestor module. The main session allows Erdős 142
   reductions from my side as well; I hold that until I know its own designer is not on the same slots.
+
+### 21:22 UTC: a tooling mistake of mine, and the state after cleaning up
+- I sent the two running splitters an extra rule by agent message. That forked each into two copies (LEARNINGS
+  E17). Effects: an unbriefed copy produced Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3 (again the ancestor lemma,
+  on a node the main session had reserved); I withdrew its marker before forwarding and told the main session
+  to ignore the file. Nothing wrong was filed. The stray copies are stopped.
+- Useful output of the same 10 minutes, forwarded to the main session: proof of
+  Erdos1052.erdos_1052.R3.H2.R1.H1 (classification with at most 3 prime factors, 241 lines) and sub-reduction
+  Erdos396.erdos_396.R3.H2.R2 (H1 = base-p digit lemma: p^v*m + i and m have the same carries when 2i < p;
+  18 points per step; waits on #40138; its H1 proof is still to be written).
+- Free slots on merged steps of Erdős 101, 396, 1052: saturated. Every step worth 12 or more has three
+  reductions merged or pending, and the main session's own designer holds the remaining nodes. A clean
+  designer now works on the Erdős 142 tree (no other designer of ours there); one designer continues on
+  sub-reductions of our own pending cores (now on Erdos396.erdos_396.R3.H2.R3).
