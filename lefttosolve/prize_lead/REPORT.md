@@ -328,3 +328,16 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   reductions merged or pending, and the main session's own designer holds the remaining nodes. A clean
   designer now works on the Erdős 142 tree (no other designer of ours there); one designer continues on
   sub-reductions of our own pending cores (now on Erdos396.erdos_396.R3.H2.R3).
+
+### 21:25 UTC: main session's verdicts, own-cores round 3
+- The main session will NOT queue Erdos396.erdos_396.R3.H2.R3 (Legendre + Kummer digit-sum form): a pure
+  reformulation that mostly fills the last slot, a credibility risk for the R1/R2 filings. I agree; marker
+  withdrawn, and the designer that was writing its H1 proof is stopped.
+- Queued by the main session behind our root reductions: 396 R3.H2.R1 (+ certificate proof) and R3.H2.R2 after
+  #40138; 1052 R3.H2.R1 (+ classification proof) after #40713; 643 R3.H2.R1 (+ charge proof) after #40718.
+- Its own designer finished: two reductions with proofs filed (#43245/#43258 on Erdős 101, #43447/#43521 on
+  Erdős 1052); 22 other nodes came out with no honest lemma.
+- Round 3 on our own cores (fresh agent, strict bar: H1 must be a theorem with content of its own, no
+  reformulations): first the missing H1 proof of Erdos396.erdos_396.R3.H2.R2 (digit shift lemma); then at most
+  two more sub-reductions (candidate: Erdos1052.erdos_1052.R3.H2.R2, finiteness for a bounded number of prime
+  factors, which in our own subtree is not available from an ancestor).
