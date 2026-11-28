@@ -166,7 +166,8 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   reachable prize money, so the prize session now works on it; the main session files.
 - Triage of all 139 open event steps (1,173 points): every step that is provable already had rival proof PRs
   (often within 30 minutes); the rest are as hard as the open problems. Erdős 396 with k = 17 is unclaimed but
-  needs a witness beyond the current record (a(16) = 2.0e19, found after months of search).
+  needs a witness beyond the current record (a(16) = 20021368432952099, about 2.0e16, found after months of
+  search; my first note said 2.0e19, a misreading).
 - Play chosen: our own reductions on targets with a free slot, each with one real lemma that we prove.
   * Erdos396.erdos_396.R2 (Kummer carry criterion + arithmetic core): reduction and proof of H1 both ACCEPTED
     by the official checker at 19:30 UTC; handed to the main session for filing. Step value 37.

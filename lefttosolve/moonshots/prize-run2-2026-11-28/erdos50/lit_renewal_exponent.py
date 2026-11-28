@@ -19,9 +19,9 @@ def wt(theta):  # share among v>=1 of v>=1/theta-1
     return np.where(th>=0.5,1.0,intrho(np.minimum(V,U),U)/tot1)
 th=np.linspace(1e-5,1,400001)
 def G(c): return np.trapezoid(th**(-c)*wt(th),th)
-for c in [0.0,0.3,0.45,0.6,0.8,0.9,0.95,0.99]:
+for c in [0.0,0.56,0.9,1.0,1.1,1.2,1.5]:
     print(c,G(c))
-lo,hi=0.01,0.999
+lo,hi=0.01,3.0
 for _ in range(60):
     mid=(lo+hi)/2
     if G(mid)<1: lo=mid

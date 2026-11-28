@@ -777,11 +777,11 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   https://lefttosolve.com/api/problems/<id> (.steps). Reduction PRs took ~3 h to merge on 28 Nov.
 - **E4** Protect our own steps: a lemma others can prove in minutes (or that sits inline in someone's merged
   reduction) is sniped at merge. File the reduction only when our proof passes, or pick lemmas that need hours.
-- **E5** Erdős 396, k = 17 (18 consecutive factors): OEIS A375077 has a(16) = 20021368432952099 after months of
-  exhaustive search by specialists; a(17) > 2.0e19. All prime factors of n - i must be <= sqrt(2n) (Kummer), per-
+- **E5** Erdős 396, k = 17 (18 consecutive factors): OEIS A375077 has a(16) = 20021368432952099 (2.0e16; I first
+  misread it as 2.0e19) after months of exhaustive search by specialists; a(17) > 2.0e16, expected near 1e17-1e18. All prime factors of n - i must be <= sqrt(2n) (Kummer), per-
   number pass rate ~0.114. Idea worth keeping: n = t(3t-1)/2 + c makes 7 of the 18 shifts factor algebraically
-  ((t-k)(3t+3k-1)/2 at the generalized pentagonal shifts 0,1,2,5,7,12,15), a ~1e4 gain, still ~3e12 candidates:
-  not feasible on 4 cores in a day. Checker PATH fix: export PATH=$HOME/.elan/bin:$PATH before tools/check.sh.
+  ((t-k)(3t+3k-1)/2 at the generalized pentagonal shifts 0,1,2,5,7,12,15), a ~1e4 gain, still ~3e12 candidates
+  against the ~8e8 values of t available below 1e18: not feasible on 4 cores in a day. Checker PATH fix: export PATH=$HOME/.elan/bin:$PATH before tools/check.sh.
 - **E6** Throughput on 28 Nov evening: a default-model Lean worker with a written mathematical plan proved a
   277-line classical lemma (Subbarao-Warren) in 6 min and three smaller ones in 6-11 min, all accepted first
   time by check.sh. The scarce resource is the reduction slot, not the proof: slots on event nodes were taken

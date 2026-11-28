@@ -40,7 +40,7 @@ for R in [256,1024,4096]:
         z=rng.uniform(0.2,2.0,20000)
         lhs=val(cdf,z+h)-val(cdf,z)
         main=M(1/h,strict=True)/M(R)*(val(cR,z+h)-val(cR,z))
-        tail=4*(val(cdf,z+4.0/R)-val(cdf,z))
+        tail=3*(val(cdf,z+4.0/R)-val(cdf,z))
         r=lhs/np.maximum(main+tail,1e-300); worst=max(worst,r.max())
         tight.append((h*R,float(np.median(lhs/np.maximum(main,1e-300))),float(np.median(tail/np.maximum(lhs,1e-300)))))
     print('     Lemma 4   : max of lhs/rhs = %.4f (must be <= 1); (h*Q, median lhs/main, median tail/lhs):'%worst,[(a,round(b,3),round(c,3)) for a,b,c in tight])
