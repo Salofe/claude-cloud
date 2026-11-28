@@ -95,7 +95,7 @@ Reduction R3.H2.R1, statement of the charge exactly as in Zhang, written with or
   Proof: swap sums. A pair p gives d(p) * (1/d(p)) <= 1; there are C(n,2) pairs. An ordered pair (x,y) gives
   w(x,y) * 1/(2 w(x,y)) <= 1/2 and 0 if x = y; there are n(n-1) ordered pairs of distinct points.
   Lean: Finset.sum_comm' for the pair part, Finset.sum_comm twice plus Finset.sum_ite for the wing part,
-  Nat.cast_choose_two at the end. 113 lines, helpers chg643_*.
+  Nat.cast_choose_two at the end. 119 lines, helpers chg643_*.
 - H2 (open core, t = 3): H 3-uniform without repeated disjoint union implies 2|H| <= sum_E C(E).
   This is Zhang's "average charge at least two" (Sections 2-4 of the paper).
 - H3 (open core, t >= 4): the asymptotic bound itself (HMY, inequality (21)).
