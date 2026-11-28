@@ -1,4 +1,4 @@
-# Coverage of the pentagonal search (K=18), generated 2026-11-28T23:36:56Z
+# Coverage of the pentagonal search (K=18), generated 2026-11-28T23:50:12Z
 # y-line: s = 2y+1, n = (s^2-1)/24 + c, c in {0,1,2}.  Every listed range was scanned with 0 witnesses unless stated.
 Z0           y in [981, 340000000)  witnesses=0
 early-A(v2)  y in [340000000, 8214619264)  witnesses=0
@@ -16,12 +16,13 @@ B2           y in [114950777837, 180000000000)  witnesses=0
 C0           y in [179999999981, 220000000000)  witnesses=0
 C1           y in [219999999981, 260000000000)  witnesses=0
 C2           y in [259999999981, 300000000000)  witnesses=0
-C3           y in [299999999981, 330517755866)  witnesses=0
-C4           y in [339999999981, 359608371162)  witnesses=0
+C3           y in [299999999981, 340000000000)  witnesses=0
+C4           y in [339999999981, 380000000000)  witnesses=0
+C5           y in [379999999981, 390586423258)  witnesses=0
 D0           y in [8199999999981, 8240000000000)  witnesses=0
 D1           y in [8239999999981, 8280000000000)  witnesses=0
 D2           y in [8279999999981, 8281140850650)  witnesses=0
-D3           y in [8319999999981, 8328791261146)  witnesses=0
-# merged: [981, 3.305e+11) + [3.4e+11, 3.596e+11) + [8.2e+12, 8.281e+12) + [8.32e+12, 8.329e+12)
-# total y scanned: 4.401e+11  (candidates: 2 per y => 8.801e+11 ; expected witnesses at 1.2e-14 each: 0.0106)
+D3           y in [8319999999981, 8342749904858)  witnesses=0
+# merged: [981, 3.906e+11) + [8.2e+12, 8.281e+12) + [8.32e+12, 8.343e+12)
+# total y scanned: 4.945e+11  (candidates: 2 per y => 9.890e+11 ; expected witnesses at 1.2e-14 each: 0.0119)
 # witnesses found: 0
