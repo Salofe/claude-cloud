@@ -819,3 +819,5 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   future". My interpretation: standing permission for exactly this mechanism (one-line comment push to the same
   PR at the merge, new PR only as a fallback). It does not lift the other rules (no empty commits, no
   close/reopen, no CI kicks in other situations).
+  Status: the main session (which does the pushes) does not act on a relayed approval; it asked the user the
+  same question in its own session and waits for that answer before switching the watcher.

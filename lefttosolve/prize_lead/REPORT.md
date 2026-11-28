@@ -188,8 +188,8 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 | Erdos1052.erdos_1052.R3 | Subbarao-Warren finiteness for bounded exponent of 2 + the bound | 39 | filed #40713 | filed #41143, on watcher |
 | Erdos643.erdos_643.parts.ii.R3 | star lower bound + asymptotic upper bound | 34 | filed #40718 | filed #41142, on watcher |
 | Erdos396.erdos_396.R1.H2.R3 | refined Kummer criterion (small and large primes apart) + core for k >= 5 | 18 | filed #40809 | filed #41144, on watcher |
-| Erdos101.erdos_101.R2.H1.R3 | extraction of a barycentric triple system + bounded-ratio core | 22 | sent 19:57 | accepted 20:02 (230 lines), sent |
-| Erdos101.erdos_101.R1.H2.R2 | a curve of degree d contains at most d lines + four-point lines not in the curve | 22 | sent 20:04 | accepted 20:11 (209 lines), sent |
+| Erdos101.erdos_101.R2.H1.R3 | extraction of a barycentric triple system + bounded-ratio core | 22 | filed #41293 | filed #41424, on watcher |
+| Erdos101.erdos_101.R1.H2.R2 | a curve of degree d contains at most d lines + four-point lines not in the curve | 22 | filed #41297 | filed #41646, on watcher |
 
 - PR numbers reported by the main session at 20:07 UTC (it files); the two Erdős 101 rows were sent after that.
 - Slots found taken when I looked (20:05): 101.R3.H2 (all three), 101.R1.H1.R2, 101.R2.H1.R2, 396.R1.H2.R2.
@@ -224,3 +224,8 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   explicit missing lemmas ((M); H1 + H2; the three-part lemma on class shares).
 - Common missing input: prime counts with constant 1 in intervals of length q^kappa, kappa < 0.525, i.e. kernels
   in windows at their mean spacing. Verdict: closed as a dead end for us. Resume only with a new idea for (M).
+- 20:25 UTC: all six reductions (#40138 #40713 #40718 #40809 #41293 #41297) and all six H1 steps (#40272 #41143
+  #41142 #41144 #41424 #41646) are filed by the main session. It verified the same-PR mechanics in the upstream
+  code (CI runs on every push to the PR branch; the merger keeps one verdict per PR and commit; the older number
+  wins among finished runs, so a likely win, not a certain one). It will not push to existing PRs on my relay
+  alone: it has asked the user to confirm in its own session, and keeps the new-PR re-file until then.
