@@ -183,8 +183,9 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - After proving a step, scan siblings for reuse of the same core (check rivals first).
 - Write notes.md during every attack (with an "if someone resumes" section) and copy it to lefttosolve/moonshots/.
 - Resumable: Erdős 470 R2.H2 search tree (if rivals fail); Erdős 1 a(9) needs ~40 leaf files, not one file.
-- A rival (DPS0340) takes all 3 reduction slots of any new node within 3-9 min, our own cores included (E19): pre-file
-  sub-reductions + proofs BEFORE the parent merges and re-run them in the same PR at the merge.
+- A rival (DPS0340) takes all 3 reduction slots of any new node within 3-9 min, our own cores included (E19): prebuild
+  checked pairs before the parent merges and fire at the merge (pairs_at_merge.txt + fire_pair.sh); PRE-FILING reductions
+  (push to a rejected reduction PR) needs the user's yes first (asked 21:46, pending).
 - Own reduction + H1 proof are handed over and filed TOGETHER (rivals pre-file H1 of new reductions in ~5 min, E18); at the
   reduction's merge our older proof PR must be re-run first (DPS0340 pre-filed on all 7 of our lemma steps).
 - Event plays ranked (E12-E16): own reduction with a real lemma on a free slot (H1 must NOT be a named theorem of an

@@ -41,6 +41,14 @@ while true; do
       out=$($M/refile_step.sh $M/ev_step.txt $M/ev_step.out 2>&1)
       if [ -s $M/ev_step.out ]; then read -r i br orig < $M/ev_step.out; echo "READY step $st $br $orig"; else echo "SKIP step $st: $(tail -1 <<<"$out")"; fi
     done < $M/step_waits.txt
+    # prebuilt pairs staged before their parent merges (pairs_at_merge.txt: parentRid parentBlob node stagedir)
+    while read -r pr pb nd sd; do
+      [ -z "$pr" ] && continue; grep -qx "PAIR:$nd" $SEEN && continue
+      grep -qx "reductions/$pr.lean" <<<"$files" || continue
+      echo "PAIR:$nd" >> $SEEN
+      mb=$(git -C $PRR ls-tree refs/mon/head reductions/$pr.lean | awk '{print $3}')
+      if [ "$mb" = "$pb" ]; then echo "PAIRREADY $nd $sd (run fire_pair.sh then fire both Actions)"; else echo "PAIRMISMATCH $nd: merged parent blob $mb differs from staged $pb"; fi
+    done < $M/pairs_at_merge.txt
   else
     echo "fetch failed $(date -u +%H:%M)" >&2
   fi
