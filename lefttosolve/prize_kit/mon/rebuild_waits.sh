@@ -28,3 +28,10 @@ for l in open(f'{M}/recent_ours.tsv'):
 open(f'{M}/snipe_waits.txt','w').write(''.join(f'{t} {n}\n' for t,n in sorted(seen.items())))
 print(len(seen),'snipe ids waiting for their statement')
 PY
+# Statements that merged while no watcher ran (or before an id entered snipe_waits): find our pre-merge proofs that
+# were never re-filed and have no post-merge rival, push their -pN branches, and print READY lines for the main session.
+python3 -I $M/missed_refiles.py $M | grep -E "^(MISSED|[0-9]+ missed)"
+if [ -s $M/missed.txt ]; then
+  $M/refile_batch.sh $M/missed.txt $M/missed.out >/dev/null 2>&1
+  while read -r i br orig; do echo "READY snipe $i $br $orig (missed earlier)"; done < $M/missed.out
+fi

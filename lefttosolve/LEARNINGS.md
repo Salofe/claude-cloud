@@ -725,3 +725,11 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   551 open, 0 closed-unmerged (rejected PRs stay open with the reason in a comment).
 - Expected future rejections that are not errors: re-files whose original PR was merged first by the batch checker
   (A082207 #17685, A187164 #16889), and re-files that lost the race to a faster rival (A273789, A071713, A094076).
+
+## P18 The usage-guard pause cost about 30 re-files (28 Nov 16:45 UTC, high confidence)
+- While everything was stopped (15:30-16:05), a batch of rival statements merged (15:33-15:55). The 16:05 rebuild of
+  snipe_waits dropped those ids (statement already on main), so the watcher never re-filed them. Audit at 16:45
+  (missed_refiles.py): 30 lost to post-merge rival re-files (caa1982, ivillar, Volkopat, JamesSlash, schulzee within
+  minutes), 14 still free and re-filed at 16:50, 2 already proved (our early PRs won via the batch checker).
+- Fix: rebuild_waits.sh now runs missed_refiles.py and pushes -pN branches for missed ids (READY lines follow).
+  Keep the watcher running whenever possible; a pause during a merge wave is expensive.
