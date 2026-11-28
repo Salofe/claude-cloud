@@ -12,3 +12,4 @@
 ## If someone resumes
 - Same pruning should make seven parts feasible too (test count.py with one more level).
 - Seven parts, pruned: 16,488,386 loop steps, exactly one pairwise coprime solution (P=159223155 times last 8704; 8704 = 2^9*17 is not a prime power), so a seven-part lemma needs a prime-power test in the leaf and ~60 split theorems.
+- DONE: reduction accepted (verdict-w6-1), H1 proof accepted in 2m11s (verdict-w6-2), overlap OK both; copied to prebuilt with READY marker.
