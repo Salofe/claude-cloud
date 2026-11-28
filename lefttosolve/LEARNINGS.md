@@ -805,14 +805,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   the first 3-60 s after it; some rivals pre-file hours earlier. A fresh re-file of ours lands behind 2-4 of
   them. The PR number decides (oldest first), so the lever is to re-run our early deterrent proof PR, not to
   open a new one.
-- **U5 (user decision, 28 Nov 20:15 UTC, asked by the prize session in a question dialog)** Question: when one
+- **U6a (prize-session record of the same-PR decision; user answer 28 Nov 20:15 UTC in a question dialog)** Question: when one
   of our six reductions merges, may we re-run our already-filed proof PR by pushing a one-line comment change to
   it instead of opening a new PR? Answer chosen: "Yes, push to same PR". Scope as asked: the proof PRs of the
   steps of our own six event reductions (396.R3.H1, 1052.R3.H1, 643(ii).R3.H1, 396.R1.H2.R3.H1, 101.R2.H1.R3.H1,
   101.R1.H2.R2.H1), at the merge of their reduction, one push each. My interpretation (not the user's words):
   this does not cover other PRs or later events; ask again before using it elsewhere. The user did not pick the
   variant that also opens a fresh PR.
-- **U6 (user decision, 28 Nov 20:20 UTC, question dialog in the prize session)** Question: may the same-PR
+- **U6b (prize-session record; user answer 28 Nov 20:20 UTC in a question dialog)** Question: may the same-PR
   re-run be used for ALL our early proof PRs (proof filed before its statement or reduction, ours or another
   account's, merged, and rejected only for that reason), offered as "for this event", "standing rule" or "only
   the six". The user typed their own answer, verbatim: "Do whichever will secure most points now and in the
