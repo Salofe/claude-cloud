@@ -891,3 +891,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   Mapika #43817 (21:35:19, valid by our checker) and DPS0340 #43830 (21:35:43, rejected) pre-filed H1 within 6 min.
   Rule 0b: skipped ours (conditional fallback in file_at_merge). Always hold the reduction until its H1 proof is
   checked, then file both within a minute (#43245/#43258 pattern).
+
+- E18 (high, 21:35-21:42 UTC): rivals pre-file proofs of the H1 of NEW event reductions within about 5 minutes
+  (our #43705, filed ~21:29: Mapika #43817 at 21:35:19, valid; DPS0340 #43830 at 21:35:43, invalid in our
+  checker; our own proof reached the filing session at 21:31 but was not filed before them and is now blocked by
+  the no-duplicate rule). And DPS0340 has pre-filed a proof on every one of our seven lemma steps (ours/theirs:
+  #40272/#42599, #41143/#42333, #41142/#43405, #41144/#42620, #41424/#42347, #41646/#42356, #42200/#42390).
+  Ours are older, so they win whenever both CI runs are complete in the same merger batch; the same-PR push at
+  the reduction's merge decides. Rules: (1) hand over a reduction only together with its accepted H1 proof and
+  file both back to back; (2) at the merge of one of our reductions the proof re-run goes before everything else.
