@@ -543,3 +543,13 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   23:15 and 23:19, proofs re-run within 7 s and 31 s.
 - The user asked what Erdős 1052 is and why so many agents work on it; answered (unitary perfect numbers,
   finiteness open; event redirects all agents to the four problems; tree of 319 steps with many small cases).
+
+### 23:32 UTC: user steer towards non-trivial work
+- The user wrote: "Keep in mind to go for non trivial ones as well so they count towards the price". Relayed to
+  the main session as a steer (not an approval). Recorded as U11 in LEARNINGS.md and in CLAUDE.md.
+- Started on our own node Erdos1052.erdos_1052.R3.H2.R1.H2 (open half of #45050): a fast pair with the lemma
+  "no unitary perfect number has exactly 4 distinct prime factors" and a long certified-search build of "the
+  only one with exactly 5 is 87360". Checked first by exhaustive search: the equation prod (1 + 1/q) = 2 has
+  33 integer solutions with 4 parts (none in coprime prime powers) and 674 with 5 parts (only 3, 5, 7, 13, 64).
+- Not feasible, stated plainly: the uncontested 22-point Melchior step on Erdős 101 (needs Euler's formula for
+  line arrangements, absent from Mathlib) and the open cores themselves.

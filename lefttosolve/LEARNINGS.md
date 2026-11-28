@@ -938,3 +938,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - U11 (28 Nov 23:29 UTC, user via the prize session): "Keep in mind to go for non trivial ones as well so they count towards
   the price". Prefer pairs whose H1 is a real theorem (classification, certified search); fire thin reformulation pairs
   last; the prebuild workflow now refuses reformulation H1s.
+
+## U11 Non-trivial work for the prize (user, prize session, 28 Nov 23:29 UTC), confidence high on the words
+- User's words: "Keep in mind to go for non trivial ones as well so they count towards the price". Context: I had
+  just reported six prebuilt pairs, three graded solid (certificate splits, 738-762 line proofs) and three thin
+  (digit lemmas, 40-66 lines), and the event rules say trivial reductions earn nothing.
+- My interpretation (mine, not the user's words): keep the current pipeline, but make sure substantial lemmas
+  are part of it; grade every reduction honestly as solid or thin, prefer solid ones when capacity is short.
+- First action on it: classification lemmas for Erdős 1052 on our own node (no unitary perfect number with
+  exactly 4 prime factors; exactly 5 gives only 87360), both checked by exhaustive search before any Lean.
