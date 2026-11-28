@@ -715,3 +715,13 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Target list = catalog ids with a prize, kind open and no proofs/<id>.lean on main: 72 at 16:45 UTC (top: Erdos142
   variants $10000; Erdos20, 30, 1191, 592, 687, 64 $1000). Odd states worth a look first: 147 janzer_conjecture
   "disproved (Lean)", 19 "decidable", 64 and 107 "falsifiable".
+
+## P17 Rejection audit (28 Nov 16:30 UTC, high confidence)
+- Site API (last 40 submissions, 15:30-16:24): 18 accepted, 18 waiting for the merger, 2 checking, 1 rejected. The one
+  rejection (A233163 proof #35493) and every earlier one seen today read "has no Lean statement yet": the proof was
+  checked before its statement merged. Expected for own pairs and snipes; the watcher re-files on -pN at merge.
+- lefttosolve.com/a/Salofe (16:25): rank #9 of 482 by points (6,437; #1 jleguina 26,632), 197 credited Lean proofs
+  (26 open solved, 38 open with statement under review, 47 known, 76 steps), "proofs rejected: 0". GitHub: 238 merged,
+  551 open, 0 closed-unmerged (rejected PRs stay open with the reason in a comment).
+- Expected future rejections that are not errors: re-files whose original PR was merged first by the batch checker
+  (A082207 #17685, A187164 #16889), and re-files that lost the race to a faster rival (A273789, A071713, A094076).

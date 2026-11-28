@@ -29,6 +29,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   re-file at statement merge, but do not mass re-file merely for missing verdicts.
 - The merger scans only the last 3 h of runs; runs lost across merger versions need tools/requeue.tsv (we cannot edit
   it; the user must ask the maintainer). If a PR has no verdict 1-2 h after later PRs merged, act at once.
+- Stats page lefttosolve.com/a/Salofe: rank, points, proofs-rejected count. Rejections seen so far are all
+  "has no Lean statement yet" (proof checked before its statement merged; re-filed at merge), P17.
 - Expect verdict delays of hours (on 28 Nov the queue lagged ~5,000 PRs, then stalled).
 - The site pays points, not money. Erdős prize money needs a full solution accepted by mathematicians.
 
