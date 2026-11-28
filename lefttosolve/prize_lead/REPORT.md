@@ -261,3 +261,19 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   connected to this session; Lean checking gains from CPU cores and RAM, not from a GPU; the present limits are
   the 3 h merge queue, free slots and model usage. Revisit only if the 396 search attacker shows that a desktop
   GPU makes that search realistic.
+
+### Snipe results and corrections (21:00 UTC)
+- Accepted and forwarded to the main session (each a step of another account's pending Erdős 101 reduction, child
+  value 22): R1.H1.R2.H1 (#40105; our PR #42822), R2.H1.R2.H1 (#40245), R3.H2.R1.H1 (#39800), R1.H1.R3.H1 (#41675).
+  The dedicated long prover needed 8 minutes for the step the quick pass had called infeasible.
+- Correction of my earlier claim: the main session's three-lens review found that the site credits the earliest
+  MERGE and the merger takes files first come; the older PR number is only a tie-break. And the account DPS0340
+  pre-filed proofs of the same steps at 20:38-20:41 (#42289, #42301, #42309, #42364, #42294, #42337, #42358,
+  #42371), minutes before ours; #42301 is valid in the main session's checker. So for those steps we are second
+  in line. Items they cover went to the back of my queue; uncontested ones run first.
+- Assessed without a proof: #41655 (1052.R2.H1.R3) both steps open cores; #40434 H2 open core; #40754
+  (101.R3.H2.R3) H1 is true and worth 22 but needs Melchior's inequality t2 >= 3 + t4 (Euler's formula for line
+  arrangements; false over the complex numbers, so no purely algebraic proof), which Mathlib lacks; H2 open core.
+- Splitter: reduction Erdos1052.erdos_1052.R1.H2.R3 and its H1 proof accepted and sent to the main session with
+  the caveat that H1 already exists as a lemma inside the merged parent reduction.
+- The main session pivoted fully to the event and covers 39 other pending reductions; no overlap with mine.

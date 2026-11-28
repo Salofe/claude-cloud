@@ -14,3 +14,5 @@ Erdos1052.erdos_1052.R2.H1.R3.H2 | reduction #41655 | SKIPPED_OPEN_CORE | unifor
 Erdos101.erdos_101.R1.H1.R3.H1 | reduction #41675 | ACCEPTED | focal-triangle extraction: elementary double counting (>= m(m-4)(m-12) good triangles per point, pigeonhole over S^3), eta = tau^4/8
 Erdos101.erdos_101.R1.H1.R3.H2 | reduction #41675 | SKIPPED_OPEN_CORE | bounded-degree curve capturing linearly many points of a three-web: the structural core of Erdos 101 (4-rich lines), not elementary
 Erdos101.erdos_101.R1.H1.R1.H1.R1 | reduction #39973 | SKIPPED_OTHER | staged file renamed pr39973.lean.LATER-rival-prefiled; not validated or attempted
+Erdos101.erdos_101.R1.H2.R1.H1.R1.H1 | reduction #39839 | SKIPPED_OPEN_CORE | Elekes-Szabo style extraction of three continuous arcs with additive collinearity from quadratically many collinear triples on an irreducible curve; deep, not provable in timebox
+Erdos101.erdos_101.R1.H2.R1.H1.R1.H2 | reduction #39839 | SKIPPED_OPEN_CORE | Elekes-Szabo Lemma 2 (additive collinearity of continuous graphs forces a common cubic); deep analytic/group-law theorem, non-vacuous (parallel lines example), not provable in timebox
