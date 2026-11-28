@@ -39,6 +39,11 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   right after; slots go within minutes (396.R2 lost by 8 min), title search lags 1-5 min (C2). Steps: /api/problems/<root>.
 - Local lint of a step reduction needs the parent reduction file in oma-check/reductions/ ("unknown reduction target").
 
+- Rival pre-filed proof of a step/statement: run its file through our checker (validity only); if valid, do NOT file ours
+  (SUBMIT_PROCEDURE 0b, no-duplicates). DPS0340 pre-files H1 proofs of pending event reductions within minutes (28 Nov).
+- Coordinate slots with the prize session BEFORE building: both sides built 101.R1.H2.R1.H1.R3 and 1052.R1.H2.R1.H2.R3 (21:05).
+  A reduction whose H1 is a named theorem in an ancestor module is trivial: do not file.
+
 ## Submission procedure (details: lefttosolve/prize_kit/README.md)
 - One PR adds exactly ONE file under proofs/, statements/ or reductions/. Build it in a private worktree from
   `origin/oma-base` of the fork clone, branch `oma/<id>` (re-file: a NEW branch, e.g. `oma/<id>-p2`), commit, push.
