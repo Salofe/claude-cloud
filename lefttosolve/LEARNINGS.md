@@ -782,3 +782,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   number pass rate ~0.114. Idea worth keeping: n = t(3t-1)/2 + c makes 7 of the 18 shifts factor algebraically
   ((t-k)(3t+3k-1)/2 at the generalized pentagonal shifts 0,1,2,5,7,12,15), a ~1e4 gain, still ~3e12 candidates:
   not feasible on 4 cores in a day. Checker PATH fix: export PATH=$HOME/.elan/bin:$PATH before tools/check.sh.
+- **E6** Throughput on 28 Nov evening: a default-model Lean worker with a written mathematical plan proved a
+  277-line classical lemma (Subbarao-Warren) in 6 min and three smaller ones in 6-11 min, all accepted first
+  time by check.sh. The scarce resource is the reduction slot, not the proof: slots on event nodes were taken
+  within minutes by accounts that file reductions across many nodes. So: write the reduction file first, get
+  main through check.sh (90 s once the modules are built), have it filed at once, then prove H1 during the
+  ~3 h merge queue. Search lag: the GitHub title search missed PRs opened 8 min earlier (396 root R2).
+- **E7** A step proof imports only its own reduction module, which imports its ancestors. Lemmas proved inside
+  a merged ancestor reduction are therefore usable by name in every descendant step: never design an H1 that
+  restates one (one line for every rival), and do look there for infrastructure when proving a descendant.
