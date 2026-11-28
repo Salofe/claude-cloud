@@ -17,3 +17,16 @@
 - Same parameter trade as #1 on adammcarter's residue family: H1 = finitely many unitary perfect n with omega(n) <= k (identical statement to R1.H2.R3.H1), H2 = bounded omega(n) on that family (follows from the step since omega <= v2+2).
 - H1 proof proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.lean ACCEPTED (helpers upx1052_*), EMPTY READY marker written.
 - Caveat for the lead: this reuses the trick of #1; reviewers could see it as repetitive. File #1 first; this one is optional.
+
+## Considered and dropped
+- Erdos142 R2.H1 (summable r_k(4^j)/4^j bridge): already done as R2.H1.R1 (JamesSlash); R2.H1 slots full.
+- Erdos142 R2.H1.R3.H2 (Z/p, k>=4): Z/p -> integer embedding would just undo pmcao's R3 (circular); dropped.
+- Erdos142 R1.H2.R3.H1 subadditivity of r_k + doubly exponential sparse scales: good idea, but all three slots of R1.H2.R3.H1 are taken. Reusable on any r_k-bound target with a free slot: H1 = r_k(M+N) <= r_k(M)+r_k(N) (translation), H2 = bound only at N = 2^(2^j).
+- Colouring targets (R2.H1.R2.H3, R1.H2.R2.H1): density-vs-colouring makes H2 obviously stronger; sparse scales make H2 stronger (colour count grows). Dropped.
+- Erdos101 R1.H2.R1.H2 (three curves): the triple bridge there is a bare witness injection (thinner than #2); dropped.
+- Erdos101 R3.H1: two rival proof PRs (39078, 39478) pending; skipped.
+
+## If someone resumes
+- All delivered files are in event142/ (and copies in creative/). Overlap check OK on all four Lean files.
+- File order suggestion: #1 (1052 R1.H2.R3 + H1), #2 (101 R1.H2.R1.H1.R3 + H1), then optional #3.
+- #2 needs reductions/Erdos101.erdos_101.R1.H2.R1.lean on main (it is merged upstream).

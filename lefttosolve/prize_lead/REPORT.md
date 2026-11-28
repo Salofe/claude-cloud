@@ -277,3 +277,23 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Splitter: reduction Erdos1052.erdos_1052.R1.H2.R3 and its H1 proof accepted and sent to the main session with
   the caveat that H1 already exists as a lemma inside the merged parent reduction.
 - The main session pivoted fully to the event and covers 39 other pending reductions; no overlap with mine.
+
+### 21:10 UTC: snipe pipeline finished, new deliveries, a check on copying
+- Snipe pipeline (28 pending reductions by other accounts) finished. Yield: the four Erdős 101 steps above. The
+  remaining uncontested reductions (#39839, #40265, #40939, #41068, and earlier #40434, #41655) contain only open
+  cores (Elekes–Szabó type incidence statements). Fallback provers restarted on the four reductions whose steps
+  DPS0340 pre-filed (#39973, #40837, #41413, #41725); first fallback accepted: Erdos101.erdos_101.R2.H1.R1.H1.R2.H1
+  (to be filed only if the rival file is invalid).
+- New own files accepted and sent to the main session: reduction Erdos1052.erdos_1052.R1.H2.R1.H2.R3 (parent
+  merged, 19 points, R3 slot free at 21:04) with its H1 proof (finitely many unitary perfect numbers with at most
+  k prime factors); proof of Erdos643.erdos_643.parts.ii.R3.H2.R1.H1 (charge double counting), waiting on #40718.
+- Lost slot: Erdos1052.erdos_1052.R1.H2.R3. DPS0340 filed the R3 slot at 20:50:46 (#42725, own H1 proof #42767),
+  saientropy at 20:54 (#42844); ours was accepted locally at 20:49 but not filed in time.
+- Because that rival PR came one minute after our push and the record repo Salofe/claude-cloud is PUBLIC, I
+  compared the rival files with ours: 2%, 1% and 0% identical substantive lines. Independent work, no copying.
+  The risk stays in principle: every accepted file is public from the moment it is pushed.
+- 643 attacker verdict: neither Erdős 643 (ii) upper bound is provable in a session (14 and 30 pages; a rival
+  needed 511 KB of Lean for the t = 3 case). Delivered instead the sub-reduction R3.H2.R1 and its H1 proof.
+- Melchior step (101.R3.H2.R3.H1, 22 points, uncontested): not attempted. It needs Euler's formula for line
+  arrangements in the real projective plane, which Mathlib lacks; hours would not be enough.
+- At 21:05 UTC none of our event PRs had merged yet (list of our 96 PRs since 17:00; only OEIS/MO re-files merged).
