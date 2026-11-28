@@ -26,3 +26,5 @@ Erdos101.erdos_101.R2.H1.R1.H1.R2.H1 | reduction #40837 | ACCEPTED | random 3-co
 Erdos101.erdos_101.R2.H1.R1.H1.R2.H2 | reduction #40837 | SKIPPED_OPEN_CORE | needs projective weights (1/h affine on each triple) with ratio s depending only on the first point across a dense family; global rigidity, the open core
 Erdos101.erdos_101.R1.H1.R1.H1.R1.H1 | reduction #39973 | ACCEPTED | averaging over 3-colorings of W: some coloring realizes >= |A|/27 lines with an ordered triple; eta = tau/27
 Erdos101.erdos_101.R1.H1.R1.H1.R1.H2 | reduction #39973 | SKIPPED_OPEN_CORE | quadratically many collinear triples => positive fraction on bounded-degree curve (Elekes-Szabo/Green-Tao type structure theorem), not in Mathlib
+Erdos101.erdos_101.R1.H1.R1.H1.R2.H1 | reduction #41413 | SKIPPED_OTHER | anchor-sampling lemma: needs a probabilistic sqrt(n)-size anchor sample generating Omega(n^2) exact-4-point lines; nontrivial (no trivial T/B choice works), not formalizable in 60 min
+Erdos101.erdos_101.R1.H1.R1.H1.R2.H2 | reduction #41413 | SKIPPED_OPEN_CORE | bounded-degree curve capturing c*n points from incidence structure: open core of Erdos 101 (Green-Tao type structure)
