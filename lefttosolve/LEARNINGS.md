@@ -676,3 +676,6 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   proof for Mapika's statement), replacing its content for about 2 minutes. That is the kind of push to an existing PR
   the user wants to approve first. Restored the original commit 68f9206 and filed the new proof on oma/oeis-a267872-p3.
   Fix: refile.sh never reuses a branch that exists on the fork and no longer force-pushes.
+- 2026-11-28 13:00-14:35 UTC: 33 of our PRs merged in the hour to 14:32 (20 snipe re-files from 11:25, own statements and
+  re-filed own proofs); formalize round 48-96 filed A222993, A221731, A223719 pairs; A223616 lost the statement race to
+  physbuzz #31246 (adapt workflow started); the container restarted at 12:47 (workflows/monitor lost, files survived).

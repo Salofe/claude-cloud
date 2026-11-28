@@ -130,6 +130,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   Watch junk values (f n = 0 defaults) that make single counterexamples insufficient.
 - Skip: prime-existence/infinitude, digit statistics, asymptotics (Tendsto, =O, ∀ᶠ), value problems needing an exact
   extremal answer, upstream-sorry statements, anything needing theory Mathlib lacks.
+- Rivals sweep Hardin/Barker ids by A-number (28 Nov: jleguina A221xxx, physbuzz A223xxx, statement-only PRs): jump the
+  formalize range ahead of the sweep (candidates.json index 240+ = A233162+) and adapt to a rival statement filed first.
 - Our own pairs: Hardin/Barker families (array counts, CA ON-cells, k-step tours/walks, polynomial closed forms).
   Avoid A-number ranges where a rival (jleguina sweeps by A-number) already has sibling PRs.
 - Faithfulness: brute-force every reading of the OEIS definition in Python against data and example arrays. Hardin
