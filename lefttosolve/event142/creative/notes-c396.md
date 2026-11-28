@@ -89,13 +89,14 @@ Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Sea
 
 ## How to resume / run elsewhere
 - Run directory (this machine): /root/oma/.oma/scratch-c396/run  (worker.sh, binary pent396_v5r, *.ckpt, *.log).
-  Stop: pkill -f worker.sh ; pkill -f pent396_v5r .  Restart: re-run the same worker.sh command lines
-  (finished ranges return at once, unfinished ones resume from PREFIX.ckpt).
+  Stop: pkill -f worker.sh ; pkill -f pent396_v5r .  Restart: bash c396-tools/resume_run.sh  (idempotent; finished ranges return at
+  once, unfinished ones resume from PREFIX.ckpt).  Coverage report: python3 c396-tools/coverage.py .
+  A witness would be appended to creative/WITNESS-c396.txt and /root/oma/.oma/scratch-c396/WITNESS-c396.txt.
 - Any Linux x86-64 box:  gcc -O2 -march=native -o pent396 pent396.c -lm ;
   cp pent396 c396-tools/ ; cd c396-tools ; ./launch.sh NPROC START STEP NCHUNKS   (one process per hardware thread).
   Arguments of the binary: y_start y_end prefix [K=18] [measure=0] [cmask=7] [log2 segment=16; use 19 above 2e12].
   s = 2y+1 runs over both pentagonal families; n = (s^2-1)/24 + c.  Witness lines start with WITNESS.
-- Ranges covered so far are listed in COVERAGE-c396.md (written at the end of the session).
+- Ranges covered so far are listed in COVERAGE-c396.md (python3 c396-tools/coverage.py > COVERAGE-c396.md).
 
 ## Cross-checks (21:50-21:56 UTC)
 - Sibling agent cx measured the same family independently (notes-cx.md section 2: split joint 7.2e-4..7.9e-4,
