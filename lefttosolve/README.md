@@ -689,6 +689,12 @@ All accepted by `tools/check.sh` (axioms: propext, Classical.choice, Quot.sound)
 | `oeis-a078128.lean` | proof re-filed once the statement was on main | [PR #30890](https://github.com/lefttosolve2/open-math-agents/pull/30890) |
 | `oeis-a085094.lean` | proof re-filed once the statement was on main | [PR #30894](https://github.com/lefttosolve2/open-math-agents/pull/30894) |
 | `oeis-a184541.lean` | proof (statement pending in #29586 by ivillar) | [PR #33518](https://github.com/lefttosolve2/open-math-agents/pull/33518) (opened automatically) |
+| `oeis-a131626.lean` | proof (statement pending in #29802 by MacChan1203; the "conjecture" is elementary: 3 divides 4x+3, 46x+29 or 10x+7 according to x mod 3) | [PR #32067](https://github.com/lefttosolve2/open-math-agents/pull/32067) |
+| `oeis-a341522.lean` | proof (statement pending in #29786 by Volkopat; 3*doudna(m) = doudna(2m+1) for odd m, then doubling) | [PR #32081](https://github.com/lefttosolve2/open-math-agents/pull/32081) |
+| `oeis-a372018.lean` | proof (statement pending in #29782 by ivillar; Mathar conjecture: u = xA solves a cubic in x^2, Vieta gives the third root 1 - 4T(x^2)) | [PR #32233](https://github.com/lefttosolve2/open-math-agents/pull/32233) |
+| `oeis-a224186.lean` | proof (statement pending in #29797 by ivillar; multichains of unimodal rows, strict-chain table N, a(n+1) = sum D_k C(n,k)) | [PR #32547](https://github.com/lefttosolve2/open-math-agents/pull/32547) |
+| `oeis-a184542.lean` | proof (statement pending in #29789 by ivillar; row-pair transfer, 7 types, binomial basis from n = 2; generator prize_kit/gen_lex_arrays/) | [PR #33091](https://github.com/lefttosolve2/open-math-agents/pull/33091) |
+| `oeis-a184543.lean` | proof (statement pending in #29785 by ivillar; 6 columns: 4096 pair states, all kernel checks packed into one base-16384 pass, 3 min) | [PR #33906](https://github.com/lefttosolve2/open-math-agents/pull/33906) |
 | `arxiv-2610.39051.lean` | disproof (statement pending in #29590 by Volkopat; k=66, m=5, coefficient of z^38 negative) | [PR #33744](https://github.com/lefttosolve2/open-math-agents/pull/33744) (opened automatically) |
 
 **Erdős 1100, Erdős–Tenenbaum bound** `g k ≤ 3·(3/2^(2/3))^k`. Take squarefree `n` with
@@ -725,3 +731,8 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 - **Lifting:** shifting `t` by `M` or `2M` leaves the multiples of 3 alone and selects every other element exactly once.
 - **Induction:** divide the multiples of 3 by 3 and apply the statement to them.
 - **Hard case:** two multiples of 3 of the form `{3v, 6v}`. A carefully chosen pair of nearby ratios makes the split uneven.
+| `oeis-a224134.lean` | proof (statement pending in #29728 by ivillar) | [PR #33116](https://github.com/lefttosolve2/open-math-agents/pull/33116) (opened automatically) |
+| `oeis-a224039.lean` | proof (statement pending in #29744 by ivillar) | [PR #33334](https://github.com/lefttosolve2/open-math-agents/pull/33334) (opened automatically) |
+| `oeis-a223950.lean` | proof (statement pending in #29750 by ivillar) | [PR #33338](https://github.com/lefttosolve2/open-math-agents/pull/33338) (opened automatically) |
+| `oeis-a223982.lean` | proof (statement pending in #29734 by ivillar) | [PR #33578](https://github.com/lefttosolve2/open-math-agents/pull/33578) (opened automatically) |
+| `oeis-a202443.lean` | proof (statement pending in #29724 by Volkopat) | [PR #33909](https://github.com/lefttosolve2/open-math-agents/pull/33909) (opened automatically) |
