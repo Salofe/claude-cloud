@@ -67,7 +67,7 @@ static int verify_full(u128 n){ u128 ps[400]; int es[400]; int np=0;
       u128 d=rho128(c,(u64)1<<40); if(d==0) return 0; st[top++]=d; st[top++]=c/d; } }
   for(int a=0;a<np;a++) if(carries128(ps[a],n)<es[a]) return 0; return 1; }
 
-static u64 cnt_s=0,cnt_st1=0,cnt_c=0,cnt_cheap=0,cnt_wit=0; static u64 hist_pass[20]; static u64 gen_tested[18],gen_passed[18];
+static u64 cnt_s=0,cnt_st1=0,cnt_c=0,cnt_cheap=0,cnt_wit=0,cnt_pre=0; static u64 hist_pass[20]; static u64 gen_tested[18],gen_passed[18];
 static char witname[600]; static char logname[600]; static int cmask=7; static int dump=0; static u64 pairc[3][18][18]; static u64 singc[3][18]; static u64 candc[3];
 static uint16_t *sp_tab[NSP];   // sp_tab[i][x] = ((x^2-1)/24) mod p  for x = s mod p
 // strong probable prime test, base 2 only (used only to reject: a prime cofactor > sqrt(2n) kills the candidate)
@@ -103,6 +103,7 @@ static void stage2_s(u64 s,unsigned needmask){
     for(int rd=0;rd<4&&npend>0&&!dead;rd++){ int m=0; for(int a=0;a<npend;a++){ int r=resolve(cof[a],n-pend[a],n,caps[rd]); if(r==0){ dead=1; break; } if(r==2){ cof[m]=cof[a]; pend[m]=pend[a]; m++; } } npend=m; }
     if(dead) continue;
     if(npend>0){ fprintf(stderr,"UNRESOLVED s=%llu c=%d\n",s,c); }
+    cnt_pre++;
     if(verify_full(n)){ cnt_wit++; printf("WITNESS K=%d s=%llu c=%d n=",K,s,c); pr128(stdout,n); printf("\n"); fflush(stdout);
       fprintf(stderr,"WITNESS K=%d s=%llu c=%d n=",K,s,c); pr128(stderr,n); fprintf(stderr,"\n");
       const char*files[3]; files[0]=witname; files[1]=getenv("WITFILE"); files[2]=getenv("WITFILE2");
@@ -195,7 +196,7 @@ int main(int argc,char**argv){
   }
   { FILE*f=fopen(fn,"w"); if(f){ fprintf(f,"%llu\n",ye); fclose(f); } }
   time_t now=time(0);
-  printf("DONE y=[%llu,%llu) K=%d s_valid=%llu st1=%llu (%.4e) cand=%llu cheap_surv=%llu wit=%llu secs=%ld\n",ys,ye,K,cnt_s,cnt_st1,(double)cnt_st1/(cnt_s?cnt_s:1),cnt_c,cnt_cheap,cnt_wit,(long)(now-t0));
+  printf("DONE y=[%llu,%llu) K=%d s_valid=%llu st1=%llu (%.4e) cand=%llu cheap_surv=%llu before_final_check=%llu wit=%llu secs=%ld\n",ys,ye,K,cnt_s,cnt_st1,(double)cnt_st1/(cnt_s?cnt_s:1),cnt_c,cnt_cheap,cnt_pre,cnt_wit,(long)(now-t0));
   if(!measure&&!dump){ FILE*lf=fopen(logname,"a"); if(lf){ fprintf(lf,"DONE y=[%llu,%llu) K=%d s_valid=%llu st1=%llu cand=%llu cheap_surv=%llu wit=%llu secs=%ld\n",ys,ye,K,cnt_s,cnt_st1,cnt_c,cnt_cheap,cnt_wit,(long)(now-t0)); fclose(lf); } }
   if(measure){ printf("generic shift exact pass rates (among stage-1 survivors):\n"); for(int j=0;j<18;j++) if(gen_tested[j]){ double r=(double)gen_passed[j]/gen_tested[j]; printf("  j=%2d tested=%llu rate=%.4f\n",j,gen_tested[j],r); }
     printf("histogram of number of generic shifts passing:"); for(int i=0;i<12;i++) printf(" %llu",hist_pass[i]); printf("\n");
