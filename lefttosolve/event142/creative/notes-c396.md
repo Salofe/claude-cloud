@@ -188,3 +188,18 @@ witnesses are frequent enough to count (same program, smaller K, n ~ 2e20):
   desktop (estimated 25x one vCPU of this VM in total) about 15-22 hours, 95% chance within ~3 days.
 - The whole pentagonal range below the start of the main runs, y in [981, 3.4e8) (n below 1.9e16), was also
   scanned with v6: no witness (as expected from the minimality of the known 17-factor record).
+
+## Desktop quick-start (for the owner's machine; Linux or WSL2 on Windows, gcc needed)
+- Needs gcc on x86-64 (uses unsigned __int128 and 80-bit long double; MSVC will not build it).
+  Copy pent396.c and c396-tools/launch.sh into one folder, then:
+    gcc -O2 -march=native -o pent396 pent396.c -lm
+    ./launch.sh 16 10000000000000 20000000000 2500     # 16 = number of hardware threads; y from 1e13 to 6e13
+  This range holds about 1.6 expected witnesses (3.3e-14 per y). The cloud workers here continue upward from
+  1.8e11 in chunks C0..C199 (up to 8.2e12, about 5e12 per day on two cores), so the two do not overlap.
+  Memory: ~10 MB per process. Segment size (last argument of the binary, default 2^16) hardly matters with v6
+  (2^14..2^17 measured within noise here).
+- Progress: tail -n 1 L*.log ; witnesses: cat L*.wit  (a line "WITNESS K=18 s=... c=... n=...").
+- Check a witness independently: python3 verify396.py N 18  (pure Python, a few seconds).
+- Expected: one witness per roughly 15-22 hours of a 16-thread desktop CPU (estimate from this VM's measured rate,
+  assuming 16 threads ~ 25 vCPUs of this VM). It is a Poisson process: 37% chance of nothing after the expected time.
+- The GPU is not used.
