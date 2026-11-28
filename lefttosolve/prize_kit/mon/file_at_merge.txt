@@ -2,3 +2,5 @@ Erdos396.erdos_396.R3 /home/user/claude-cloud/lefttosolve/event142/Erdos396.erdo
 Erdos396.erdos_396.R3 /home/user/claude-cloud/lefttosolve/event142/Erdos396.erdos_396.R3.H2.R1.H1.lean proof (file right after the R3.H2.R1 reduction PR)
 Erdos643.erdos_643.parts.ii.R3 /home/user/claude-cloud/lefttosolve/event142/Erdos643.erdos_643.parts.ii.R3.H2.R1.lean reduction (prize session; site points only; file right after #40718 merges)
 Erdos1052.erdos_1052.R3 /home/user/claude-cloud/lefttosolve/event142/Erdos1052.erdos_1052.R3.H2.R1.lean reduction (prize session; file right after #40713 merges, then its H1 proof when sent)
+Erdos1052.erdos_1052.R3 /home/user/claude-cloud/lefttosolve/event142/Erdos1052.erdos_1052.R3.H2.R1.H1.lean proof (file right after the R3.H2.R1 reduction PR)
+Erdos396.erdos_396.R3 /home/user/claude-cloud/lefttosolve/event142/Erdos396.erdos_396.R3.H2.R2.lean reduction (after R3.H2.R1; H1 proof not ready yet)
