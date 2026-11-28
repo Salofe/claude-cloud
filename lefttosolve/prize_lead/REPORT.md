@@ -300,3 +300,17 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Melchior step (101.R3.H2.R3.H1, 22 points, uncontested): not attempted. It needs Euler's formula for line
   arrangements in the real projective plane, which Mathlib lacks; hours would not be enough.
 - At 21:05 UTC none of our event PRs had merged yet (list of our 96 PRs since 17:00; only OEIS/MO re-files merged).
+
+### 21:18 UTC: main session check-in and division of work
+- Main session: none of our 7 event reductions has merged yet (#40138, #40713, #40718, #40809, #41293, #41297,
+  #42012); account at 9,345 points, rank 9, 320 merged proofs. Snipe Erdos101.erdos_101.R1.H1.R3.H1 filed as a
+  fallback behind DPS0340's #42364. The two contested fallbacks are not filed (new rule 0b there: a rival proof
+  that passes our checker means we do not file).
+- For Erdos101.erdos_101.R1.H2.R1.H1.R3 the main session files its own, stronger reduction (H1 = weak Bézout:
+  two plane curves without a common component meet in finitely many points); my lighter bridge version is
+  dropped. Erdos1052.erdos_1052.R1.H2.R1.H2.R3 was taken by another account anyway (#43119, 21:06).
+- Second splitter round (from 21:10): (a) sub-reductions of our own pending cores, filed at parent merge; first
+  result Erdos1052.erdos_1052.R3.H2.R1 (H1 = unitary perfect numbers with at most 3 prime factors are 6, 60, 90;
+  19 points per step; waits on #40713). (b) free slots on merged steps of Erdős 101, 396, 1052. Both got the
+  extra rule: H1 must not be a named theorem of an ancestor module. The main session allows Erdős 142
+  reductions from my side as well; I hold that until I know its own designer is not on the same slots.
