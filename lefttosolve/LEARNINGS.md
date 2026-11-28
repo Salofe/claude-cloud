@@ -831,3 +831,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   added; 21:20 Paris Erdős 643 (ii) withdrawn as settled in the literature, 17 min after we filed a reduction on
   it). Re-read lefttosolve.com/join.txt at every check-in and before investing in an event node; before splitting
   an "open" node, check that it is not already a published theorem.
+
+## E9 same-PR review (28 Nov 21:00 UTC, 3 independent reviewers, upstream main 6c5fa444), confidence high
+- Credit goes to the earliest MERGE (ledgercore.ts:105,113); git_merge takes the per-file lock first-come. PR-number order only
+  ranks runs already queued together (merger v4: 32 slots, no barrier, ~20 s dispatch). So the old number is a tie-break and a
+  backlog advantage, not a guarantee; what wins normally is trigger latency + compile time (same-PR skips the Action round trip).
+- Fixed in samepr.sh: idempotent (samepr_done.tsv + last-commit check; repeated pushes cancel/stale CI via concurrency
+  cancel-in-progress and verdict_one stale-head), per-id flock, private ref, PR head == oma/<id> verified with git ls-remote
+  refs/pull/N/head before and after push, own ids only if the merged statement equals ours, event ids only for PRs opened >= 17:00.
+- Site rules explicitly invite pushing a fixed file to a rejected PR (join.txt:223; verdict_one.sh:179).

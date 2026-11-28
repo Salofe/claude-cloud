@@ -33,7 +33,8 @@ PY
 python3 -I $M/missed_refiles.py $M | grep -E "^(MISSED|[0-9]+ missed)"
 if [ -s $M/missed.txt ]; then
   : > $M/missed_fb.txt
-  while read -r i o; do [ -z "$i" ] && continue; sp=$($M/samepr.sh $i $o 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp missed (re-run on the old PR; no Action needed)"; else echo "$i $o" >> $M/missed_fb.txt; fi; done < $M/missed.txt
+  : > $M/missed.out
+  while read -r i o; do [ -z "$i" ] && continue; grep -q "^$i " $M/samepr_done.tsv 2>/dev/null && continue; sp=$($M/samepr.sh $i $o 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp missed (re-run on the old PR; no Action needed)"; else echo "$i $o" >> $M/missed_fb.txt; fi; done < $M/missed.txt
   cp $M/missed_fb.txt $M/missed.txt
   [ -s $M/missed.txt ] && $M/refile_batch.sh $M/missed.txt $M/missed.out >/dev/null 2>&1
   while read -r i br orig; do echo "READY snipe $i $br $orig (missed earlier)"; done < $M/missed.out

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Statement-merge watcher (Monitor). Every 60 s: for each watched id whose statement just appeared on upstream main,
-# first re-run our older proof PR by a one-line comment push (samepr.sh, user-approved U6): SAMEPR <id> #<n>; if that is
+# first re-run our older proof PR by a one-line comment push (samepr.sh, user-approved U10): SAMEPR <id> #<n>; if that is
 # impossible, push the re-file branch and print READY <id> <branch> <first proof PR> | SKIP/FAIL <reason>.
 # Watched: own statements (own_statement_ids.txt), statements we adapted to (rival_statement_waits.txt: id stmtPR ourPR),
 # and sniped statements (mon/snipe_waits.txt: id ourPR).
@@ -14,8 +14,8 @@ while true; do
       grep -qx "statements/$id.lean" <<<"$files" || continue
       echo "$id" >> $SEEN
       if grep -qx "proofs/$id.lean" <<<"$files"; then echo "SKIP $id: proof already on main"; continue; fi
-      if grep -qx "$id" $SP/open/own_statement_ids.txt; then
-        sp=$($M/samepr.sh $id 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp own (re-run on the old PR; no Action needed)"; continue; fi
+      if grep -qx "$id" $SP/open/own_statement_ids.txt && ! grep -q "^$id " $SP/open/rival_statement_waits.txt; then
+        sp=$($M/samepr.sh $id 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp own (re-run on the old PR; no Action needed)"; continue; fi; echo "${sp} -> fallback"
         out=$($M/refile.sh $id 2>&1); orig=$(grep -oE "^#[0-9]+ Salofe open $id " <<<"$out" | head -1 | grep -oE '[0-9]+' | head -1)
         br=$(grep -oE "PUSHED oma/$id-p[0-9]+" <<<"$out" | cut -d' ' -f2)
         [ -n "$br" ] && echo "READY own $id $br ${orig:-?}" || echo "FAIL own $id: $(tail -1 <<<"$out")"
@@ -25,7 +25,7 @@ while true; do
         [ -n "$br" ] && echo "READY adapted $id $br $ours" || echo "FAIL adapted $id: $(tail -1 <<<"$out")"
       else
         grep "^$id " $M/snipe_waits.txt | head -1 > $M/ev_$id.txt
-        sp=$($M/samepr.sh $id $(awk '{print $2}' $M/ev_$id.txt) 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp snipe (re-run on the old PR; no Action needed)"; continue; fi
+        sp=$($M/samepr.sh $id $(awk '{print $2}' $M/ev_$id.txt) 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp snipe (re-run on the old PR; no Action needed)"; continue; fi; echo "${sp} -> fallback"
         out=$($M/refile_batch.sh $M/ev_$id.txt $M/ev_$id.out 2>&1)
         if [ -s $M/ev_$id.out ]; then read -r i br orig < $M/ev_$id.out; echo "READY snipe $id $br $orig"; else echo "SKIP snipe $id: $(tail -1 <<<"$out")"; fi
       fi
@@ -36,7 +36,7 @@ while true; do
       rid=${st%.H*}; grep -qx "reductions/$rid.lean" <<<"$files" || continue
       echo "$st" >> $SEEN
       if grep -qx "proofs/$st.lean" <<<"$files"; then echo "SKIP $st: step proof already on main"; continue; fi
-      sp=$($M/samepr.sh $st $ours 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp step (re-run on the old PR; no Action needed)"; continue; fi
+      sp=$($M/samepr.sh $st $ours 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp step (re-run on the old PR; no Action needed)"; continue; fi; echo "${sp} -> fallback"
       echo "$st $ours" > $M/ev_step.txt
       out=$($M/refile_step.sh $M/ev_step.txt $M/ev_step.out 2>&1)
       if [ -s $M/ev_step.out ]; then read -r i br orig < $M/ev_step.out; echo "READY step $st $br $orig"; else echo "SKIP step $st: $(tail -1 <<<"$out")"; fi
