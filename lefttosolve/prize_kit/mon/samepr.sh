@@ -1,5 +1,5 @@
 #!/bin/bash
-# samepr.sh <id> [origPR]  -- user-approved 28 Nov 20:25 UTC (LEARNINGS U6): when the statement or reduction of <id> has
+# samepr.sh <id> [origPR]  -- user-approved 28 Nov 20:25 UTC (LEARNINGS U10): when the statement or reduction of <id> has
 # merged, re-run OUR OLDER proof PR instead of opening a new one: add one commit to the fork branch oma/<id> (the head of
 # that PR) appending a comment line to proofs/<id>.lean. CI (on: pull_request, synchronize) re-runs under the old number.
 # Never force-pushes. Prints "SAMEPR <id> #<n>" on success, "NOSAME <id>: <reason>" otherwise (caller falls back to -p2).

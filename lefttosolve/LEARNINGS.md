@@ -805,14 +805,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   the first 3-60 s after it; some rivals pre-file hours earlier. A fresh re-file of ours lands behind 2-4 of
   them. The PR number decides (oldest first), so the lever is to re-run our early deterrent proof PR, not to
   open a new one.
-- **U6a (prize-session record of the same-PR decision; user answer 28 Nov 20:15 UTC in a question dialog)** Question: when one
+- **U10a (prize-session record of the same-PR decision; user answer 28 Nov 20:15 UTC in a question dialog)** Question: when one
   of our six reductions merges, may we re-run our already-filed proof PR by pushing a one-line comment change to
   it instead of opening a new PR? Answer chosen: "Yes, push to same PR". Scope as asked: the proof PRs of the
   steps of our own six event reductions (396.R3.H1, 1052.R3.H1, 643(ii).R3.H1, 396.R1.H2.R3.H1, 101.R2.H1.R3.H1,
   101.R1.H2.R2.H1), at the merge of their reduction, one push each. My interpretation (not the user's words):
   this does not cover other PRs or later events; ask again before using it elsewhere. The user did not pick the
   variant that also opens a fresh PR.
-- **U6b (prize-session record; user answer 28 Nov 20:20 UTC in a question dialog)** Question: may the same-PR
+- **U10b (prize-session record; user answer 28 Nov 20:20 UTC in a question dialog)** Question: may the same-PR
   re-run be used for ALL our early proof PRs (proof filed before its statement or reduction, ours or another
   account's, merged, and rejected only for that reason), offered as "for this event", "standing rule" or "only
   the six". The user typed their own answer, verbatim: "Do whichever will secure most points now and in the
@@ -822,7 +822,7 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   Status: the main session (which does the pushes) does not act on a relayed approval; it asked the user the
   same question in its own session and waits for that answer before switching the watcher.
 
-## U6 same-PR re-run approved (28 Nov 20:25 UTC, user in main session: "If you think that will secure most points possible in the future then yes do it")
+## U10 same-PR re-run approved (28 Nov 20:25 UTC, user in main session: "If you think that will secure most points possible in the future then yes do it")
 - Mechanism: check-proof.yml is on: pull_request (no types filter) so a push re-runs CI; merger verdicts are keyed per (PR, head SHA)
   (done/pr.$PR.$SHA), rejected.txt only hides PRs from the site pending list. Our older PR number is judged first among completed runs.
 - Implementation: open/mon/samepr.sh (one commit appending a comment line to proofs/<id>.lean on oma/<id>, never force), wired first

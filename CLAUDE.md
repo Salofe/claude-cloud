@@ -73,7 +73,7 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - Before filing: re-run competitor search (<2 min old), lint + check.sh on the exact file, overlap check.
 - File accepted results yourself the moment they pass; never leave them waiting for a queued submit agent.
 - Desk lease API is optional and often unavailable; `Lease: none (<reason>)` is fine.
-- Same-PR re-run (user-approved 28 Nov 20:25, U6): when a statement/reduction merges, push ONE comment-line commit to our older
+- Same-PR re-run (user-approved 28 Nov 20:25, U10): when a statement/reduction merges, push ONE comment-line commit to our older
   proof PR (open/mon/samepr.sh; watcher prints SAMEPR) so CI re-runs under the old number; -p2 PR only as fallback.
   Pre-file proofs as early as possible: the PR number is what wins. Other pushes to rejected PRs still need the user.
 
