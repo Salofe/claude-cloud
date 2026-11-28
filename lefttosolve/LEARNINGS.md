@@ -752,3 +752,8 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Merged 262 (249 at 17:00); rank #9 of 500; site credits 215 Lean proofs. rebuild_waits.sh hit "shallow file has
   changed" (concurrent fetch with the watcher): it now retries the fetch 4 times. Erdős 142 workflow filed its first
   step (lower.R1.H2.R4.H2, PR #37633, reduction pending; on step_waits.txt). Formalize 336-384 started.
+
+## 19:00 UTC check-in
+- Merged 271 (262 at 18:00); rank #9, 7,520 pts (#8 justusklocke-cloud 8,823); site credits 225 proofs, 40 open
+  solved. Erdős 142 workflow produced 5 step proofs so far (R1.H2.R4.H2, R1.H2.R1.H1.R1.H1.R2.H2, R1.H2.R3.H1.R2.H2,
+  R2.H1.R1.H2.R2.H3.R1.H2, R2.H1.R1.H2.R2.H3.R3.H1). Context near the autocompact limit: keep check-ins compact.

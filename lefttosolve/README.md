@@ -842,3 +842,16 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `oeis-a247335` | proof | [PR #37044](https://github.com/lefttosolve2/open-math-agents/pull/37044) |
 | `Erdos142.erdos_142.variants.lower.R1.H2.R4.H2` | proof | [PR #37633](https://github.com/lefttosolve2/open-math-agents/pull/37633) |
 | `oeis-a229750.lean` | proof (statement #35153 by Volkopat, pending; 140-state row automaton (last row, used values, mistakes), kernel tables, vector recurrence (x^2-1)^3(x^2-4)^3 from 5 rows, closed form and g.f.) | [PR #38925](https://github.com/lefttosolve2/open-math-agents/pull/38925) |
+| `oeis-a087554-p2` | re-file at statement merge | [PR #37732](https://github.com/lefttosolve2/open-math-agents/pull/37732) |
+| `oeis-a207389-p2` | re-file at statement merge | [PR #37739](https://github.com/lefttosolve2/open-math-agents/pull/37739) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H2` | proof | [PR #37740](https://github.com/lefttosolve2/open-math-agents/pull/37740) |
+| `oeis-a205345-p2` | re-file at statement merge | [PR #37772](https://github.com/lefttosolve2/open-math-agents/pull/37772) |
+| `oeis-a386829-p2` | re-file at statement merge | [PR #37779](https://github.com/lefttosolve2/open-math-agents/pull/37779) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H3.R2.H2` | proof | [PR #37836](https://github.com/lefttosolve2/open-math-agents/pull/37836) |
+| `oeis-a191017-p2` | re-file at statement merge | [PR #37880](https://github.com/lefttosolve2/open-math-agents/pull/37880) |
+| `oeis-a067567-p2` | re-file at statement merge | [PR #37913](https://github.com/lefttosolve2/open-math-agents/pull/37913) |
+| `oeis-a069429-p2` | re-file at statement merge | [PR #38287](https://github.com/lefttosolve2/open-math-agents/pull/38287) |
+| `oeis-a202331-p2` | re-file at statement merge | [PR #38297](https://github.com/lefttosolve2/open-math-agents/pull/38297) |
+| `mo-428070-p2` | re-file at statement merge | [PR #38306](https://github.com/lefttosolve2/open-math-agents/pull/38306) |
+| `oeis-a077866-p2` | re-file at statement merge | [PR #38486](https://github.com/lefttosolve2/open-math-agents/pull/38486) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H3.R3.H1` | proof | [PR #38889](https://github.com/lefttosolve2/open-math-agents/pull/38889) |
