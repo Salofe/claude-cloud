@@ -920,3 +920,7 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   the user's same-PR approval (U10) covers reductions is the filing session's judgement.
 - E20 (22:17 UTC): Erdős 643 (ii) closed by others (last step of R1 proved); everything in our 643 R3 subtree
   became worthless at once. A pending reduction on a root with another nearly complete reduction is at risk.
+- E14 (28 Nov 22:15-22:30 UTC, high): first event step merged: #40272 Erdos396.R3.H1 (37 pts) at 22:15:36, ~4 h after
+  filing; the same-PR re-run fired within 20 s of the parent merge. Filing pairs within 1 min of a merge works:
+  1052.R3.H2.R1/#45050 and .R2/#45067 (+H1 #45053/#45069) uncontested; 396.R3.H2.R1 filed 5.5 min after merge lost by 12 s.
+  643 (ii) root closed 22:17 via R1 (marcusbuffett/DPS0340): our 643 R3 subtree is worthless. Score 9,687, rank #9 at 22:30.
