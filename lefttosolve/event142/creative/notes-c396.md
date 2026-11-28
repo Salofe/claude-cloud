@@ -27,7 +27,7 @@ Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Sea
   For p much larger than sigma this depends only on sigma mod 12 and the sign: half of the 14 factors are
   "hostile" (may not contain a large prime), whatever the class of s mod 12 (6, 7 or 8 friendly of 14).
 
-## Program pent396.c (this directory)
+## Program (first version; the current one is pent396.c = v5, see below)
 - Stage 1: segmented sieve on the integer line y (all 14 split factors of a given s are among 20 consecutive y),
   exact carry test for every prime >= 1024 of each factor (smaller primes are verified at the end).
 - Stage 2: for each survivor and c in {0,1,2}: trial division < 2048 via n mod p, Miller-Rabin on cofactors
@@ -88,11 +88,11 @@ Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Sea
   write, also appends witnesses to $WITFILE and $WITFILE2, and the runs live outside the git tree.
 
 ## How to resume / run elsewhere
-- Run directory (this machine): /root/oma/.oma/scratch-c396/run  (worker.sh, binary pent396_v3r, *.ckpt, *.log).
-  Stop: pkill -f worker.sh ; pkill -f pent396_v3r .  Restart: re-run the same worker.sh command lines
+- Run directory (this machine): /root/oma/.oma/scratch-c396/run  (worker.sh, binary pent396_v5r, *.ckpt, *.log).
+  Stop: pkill -f worker.sh ; pkill -f pent396_v5r .  Restart: re-run the same worker.sh command lines
   (finished ranges return at once, unfinished ones resume from PREFIX.ckpt).
-- Any Linux x86-64 box:  gcc -O2 -march=native -o pent396_v3 pent396v3.c -lm ;
-  cp pent396_v3 run/ ; run/launch.sh NPROC START STEP NCHUNKS   (one process per hardware thread).
+- Any Linux x86-64 box:  gcc -O2 -march=native -o pent396 pent396.c -lm ;
+  cp pent396 c396-tools/ ; cd c396-tools ; ./launch.sh NPROC START STEP NCHUNKS   (one process per hardware thread).
   Arguments of the binary: y_start y_end prefix [K=18] [measure=0] [cmask=7] [log2 segment=16; use 19 above 2e12].
   s = 2y+1 runs over both pentagonal families; n = (s^2-1)/24 + c.  Witness lines start with WITNESS.
 - Ranges covered so far are listed in COVERAGE-c396.md (written at the end of the session).
@@ -109,3 +109,56 @@ Goal: n with n(n-1)...(n-17) | C(2n,n). Status: PARTIAL so far (no witness). Sea
 - Small primes (verified only in the final exact check): fraction of candidates that pass the final check after
   passing everything else: 234/265 = 0.88 at n ~ 7e19 and 23/24 at n ~ 1.5e26 (K = 9 runs). So p0 gets a
   factor ~0.9 (assumed similar for K = 18; not measured there).
+
+## Yield model checked end to end (21:50-22:03 UTC)
+The model  P(witness) = P(stage 1) * prod(generic rates) * 0.9927^(pairs) * P(small primes)  was tested where
+witnesses are frequent enough to count (same program, smaller K, n ~ 2e20):
+- K = 11 (6 generic shifts), y in [4e10, 4.15e10): 7610782 stage-1 survivors, 27 witnesses found;
+  model: 7.61e6 * 3.9e-6 (sum over c of rate^6, measured) * 0.896 * 0.85 = 22.6.   Ratio 1.2 +- 0.25.
+- K = 12 (7 generic shifts), y in [2e10, 2.27e10): 1.35e7 survivors, 2 witnesses (both confirmed by
+  verify396.py; n = 75940598706594618874 and 85632000789673910755, the second is even a 13-factor witness);
+  model 4.9.  Together 29 found against 27.5 predicted, so the model is right within its noise (~25%).
+- For K = 18 at n ~ 1.5e26:  p0 ~ 1.06e-3 * 0.108^11 * 0.67 * 0.88 ~ 1.5e-14 per candidate (s,c), 2 candidates per y.
+
+## Current program: pent396.c (v5, 22:03 UTC)
+- Same stage 1 as v3. Stage 2 now shares work between the three candidates c = 0,1,2 of one s: their 11 generic
+  shifts are 11 of the same 13 integers n0 - i, and 9 integers are common to all three, so one prime cofactor
+  above sqrt(2n) in a common integer kills all three at once; factorizations are done once per integer and the
+  carry test is done per c.
+- Validation of v5: K=6 list on y in [3e5,1.3e6) identical to brute force (113); K=9 list on y in [2e10,2.02e10)
+  identical to v3 (234 witnesses, all counters equal); K=18 counters on two ranges identical to v3.
+- CPU time for 4e7 y (K=18): 1.4 s at y = 1e11 (35 ns per y), 2.4-2.75 s at y = 3e13 (60-69 ns per y, segment 2^19).
+- Reference versions and the validation scripts are in c396-tools/ (v1, v2, v3 sources, bf.py, st1check.py,
+  fac.py, mc1.c, launch.sh, worker.sh, coverage.sh, early logs).
+
+## Cost summary and hardware answer
+- One expected witness needs y up to ~3e13..4.5e13 (2 candidates per y, p0 ~ 1.1e-14 .. 1.5e-14):
+  about 1.7e6 .. 2.7e6 core-seconds on this VM with v5 (20-30 core-days).  This session: ~1.5e4 core-seconds,
+  i.e. a chance below 1%.  Two cores left running at nice 15 give roughly 5-8% per day.
+- A desktop with a modern 8-core/16-thread CPU (each core ~2-2.5x a vCPU of this VM, 16 threads ~ 10 cores):
+  about 3e8..4e8 y per second => 3e13 y in ~1 day, 4.5e13 y in ~1.5 days.  So roughly one expected witness per
+  1-1.5 days (63% chance by then, ~95% within 3-4.5 days).  Estimate, not measured on such hardware.
+- RTX 3080: not useful for this program. The work is a segmented sieve with data-dependent branches plus
+  128-bit modular arithmetic on rare survivors; a CUDA sieve would have to be written from scratch.
+  More CPU threads help linearly (the search is embarrassingly parallel: one process per thread).
+- The witness would be near n ~ 1e26, far above the (unknown) least one: fine for the Lean step, only an upper
+  bound for OEIS A375077 a(17).
+
+## Ideas tried and their measured or computed gains (summary)
+- Pentagonal conic (7 split shifts): the only real gain. Per-candidate success ~1.5e-14 against ~6e-18 for a
+  random n (0.2 * 0.121^18): about 2500x in probability; ~500-1000x in cost after the more expensive test.
+- More split shifts from one conic: impossible (7 squares is the maximum in an 18-term progression; cx).
+- Two conics at once: Pell equation, only ~50 solutions per orbit below 1e30; success per solution ~3e-11. Dead.
+- Polynomials of two variables: by Stein's theorem a non-composite F(u,v) of degree d has at most d-1
+  reducible fibres F = i, so 18 split shifts need degree >= 19. Dead.
+- Quartic sub-families n = P(h(x)) (extra shifts split over Q(sqrt D) when h(x) - rho factors): at most ~2 extra
+  split shifts (pairs of collisions exist, e.g. u^2 + D/u^2 = 1633/36 for D = 97 (u = 3/2) and D = 337 (u = 6));
+  n ~ x^4 makes the generic shifts untestable (150-bit numbers with 75-bit prime factors) long before enough
+  candidates exist. Dead.  Same for t = P(x) - 3, which splits 6 of the 14 factors again (stage-1 rate would
+  rise maybe 50x but only ~4e6 candidates fit below n = 1e27).
+- Congruence conditioning / CRT / special-q: a forced divisor of total size Q raises the success probability only
+  like Q^(3.26/ln n) (Q^0.057 at n = 1e25) while thinning the candidates by Q. Dead.
+- Choosing classes of s mod 12: class 11 has 2.2x the average stage-1 rate, class 5 only 0.36x, but the sieve
+  (27% of the time) cannot skip them; net gain < 1.1x. Not used.
+- Triangular family on the same sieve (cx): +57% yield for roughly +100% time with the present stage 2. Not used.
+- Balog-Wooley binomial construction: needs 17 pairwise coprime exponents (n with ~1e21 digits). Dead.
