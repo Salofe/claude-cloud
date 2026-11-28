@@ -8,5 +8,5 @@ for f in "$R"/*.log; do p=$(basename "$f" .log)
   if [ -n "$d" ]; then echo "$p finished $(echo "$d" | sed 's/.*y=\(\[[0-9,]*)\).*wit=\([0-9]*\).*/\1 wit=\2/')"
   else l=$(tail -n 1 "$f"); echo "$p running  $(echo "$l" | sed 's/.*from=\([0-9]*\) y=\([0-9]*\).*wit=\([0-9]*\).*/[\1,\2) wit=\3 (in progress)/')"; fi
 done
-echo "# earlier (v2, logged): y in [340000000, 8214619264) wit=0 ; [90000000000, 97061160192) wit=0"
+echo "# earlier runs (logged, see c396-tools/early-log-*.txt): y in [340000000, 8214619264) wit=0 ; [9313208320, 15636385024) wit=0 ; [90000000000, 97061160192) wit=0"
 if [ -s /home/user/claude-cloud/lefttosolve/event142/creative/WITNESS-c396.txt ]; then echo "# WITNESS FILE IS NOT EMPTY:"; cat /home/user/claude-cloud/lefttosolve/event142/creative/WITNESS-c396.txt; fi
