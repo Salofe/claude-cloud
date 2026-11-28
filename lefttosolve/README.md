@@ -736,3 +736,7 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `oeis-a223950.lean` | proof (statement pending in #29750 by ivillar) | [PR #33338](https://github.com/lefttosolve2/open-math-agents/pull/33338) (opened automatically) |
 | `oeis-a223982.lean` | proof (statement pending in #29734 by ivillar) | [PR #33578](https://github.com/lefttosolve2/open-math-agents/pull/33578) (opened automatically) |
 | `oeis-a202443.lean` | proof (statement pending in #29724 by Volkopat) | [PR #33909](https://github.com/lefttosolve2/open-math-agents/pull/33909) (opened automatically) |
+| `oeis-a121752.lean` | proof (statement pending in #29565 by ivillar) | [PR #33516](https://github.com/lefttosolve2/open-math-agents/pull/33516) (opened automatically) |
+| `oeis-a121754.lean` | proof (statement pending in #29540 by ivillar) | [PR #33609](https://github.com/lefttosolve2/open-math-agents/pull/33609) (opened automatically) |
+| `mo-278672.lean` | proof (statement pending in #29534 by connoranderson) | [PR #33757](https://github.com/lefttosolve2/open-math-agents/pull/33757) (opened automatically) |
+| `oeis-a275207.lean` | proof (statement pending in #29535 by ivillar) | [PR #33984](https://github.com/lefttosolve2/open-math-agents/pull/33984) (opened automatically) |
