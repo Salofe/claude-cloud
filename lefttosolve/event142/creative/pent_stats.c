@@ -14,13 +14,24 @@ typedef unsigned long long u64;
 static u64 *primes; static int np;
 static void mkprimes(u64 lim){ char *s=calloc(lim+1,1); primes=malloc(sizeof(u64)*(lim/8+1000)); np=0;
   for(u64 i=2;i<=lim;i++){ if(!s[i]){ primes[np++]=i; for(u64 j=i*i;j<=lim;j+=i) s[j]=1; } } free(s); }
+static u64 mulmod(u64 a,u64 b,u64 m){ return (u64)((unsigned __int128)a*b%m); }
+static u64 powmod(u64 a,u64 e,u64 m){ u64 r=1; a%=m; while(e){ if(e&1) r=mulmod(r,a,m); a=mulmod(a,a,m); e>>=1; } return r; }
+static int isprime(u64 n){ if(n<2) return 0; static const u64 b[7]={2,3,5,7,11,13,17};
+  for(int i=0;i<7;i++){ if(n%b[i]==0) return n==b[i]; }
+  u64 d=n-1; int s=0; while(!(d&1)){d>>=1;s++;}
+  static const u64 w[7]={2,325,9375,28178,450775,9780504,1795265022ULL};
+  for(int i=0;i<7;i++){ u64 a=w[i]%n; if(!a) continue; u64 x=powmod(a,d,n); if(x==1||x==n-1) continue; int ok=0;
+    for(int r=1;r<s;r++){ x=mulmod(x,x,n); if(x==n-1){ok=1;break;} } if(!ok) return 0; }
+  return 1; }
 static int carries(u64 n,u64 p){ int c=0,cnt=0; while(n){ u64 d=n%p; if(2*d+c>=p){c=1;cnt++;} else c=0; n/=p; } return cnt; }
 // returns 1 if N = n - i passes for all primes >= 19 (w.r.t. carries of n)
 static int pass_big(u64 N,u64 n){
   u64 c=N; static const u64 sm[7]={2,3,5,7,11,13,17};
   for(int t=0;t<7;t++) while(c%sm[t]==0) c/=sm[t];
+  if(c>1 && isprime(c)) return carries(n,c)>=1;
   for(int k=7;k<np;k++){ u64 p=primes[k]; if(p*p>c) break;
-    if(c%p==0){ int e=0; while(c%p==0){c/=p;e++;} if(carries(n,p)<e) return 0; } }
+    if(c%p==0){ int e=0; while(c%p==0){c/=p;e++;} if(carries(n,p)<e) return 0;
+      if(c>1 && isprime(c)) return carries(n,c)>=1; } }
   if(c>1){ if(carries(n,c)<1) return 0; }
   return 1; }
 int main(int argc,char**argv){
