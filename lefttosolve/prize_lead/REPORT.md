@@ -404,3 +404,8 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   machine (c396: about 2e6 core-seconds; cx: 35 to 45 core-days). That is 6 to 11 days on all 4 cores here and
   1 to 2 days on a 16-thread desktop. The Lean side is ready: the certificate generator was tested on the known
   17-factor record (compiles in 15 s) and on a 9-factor witness of size 1.5e26 found by the new sieve.
+- 21:57 UTC, from the main session: the renamed pair was NOT filed. DPS0340 took the last slot of that node at
+  21:54:06 (#44228), seconds after its R2 (#44198); all three slots of R1.H2.R1.H1.R2.H2 are now that
+  account's. The pair is kept in case one of the three is rejected. Net result of the Erdős 142 designer:
+  one reduction filed (#43705), no lemma points. Hand-offs between sessions are too slow against an account
+  that sweeps free slots within minutes; remaining 142 design work runs inside the main session's own queue.
