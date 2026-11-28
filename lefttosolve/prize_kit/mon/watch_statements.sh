@@ -8,7 +8,7 @@ SP=/tmp/claude-0/-home-user-claude-cloud/bd3d433e-a40c-5862-83a1-d99ab03e0074/sc
 M=$SP/open/mon; PRR=$SP/open/prrepo; SEEN=$M/seen.txt; touch $SEEN
 while true; do
   if git -C $PRR fetch -q --filter=blob:none --depth 1 origin +HEAD:refs/mon/head 2>/dev/null; then
-    files=$(git -C $PRR ls-tree --name-only refs/mon/head statements/ proofs/ 2>/dev/null)
+    files=$(git -C $PRR ls-tree --name-only refs/mon/head statements/ proofs/ reductions/ 2>/dev/null)
     for id in $(cat $SP/open/own_statement_ids.txt) $(awk '{print $1}' $SP/open/rival_statement_waits.txt $M/snipe_waits.txt 2>/dev/null | sort -u); do
       grep -qx "$id" $SEEN && continue
       grep -qx "statements/$id.lean" <<<"$files" || continue

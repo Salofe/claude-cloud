@@ -66,6 +66,7 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   (prize_kit/mon/watch_statements.sh: 20 s poll, pushes the -p2 branch itself and prints READY lines; then only the
   fork Action is left, fire it the instant a READY line lands; justusklocke-cloud/JamesSlash beat us by 10-73 s; do
   not block on confirm loops after a trigger: events queue while a tool call runs; confirm URLs at the check-in)
+- Watcher listings must include reductions/ (E12: missing it lost 9 steps); dry-run each branch on a past event.
 - Steps of pending reductions: file early, add "step ourPR" to open/mon/step_waits.txt; the watcher re-files when
   reductions/<rid>.lean merges (refile_step.sh). Erdős 142 campaign workflow: lefttosolve-e142-steps.js (C1).
 - rebuild_waits.sh also re-files proofs whose statement merged while unwatched (missed_refiles.py; a 35-min pause

@@ -891,3 +891,8 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   Mapika #43817 (21:35:19, valid by our checker) and DPS0340 #43830 (21:35:43, rejected) pre-filed H1 within 6 min.
   Rule 0b: skipped ours (conditional fallback in file_at_merge). Always hold the reduction until its H1 proof is
   checked, then file both within a minute (#43245/#43258 pattern).
+- E12 (28 Nov 21:48 UTC, CRITICAL, certain): watch_statements.sh listed only statements/ and proofs/ of main, but its
+  step loop tested reductions/<rid>.lean, so NO step re-run ever fired. 9 e142 steps (46 pts) pre-filed 18:05-19:52
+  before their reductions merged (19:47-20:21) were never re-run and lost to rivals. Fixed: ls-tree also lists
+  reductions/; merged steps pre-seeded into seen.txt. Lesson: test every watcher branch end to end with a known past
+  event (dry run) before relying on it; audit step_waits vs main at every check-in.
