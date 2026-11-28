@@ -887,3 +887,7 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   Audit at every check-in: for each step_waits line whose reduction is on main and step unproved, require samepr_done
   or a -p2 PR; also byte-compare the merged reduction (39213 lost: Goidelg's #37643 version merged, not DPS0340's).
   Event tally 21:30: 43 PRs, 0 merged, 9 e142 steps (46 pts) lost to earlier rival merges, ~175 pts own H1s pending.
+- E11 (28 Nov 21:41 UTC, high): reduction #43705 filed 21:29:47 without its H1 proof (prize session sent it 21:31);
+  Mapika #43817 (21:35:19, valid by our checker) and DPS0340 #43830 (21:35:43, rejected) pre-filed H1 within 6 min.
+  Rule 0b: skipped ours (conditional fallback in file_at_merge). Always hold the reduction until its H1 proof is
+  checked, then file both within a minute (#43245/#43258 pattern).
