@@ -12,3 +12,7 @@
 
 ## If someone resumes
 - Deliverable B waits for prebuilt/Erdos1052.erdos_1052.R3.H2.R1.H2.R1.lean (colleague).
+- Deliverable B DONE (23:50 UTC): reductions/Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.lean and
+  proofs/...H2.R1.H1.lean: lint ok, check.sh accepted for both (axioms propext/choice/Quot.sound;
+  step check 111 s wall incl. module build), overlap_check OK (0%). Parent prebuilt file byte-identical
+  to the one checked against. Copied to prebuilt/ with READY file (WAIT ...R3.H2.R1.H2.R1).
