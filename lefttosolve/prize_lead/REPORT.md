@@ -433,3 +433,13 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   8.2e12 upward: c396-tools/extra_workers.sh). Roughly 10 to 16% chance per day. The sync job refreshes
   COVERAGE-c396.md every 10 minutes; a hit is written to creative/WITNESS-c396.txt and wakes me.
 - Open-steps agent: final verdict as above, nothing provable among 186 unsolved steps.
+
+### 22:17 UTC: first event points
+- Our proof #40272 of Erdos396.erdos_396.R3.H1 (Kummer's carry criterion) MERGED at 22:15:36 UTC, 5 minutes
+  after the reduction #40138. The site shows the step as solved: 37 points, our first on the event problems.
+  The rival proof #42599 was never re-run before that; two more rival proofs (#44665, #44672) were filed after
+  the merge. So the rival's pre-filed proofs do not re-run at merge on their own, at least not within minutes:
+  good for the other six lemma races.
+- Three Erdős 101 reductions by other accounts merged at about 22:16 (#39800, #40105, #40245); our fallback
+  proofs of their H1 steps (#43025, #42822, #43021) are on the main session's watcher behind the rival's older
+  ones (#42289, #42301, #42309).
