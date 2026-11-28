@@ -38,7 +38,7 @@ READ THIS FIRST
   For p much larger than sigma this depends only on sigma mod 12 and the sign: half of the 14 factors are
   "hostile" (may not contain a large prime), whatever the class of s mod 12 (6, 7 or 8 friendly of 14).
 
-## Program (first version; the current one is pent396.c = v5, see below)
+## Program (first version v1; the current one is pent396.c = v6, see the later sections)
 - Stage 1: segmented sieve on the integer line y (all 14 split factors of a given s are among 20 consecutive y),
   exact carry test for every prime >= 1024 of each factor (smaller primes are verified at the end).
 - Stage 2: for each survivor and c in {0,1,2}: trial division < 2048 via n mod p, Miller-Rabin on cofactors
@@ -47,8 +47,8 @@ READ THIS FIRST
 - Validation: K=6 on y in [3e5,1.3e6): 113 witnesses, identical to the Python brute force (bf.py + fac.py).
 
 ## Results after the first engineering pass (21:20-21:40 UTC)
-- pent396.c = v1 (reference), pent396v2.c (2x faster), pent396v3.c (current; another 20%). All three give identical
-  counts on test ranges. Validation of v3: K=6 witness list on y in [3e5,1.3e6) identical to brute force (113);
+- v1 (reference), v2 (2x faster), v3 (another 20%); sources now in c396-tools/pent396_v*_reference.c. All three give
+  identical counts on test ranges. Validation of v3: K=6 witness list on y in [3e5,1.3e6) identical to brute force (113);
   stage-1 survivor set on y in [1e7,1.015e7) identical to an exact Python computation (134 values of s).
 - Stage-1 survival (all 14 split factors pass for primes >= 1024): 9.5e-4 .. 1.07e-3 per s (y = 1e9 .. 3e13).
   By class of s mod 12: 11 -> 1.84e-3, 1 -> 8.3e-4, 7 -> 8.8e-4, 5 -> 3.4e-4 (8, 7, 7, 6 friendly factors).
@@ -99,11 +99,11 @@ READ THIS FIRST
   write, also appends witnesses to $WITFILE and $WITFILE2, and the runs live outside the git tree.
 
 ## How to resume / run elsewhere
-- Run directory (this machine): /root/oma/.oma/scratch-c396/run  (worker.sh, binary pent396_v6r, *.ckpt, *.log).
-  Stop: pkill -f worker.sh ; pkill -f pent396_v6r .  Restart: bash c396-tools/resume_run.sh  (idempotent; finished ranges return at
+- Run directory (this machine): /root/oma/.oma/scratch-c396/run  (worker.sh, binary pent396_v6o, *.ckpt, *.log).
+  Stop: pkill -f worker.sh ; pkill -f pent396_v6o .  Restart: bash c396-tools/resume_run.sh  (idempotent; finished ranges return at
   once, unfinished ones resume from PREFIX.ckpt).  Coverage report: python3 c396-tools/coverage.py .
   A witness would be appended to creative/WITNESS-c396.txt and /root/oma/.oma/scratch-c396/WITNESS-c396.txt.
-- Any Linux x86-64 box:  gcc -O2 -march=native -o pent396 pent396.c -lm ;
+- Any Linux x86-64 box:  gcc -O3 -march=native -o pent396 pent396.c -lm ;
   cp pent396 c396-tools/ ; cd c396-tools ; ./launch.sh NPROC START STEP NCHUNKS   (one process per hardware thread).
   Arguments of the binary: y_start y_end prefix [K=18] [measure=0] [cmask=7] [log2 segment=16].
   s = 2y+1 runs over both pentagonal families; n = (s^2-1)/24 + c.  Witness lines start with WITNESS.
@@ -192,7 +192,7 @@ witnesses are frequent enough to count (same program, smaller K, n ~ 2e20):
 ## Desktop quick-start (for the owner's machine; Linux or WSL2 on Windows, gcc needed)
 - Needs gcc on x86-64 (uses unsigned __int128 and 80-bit long double; MSVC will not build it).
   Copy pent396.c and c396-tools/launch.sh into one folder, then:
-    gcc -O2 -march=native -o pent396 pent396.c -lm
+    gcc -O3 -march=native -o pent396 pent396.c -lm
     ./launch.sh 16 10000000000000 20000000000 2500     # 16 = number of hardware threads; y from 1e13 to 6e13
   This range holds about 1.6 expected witnesses (3.3e-14 per y). The cloud workers here continue upward from
   1.8e11 in chunks C0..C199 (up to 8.2e12, about 5e12 per day on two cores), so the two do not overlap.
