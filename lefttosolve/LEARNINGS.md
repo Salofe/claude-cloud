@@ -935,3 +935,6 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   checked against the rival parent file (blob pinned), staged in pairs_at_merge.txt; the watcher prints PAIRREADY when
   that exact blob lands on main; fire_pair.sh picks the free slot, renames, lints, pushes; then the Action fires.
   9 pairs staged by 23:20 (prize session 5, ours 4). Rank #8 / 10,349 at 23:26; event steps merged ~183 pts.
+- U11 (28 Nov 23:29 UTC, user via the prize session): "Keep in mind to go for non trivial ones as well so they count towards
+  the price". Prefer pairs whose H1 is a real theorem (classification, certified search); fire thin reformulation pairs
+  last; the prebuild workflow now refuses reformulation H1s.
