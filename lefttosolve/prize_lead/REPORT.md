@@ -244,3 +244,20 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Asked by the user whether the pot is certain: it is a published promise in the site rules (not conditional on
   the problem being solved), which I cannot verify beyond the text; the same page says the site itself pays
   nothing. Told the user exactly that.
+
+### All-in round (from 20:38 UTC, at the user's request: "Go all in ... subagents that try and solve some more non trivial things ... be creative")
+- Round 2 proofs accepted and handed over: Erdos101.erdos_101.R1.H2.R3.H1 (reduction #42012) and
+  Erdos396.erdos_396.R3.H2.R1 with its H1 certificate proof (to be filed when #40138 merges).
+- Scan of open event PRs since 17:30 UTC: 230 pending reductions by other accounts, 202 with no step-proof PR.
+  Snipe pipeline started on the 28 most valuable (parents worth 45, 39, 22, 19): validate the rival reduction in
+  our checker, read only its H statements, prove the provable ones without the rival's lemmas, pre-file through
+  the main session, same-PR re-run at merge. Verification before forwarding: prize_kit/event_forward.py.
+- Long snipes: steps judged true but long get a 2.5 h prover (first: Erdos101.erdos_101.R3.H2.R1.H1, 22 pts).
+- Four creative attackers, 3.5 h each: (1) structured search for an 18-factor witness for Erdős 396 (would be a
+  new record beyond OEIS A375077); (2) the Erdős 643 upper bounds from arXiv:2609.37744 / 2610.34038 (two steps
+  of 34 site points); (3) non-trivial open event steps without rival proofs; (4) further honest reductions with
+  substantial lemmas on free slots. Notes will be in lefttosolve/event142/creative/.
+- The user asked whether running on their own computer (RTX 3080, better CPU) would help: no folder of theirs is
+  connected to this session; Lean checking gains from CPU cores and RAM, not from a GPU; the present limits are
+  the 3 h merge queue, free slots and model usage. Revisit only if the 396 search attacker shows that a desktop
+  GPU makes that search realistic.
