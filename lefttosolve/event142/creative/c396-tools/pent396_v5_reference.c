@@ -182,7 +182,7 @@ static void build_orders(void){ for(int cls=1;cls<12;cls+=2){ if(cls%3==0) conti
       for(int sg=1;sg>=0;sg--){ int friendly = (rho==7) || (rho==11&&sg==0) || (rho==5&&sg==1);
         if((pass==0&&!friendly)||(pass==1&&friendly)){ ord_w[cls][n]=i; ord_sg[cls][n]=sg; n++; } } } } }
 // after the sieve: turn (Rarr,Sarr) into (cofactor prime or 1, y / cofactor)
-static void finish_segment(u64 len){ for(u64 i=19;i<19+len;i++){ u64 R=Rarr[i],f=Sarr[i]; int tz=__builtin_ctzll(R); R>>=tz; f<<=tz; while(R%3==0){ R/=3; f*=3; }
+static void finish_segment(u64 len){ for(u64 i=0;i<len;i++){ u64 R=Rarr[i],f=Sarr[i]; int tz=__builtin_ctzll(R); R>>=tz; f<<=tz; while(R%3==0){ R/=3; f*=3; }
     if(mcnt[i]&0x80){ int kk=mcnt[i]&7; for(int t=0;t<kk;t++){ u64 p=items[mp[i][t]].p; while(R%p==0){ R/=p; f*=p; } } }
     Rarr[i]=R; Sarr[i]=f; } }
 static inline int eval_s(u64 s,u128 n2,unsigned wmask){ int cls=(int)(s%12);
@@ -196,17 +196,12 @@ static inline int eval_s(u64 s,u128 n2,unsigned wmask){ int cls=(int)(s%12);
       else if(!check_e1(p,sig,y,yp,sg,w,n2)) return 0; } }
   return 1; }
 
-typedef struct{ u32*a; u32 n,cap; } bucket_t;
-static inline void bk_push(bucket_t*b,u32 id){ if(b->n==b->cap){ b->cap=b->cap?2*b->cap:64; b->a=realloc(b->a,(size_t)b->cap*4); } b->a[b->n++]=id; }
 int main(int argc,char**argv){
   if(argc<4){ fprintf(stderr,"usage: %s y_start y_end outprefix [K=18] [measure=0] [cmask=7] [log2L=16]\n",argv[0]); return 1; }
   u64 ys=strtoull(argv[1],0,10), ye=strtoull(argv[2],0,10); const char*pre=argv[3]; if(argc>4) K=atoi(argv[4]); if(argc>5) measure=atoi(argv[5]); if(argc>6) cmask=atoi(argv[6]);
   int lgL=16; if(argc>7) lgL=atoi(argv[7]); if(getenv("DUMP")) dump=1;
   char fn[512]; snprintf(witname,sizeof witname,"%s.wit",pre); snprintf(logname,sizeof logname,"%s.log",pre); snprintf(fn,sizeof fn,"%s.ckpt",pre);
-  int resumed=0; u64 ys_arg=ys;
-  { FILE*f=fopen(fn,"r"); if(f){ u64 y; if(fscanf(f,"%llu",&y)==1 && y>ys && y<=ye){ ys=y; resumed=1; fprintf(stderr,"resuming at y=%llu\n",ys); } fclose(f); } }
-  // a fresh range starts 19 below y_start so that consecutive ranges leave no gap in s (first s scanned is 2*y_start-19)
-  if(!resumed && ys>=19) ys-=19;
+  { FILE*f=fopen(fn,"r"); if(f){ u64 y; if(fscanf(f,"%llu",&y)==1 && y>ys && y<=ye){ ys=y; fprintf(stderr,"resuming at y=%llu\n",ys); } fclose(f); } }
   build_orders();
   u64 B=(u64)sqrt((double)ye+64)+2; if(B<SPLIM) B=SPLIM; char*isc=calloc(B+1,1); u64 np=0; for(u64 i=2;i<=B;i++){ if(!isc[i]){ np++; for(u64 j=i*i;j<=B;j+=i) isc[j]=1; } }
   u64 cap=np+4000; items=malloc(cap*sizeof(item_t));
@@ -215,40 +210,30 @@ int main(int argc,char**argv){
       sp_tab[nsp]=malloc(p*sizeof(uint16_t)); for(u64 x=0;x<p;x++) sp_tab[nsp][x]=(uint16_t)(((x*x+p-1)%p*i24)%p); nsp++; }
     u64 q=p; while(1){ item_t*it=&items[ni++]; it->q=q; it->inv=inv; it->lim=(~(u64)0)/p; it->p=(u32)p; it->dinv6p=1.0/(6.0*(double)p); it->nextsq=~(u64)0; if(p>=P1) break; if(q>(ye+64)/p) break; q*=p; if(ni+2>=cap) break; } }
   free(isc);
-  const u64 L=(u64)1<<lgL; const u64 AL=L+19; Rarr=malloc(AL*8); Sarr=malloc(AL*8); mp=malloc(AL*sizeof(*mp)); mcnt=malloc(AL);
+  const u64 L=(u64)1<<lgL; Rarr=malloc(L*8); Sarr=malloc(L*8); mp=malloc(L*sizeof(*mp)); mcnt=malloc(L);
   unsigned need[3]; for(int c=0;c<3;c++){ need[c]=0; for(int i=0;i<7;i++) if(JW[i]+c<K) need[c]|=1u<<i; }
-  // three classes of sieve items by stride q: dense (q<=L), bucketed (L<q<=QR), sparse (q>QR)
-  const u64 QR=2*B+2*L; u64 NB=1; while(NB<QR/L+4) NB<<=1; bucket_t*bk=calloc(NB,sizeof(bucket_t));
-  u32*dense=malloc(ni*4),*sparse=malloc(ni*4); u64 nd=0,nsps=0;
-  for(u64 i=0;i<ni;i++){ u64 q=items[i].q; u64 r=ys%q; items[i].next=r?ys+q-r:ys; if(items[i].p>=P1){ u64 p2=q*q; u64 r2=ys%p2; items[i].nextsq=r2?ys+p2-r2:ys; }
-    if(q<=L) dense[nd++]=(u32)i; else if(q<=QR){ u64 g=(items[i].next-ys)/L; bk_push(&bk[g&(NB-1)],(u32)i); } else sparse[nsps++]=(u32)i; }
-  time_t t0=time(0),tl=t0; u64 ystart=ys;
-  for(u64 g=0;;g++){ u64 y0=ys+g*L; if(y0+40>=ye&&g>0) break; if(y0>=ye) break; u64 len=L; if(y0+len>ye) len=ye-y0; u64 yend=y0+len;
-    if(g>0){ memmove(Rarr,Rarr+L,19*8); memmove(Sarr,Sarr+L,19*8); memmove(mp,mp+L,19*sizeof(*mp)); memmove(mcnt,mcnt+L,19); }
-    Y0=y0-19;   // index of y is y-Y0 ; the new region is [19, 19+len)
-    for(u64 i=0;i<len;i++){ Rarr[19+i]=y0+i; Sarr[19+i]=1; } memset(mcnt+19,0,len);
-    for(u64 a=0;a<nd;a++){ item_t*it=&items[dense[a]]; u64 nx=it->next; if(nx>=yend) continue; u64 q=it->q,inv=it->inv; u32 p=it->p;
-      if(q==p&&p>=P1){ u64 nsq=it->nextsq; for(;nx<yend;nx+=q){ u64 k=nx-Y0; Rarr[k]*=inv; Sarr[k]*=p; if((mcnt[k]&7)<4){ mp[k][mcnt[k]&7]=dense[a]; mcnt[k]++; } if(nx==nsq){ mcnt[k]|=0x80; nsq+=q*q; } } it->nextsq=nsq; }
-      else { for(;nx<yend;nx+=q){ u64 k=nx-Y0; Rarr[k]*=inv; Sarr[k]*=p; } }
+  for(u64 i=0;i<ni;i++){ u64 q=items[i].q; u64 r=ys%q; items[i].next=r?ys+q-r:ys; if(items[i].p>=P1){ u64 p2=q*q; u64 r2=ys%p2; items[i].nextsq=r2?ys+p2-r2:ys; } }
+  time_t t0=time(0),tl=t0; u64 y0=ys; u64 seg=0; u64 ystart=ys;
+  while(y0+40<ye){ Y0=y0; u64 len=L; if(y0+len>ye) len=ye-y0;
+    for(u64 i=0;i<len;i++){ Rarr[i]=y0+i; Sarr[i]=1; } memset(mcnt,0,len);
+    u64 yend=y0+len;
+    for(u64 i=0;i<ni;i++){ item_t*it=&items[i]; u64 nx=it->next; if(nx>=yend) continue; u64 q=it->q,inv=it->inv; u32 p=it->p;
+      if(q==p&&p>=P1){ u64 nsq=it->nextsq; for(;nx<yend;nx+=q){ u64 k=nx-y0; Rarr[k]*=inv; Sarr[k]*=p; if((mcnt[k]&7)<4){ mp[k][mcnt[k]&7]=(u32)i; mcnt[k]++; } if(nx==nsq){ mcnt[k]|=0x80; nsq+=q*q; } } it->nextsq=nsq; }
+      else { for(;nx<yend;nx+=q){ u64 k=nx-y0; Rarr[k]*=inv; Sarr[k]*=p; } }
       it->next=nx; }
-    for(u64 a=0;a<nsps;a++){ item_t*it=&items[sparse[a]]; u64 nx=it->next; if(nx>=yend) continue; u64 q=it->q,inv=it->inv; u32 p=it->p;
-      for(;nx<yend;nx+=q){ u64 k=nx-Y0; Rarr[k]*=inv; Sarr[k]*=p; if(q==p&&p>=P1){ if((mcnt[k]&7)<4){ mp[k][mcnt[k]&7]=sparse[a]; mcnt[k]++; } if(nx==it->nextsq){ mcnt[k]|=0x80; it->nextsq+=q*q; } } }
-      it->next=nx; }
-    { bucket_t*b=&bk[g&(NB-1)]; for(u32 a=0;a<b->n;a++){ u32 id=b->a[a]; item_t*it=&items[id]; u64 nx=it->next; if(nx>=yend) continue; u64 q=it->q; u32 p=it->p; u64 k=nx-Y0;
-        Rarr[k]*=it->inv; Sarr[k]*=p; if(q==p&&p>=P1){ if((mcnt[k]&7)<4){ mp[k][mcnt[k]&7]=id; mcnt[k]++; } if(nx==it->nextsq){ mcnt[k]|=0x80; it->nextsq+=q*q; } }
-        nx+=q; it->next=nx; u64 g2=(nx-ys)/L; bk_push(&bk[g2&(NB-1)],id); }
-      b->n=0; }
     finish_segment(len);
-    u64 s_lo=(g==0)?2*y0+19:2*y0-19, s_hi=2*(yend-1)-19;
+    u64 s_lo=2*y0+19, s_hi=2*(yend-1)-19; if(!(s_lo&1)) s_lo++;
     { u128 a2=((u128)s_lo*s_lo-1)/12, b2=((u128)s_hi*s_hi-1)/12; c3lo=icbrt128(a2); c3hi=icbrt128(b2); c4lo=iroot4_128(a2); c4hi=iroot4_128(b2); }
     for(u64 s=s_lo;s<=s_hi;s+=2){ if(s%3==0) continue; cnt_s++;
       u128 n2=((u128)s*s-1)/12;
       if(K==18){ if(!eval_s(s,n2,127)) continue; cnt_st1++; if(dump) printf("S1 %llu\n",s); if(measure) stage2_s(s,cmask); else stage2_shared(s,cmask); }
       else { unsigned nm=0; for(int c=0;c<3;c++) if((cmask>>c&1)&&eval_s(s,n2,need[c])) nm|=1u<<c; if(nm){ cnt_st1++; if(measure) stage2_s(s,nm); else stage2_shared(s,nm); } }
     }
-    if(yend>=ye) break;
-    if((g&63)==63){ time_t now=time(0); if(now-tl>=60){ tl=now; FILE*f=fopen(fn,"w"); if(f){ fprintf(f,"%llu\n",yend-19); fclose(f); }
-        FILE*lf=fopen(logname,"a"); if(lf){ fprintf(lf,"[%lds] from=%llu y=%llu s_valid=%llu st1=%llu (%.3e) cand=%llu cheap_surv=%llu wit=%llu rate=%.3e y/sec\n",(long)(now-t0),ystart,yend-19,cnt_s,cnt_st1,(double)cnt_st1/cnt_s,cnt_c,cnt_cheap,cnt_wit,(double)(yend-ystart)/(now-t0+1e-9)); fclose(lf); } } }
+    u64 ny=yend-19; if(yend>=ye) break;
+    for(u64 i=0;i<ni;i++){ u64 q=items[i].q; while(items[i].next>=ny+q) items[i].next-=q; if(items[i].p>=P1){ u64 p2=q*q; if(items[i].nextsq!=~(u64)0 && items[i].nextsq>=ny+p2) items[i].nextsq-=p2; } }
+    y0=ny; seg++;
+    if((seg&127)==0){ time_t now=time(0); if(now-tl>=60){ tl=now; FILE*f=fopen(fn,"w"); if(f){ fprintf(f,"%llu\n",y0); fclose(f); }
+        FILE*lf=fopen(logname,"a"); if(lf){ fprintf(lf,"[%lds] from=%llu y=%llu s_valid=%llu st1=%llu (%.3e) cand=%llu cheap_surv=%llu wit=%llu rate=%.3e y/sec\n",(long)(now-t0),ystart,y0,cnt_s,cnt_st1,(double)cnt_st1/cnt_s,cnt_c,cnt_cheap,cnt_wit,(double)(y0-ystart)/(now-t0+1e-9)); fclose(lf); } } }
   }
   { FILE*f=fopen(fn,"w"); if(f){ fprintf(f,"%llu\n",ye); fclose(f); } }
   time_t now=time(0);
@@ -256,7 +241,8 @@ int main(int argc,char**argv){
   if(!measure&&!dump){ FILE*lf=fopen(logname,"a"); if(lf){ fprintf(lf,"DONE y=[%llu,%llu) K=%d s_valid=%llu st1=%llu cand=%llu cheap_surv=%llu wit=%llu secs=%ld\n",ys,ye,K,cnt_s,cnt_st1,cnt_c,cnt_cheap,cnt_wit,(long)(now-t0)); fclose(lf); } }
   if(measure){ printf("generic shift exact pass rates (among stage-1 survivors):\n"); for(int j=0;j<18;j++) if(gen_tested[j]){ double r=(double)gen_passed[j]/gen_tested[j]; printf("  j=%2d tested=%llu rate=%.4f\n",j,gen_tested[j],r); }
     printf("histogram of number of generic shifts passing:"); for(int i=0;i<12;i++) printf(" %llu",hist_pass[i]); printf("\n");
+    // pairwise correlation ratios  P(j and j2) / (P(j) P(j2)), pooled by distance d=j2-j
     double num[18],den[18]; for(int d=0;d<18;d++){num[d]=0;den[d]=0;} double tn=0,td=0;
     for(int c=0;c<3;c++) if(candc[c]) for(int j=0;j<18;j++) for(int j2=j+1;j2<18;j2++) if(singc[c][j]&&singc[c][j2]){ double ex=(double)singc[c][j]*singc[c][j2]/candc[c]; num[j2-j]+=pairc[c][j][j2]; den[j2-j]+=ex; tn+=pairc[c][j][j2]; td+=ex; }
     printf("pair ratio observed/independent by distance:"); for(int d=1;d<18;d++) if(den[d]>0) printf(" d%d:%.3f(%.0f)",d,num[d]/den[d],num[d]); printf("\n overall pair ratio %.4f (pairs observed %.0f)\n",tn/td,tn); }
-  (void)ys_arg; return 0; }
+  return 0; }
