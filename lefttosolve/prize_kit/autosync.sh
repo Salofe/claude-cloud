@@ -14,6 +14,11 @@ once() {
     { date -u +%Y-%m-%dT%H:%M:%SZ; for c in lefttosolve/event142/creative/run/*.ckpt; do [ -e "$c" ] && echo "$(basename "$c") $(cat "$c")"; done;
       for e in lefttosolve/event142/creative/run/*.err; do [ -e "$e" ] && echo "$(basename "$e"): $(tail -1 "$e")"; done; } > "$SNAP" 2>/dev/null
   fi
+  # The live 396 search runs outside the git tree; refresh its coverage report at most every 10 minutes.
+  COV=lefttosolve/event142/creative/COVERAGE-c396.md
+  if [ -e lefttosolve/event142/creative/c396-tools/coverage.py ] && { [ ! -e "$COV" ] || [ -n "$(find "$COV" -mmin +10 2>/dev/null)" ]; }; then
+    timeout 60 python3 lefttosolve/event142/creative/c396-tools/coverage.py >/dev/null 2>&1
+  fi
   git add -A lefttosolve CLAUDE.md .gitattributes .gitignore 2>/dev/null
   if ! git diff --cached --quiet; then
     git commit -q -m "${1:-Event work in progress: agent files, notes and logs}
