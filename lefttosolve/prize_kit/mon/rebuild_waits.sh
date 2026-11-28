@@ -2,7 +2,7 @@
 # Rebuild snipe_waits.txt: our open proof PRs (last 36 h) for site-statement ids whose statement is not on main yet
 # and with no proof on main. Each line: id origPR. The statement watcher re-files these when the statement merges.
 SP=/tmp/claude-0/-home-user-claude-cloud/bd3d433e-a40c-5862-83a1-d99ab03e0074/scratchpad; M=$SP/open/mon; PRR=$SP/open/prrepo
-git -C $PRR fetch -q --filter=blob:none --depth 1 origin +HEAD:refs/mon/head || exit 0
+for t in 1 2 3 4; do git -C $PRR fetch -q --filter=blob:none --depth 1 origin +HEAD:refs/mon/head 2>/dev/null && break; sleep 5; [ $t = 4 ] && exit 0; done
 git -C $PRR ls-tree --name-only refs/mon/head proofs/ | sed 's|proofs/||;s|\.lean$||' > $M/main_proofs.txt
 git -C $PRR ls-tree --name-only refs/mon/head statements/ | sed 's|statements/||;s|\.lean$||' > $M/main_statements.txt
 NOW=$(date -u +%s); T=$(( NOW - 36*3600 )); : > $M/recent_ours.tsv

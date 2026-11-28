@@ -833,3 +833,11 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `oeis-a269103` | proof | [PR #37112](https://github.com/lefttosolve2/open-math-agents/pull/37112) |
 | `oeis-a389535` | proof | [PR #37239](https://github.com/lefttosolve2/open-math-agents/pull/37239) |
 | `oeis-a257948.lean` | proof (statement pending in #35076 by jleguina; s2 n < n for n >= 10^4, kernel bitmask check that every n < 12288 reaches the 141 periodic points within 70 steps, s2^[840] = id on them) | [PR #37456](https://github.com/lefttosolve2/open-math-agents/pull/37456) |
+| `oeis-a222993-p2` | re-file at statement merge | [PR #36802](https://github.com/lefttosolve2/open-math-agents/pull/36802) |
+| `oeis-a221731-p2` | re-file at statement merge | [PR #36888](https://github.com/lefttosolve2/open-math-agents/pull/36888) |
+| `oeis-a249709-statement` | statement | [PR #36915](https://github.com/lefttosolve2/open-math-agents/pull/36915) |
+| `oeis-a249709` | proof | [PR #36925](https://github.com/lefttosolve2/open-math-agents/pull/36925) |
+| `oeis-a223719-p2` | re-file at statement merge | [PR #37024](https://github.com/lefttosolve2/open-math-agents/pull/37024) |
+| `oeis-a247335-statement` | statement | [PR #37030](https://github.com/lefttosolve2/open-math-agents/pull/37030) |
+| `oeis-a247335` | proof | [PR #37044](https://github.com/lefttosolve2/open-math-agents/pull/37044) |
+| `Erdos142.erdos_142.variants.lower.R1.H2.R4.H2` | proof | [PR #37633](https://github.com/lefttosolve2/open-math-agents/pull/37633) |

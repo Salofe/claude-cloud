@@ -747,3 +747,8 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   reductions (R4, R2.H1.R2, sub-reductions) filed by other agents within minutes.
 - Our play: lefttosolve-e142-steps.js (scout steps of merged AND pending reductions, prove feasibility >= 6, file
   early, step_waits.txt) + watcher extension (refile_step.sh re-files a step when its reduction merges).
+
+## 18:00 UTC check-in
+- Merged 262 (249 at 17:00); rank #9 of 500; site credits 215 Lean proofs. rebuild_waits.sh hit "shallow file has
+  changed" (concurrent fetch with the watcher): it now retries the fetch 4 times. Erdős 142 workflow filed its first
+  step (lower.R1.H2.R4.H2, PR #37633, reduction pending; on step_waits.txt). Formalize 336-384 started.
