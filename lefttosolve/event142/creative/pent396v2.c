@@ -68,7 +68,7 @@ static int verify_full(u128 n){ u128 ps[400]; int es[400]; int np=0;
   for(int a=0;a<np;a++) if(carries128(ps[a],n)<es[a]) return 0; return 1; }
 
 static u64 cnt_s=0,cnt_st1=0,cnt_c=0,cnt_cheap=0,cnt_wit=0; static u64 hist_pass[20]; static u64 gen_tested[18],gen_passed[18];
-static FILE*fwit=NULL; static int cmask=7; static int dump=0;
+static FILE*fwit=NULL; static int cmask=7; static int dump=0; static u64 pairc[3][18][18]; static u64 singc[3][18]; static u64 candc[3];
 static uint16_t *sp_tab[NSP];   // sp_tab[i][x] = ((x^2-1)/24) mod p  for x = s mod p
 // strong probable prime test, base 2 only (used only to reject: a prime cofactor > sqrt(2n) kills the candidate)
 static int sprp2(u128 n){ mont_t M; mont_init(&M,n); u128 d=n-1; int s=0; while(!(d&1)){ d>>=1; s++; } u128 mone=n-M.one;
@@ -84,19 +84,19 @@ static void stage2_s(u64 s,unsigned needmask){
     int issplit[18]; memset(issplit,0,sizeof issplit); for(int i=0;i<7;i++){ int j=JW[i]+c; if(j<18) issplit[j]=1; }
     u32 lst[18][16]; int ln[18]; memset(ln,0,sizeof ln);
     for(int i=0;i<nsp;i++){ u32 p=sp_p[i]; u32 r=r0[i]+c; if(r>=p) r-=p; if(r<(u32)K && !issplit[r] && ln[r]<16) lst[r][ln[r]++]=p; }
-    u128 cof[18]; int pend[18]; int npend=0; int npass_exact=0; int ngen=0; int dead=0;
+    u128 cof[18]; int pend[18]; int npend=0; int npass_exact=0; int ngen=0; int dead=0; int okv[18]; memset(okv,0,sizeof okv);
     for(int j=0;j<K&&!dead;j++){ if(issplit[j]) continue; ngen++; u128 N=n-j; u128 C=N;
       for(int a=0;a<7;a++){ if((tr[a]-j)%tiny[a]==0){ while(C%tiny[a]==0) C/=tiny[a]; } }
       for(int a=0;a<ln[j];a++){ while(C%lst[j][a]==0) C/=lst[j][a]; }
       if(measure){ int ok=1; for(int a=0;a<ln[j]&&ok;a++){ if(carries128(lst[j][a],n)<vp128(N,lst[j][a])) ok=0; }
         if(ok&&C>1) ok=(resolve(C,N,n,(u64)1<<34)==1);
-        gen_tested[j]++; gen_passed[j]+=ok; npass_exact+=ok; continue; }
+        gen_tested[j]++; gen_passed[j]+=ok; npass_exact+=ok; okv[j]=ok; continue; }
       if(C==1) continue;
       if(C<(u128)SPLIM*SPLIM || sprp2(C)){ // (probable) prime cofactor
         if((u128)C*C>n2){ dead=1; break; }
         if(C<(u128)SPLIM*SPLIM || is_prime128(C)){ if(carries128(C,n)<1){ dead=1; break; } continue; } }
       cof[npend]=C; pend[npend]=j; npend++; }
-    if(measure){ hist_pass[npass_exact]++; if(npass_exact<ngen) continue; }
+    if(measure){ hist_pass[npass_exact]++; candc[c]++; for(int j=0;j<K;j++) if(okv[j]){ singc[c][j]++; for(int j2=j+1;j2<K;j2++) if(okv[j2]) pairc[c][j][j2]++; } if(npass_exact<ngen) continue; }
     if(dead) continue;
     cnt_cheap++;
     static const u64 caps[4]={1<<9,1<<13,1<<18,(u64)1<<34};
@@ -191,5 +191,9 @@ int main(int argc,char**argv){
   time_t now=time(0);
   printf("DONE y=[%llu,%llu) K=%d s_valid=%llu st1=%llu (%.4e) cand=%llu cheap_surv=%llu wit=%llu secs=%ld\n",ys,ye,K,cnt_s,cnt_st1,(double)cnt_st1/(cnt_s?cnt_s:1),cnt_c,cnt_cheap,cnt_wit,(long)(now-t0));
   if(measure){ printf("generic shift exact pass rates (among stage-1 survivors):\n"); for(int j=0;j<18;j++) if(gen_tested[j]){ double r=(double)gen_passed[j]/gen_tested[j]; printf("  j=%2d tested=%llu rate=%.4f\n",j,gen_tested[j],r); }
-    printf("histogram of number of generic shifts passing:"); for(int i=0;i<12;i++) printf(" %llu",hist_pass[i]); printf("\n"); }
+    printf("histogram of number of generic shifts passing:"); for(int i=0;i<12;i++) printf(" %llu",hist_pass[i]); printf("\n");
+    // pairwise correlation ratios  P(j and j2) / (P(j) P(j2)), pooled by distance d=j2-j
+    double num[18],den[18]; for(int d=0;d<18;d++){num[d]=0;den[d]=0;} double tn=0,td=0;
+    for(int c=0;c<3;c++) if(candc[c]) for(int j=0;j<18;j++) for(int j2=j+1;j2<18;j2++) if(singc[c][j]&&singc[c][j2]){ double ex=(double)singc[c][j]*singc[c][j2]/candc[c]; num[j2-j]+=pairc[c][j][j2]; den[j2-j]+=ex; tn+=pairc[c][j][j2]; td+=ex; }
+    printf("pair ratio observed/independent by distance:"); for(int d=1;d<18;d++) if(den[d]>0) printf(" d%d:%.3f(%.0f)",d,num[d]/den[d],num[d]); printf("\n overall pair ratio %.4f (pairs observed %.0f)\n",tn/td,tn); }
   return 0; }
