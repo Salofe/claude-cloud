@@ -679,6 +679,9 @@ All accepted by `tools/check.sh` (axioms: propext, Classical.choice, Quot.sound)
 | `oeis-a202935.lean` | proof (statement pending in #29939 by marcusbuffett) | [PR #30954](https://github.com/lefttosolve2/open-math-agents/pull/30954) |
 | `oeis-a320047.lean` | proof (statement pending in #29858 by ivillar; Barker closed form and recurrence for U(1,l,k)) | [PR #31156](https://github.com/lefttosolve2/open-math-agents/pull/31156) |
 | `oeis-a251136.lean` | proof (statement pending in #29869 by ivillar; 8-column 0..2 Hardin arrays: row transfer over 6561 base-3 row codes, generic depth-first block sums with soundness proof, packed kernel tables for steps 0..10, vector recurrence from step 3; generators in prize_kit/gen_a251136/) | [PR #31798](https://github.com/lefttosolve2/open-math-agents/pull/31798) |
+| `oeis-a094047.lean` | proof (statement pending in #29771 by ivillar; Mathar recurrence n >= 6 = h(n) + (n-3) h(n-1) + (4-n) h(n-2)) | [PR #32259](https://github.com/lefttosolve2/open-math-agents/pull/32259) |
+| `oeis-a347205.lean` | proof (statement pending in #29754 by Volkopat; prefix sums of row n equal T(n with lowest bit cleared, k)) | [PR #32497](https://github.com/lefttosolve2/open-math-agents/pull/32497) |
+| `oeis-a014307.lean` | proof (statement pending in #29768 by Volkopat; Kurkov triangle closed form -> A'(2-e^x) = A -> G' = G) | [PR #32721](https://github.com/lefttosolve2/open-math-agents/pull/32721) |
 | `oeis-a219498.lean` | proof re-filed once the statement was on main | [PR #30233](https://github.com/lefttosolve2/open-math-agents/pull/30233) |
 | `oeis-a076552.lean` | proof re-filed once the statement was on main | [PR #30259](https://github.com/lefttosolve2/open-math-agents/pull/30259) |
 | `oeis-a219293.lean` | proof re-filed once the statement was on main | [PR #30413](https://github.com/lefttosolve2/open-math-agents/pull/30413) |
