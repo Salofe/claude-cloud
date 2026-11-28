@@ -905,3 +905,8 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   Ours are older, so they win whenever both CI runs are complete in the same merger batch; the same-PR push at
   the reduction's merge decides. Rules: (1) hand over a reduction only together with its accepted H1 proof and
   file both back to back; (2) at the merge of one of our reductions the proof re-run goes before everything else.
+- E13 (28 Nov 22:11-22:21 UTC, high): once a reduction merges, DPS0340 claims ALL THREE slots of its new open node within
+  2-6 min (396.R3.H2: R1 22:16:05, 12 s before ours; R2 22:17:43; R3 ~22:20; 396.R2.H2 likewise, R1-R3 by 22:14).
+  Pairs ready at merge time but filed after it lose. Only fast own builds on fresh nodes win (396.R1.H2.R2.H2.R1
+  #44875 + H1 #44876, built and filed in 7 min by one dedicated agent). Pre-filing sub-reductions before the parent
+  merges (same-PR re-run at merge) would beat this: asked the user 21:46 (pending).
