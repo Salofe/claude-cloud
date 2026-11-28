@@ -1,6 +1,16 @@
-# Coverage of the pentagonal search (K=18), generated 2026-11-28T21:54:17Z
-# y-line: s = 2y+1, n = (s^2-1)/24 + c, c in {0,1,2}. Lines: prefix, status, y range, witnesses
-A2 running  [15636385024,24584434816) wit=0 (in progress)
-B2 running  [97061160192,99736350336) wit=0 (in progress)
-G1 finished [8214619264,9313208320) wit=0
-# earlier (v2, logged): y in [340000000, 8214619264) wit=0 ; [90000000000, 97061160192) wit=0
+# Coverage of the pentagonal search (K=18), generated 2026-11-28T22:14:37Z
+# y-line: s = 2y+1, n = (s^2-1)/24 + c, c in {0,1,2}.  Every listed range was scanned with 0 witnesses unless stated.
+Z0           y in [981, 340000000)  witnesses=0
+early-A(v2)  y in [340000000, 8214619264)  witnesses=0
+G1           y in [8214619264, 9313208320)  witnesses=0
+early-A(v3)  y in [9313208320, 15636385024)  witnesses=0
+A2           y in [15636385024, 36434101504)  witnesses=0
+A2           y in [36434101504, 45214427776)  witnesses=0
+A2           y in [45214427776, 51929508461)  witnesses=0
+early-B(v2)  y in [90000000000, 97061160192)  witnesses=0
+B2           y in [97061160192, 100256293248)  witnesses=0
+B2           y in [100256293248, 108382497792)  witnesses=0
+B2           y in [108382497792, 114950777837)  witnesses=0
+# merged: [981, 5.193e+10) + [9e+10, 1.15e+11)
+# total y scanned: 7.688e+10  (candidates: 2 per y => 1.538e+11 ; expected witnesses at 1.2e-14 each: 0.0018)
+# witnesses found: 0

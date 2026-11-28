@@ -910,3 +910,13 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   Pairs ready at merge time but filed after it lose. Only fast own builds on fresh nodes win (396.R1.H2.R2.H2.R1
   #44875 + H1 #44876, built and filed in 7 min by one dedicated agent). Pre-filing sub-reductions before the parent
   merges (same-PR re-run at merge) would beat this: asked the user 21:46 (pending).
+- E19 (high, 22:05-22:21 UTC): one rival account (DPS0340) takes ALL THREE reduction slots of every new
+  valuable node within 3 to 9 minutes of the node appearing, our own cores included. Erdos396.erdos_396.R2.H2
+  (appeared ~22:05): #44700 at 22:12:02, #44728 at 22:13:11, #44774 at 22:14:25; our pair was accepted at
+  22:13 and had no slot. Our own core Erdos396.erdos_396.R3.H2 (parent merged ~22:10:50): rival R1 at 22:16:05
+  (#44834), ours at 22:16:17 (#44836, 12 s late), rival R2 22:17:43, R3 22:19:15. A sub-reduction that is only
+  "queued for the merge" loses if filing takes minutes. Defence: pre-file the sub-reduction and its H1 proof
+  BEFORE the parent merges (older PR number), then re-run in the same PR at the merge, as for proofs; whether
+  the user's same-PR approval (U10) covers reductions is the filing session's judgement.
+- E20 (22:17 UTC): Erdős 643 (ii) closed by others (last step of R1 proved); everything in our 643 R3 subtree
+  became worthless at once. A pending reduction on a root with another nearly complete reduction is at risk.

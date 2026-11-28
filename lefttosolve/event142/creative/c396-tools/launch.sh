@@ -5,9 +5,9 @@
 # Witnesses are appended to L<k>.wit and printed to L<k>.out (line starting with WITNESS).  Stop: pkill -f pent396
 # Example for a 16-thread desktop (y from 2e11 upward, 2e10 per chunk):   ./launch.sh 16 200000000000 20000000000 4000
 cd "$(dirname "$0")"
-NPROC=$1; START=$2; STEP=$3; NCH=$4; BIN=${5:-./pent396v3}
+NPROC=$1; START=$2; STEP=$3; NCH=$4; BIN=${5:-./pent396}
 for ((w=0;w<NPROC;w++)); do
-  ( for ((k=w;k<NCH;k+=NPROC)); do a=$((START+k*STEP)); b=$((a+STEP)); lg=16; if [ $a -gt 2000000000000 ]; then lg=19; fi
+  ( for ((k=w;k<NCH;k+=NPROC)); do a=$((START+k*STEP)); b=$((a+STEP)); lg=16
       nice -n 15 $BIN $a $b ./L$k 18 0 7 $lg >> L$k.out 2>> L$k.err; done ) &
 done
 wait
