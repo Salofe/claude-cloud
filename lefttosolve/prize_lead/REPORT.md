@@ -187,9 +187,11 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 | Erdos1052.erdos_1052.R3 | Subbarao-Warren finiteness for bounded exponent of 2 + the bound | 39 | sent 19:46 | accepted 19:48 (277 lines), sent |
 | Erdos643.erdos_643.parts.ii.R3 | star lower bound + asymptotic upper bound | 34 | sent 19:47 | accepted 19:48 (60 lines), sent |
 | Erdos396.erdos_396.R1.H2.R3 | refined Kummer criterion (small and large primes apart) + core for k >= 5 | 18 | sent 19:51 | accepted 19:52 (90 lines), sent |
-| Erdos101.erdos_101.R2.H1.R3 | extraction of a barycentric triple system + bounded-ratio core | 22 | sent 19:57 | in progress |
+| Erdos101.erdos_101.R2.H1.R3 | extraction of a barycentric triple system + bounded-ratio core | 22 | sent 19:57 | accepted 20:02 (230 lines), sent |
+| Erdos101.erdos_101.R1.H2.R2 | a curve of degree d contains at most d lines + four-point lines not in the curve | 22 | sent 20:04 | in progress |
 
-- PR numbers for rows 2-5 come from the main session (it files); not yet confirmed to me.
+- PR numbers for rows 2-6 come from the main session (it files); not yet confirmed to me.
+- Slots found taken when I looked (20:05): 101.R3.H2 (all three), 101.R1.H1.R2, 101.R2.H1.R2, 396.R1.H2.R2.
 - Speed facts: the default-model Lean workers proved these lemmas in 6-11 minutes each; free reduction slots
   were taken by other accounts within minutes (396 root R2 at 19:27, 396.R1.H2.R2 at 19:31, 101.R2.H1.R2 at
   19:41, all by accounts filing reductions across many nodes).
