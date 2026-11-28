@@ -790,4 +790,5 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   ~3 h merge queue. Search lag: the GitHub title search missed PRs opened 8 min earlier (396 root R2).
 - **E7** A step proof imports only its own reduction module, which imports its ancestors. Lemmas proved inside
   a merged ancestor reduction are therefore usable by name in every descendant step: never design an H1 that
-  restates one (one line for every rival), and do look there for infrastructure when proving a descendant.
+  restates one (one line for every rival). Whether we may call such a rival lemma by name in our own step
+  proofs is a question for the user (the no-copying rule): do not do it without asking.
