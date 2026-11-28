@@ -553,3 +553,21 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   33 integer solutions with 4 parts (none in coprime prime powers) and 674 with 5 parts (only 3, 5, 7, 13, 64).
 - Not feasible, stated plainly: the uncontested 22-point Melchior step on Erdős 101 (needs Euler's formula for
   line arrangements, absent from Mathlib) and the open cores themselves.
+
+### 23:47 UTC: classification lemmas for Erdős 1052 (the user's steer towards non-trivial work)
+- Both builds started at 23:31 were accepted within 11 minutes and handed to the main session:
+  * node Erdos1052.erdos_1052.R3.H2.R1.H2 (open half of our #45050), pair R1: H1 = no unitary perfect number
+    has exactly four distinct prime factors (607-line proof; 33 integer solutions of the equation, none
+    pairwise coprime prime powers); staged at the top of the main session's firing list.
+  * one level down, pair for ...R1.H2.R1.H2: H1 = the only unitary perfect number with exactly five distinct
+    prime factors is 87360 (402 lines; certified search over 674 integer solutions with decide +kernel in
+    about 6,000 loop steps; pairwise coprimality alone excludes the other 673).
+- Checked by exhaustive search before building further: with six parts the equation has 39,849 integer
+  solutions (largest entry 2^32 - 1), none pairwise coprime, in 1,932,573 loop steps; so no unitary perfect
+  number has exactly six distinct prime factors, and the same certified search can prove it in chunks.
+- Started: pair R2 for the same node (4 or 5 prime factors gives 87360; assembly of accepted proofs) and pair
+  R3 (4 to 6 prime factors gives 87360; needs the six-part search). The three lemmas are nested; told the main
+  session so, and to fire the strongest ready one first.
+- The main session's firing list holds 12 staged pairs; its pipeline fired once already (its Erdős 142 pair,
+  filed within about 60 s of the parent's merge, uncontested). Its next prebuild round takes only H1s that are
+  genuine theorems.
