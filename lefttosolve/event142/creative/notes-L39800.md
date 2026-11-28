@@ -10,3 +10,8 @@ Paper proof. eta = 3 tau / 256, N = 0. Hypothesis NonCollinearFor 5 unused.
 3. Prune: V0' = points of colour 0 with rainbow-degree >= eta|V|; A = rainbow lines whose colour-0 point is in V0'.
    Lines through a point of V0 meet V0 only there, so degrees in V0' are unchanged, and the lost lines number
    < |V| * eta |V|. So |A| >= (3tau/128 - eta)|V|^2 = eta |V|^2.
+
+## Status
+ACCEPTED by tools/check.sh (verdict accepted, axioms propext/Classical.choice/Quot.sound, ~25 s compile, ~250 lines).
+File: lefttosolve/event142/snipes/Erdos101.erdos_101.R3.H2.R1.H1.lean. Lessons: in the generic counting lemma take
+[DecidableEq ι] as an argument, or the Fintype (ι -> Fin 4) instance mismatches the use site and `exact` times out.

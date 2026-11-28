@@ -6,3 +6,6 @@ Erdos1052.erdos_1052.R2.H1.R2.H1 | reduction #40434 | SKIPPED_OPEN_CORE | unifor
 Erdos1052.erdos_1052.R2.H1.R2.H2 | reduction #40434 | SKIPPED_OPEN_CORE | uniform bound on exponents of repeated odd primes over all unitary perfect n; open, no elementary bound known
 Erdos101.erdos_101.R2.H1.R2.H1 | reduction #40245 | ACCEPTED | random 4-colouring averaging: each 4-point line is rainbow for 24/256 of colourings, rho = 3*delta/32, N = 0
 Erdos101.erdos_101.R2.H1.R2.H2 | reduction #40245 | SKIPPED_OPEN_CORE | bounded Menelaus-ratio set on a dense rainbow subfamily is the structural core of Erdos 101 (4-rich lines o(n^2))
+Erdos101.erdos_101.R3.H2.R3.H1 | reduction #40754 | SKIPPED_OTHER | true (linesWithPointsFor k = exactly k points; Melchior t2>=3+t4 gives t4<=t2<=Kn) but needs Melchior/Euler-formula line-arrangement theory absent from Mathlib; not doable in timebox
+Erdos101.erdos_101.R3.H2.R3.H2 | reduction #40754 | SKIPPED_OPEN_CORE | triangle-count bound in the many-ordinary-lines regime (t4 can be ~n^2 there); restates the Erdos 101 difficulty via triangle removal
+Erdos101.erdos_101.R3.H2.R1.H1 | reduction #39800 | ACCEPTED | long proof
