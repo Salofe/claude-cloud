@@ -175,6 +175,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - After proving a step, scan siblings for reuse of the same core (check rivals first).
 - Write notes.md during every attack (with an "if someone resumes" section) and copy it to lefttosolve/moonshots/.
 - Resumable: Erdős 470 R2.H2 search tree (if rivals fail); Erdős 1 a(9) needs ~40 leaf files, not one file.
+- Event plays ranked (E12-E16): own reduction with a real lemma on a free slot (hand the reduction over the second it
+  passes; a slot was lost by 4 min) > sub-reductions of our own pending cores (no race) > snipes (rivals pre-file in ~10 min).
 - Site events can pay cash by points (28-29 Nov: $10,000 over Erdős 142/1052/396/101/643 steps): read lefttosolve.com/join.txt at
   session start. There, provable steps get rival proofs in ~30 min; what pays is our own reduction (free slot, real lemma H1,
   open core H2) with the H1 proof ready before the reduction merges (~3 h queue). LEARNINGS E2-E5; Erdős 50 dead end: E1.
@@ -204,7 +206,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   blob-less clone. GitHub search caps at 1,000 results: query in 30-min `created:` windows, sleep 2-2.5 s.
 - Every check-in: list new PRs; file stuck accepted results; re-file proofs whose statement merged; confirm queued items
   became PRs; reconcile journals with lefttosolve/README.md (merged/lost/waiting); read and update this file; commit+push.
-- Record repo: push only to branch claude/charming-wright-zjra4p; fork: only oma/* branches. Commit untracked work
+- Record repo (PUBLIC: rivals can read every pushed proof; none copied so far, E13): push only to branch
+  claude/charming-wright-zjra4p; fork: only oma/* branches. Commit untracked work
   (a stop hook requires it). Commits carry the session's standard trailers.
 - Scratchpad (/tmp/claude-0/.../scratchpad: oma-check checker, open/ watchers and pools) is EPHEMERAL. Durable copies:
   prize_kit/ (setup, push scripts, overlap_check.py), moonshots/, proofs in lefttosolve/. Copy new tools there.

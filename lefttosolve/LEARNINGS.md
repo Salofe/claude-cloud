@@ -847,3 +847,25 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - **E11** A default-model prover given 50 minutes declared a 250-line averaging proof infeasible after a few
   minutes; the same model with a 150-minute timebox and a derandomization hint finished it in 8 minutes. Do not
   let quick-triage agents decide feasibility of true statements: route "true but long" to a prover at once.
+
+## Prize session, 28 Nov 20:40-21:15 UTC (Fable lead), event learnings E12-E16
+- E12 (high): a free reduction slot was lost by 4 minutes (Erdos1052.erdos_1052.R1.H2.R3: accepted locally 20:49,
+  rival PR #42725 at 20:50:46, second rival 20:54). The reduction must reach the filing session the moment it
+  passes check.sh, before the proof of its lemma is started; the natural split of a step is found by several
+  accounts at once (two rivals had the same Subbarao-Warren idea).
+- E13 (high): the record repo Salofe/claude-cloud is PUBLIC (list_repos, 21:05 UTC). Every pushed proof is
+  readable by rivals from the minute it is pushed. Checked the one suspicious case (rival PR one minute after
+  our push): 2 %, 1 % and 0 % identical substantive lines, so independent work. No evidence of copying so far.
+- E14 (high): proving steps that a rival has already pre-filed is wasted work: rival proof PRs are valid in
+  ~99 % of cases and the no-duplicate rule forbids filing ours. The fallback run gave 2 accepted proofs
+  (R2.H1.R1.H1.R2.H1, R1.H1.R1.H1.R1.H1) that will most likely never be filed. Do not repeat.
+- E15 (medium): snipe pipeline over 28 pending rival reductions (parents 19-45 points): 4 provable steps
+  (all "average over 3-colourings" or simple extraction lemmas, all also found by DPS0340 minutes earlier),
+  10 open cores, 1 true but needing Melchior's inequality (Euler's formula for line arrangements, not in
+  Mathlib). Provable steps of pending reductions are found by the fastest rival within ~10 minutes.
+- E16 (high): the creative splitter (design an honest reduction with a real lemma on a free slot, prove the
+  lemma) produced 3 reductions with proofs in 25 minutes; best yield per agent-hour of everything tried in the
+  event. Sub-reductions of our OWN pending cores have no slot race until the parent merges.
+- Erdős 643 (ii) upper bounds: not provable in a session (Zhang, arXiv:2610.34038, 17 pages of discharging; a
+  rival needed 511 KB of Lean for t = 3; Huang-Ma-Yang, arXiv:2609.37744, needs Baranyai and Hilton-Milner,
+  neither in Mathlib). Lemma lists for a later attempt: lefttosolve/event142/creative/notes-c643.md.
