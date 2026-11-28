@@ -812,3 +812,10 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   101.R1.H2.R2.H1), at the merge of their reduction, one push each. My interpretation (not the user's words):
   this does not cover other PRs or later events; ask again before using it elsewhere. The user did not pick the
   variant that also opens a fresh PR.
+- **U6 (user decision, 28 Nov 20:20 UTC, question dialog in the prize session)** Question: may the same-PR
+  re-run be used for ALL our early proof PRs (proof filed before its statement or reduction, ours or another
+  account's, merged, and rejected only for that reason), offered as "for this event", "standing rule" or "only
+  the six". The user typed their own answer, verbatim: "Do whichever will secure most points now and in the
+  future". My interpretation: standing permission for exactly this mechanism (one-line comment push to the same
+  PR at the merge, new PR only as a fallback). It does not lift the other rules (no empty commits, no
+  close/reopen, no CI kicks in other situations).
