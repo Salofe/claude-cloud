@@ -361,3 +361,15 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   desktop. Preliminary until the agent's final report. A GPU does not help (the program is a CPU sieve).
 - New watcher: lefttosolve/prize_kit/mon/watch_event_steps.py reports new or newly solved steps worth 15+ in
   the event trees (new valuable steps appear only when a reduction merges, ours included).
+
+### 21:42 UTC: every lemma step of ours is contested
+- The main session did not file our proof of the #43705 lemma: two rivals filed proofs of that step within 6
+  minutes of the reduction (Mapika #43817, valid; DPS0340 #43830, invalid), and the no-duplicate rule applies.
+  Ours is a conditional fallback. Loss: about 5 points. Rule from now on: reduction and proof are handed over
+  together.
+- Exact-title search at 21:41: DPS0340 has a proof PR on each of our seven lemma steps (#42599, #42333, #43405,
+  #42620, #42347, #42356, #42390), all filed 20:40-21:17, all with higher numbers than ours. Under the merger's
+  rule (oldest PR number first among completed CI runs) ours win if our re-run at the reduction's merge
+  completes in the same batch; they lose if the rival's re-run completes one batch earlier. About 180 of the
+  ~250 potential points depend on these seven races. The main session has the list and was asked to put these
+  re-runs ahead of everything else.

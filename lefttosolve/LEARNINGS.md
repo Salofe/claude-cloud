@@ -896,3 +896,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   before their reductions merged (19:47-20:21) were never re-run and lost to rivals. Fixed: ls-tree also lists
   reductions/; merged steps pre-seeded into seen.txt. Lesson: test every watcher branch end to end with a known past
   event (dry run) before relying on it; audit step_waits vs main at every check-in.
+
+- E18 (high, 21:35-21:42 UTC): rivals pre-file proofs of the H1 of NEW event reductions within about 5 minutes
+  (our #43705, filed ~21:29: Mapika #43817 at 21:35:19, valid; DPS0340 #43830 at 21:35:43, invalid in our
+  checker; our own proof reached the filing session at 21:31 but was not filed before them and is now blocked by
+  the no-duplicate rule). And DPS0340 has pre-filed a proof on every one of our seven lemma steps (ours/theirs:
+  #40272/#42599, #41143/#42333, #41142/#43405, #41144/#42620, #41424/#42347, #41646/#42356, #42200/#42390).
+  Ours are older, so they win whenever both CI runs are complete in the same merger batch; the same-PR push at
+  the reduction's merge decides. Rules: (1) hand over a reduction only together with its accepted H1 proof and
+  file both back to back; (2) at the merge of one of our reductions the proof re-run goes before everything else.
