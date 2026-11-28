@@ -706,3 +706,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   A396102, A071713, A094076, A165372, A049980, A273766, A077625, A082382, A084199, A282289, A072061, A130091,
   A183897, A184540, A252505, A219810, A207390, A208065; adapted A223616 (#32790). Rivals beat us on A273789,
   A071713, A094076 by 10-73 s.
+
+## R29 Verify a prize target on the SITE before assigning it (28 Nov 16:50 UTC, high confidence)
+- I sent Fable to Erdős 710 from the R26 literature notes. The user spotted that it is not on the site's prize list:
+  proofs/Erdos710.erdos_710.lean was merged on 27 Nov (marcusbuffett #7288, value placeholder) and the prize is ₹2000
+  (rupees, about $24). erdosproblems.com still lists 710 as open (2 unverified forum proof claims), but that is worth 0
+  site points. Corrected Fable the same turn.
+- Target list = catalog ids with a prize, kind open and no proofs/<id>.lean on main: 72 at 16:45 UTC (top: Erdos142
+  variants $10000; Erdos20, 30, 1191, 592, 687, 64 $1000). Odd states worth a look first: 147 janzer_conjecture
+  "disproved (Lean)", 19 "decidable", 64 and 107 "falsifiable".
