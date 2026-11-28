@@ -86,7 +86,7 @@ for primes >= 19 only):
 
 Two additions that c396's notes do not have:
 1. Seven is the maximum for any quadratic family: an 18-term arithmetic progression D0 + delta*i contains at
-   most 7 squares for every delta <= 4000 (apsq.py in the scratch folder; the maximum is always the
+   most 7 squares for every delta <= 4000 (apsq.py in this folder; the maximum is always the
    pentagonal pattern {0,1,2,5,7,12,15}, delta = 24 t^2). So no better one-parameter quadratic family exists.
 2. The triangular family n = (m^2 - 1)/8 (m odd; split shifts {0,1,3,6,10,15}, n - T_k =
    (m - 2k - 1)(m + 2k + 1)/8) uses the same integer sieve. Measured at m = 1.7e7 (1e5 samples): split shifts
