@@ -62,61 +62,61 @@ Every unsolved leaf restates a bound that is open for k >= 4:
   /root/oma/.oma/shared/cert396.py: n0 with k=17 fails at 39679 and 12013892699; n0+1 fails at
   51774937763).
 - R1.H2.R1.H3 (12 pts): the induction step is the open conjecture.
-- See section 2 for the search idea and its measured cost.
+- See section 2 (sibling c396 is running the search; no witness as of 21:45 UTC).
 
-## 2. k = 17 witness: the "pentagonal family" (new idea, measured, NOT run to completion)
+## 2. k = 17 witness: the pentagonal family (same idea as sibling agent c396; independent check)
 
-Any n is allowed, not only the smallest. Take n = (m^2 - 1)/24 with gcd(m, 6) = 1. Then
-n - i = (m^2 - (1 + 24 i))/24, and for i in {0, 1, 2, 5, 7, 12, 15} (1 + 24 i = s^2,
-s in {1, 5, 7, 11, 13, 17, 19}) it factors as (m - s)(m + s)/24. So 7 of the 18 shifts are products of two
-numbers of size about sqrt(n). No quadratic family does better (squares in an 18-term progression:
-difference 24 gives 7, difference 8 gives 6, squares give 5).
+IMPORTANT: sibling agent c396 had the same idea earlier, implemented the full staged search
+(creative/pent396v3.c, running in creative/run on 2 cores, notes-c396.md) and is building the Lean
+certificate generator (gen396_18.py). I found this only after my own measurements, so the numbers below
+are an independent confirmation. I did NOT start a second search (the machine is full).
 
-Measured (pent_stats.c, m near 3e7, 100000 samples; pent_struct.c, m near 3e9, 6e6 samples), Kummer test
-for primes >= 19 only:
-- structured shift passes with probability 0.417 (0.428 at m = 3e9); all 7 pass: 7.2e-4 (7.9e-4);
-  they are negatively correlated (independent would give 2.2e-3).
-- unstructured shift passes with probability 0.097-0.110 (generic n: 0.124). The 11 unstructured shifts
-  behave independently (histogram matches Binomial(11, 0.104) up to 7 passes) and are independent of the
-  structured ones. Product of the 11 measured rates: 1.56e-11.
-- best residue classes of m mod 288 reach 2.1e-3 for the structured part (2.7 times the average).
-- estimated witness density: about 1e-14 per m before the primes <= 17 (generic n: 0.124^18 = 5e-17 per
-  n). So about 1e14 values of m, i.e. m up to 3e14 and n near 4e27 (92 bits).
+Family: n = (m^2 - 1)/24, gcd(m, 6) = 1. Then n - i = (m^2 - (1 + 24 i))/24 and for
+i in {0, 1, 2, 5, 7, 12, 15} it splits as (m - s)(m + s)/24, s in {1, 5, 7, 11, 13, 17, 19}.
 
-Cost: the linear forms are the integers m +- s, so one ordinary segmented sieve to 2e7 handles the
-structured shifts; survivors (below 1e-3) need partial factorisation of eleven 92-bit numbers
-(Miller-Rabin on the cofactor, then rho). Realistic 1e-7 s per m, hence about 1e7 core-seconds
-(100+ core-days) per expected witness. The plain 64-bit sieve of the literature (3e9 candidates/s on
-16 threads) needs about 1e17 candidates, a year on such a machine. The family is a 20-40x saving, not
-enough for this session: on 2 shared cores for 2 hours the chance of a hit is below 1e-3, so I did not
-launch it.
+Measured by me (pent_stats.c at m = 3e7, 1e5 samples; pent_struct.c at m = 3e9, 6e6 samples; Kummer test
+for primes >= 19 only):
+- split shift passes with probability 0.417 (0.428 at 3e9); all 7 pass: 7.2e-4 (7.9e-4) -- negatively
+  correlated (independent would be 2.2e-3). c396 measured 8.25e-4 .. 1e-3.
+- generic shift: 0.097-0.110 (generic n: 0.124); the 11 generic shifts match Binomial(11, 0.104) up to 7
+  passes and are independent of the split ones. Product of the 11 rates: 1.56e-11 (c396: 2.2e-11, with a
+  pairwise correction 0.67).
+- witness density about 1e-14 per m, so about 1e14 candidates; c396's cost figure is 35-45 core-days per
+  expected witness on this VM. I agree with the order of magnitude.
 
-Hardware question (for the orchestrator's answer to the user): Lean checking is single-threaded per
-file and memory-bound (Mathlib import 6-7 GB), a GPU does not help it at all. More cores and RAM would
-let more Lean jobs run side by side (we are limited to one at a time here). The only place where raw
-compute would buy points is this k = 17 search: with the pentagonal family about 3 weeks on 16 cores
-per expected witness; a GPU port of the sieve is possible in principle but is a project of its own.
+Two additions that c396's notes do not have:
+1. Seven is the maximum for any quadratic family: an 18-term arithmetic progression D0 + delta*i contains at
+   most 7 squares for every delta <= 4000 (apsq.py in this folder; the maximum is always the
+   pentagonal pattern {0,1,2,5,7,12,15}, delta = 24 t^2). So no better one-parameter quadratic family exists.
+2. The triangular family n = (m^2 - 1)/8 (m odd; split shifts {0,1,3,6,10,15}, n - T_k =
+   (m - 2k - 1)(m + 2k + 1)/8) uses the same integer sieve. Measured at m = 1.7e7 (1e5 samples): split shifts
+   pass at 0.51-0.53 each, all 6 jointly 2.5e-3 (3.0e-3 at m = 3e9, 6e6 samples), generic shifts
+   0.096-0.111, product of the 12 generic rates 1.7e-12. Density 4e-15 per odd m, i.e. about 57% of the
+   pentagonal yield per sieved integer. Scanning both families on one sieve should give about 1.5x.
+   (Families with difference 120 and 12 would add roughly 20% and 10% more by the same estimate; not measured.)
 
-If someone resumes the search: (1) segmented sieve over integers with factor lists for primes > 2^11 and
-the large cofactor; (2) per m: Kummer test of the 14 linear forms with 128-bit n, early abort;
-(3) survivors: trial-divide m^2 - D_i (D_i = 73, 97, 145, 193, 217, 241, 265, 313, 337, 385, 409) using
-square roots of D_i mod p, Miller-Rabin on the cofactor (reject if prime and > sqrt(2n)), rho for the
-rest; (4) final exact check of primes <= 17; (5) the Lean certificate needs Pratt/Lucas certificates
-because the primes go up to sqrt(2n) = 9e13 (norm_num trial division is too slow there); gen-e396c.py
-handles everything else.
+Rejected on paper: Balog-Wooley binomials n = c x^d (exponents for different shifts must be pairwise
+coprime, so d is a product of about 17 primes); CRT forcing of small factors (gain about M^0.08 for a
+modulus M); cubic and quartic families (too few candidates below a factorable size, and the measured
+linear-times-quadratic pass rate cannot beat 7 split shifts); simultaneous pentagonal and triangular
+(Pell equation, a few dozen candidates); lifting the k = 16 witness with a digit-preserving modulus
+(cofactors of 260 digits).
 
-Other structures tried on paper and rejected: Balog-Wooley binomials n = c x^d (the exponents attached
-to different shifts must be pairwise coprime, so d is about the product of 17 primes); CRT forcing of
-small factors (gain M^0.08 for modulus M); polynomial families of degree 4 or higher (only n^(1/4)
-candidates below n, the unstructured shifts cannot be factored); simultaneous square/pentagonal forms
-(Pell equations, too sparse); lifting a k = 16 witness by a modulus that preserves its digits (cofactors
-of 260 digits).
+Hardware question (for the orchestrator's answer to the user): Lean checking is single-threaded per file
+and memory-bound (Mathlib import 6-7 GB); a GPU does not help it. More cores and RAM would only let
+several Lean jobs run side by side. The one place where compute buys points is this search: about
+40 core-days per expected witness with the current program (perhaps 25 with the triangular family added),
+so a 16-core desktop would need a day or two; this VM gives well under 1% per session. A GPU port of the
+sieve is possible in principle but is a separate project.
 
 ## 3. Files in this folder
 - notes-cx.md: this file.
 - pent_stats.c: per-shift pass rates in the pentagonal family and a generic baseline
   (`gcc -O2 pent_stats.c -o pent_stats; ./pent_stats 30000000 100000`, 55 s).
 - pent_struct.c: structured-shift pass rate by residue class (`./pent_struct 3000000000 6000000 288`, 10 s).
+- tri_stats.c, tri_struct.c: the same two programs for the triangular family n = (m^2 - 1)/8
+  (the first output line of tri_stats still says "/24"; it is /8).
+- apsq.py: maximum number of squares in an 18-term arithmetic progression.
 - wit396.py: stand-alone Kummer check of a candidate witness (no dependencies).
 
 ## 4. If someone resumes
@@ -124,4 +124,4 @@ of 260 digits).
 - New steps appear only when reductions merge; none appeared between 21:23 and 21:41. Re-run the step
   refresh and look for steps older than 30 minutes with no pull request titled exactly with the step id.
 - The only target with a known finite route to points is the k = 17 witness (12 pts, first ever);
-  it needs the compute of section 2.
+  it needs the compute of section 2 and is owned by sibling c396 (creative/run, notes-c396.md).

@@ -373,3 +373,18 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   completes in the same batch; they lose if the rival's re-run completes one batch earlier. About 180 of the
   ~250 potential points depend on these seven races. The main session has the list and was asked to put these
   re-runs ahead of everything else.
+
+### 21:50 UTC: watcher bug found on the main side, backup watcher, a slot lost while holding
+- My list of the rival's seven pre-filed proofs led the main session to a bug in its step watcher: it looked for
+  reductions/<id>.lean in a listing that only contained statements/ and proofs/, so no step re-run had ever
+  fired. Cost so far: 9 Erdős 142 steps (46 points) that had been pre-filed before their reductions merged.
+  Fixed at 21:48 (20 s polling, all seven lemma steps plus #43258 and #43521 registered).
+- Backup from my side: lefttosolve/prize_kit/mon/watch_our_reductions.sh checks upstream main every 30 s for
+  our ten reduction files and the heads of our nine proof PRs; it reports MERGED, RERUN and STALE (no re-run
+  120 s after a merge), and on STALE I alert the main session.
+- Second Erdős 142 pair (R1.H2.R2.H1.R3.H2.R3, transfer of a colouring from Z/pZ to an interval, 5 points per
+  step): reduction accepted 21:42:37, proof 21:46:37; another account took the last slot at 21:46:33 (#44058),
+  so nothing can be filed. Holding a reduction for its proof costs the slot when the proof takes minutes; filing
+  it without the proof costs the lemma. Only pairs that are complete within a minute or two are safe.
+- Checked again for copying (the rival's PR came minutes after our push, for the second time with this
+  account): 0% and 4% identical lines. Independent work.
