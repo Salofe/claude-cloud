@@ -881,3 +881,9 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   without knowing they were the same agent. TaskStop on the workflow interrupts one tool call of the copies but
   does not end them; stop a copy with TaskStop on its agent id. Rule: to change a running workflow agent's
   brief, stop the workflow and relaunch with the new brief; message an agent only after it has handed back.
+
+- E10 (28 Nov 21:34 UTC, high): reduction #37679 merged 20:21 but our pre-filed step PR #40778 (5 pts) got no re-run
+  (pre-samepr watcher era; READY path not acted on). Found by auditing step_waits vs main at 21:30; samepr pushed then.
+  Audit at every check-in: for each step_waits line whose reduction is on main and step unproved, require samepr_done
+  or a -p2 PR; also byte-compare the merged reduction (39213 lost: Goidelg's #37643 version merged, not DPS0340's).
+  Event tally 21:30: 43 PRs, 0 merged, 9 e142 steps (46 pts) lost to earlier rival merges, ~175 pts own H1s pending.
