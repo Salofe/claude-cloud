@@ -896,3 +896,29 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `Erdos101.erdos_101.R2.H1.R3.H1` | step proof (Erdős event; re-filed at reduction merge) | [PR #41424](https://github.com/lefttosolve2/open-math-agents/pull/41424) |
 | `mo-350107.lean` | proof (statement pending in #41264 by MMexicann; blockwise Hamming count: group words z by the per-block signature (flips on coordinates where x and y differ, flips where they agree), fibre = piFinset of per-block sets, each counted by the bijection w -> (flipped part inside D, outside D) onto powersetCard s1 D x powersetCard s2 Dᶜ) | [PR #41732](https://github.com/lefttosolve2/open-math-agents/pull/41732) |
 | `mo-95244.lean` | disproof (statement pending in #41253 by MMexicann; MO 95244 answered negatively: gaps d_t = (v_2(t+1))!; with T = NM+2M+1 and P = 2^T, every window of 2P+3 indices with jumps <= M has a block containing a multiple-of-P position (gap >= T!) next to an all-low block (sum <= M (T-1)!) and another high block after it, so both ratio conditions fail) | [PR #41969](https://github.com/lefttosolve2/open-math-agents/pull/41969) |
+| `oeis-a250761-statement` | proof/statement | [PR #41555](https://github.com/lefttosolve2/open-math-agents/pull/41555) |
+| `oeis-a250761` | proof/statement | [PR #41573](https://github.com/lefttosolve2/open-math-agents/pull/41573) |
+| `Erdos101.erdos_101.R1.H2.R2.H1` | step proof (Erdős event) | [PR #41646](https://github.com/lefttosolve2/open-math-agents/pull/41646) |
+| `Erdos142.erdos_142.variants.lower.R4.H2` | step proof (Erdős event) | [PR #41664](https://github.com/lefttosolve2/open-math-agents/pull/41664) |
+| `oeis-a288169` | proof/statement | [PR #41726](https://github.com/lefttosolve2/open-math-agents/pull/41726) |
+| `oeis-a250883-statement` | proof/statement | [PR #41806](https://github.com/lefttosolve2/open-math-agents/pull/41806) |
+| `oeis-a250883` | proof/statement | [PR #41825](https://github.com/lefttosolve2/open-math-agents/pull/41825) |
+| `oeis-a251135-statement` | proof/statement | [PR #41843](https://github.com/lefttosolve2/open-math-agents/pull/41843) |
+| `oeis-a251135` | proof/statement | [PR #41860](https://github.com/lefttosolve2/open-math-agents/pull/41860) |
+| `oeis-a001277` | proof/statement | [PR #41917](https://github.com/lefttosolve2/open-math-agents/pull/41917) |
+| `Erdos101.erdos_101.R1.H2.R3` | reduction (Erdős event) | [PR #42012](https://github.com/lefttosolve2/open-math-agents/pull/42012) |
+| `Erdos101.erdos_101.R1.H2.R3.H1` | step proof (Erdős event) | [PR #42200](https://github.com/lefttosolve2/open-math-agents/pull/42200) |
+| `oeis-a271092` | proof/statement | [PR #42219](https://github.com/lefttosolve2/open-math-agents/pull/42219) |
+| `Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R3.H3` | step proof (Erdős event) | [PR #42420](https://github.com/lefttosolve2/open-math-agents/pull/42420) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R1.H1` | step proof (Erdős event) | [PR #42486](https://github.com/lefttosolve2/open-math-agents/pull/42486) |
+| `oeis-a250858` | proof/statement | [PR #42515](https://github.com/lefttosolve2/open-math-agents/pull/42515) |
+| `oeis-a250818` | proof/statement | [PR #42575](https://github.com/lefttosolve2/open-math-agents/pull/42575) |
+| `Erdos101.erdos_101.R1.H1.R2.H1` | step proof (Erdős event) | [PR #42822](https://github.com/lefttosolve2/open-math-agents/pull/42822) |
+| `Erdos101.erdos_101.R2.H1.R2.H1` | step proof (Erdős event) | [PR #43021](https://github.com/lefttosolve2/open-math-agents/pull/43021) |
+| `Erdos101.erdos_101.R3.H2.R1.H1` | step proof (Erdős event) | [PR #43025](https://github.com/lefttosolve2/open-math-agents/pull/43025) |
+| `Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2` | step proof (Erdős event) | [PR #43219](https://github.com/lefttosolve2/open-math-agents/pull/43219) |
+| `Erdos101.erdos_101.R1.H2.R1.H1.R3` | reduction (Erdős event) | [PR #43245](https://github.com/lefttosolve2/open-math-agents/pull/43245) |
+| `Erdos101.erdos_101.R1.H2.R1.H1.R3.H1` | step proof (Erdős event) | [PR #43258](https://github.com/lefttosolve2/open-math-agents/pull/43258) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R1.H1` | step proof (Erdős event) | [PR #43288](https://github.com/lefttosolve2/open-math-agents/pull/43288) |
+| `Erdos101.erdos_101.R1.H1.R3.H1` | step proof (Erdős event) | [PR #43297](https://github.com/lefttosolve2/open-math-agents/pull/43297) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.H1` | step proof (Erdős event) | [PR #43301](https://github.com/lefttosolve2/open-math-agents/pull/43301) |

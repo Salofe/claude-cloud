@@ -5,6 +5,11 @@
    gh api -X GET search/issues -f q='repo:lefttosolve2/open-math-agents is:pr author:Salofe in:title <id>' --jq '.items[] | "#\(.number) \(.title)"'
    If the branch exists or Salofe already has a PR titled <id> (or <id>-pN), do NOT push or open anything: report that
    PR (submitted=true with its URL, or the branch name) and stop. Never force-push an existing oma/* branch.
+0b. RIVAL PRE-FILED PROOF (added 28 Nov 21:15, user no-duplicates rule): if another account has an OPEN PR titled exactly
+   <id> that carries proofs/<id>.lean, fetch it into a private ref (git -C <prrepo> fetch -q --filter=blob:none --depth 1
+   origin +pull/<n>/head:refs/chk/<n>), put it at oma-check/proofs/<id>.lean (save ours first, restore after) and run
+   tools/check.sh on it to judge VALIDITY ONLY (never read it for ideas). If it is accepted, do NOT file ours: report
+   skipped ("valid rival proof #<n>"). File only if every rival proof file fails the checker or none exists.
 1. Confirm the problem is still unsolved upstream:
    git -C /home/user/guillaumebaud-coder/open-math-agents fetch -q --depth 1 origin +HEAD:refs/sub/head && git -C /home/user/guillaumebaud-coder/open-math-agents cat-file -e refs/sub/head:proofs/<id>.lean && echo SOLVED  (never reset or check out in that shared clone)
    (also check reductions closing the parent: a parent closes automatically when all its R<n>.H<k> steps are in proofs/)
