@@ -444,3 +444,13 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Three Erdős 101 reductions by other accounts merged at about 22:16 (#39800, #40105, #40245); our fallback
   proofs of their H1 steps (#43025, #42822, #43021) are on the main session's watcher behind the rival's older
   ones (#42289, #42301, #42309).
+
+### 22:19 UTC: Erdős 643 (ii) closed by others
+- The site marks Erdős 643 (ii) as solved since 22:17 UTC: the last open step of the first reduction (R1.H2,
+  the t >= 4 bound) received a proof from DPS0340, so the root closes through reduction R1. Our 643 subtree
+  (reduction #40718, lemma proof #41142, sub-reduction R3.H2.R1 and its proof) is worthless from now on. Loss:
+  45 site-only points of potential (643 had been withdrawn from the event pot at 20:20, so no event points).
+  The main session was told to drop the 643 items from its queue.
+- Potential event points still in play, own estimate: 37 banked; lemma races 39 + 18 + 22 + 22 + 22 = 123;
+  sub-reduction pairs 18 + 18 + 19 + 19 = 74; main session's own pairs 11 + 4; new 396 pairs in the making
+  18 + 9. The 396 search adds 12 if it hits.
