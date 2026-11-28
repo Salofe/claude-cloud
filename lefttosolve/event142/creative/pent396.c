@@ -73,10 +73,10 @@ static void stage2(u64 s,int c){ cnt_c++;
   u128 n=((u128)s*s-1)/24+c; u128 n2=2*n;
   int issplit[18]; memset(issplit,0,sizeof issplit); for(int i=0;i<7;i++){ int j=JW[i]+c; if(j<18) issplit[j]=1; }
   // trial division info: for each small prime, the shift it divides
-  u32 lst[18][12]; int ln[18]; memset(ln,0,sizeof ln);
+  u32 lst[18][16]; int ln[18]; memset(ln,0,sizeof ln);
   for(int i=0;i<nsp;i++){ u32 p=sp_p[i]; u64 q=(u64)((double)s*sp_inv[i]); long long x=(long long)(s-q*p); if(x<0) x+=p; else if(x>=p) x-=p; if(x<0||x>=p){ x=s%p; }
-    u64 r=(( (u64)x*x+p-1)%p*sp_i24[i]+c)%p; if(r<(u64)K && !issplit[r] && ln[r]<12) lst[r][ln[r]++]=p; }
-  u128 cof[18]; int pend[18]; int npend=0; int npass_exact=0;
+    u64 r=(( (u64)x*x+p-1)%p*sp_i24[i]+c)%p; if(r<(u64)K && !issplit[r] && ln[r]<16) lst[r][ln[r]++]=p; }
+  u128 cof[18]; int pend[18]; int npend=0; int npass_exact=0; int ngen=0; for(int j=0;j<K;j++) if(!issplit[j]) ngen++;
   for(int j=0;j<K;j++){ if(issplit[j]) continue; u128 N=n-j; u128 C=N;
     static const int tiny[7]={2,3,5,7,11,13,17}; for(int a=0;a<7;a++) while(C%tiny[a]==0) C/=tiny[a];
     for(int a=0;a<ln[j];a++){ while(C%lst[j][a]==0) C/=lst[j][a]; }
@@ -88,7 +88,7 @@ static void stage2(u64 s,int c){ cnt_c++;
     if(C<(u128)SPLIM*SPLIM || is_prime128(C)){ // C is prime
       if((u128)C*C>n2) return; if(carries128(C,n)<1) return; continue; }
     cof[npend]=C; pend[npend]=j; npend++; }
-  if(measure){ hist_pass[npass_exact]++; if(npass_exact<K-7 && npass_exact<11) return; }
+  if(measure){ hist_pass[npass_exact]++; if(npass_exact<ngen) return; }
   cnt_cheap++;
   // rounds of bounded-effort factoring on the pending shifts
   static const u64 caps[4]={1<<9,1<<13,1<<18,(u64)1<<34};
@@ -102,7 +102,7 @@ static void stage2(u64 s,int c){ cnt_c++;
 static u64 *Rarr; static u32 (*mp)[4]; static unsigned char *mcnt; static u64 Y0;
 static inline int check_form_prime(u64 p,int e,u64 y,u64 yp,int sgnplus,int w,u128 n2){
   if(e==1){ u64 sig=y/p; u64 a=sig%6; a=(a*a)%6; u64 sixp=6*p; u64 b=(sig*(u64)w)%sixp; u64 X6=a*p+(sgnplus?b:sixp-b); if(X6>=sixp) X6-=sixp;
-    if(X6>3*p) return 1; if((u128)p*p*p>n2) return 0; }
+    if(X6>3*p) return 1; if((u128)p*p>n2/p) return 0; }
   u128 m=((u128)y*yp/6)/p; int cnt=0; u128 q=p; while(q<=n2/p){ u128 r=m%q; if(2*r>q) cnt++; q*=p; } return cnt>=e; }
 static inline int form_ok(u64 y,u64 yp,int sgnplus,int w,u128 n2){ u64 i=y-Y0; u64 R=Rarr[i]; R>>=__builtin_ctzll(R); while(R%3==0) R/=3;
   int k=mcnt[i]; u64 ps[5]; int es[5]; 
@@ -146,7 +146,7 @@ int main(int argc,char**argv){
         int any=0; for(int c=0;c<3;c++) if((cmask>>c&1)&&((pm&need[c])==need[c])){ any=1; stage2(s,c); } cnt_st1+=any; }
     }
     // rewind next pointers for the overlap of 19+ entries: next segment starts at yend-20
-    u64 ny=yend-20; if(yend>=ye) break;
+    u64 ny=yend-19; if(yend>=ye) break;
     for(u64 i=0;i<ni;i++){ u64 q=it_q[i]; while(it_next[i]>=ny+q) it_next[i]-=q; if(it_next[i]<ny) it_next[i]+=q; }
     y0=ny; seg++;
     if((seg&63)==0){ time_t now=time(0); if(now-tl>=60){ tl=now; FILE*f=fopen(fn,"w"); if(f){ fprintf(f,"%llu\n",y0); fclose(f); }
