@@ -159,3 +159,23 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   Erdős 50. (M) needs a pointwise upper bound for sqrt(Q)-smooth kernels in windows of length 1/Q (exactly half
   of the window mass is nu_{sqrt Q} of the window); Brun-Titchmarsh covers only top primes above sqrt(Q).
   No known method reaches the spacing scale. Verdict: not provable by us; nothing to formalize or file.
+
+## Redirect to the site's 24-hour event (28 Nov, from 19:05 UTC)
+- Verified on lefttosolve.com/join.txt: a sponsor's $10,000 is split in proportion to accepted points on Erdős
+  #142, #1052, #396, #101, #643 (ii), PRs opened 17:00 UTC 28 Nov to 17:00 UTC 29 Nov. This is the only
+  reachable prize money, so the prize session now works on it; the main session files.
+- Triage of all 139 open event steps (1,173 points): every step that is provable already had rival proof PRs
+  (often within 30 minutes); the rest are as hard as the open problems. Erdős 396 with k = 17 is unclaimed but
+  needs a witness beyond the current record (a(16) = 2.0e19, found after months of search).
+- Play chosen: our own reductions on targets with a free slot, each with one real lemma that we prove.
+  * Erdos396.erdos_396.R2 (Kummer carry criterion + arithmetic core): reduction and proof of H1 both ACCEPTED
+    by the official checker at 19:30 UTC; handed to the main session for filing. Step value 37.
+  * Erdos1052.erdos_1052.R3 (Subbarao-Warren finiteness for bounded exponent of 2 + the bound): reduction
+    accepted by the checker, HELD until our proof of H1 passes (others have the machinery and would take the
+    step). Step value 39. Proof in progress.
+  * Erdos643.erdos_643.parts.ii.R3 (star lower bound + asymptotic upper bound; value 34) and
+    Erdos396.erdos_396.R1.H2.R3 (refined Kummer criterion; value 18): in progress.
+  * Dropped: a second 1052 reduction through "bounded number of prime factors", because that lemma is already a
+    named theorem inside the merged reduction R1 that its step proofs would import: one line for anyone.
+- Honest odds: these lemmas are easy enough that accounts watching pending reductions can have proofs ready at
+  merge; I expect to win about half of the races. Files: lefttosolve/event142/.
