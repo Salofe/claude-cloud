@@ -856,3 +856,41 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `oeis-a077866-p2` | re-file at statement merge | [PR #38486](https://github.com/lefttosolve2/open-math-agents/pull/38486) |
 | `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H3.R3.H1` | proof | [PR #38889](https://github.com/lefttosolve2/open-math-agents/pull/38889) |
 | `oeis-a224043` | proof (statement #35330 by ppleskov, merged before filing; accepted by local check.sh) | [PR #41037](https://github.com/lefttosolve2/open-math-agents/pull/41037) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R3.H2` | step proof (Erdős event; re-filed at reduction merge) | [PR #38976](https://github.com/lefttosolve2/open-math-agents/pull/38976) |
+| `oeis-a257948-p2` | re-file at statement merge | [PR #39102](https://github.com/lefttosolve2/open-math-agents/pull/39102) |
+| `oeis-a269658-p2` | re-file at statement merge | [PR #39127](https://github.com/lefttosolve2/open-math-agents/pull/39127) |
+| `Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H1.R2.H2` | step proof (Erdős event; re-filed at reduction merge) | [PR #39213](https://github.com/lefttosolve2/open-math-agents/pull/39213) |
+| `oeis-a268622-p2` | re-file at statement merge | [PR #39217](https://github.com/lefttosolve2/open-math-agents/pull/39217) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H3.R1.H2` | step proof (Erdős event; re-filed at reduction merge) | [PR #39267](https://github.com/lefttosolve2/open-math-agents/pull/39267) |
+| `mo-495545-p2` | re-file at statement merge | [PR #39275](https://github.com/lefttosolve2/open-math-agents/pull/39275) |
+| `oeis-a026200-p2` | re-file at statement merge | [PR #39327](https://github.com/lefttosolve2/open-math-agents/pull/39327) |
+| `mo-107599-p2` | re-file at statement merge | [PR #39343](https://github.com/lefttosolve2/open-math-agents/pull/39343) |
+| `oeis-a141771-p2` | re-file at statement merge | [PR #39349](https://github.com/lefttosolve2/open-math-agents/pull/39349) |
+| `Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H2` | step proof (Erdős event; re-filed at reduction merge) | [PR #39372](https://github.com/lefttosolve2/open-math-agents/pull/39372) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R1.H1.R2.H2` | step proof (Erdős event; re-filed at reduction merge) | [PR #39387](https://github.com/lefttosolve2/open-math-agents/pull/39387) |
+| `oeis-a269103-p2` | re-file at statement merge | [PR #39406](https://github.com/lefttosolve2/open-math-agents/pull/39406) |
+| `oeis-a298793-p2` | re-file at statement merge | [PR #39412](https://github.com/lefttosolve2/open-math-agents/pull/39412) |
+| `mo-460831-p2` | re-file at statement merge | [PR #39425](https://github.com/lefttosolve2/open-math-agents/pull/39425) |
+| `oeis-a070814-p2` | re-file at statement merge | [PR #39442](https://github.com/lefttosolve2/open-math-agents/pull/39442) |
+| `oeis-a233163-p2` | re-file at statement merge | [PR #39494](https://github.com/lefttosolve2/open-math-agents/pull/39494) |
+| `oeis-a227012-p2` | re-file at statement merge | [PR #39528](https://github.com/lefttosolve2/open-math-agents/pull/39528) |
+| `oeis-a233252-p2` | re-file at statement merge | [PR #39564](https://github.com/lefttosolve2/open-math-agents/pull/39564) |
+| `oeis-a236326-p2` | re-file at statement merge | [PR #39619](https://github.com/lefttosolve2/open-math-agents/pull/39619) |
+| `oeis-a239359-p2` | re-file at statement merge | [PR #40074](https://github.com/lefttosolve2/open-math-agents/pull/40074) |
+| `Erdos396.erdos_396.R3` | reduction (Erdős event) | [PR #40138](https://github.com/lefttosolve2/open-math-agents/pull/40138) |
+| `Erdos396.erdos_396.R3.H1` | step proof (Erdős event; re-filed at reduction merge) | [PR #40272](https://github.com/lefttosolve2/open-math-agents/pull/40272) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H2` | step proof (Erdős event; re-filed at reduction merge) | [PR #40560](https://github.com/lefttosolve2/open-math-agents/pull/40560) |
+| `Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H1` | step proof (Erdős event; re-filed at reduction merge) | [PR #40643](https://github.com/lefttosolve2/open-math-agents/pull/40643) |
+| `Erdos1052.erdos_1052.R3` | reduction (Erdős event) | [PR #40713](https://github.com/lefttosolve2/open-math-agents/pull/40713) |
+| `Erdos643.erdos_643.parts.ii.R3` | reduction (Erdős event) | [PR #40718](https://github.com/lefttosolve2/open-math-agents/pull/40718) |
+| `Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R3.H2` | step proof (Erdős event; re-filed at reduction merge) | [PR #40778](https://github.com/lefttosolve2/open-math-agents/pull/40778) |
+| `oeis-a249709-p2` | re-file at statement merge | [PR #40798](https://github.com/lefttosolve2/open-math-agents/pull/40798) |
+| `Erdos396.erdos_396.R1.H2.R3` | reduction (Erdős event) | [PR #40809](https://github.com/lefttosolve2/open-math-agents/pull/40809) |
+| `Erdos142.erdos_142.variants.lower.R2.H1.R2.H1` | step proof (Erdős event; re-filed at reduction merge) | [PR #40877](https://github.com/lefttosolve2/open-math-agents/pull/40877) |
+| `oeis-a247335-p2` | re-file at statement merge | [PR #41109](https://github.com/lefttosolve2/open-math-agents/pull/41109) |
+| `Erdos643.erdos_643.parts.ii.R3.H1` | step proof (Erdős event; re-filed at reduction merge) | [PR #41142](https://github.com/lefttosolve2/open-math-agents/pull/41142) |
+| `Erdos1052.erdos_1052.R3.H1` | step proof (Erdős event; re-filed at reduction merge) | [PR #41143](https://github.com/lefttosolve2/open-math-agents/pull/41143) |
+| `Erdos396.erdos_396.R1.H2.R3.H1` | step proof (Erdős event; re-filed at reduction merge) | [PR #41144](https://github.com/lefttosolve2/open-math-agents/pull/41144) |
+| `Erdos101.erdos_101.R2.H1.R3` | reduction (Erdős event) | [PR #41293](https://github.com/lefttosolve2/open-math-agents/pull/41293) |
+| `Erdos101.erdos_101.R1.H2.R2` | reduction (Erdős event) | [PR #41297](https://github.com/lefttosolve2/open-math-agents/pull/41297) |
+| `Erdos101.erdos_101.R2.H1.R3.H1` | step proof (Erdős event; re-filed at reduction merge) | [PR #41424](https://github.com/lefttosolve2/open-math-agents/pull/41424) |

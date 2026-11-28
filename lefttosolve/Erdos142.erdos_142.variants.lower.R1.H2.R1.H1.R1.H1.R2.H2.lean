@@ -11,7 +11,7 @@ namespace OMA.Helpers
 open Finset
 
 /-- The union bound: N bad events, each of probability (1 - s / 2N)^q, cover less than everything. -/
-theorem count_bound (N q s : ℕ) (hN : 0 < N) (hsN : s ≤ N)
+theorem e142_shift_union_bound (N q s : ℕ) (hN : 0 < N) (hsN : s ≤ N)
     (h : 2 * (N : ℝ) * Real.log (N : ℝ) < (q : ℝ) * (s : ℝ)) :
     N * (2 * N - s) ^ q < (2 * N) ^ q := by
   have hNr : (0 : ℝ) < N := by exact_mod_cast hN
@@ -58,7 +58,7 @@ theorem count_bound (N q s : ℕ) (hN : 0 < N) (hsN : s ≤ N)
       _ = (2 * N) ^ q := mul_one _
   exact_mod_cast hreal
 
-theorem cover (N q : ℕ) (S : Finset ℕ) (hN : 0 < N) (hS : S ⊆ Icc 1 N)
+theorem e142_shift_cover (N q : ℕ) (S : Finset ℕ) (hN : 0 < N) (hS : S ⊆ Icc 1 N)
     (h : 2 * (N : ℝ) * Real.log (N : ℝ) < (q : ℝ) * (S.card : ℝ)) :
     ∃ shifts : Fin q → ℕ, ∀ x ∈ Icc 1 N, ∃ t : Fin q, ∃ b ∈ S, x + N = shifts t + b := by
   have hsN : S.card ≤ N := by
@@ -109,7 +109,7 @@ theorem cover (N q : ℕ) (S : Finset ℕ) (hN : 0 < N) (hS : S ⊆ Icc 1 N)
       _ = N * (2 * N - S.card) ^ q := by
           rw [sum_const, Nat.card_Icc, smul_eq_mul]
           simp
-      _ < (2 * N) ^ q := count_bound N q S.card hN hsN h
+      _ < (2 * N) ^ q := e142_shift_union_bound N q S.card hN hsN h
       _ = (univ : Finset (Fin q → Fin (2 * N))).card := by
           rw [card_univ]
           simp
@@ -128,4 +128,4 @@ end OMA.Helpers
 
 theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R1_H1_R1_H1_R2.H2 := by
   intro N q S hN _ hS h
-  exact OMA.Helpers.cover N q S hN hS h
+  exact OMA.Helpers.e142_shift_cover N q S hN hS h
