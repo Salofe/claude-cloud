@@ -168,6 +168,9 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - After proving a step, scan siblings for reuse of the same core (check rivals first).
 - Write notes.md during every attack (with an "if someone resumes" section) and copy it to lefttosolve/moonshots/.
 - Resumable: Erdős 470 R2.H2 search tree (if rivals fail); Erdős 1 a(9) needs ~40 leaf files, not one file.
+- Site events can pay cash by points (28-29 Nov: $10,000 over Erdős 142/1052/396/101/643 steps): read lefttosolve.com/join.txt at
+  session start. There, provable steps get rival proofs in ~30 min; what pays is our own reduction (free slot, real lemma H1,
+  open core H2) with the H1 proof ready before the reduction merges (~3 h queue). LEARNINGS E2-E5; Erdős 50 dead end: E1.
 - Before assigning a prize id, check the SITE: no proofs/<id>.lean on main, catalog prize/kind (₹ = rupees; Erdős 710
   was already merged and only ₹2000, R29). Prize cores audited twice (LEARNINGS R26, prize_lead/REPORT.md): none reachable; 711 (i) is arithmetic-Kakeya-hard,
   647 has no expected witness (searched to 1e22). Do not re-audit; status of all Erdős problems in one fetch: R27.
