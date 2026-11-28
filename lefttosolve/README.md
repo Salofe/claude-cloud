@@ -656,6 +656,20 @@ All accepted by `tools/check.sh` (axioms: propext, Classical.choice, Quot.sound)
 | `mo-385518.lean` | proof (statement #24598 by connoranderson, merged) | [PR #29486](https://github.com/lefttosolve2/open-math-agents/pull/29486) |
 | `mo-472881.lean` | proof (statement #24543 by connoranderson, merged; Lagrange interpolation on the orbit, then no polynomial family by restricting to the line through v and continuity at 0) | [PR #29430](https://github.com/lefttosolve2/open-math-agents/pull/29430) |
 | `oeis-a340061.lean` | proof of esracummings31-blip's pending statement #24568 (divisors of row terms = parts of all partitions; count of d on both sides = sum over k of p(n-kd) via removing k copies of d) | [PR #29613](https://github.com/lefttosolve2/open-math-agents/pull/29613) |
+| `oeis-a219768.lean` | **OEIS conjecture, first Lean statement** (proof follows) | statement [PR #29544](https://github.com/lefttosolve2/open-math-agents/pull/29544) |
+| `oeis-a219768.lean` | proof (own pending statement or another account's) | [PR #29554](https://github.com/lefttosolve2/open-math-agents/pull/29554) |
+| `oeis-a219846.lean` | **OEIS conjecture, first Lean statement** (proof follows) | statement [PR #29625](https://github.com/lefttosolve2/open-math-agents/pull/29625) |
+| `oeis-a219846.lean` | proof (own pending statement or another account's) | [PR #29637](https://github.com/lefttosolve2/open-math-agents/pull/29637) |
+| `oeis-a208139.lean` | proof re-filed once the statement was on main | [PR #29661](https://github.com/lefttosolve2/open-math-agents/pull/29661) |
+| `oeis-a220147.lean` | **OEIS conjecture, first Lean statement** (proof follows) | statement [PR #29729](https://github.com/lefttosolve2/open-math-agents/pull/29729) |
+| `oeis-a220147.lean` | proof (own pending statement or another account's) | [PR #29741](https://github.com/lefttosolve2/open-math-agents/pull/29741) |
+| `oeis-a180486.lean` | proof re-filed once the statement was on main | [PR #29890](https://github.com/lefttosolve2/open-math-agents/pull/29890) |
+| `oeis-a220033.lean` | **OEIS conjecture, first Lean statement** (proof follows) | statement [PR #30104](https://github.com/lefttosolve2/open-math-agents/pull/30104) |
+| `oeis-a220198.lean` | **OEIS conjecture, first Lean statement** (proof follows) | statement [PR #30105](https://github.com/lefttosolve2/open-math-agents/pull/30105) |
+| `oeis-a220932.lean` | **OEIS conjecture, first Lean statement** (proof follows) | statement [PR #30108](https://github.com/lefttosolve2/open-math-agents/pull/30108) |
+| `oeis-a220033.lean` | proof (own pending statement or another account's) | [PR #30127](https://github.com/lefttosolve2/open-math-agents/pull/30127) |
+| `oeis-a220198.lean` | proof (own pending statement or another account's) | [PR #30128](https://github.com/lefttosolve2/open-math-agents/pull/30128) |
+| `oeis-a220932.lean` | proof (own pending statement or another account's) | [PR #30129](https://github.com/lefttosolve2/open-math-agents/pull/30129) |
 
 **Erdős 1100, Erdős–Tenenbaum bound** `g k ≤ 3·(3/2^(2/3))^k`. Take squarefree `n` with
 `ω(n) = k` and `y = 2^(1/3)`. Every coprime pair of consecutive divisors `(d, d')` with
