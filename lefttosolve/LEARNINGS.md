@@ -931,3 +931,7 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   fired within 90 s of the merge (1052 core: both slots ours); (2) when the parent merges first, send the
   accepted reductions ahead of their proofs and the proofs minutes later (396 core R1.H2.R3.H2: both slots
   ours, proofs 90 s behind). A 5.5-minute delay after the merge lost the slot by 12 s (396 core R3.H2).
+- E15 (28 Nov 22:55-23:26 UTC, high): prebuild-and-fire: pairs for H-nodes of PENDING rival reductions are built and
+  checked against the rival parent file (blob pinned), staged in pairs_at_merge.txt; the watcher prints PAIRREADY when
+  that exact blob lands on main; fire_pair.sh picks the free slot, renames, lints, pushes; then the Action fires.
+  9 pairs staged by 23:20 (prize session 5, ours 4). Rank #8 / 10,349 at 23:26; event steps merged ~183 pts.
