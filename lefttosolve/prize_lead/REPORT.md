@@ -409,3 +409,12 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   account's. The pair is kept in case one of the three is rejected. Net result of the Erdős 142 designer:
   one reduction filed (#43705), no lemma points. Hand-offs between sessions are too slow against an account
   that sweeps free slots within minutes; remaining 142 design work runs inside the main session's own queue.
+
+### 22:11 UTC: first of our event reductions merged
+- Erdos396.erdos_396.R3 (#40138) is on upstream main (seen 22:11:00 by the backup watcher). Our proof PR #40272
+  was re-pushed by the main session's watcher at 22:10:47 (head 1d4db90 -> 98f1688), within seconds. The rival
+  proof #42599 (DPS0340) still had its original head at 22:11:09, so it had not been re-run yet.
+- Also on the site since about 22:05: rival reductions 396.R2 (#39760) and 396.R1.H2.R2 (#39864) merged; their
+  provable halves already carry 4-5 rival proofs each; their open halves (R2.H2, 37 points; R1.H2.R2.H2, 18)
+  had all reduction slots free at 22:07. One pair for R2.H2 is being built (H1 = Kummer plus digit shift:
+  p | C(2n,n) iff the cofactor (n-i)/p has a carry digit; H2 = the step with that condition at primes p > 2k).
