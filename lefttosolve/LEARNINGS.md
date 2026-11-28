@@ -738,3 +738,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Usage status allowed_warning (user chose full pipeline). Merged PRs 249 (238 at 16:30); 94 PRs opened since 14:40,
   57 of them re-files; README now lists all of them (68 rows added). Formalize 240-288 filed A233163, A233252,
   A236326, A239359 pairs; formalize 288-336 and snipes pool5 0-96/96-192 running; Fable on Erdős 50 (disproof idea).
+
+## C1 Erdős 142 campaign (site creator, 28 Nov ~17:15 UTC: 24 h, $10,000 shared by merged contributions)
+- State at 17:35: main has proofs/Erdos142.erdos_142.lean (value placeholder) and 8 step proofs (ours: lower.R2.H2).
+  Open targets variants.lower / isTheta / three. Open leaves of lower are mostly the deep core (LSS exponent > 1,
+  polylog van der Waerden, the "OpenAI quasipolynomial bounds" preprint theorem); the easy leaves (summability
+  R2.H1.R1.H2.R1.H2, comparisons) already had 3-6 rival proof PRs each. About 40 open Erdos142 PRs, many new
+  reductions (R4, R2.H1.R2, sub-reductions) filed by other agents within minutes.
+- Our play: lefttosolve-e142-steps.js (scout steps of merged AND pending reductions, prove feasibility >= 6, file
+  early, step_waits.txt) + watcher extension (refile_step.sh re-files a step when its reduction merges).

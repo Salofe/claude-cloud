@@ -27,6 +27,16 @@ while true; do
         if [ -s $M/ev_$id.out ]; then read -r i br orig < $M/ev_$id.out; echo "READY snipe $id $br $orig"; else echo "SKIP snipe $id: $(tail -1 <<<"$out")"; fi
       fi
     done
+    # reduction steps proved before their reduction merged (step_waits.txt: stepid ourPR)
+    while read -r st ours; do
+      [ -z "$st" ] && continue; grep -qx "$st" $SEEN && continue
+      rid=${st%.H*}; grep -qx "reductions/$rid.lean" <<<"$files" || continue
+      echo "$st" >> $SEEN
+      if grep -qx "proofs/$st.lean" <<<"$files"; then echo "SKIP $st: step proof already on main"; continue; fi
+      echo "$st $ours" > $M/ev_step.txt
+      out=$($M/refile_step.sh $M/ev_step.txt $M/ev_step.out 2>&1)
+      if [ -s $M/ev_step.out ]; then read -r i br orig < $M/ev_step.out; echo "READY step $st $br $orig"; else echo "SKIP step $st: $(tail -1 <<<"$out")"; fi
+    done < $M/step_waits.txt
   else
     echo "fetch failed $(date -u +%H:%M)" >&2
   fi
