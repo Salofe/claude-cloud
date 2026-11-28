@@ -134,3 +134,28 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   random points, k times the log-increment stable near 1.4) but far from the asymptotic regime. Working files:
   `lefttosolve/moonshots/prize-run2-2026-11-28/erdos50/` (CONTEXT.md, scripts). A four-strategy attack with
   referees is running; results will be added here.
+
+### Erdős 50 attack, interim result (18:55 UTC, two of four researchers finished, no referees needed yet)
+- NO proof in either direction. Notes: `moonshots/prize-run2-2026-11-28/erdos50/{construct,random,impossible}-notes.md`.
+- Proved on paper (elementary, Mertens only, not yet refereed): exact product and first-crossing decompositions;
+  spike lemma; necessary condition (*) in quantitative form; "forbidden parents" (at a (*)-point a parent m at
+  distance t contributes to a window of length h only if phi(m) >= Lambda t/(2 h ln(2/h))); truncation normal
+  form (F'(y) = D iff the weighted count of 1/h-smooth kernels in (y, y+R h] is ~ e^gamma D R h ln(1/h));
+  for every product measure with bounded tilt the upper derivative at the random point is infinite a.s.
+- MY HEURISTIC WAS WRONG, most likely. The construct researcher found the bookkeeping error and I re-derived it:
+  with S(h) = sum of 1/(phi(c) h) over kernels c in (y, y+h] one needs S ~ e^gamma D ln(1/h). The bulk classes
+  (many kernels each, law of large numbers) supply only a fraction 1 - a of that, where a > 0 is the flux of
+  weight into the low classes (phi(c) < A/h), fixed by a Dickman-type delay equation. So low kernels must carry
+  a fixed fraction a of the window mass at EVERY scale, while (*) caps each one at a share O(1/(D Lambda)).
+  That needs about a D Lambda kernels at the edge of what (*) allows in every window, against a natural count
+  of about Lambda/ln(1/h): in a Poisson model the cost is about D Lambda ln ln(1/h) nats per e-fold of scale,
+  against 1 nat of freedom. So the expected truth is now Erdős's own answer (no point with a positive finite
+  derivative), and even 0 < liminf <= limsup < infinity of the density looks impossible. The effect is of
+  size ln ln(1/h), invisible at the scales 2^-3..2^-14 we can compute.
+- The third researcher (adversarial) reached the opposite belief with a "kick per level" count; I think that
+  count forgets that a kept kernel doubles its share each level and must be dropped again. Not settled by proof.
+- Exact missing statement for the true direction, (M): for every y, D > 0 there are K and h_n -> 0 with either
+  nu((y, y+h_n]) < D h_n or a kernel c within h_n of y with phi(c) h_n ln(2/h_n) <= K. Proved: (M) implies
+  Erdős 50. (M) needs a pointwise upper bound for sqrt(Q)-smooth kernels in windows of length 1/Q (exactly half
+  of the window mass is nu_{sqrt Q} of the window); Brun-Titchmarsh covers only top primes above sqrt(Q).
+  No known method reaches the spacing scale. Verdict: not provable by us; nothing to formalize or file.
