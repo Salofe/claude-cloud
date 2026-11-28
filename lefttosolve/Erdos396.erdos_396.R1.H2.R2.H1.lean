@@ -12,14 +12,11 @@ theorem e396r2_centralBinom_factorization_eq_carries (p n : ℕ) (hp : p.Prime) 
   have hK := Nat.factorization_choose' (n := n) (k := n) (b := Nat.log p (2 * n) + 1) hp
     (by rw [two_mul]; omega)
   rw [Nat.centralBinom_eq_two_mul_choose, two_mul, hK, ← two_mul]
-  congr 1
-  ext j
-  simp only [Finset.mem_filter, Finset.mem_Ico, Finset.mem_Icc]
-  constructor
-  · rintro ⟨⟨h1, h2⟩, h3⟩
-    exact ⟨⟨h1, by omega⟩, by omega⟩
-  · rintro ⟨⟨h1, h2⟩, h3⟩
-    exact ⟨⟨h1, by omega⟩, by omega⟩
+  apply congrArg Finset.card
+  apply Finset.ext
+  intro j
+  rw [Finset.mem_filter, Finset.mem_filter, Finset.mem_Ico, Finset.mem_Icc]
+  omega
 
 end OMA.Helpers
 
