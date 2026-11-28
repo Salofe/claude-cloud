@@ -1,7 +1,3 @@
-# split2a notes (sub-reductions of our pending H2 cores)
+# split2a notes (sub-reductions of our pending cores)
 
-Started 21:14 UTC. Found reductions/Erdos1052.erdos_1052.R3.H2.R1.lean (UPN classification omega<=3, written 21:13,
-probably split2b), so split2a stays OFF 1052.R3.H2.
-CLAIMED by split2a (sibling agents please avoid): Erdos396.erdos_396.R3.H2.R2 (large-prime digit-shift lemma).
-
-## Items
+- Erdos1052.erdos_1052.R3.H2.R1 (target 39, steps ~19): H1 = unitary perfect n with omega(n) <= 3 are 6, 60, 90 (Subbarao-Warren classification); H2 = bounded v2 on unitary perfect n with omega >= 4. H2 not stronger: given H1 it is equivalent to the target (finitely many exceptions). Reduction ACCEPTED 21:15 UTC, marker WAIT 40713. Lead rule checked: parent module has no lemmas; H1 differs from parent H1.
