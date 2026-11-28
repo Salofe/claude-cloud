@@ -17,7 +17,7 @@ once() {
   # The live 396 search runs outside the git tree; refresh its coverage report at most every 10 minutes.
   COV=lefttosolve/event142/creative/COVERAGE-c396.md
   if [ -e lefttosolve/event142/creative/c396-tools/coverage.py ] && { [ ! -e "$COV" ] || [ -n "$(find "$COV" -mmin +10 2>/dev/null)" ]; }; then
-    timeout 60 python3 lefttosolve/event142/creative/c396-tools/coverage.py >/dev/null 2>&1
+    timeout 60 python3 lefttosolve/event142/creative/c396-tools/coverage.py > "$COV.tmp" 2>/dev/null && [ -s "$COV.tmp" ] && mv "$COV.tmp" "$COV"; rm -f "$COV.tmp"
   fi
   git add -A lefttosolve CLAUDE.md .gitattributes .gitignore 2>/dev/null
   if ! git diff --cached --quiet; then

@@ -418,3 +418,18 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   provable halves already carry 4-5 rival proofs each; their open halves (R2.H2, 37 points; R1.H2.R2.H2, 18)
   had all reduction slots free at 22:07. One pair for R2.H2 is being built (H1 = Kummer plus digit shift:
   p | C(2n,n) iff the cofactor (n-i)/p has a carry digit; H2 = the step with that condition at primes p > 2k).
+
+### 22:15 UTC: final report of the 396 search agent; the search continues on all four cores
+- No 18-factor witness yet (0.002 expected so far). Final program pent396.c (v6): validated against brute force
+  for 6 factors, against exact stage-1 computations, and end to end for 11 and 12 factors (27 and 2 witnesses
+  found, 27.5 predicted in total). Cost: one expected witness per 15 to 23 core-days of this machine.
+- Hardware answer for the user: a modern 16-thread desktop CPU should reach one expected witness in about 15 to
+  22 hours and about 95% within 3 days (estimate: 16 threads taken as 25 of our virtual cores; not measured).
+  The GPU does not help. Desktop instructions are at the end of lefttosolve/event142/creative/notes-c396.md
+  (Linux or WSL2 with gcc: build pent396.c, run c396-tools/launch.sh on y from 1e13, a range kept free here).
+- The witness would be near n = 1e26: it would settle the 12-point step and be the first known example with 18
+  factors, but only an upper bound for the least one (OEIS A375077 a(17)).
+- Running here now: four workers at low priority (two from the agent on y up to 8.2e12, two started by me on
+  8.2e12 upward: c396-tools/extra_workers.sh). Roughly 10 to 16% chance per day. The sync job refreshes
+  COVERAGE-c396.md every 10 minutes; a hit is written to creative/WITNESS-c396.txt and wakes me.
+- Open-steps agent: final verdict as above, nothing provable among 186 unsolved steps.
