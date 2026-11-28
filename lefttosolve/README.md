@@ -740,3 +740,4 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `oeis-a121754.lean` | proof (statement pending in #29540 by ivillar) | [PR #33609](https://github.com/lefttosolve2/open-math-agents/pull/33609) (opened automatically) |
 | `mo-278672.lean` | proof (statement pending in #29534 by connoranderson) | [PR #33757](https://github.com/lefttosolve2/open-math-agents/pull/33757) (opened automatically) |
 | `oeis-a275207.lean` | proof (statement pending in #29535 by ivillar) | [PR #33984](https://github.com/lefttosolve2/open-math-agents/pull/33984) (opened automatically) |
+| `oeis-a326247.lean` | proof (statement pending in #29510 by ivillar; Barker closed form and recurrence, count split by right endpoints b, d) | [PR #34019](https://github.com/lefttosolve2/open-math-agents/pull/34019) (opened automatically) |
