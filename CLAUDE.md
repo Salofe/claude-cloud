@@ -110,6 +110,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   (mixed). Replace with own structural checker + bridge lemma (trial division, `d*d > n`, factorials).
 - Kernel cost: ~1 µs/step, 1e4-2e4 loop iterations/s, ~3.5 KB retained per loop step, theorems checked sequentially.
   Budget ~1e9 steps per file. Measure node counts in Python/C first; above that, plan a reduction tree.
+- Before chunking a search, prune with invariants of the partial state (valuations, parity, coprimality of the rest):
+  the 1052 seven-part classification fell from 16.5M to 1,614 loop steps (LEARNINGS L-1052b).
 - Chunk big computations into separate theorems of 10-60 s each (Erdos151: 32 chunks; Erdos982: 8). Use symmetry
   breaking (Erdos944: 5.8 GB -> 1.0 GB). Short-circuit `&&`/`||`; truncate sums; tighten bounds in Python first.
 - Counting: Fintype.card_congr with an explicit Equiv, Finset.card_nbij', Fin.consEquiv; Decidable via `inferInstanceAs`

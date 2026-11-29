@@ -1292,3 +1292,21 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   formalization-gap disproofs (pending asks: LEARNINGS.md U4).
 ```
 -> "Credit stays with Salofe" and "No empty commits ..." merged into one item, words unchanged.
+
+## L-1052b Certified classification search: two pruning rules worth 10,000x (29 Nov 01:10-02:00 UTC), confidence high
+- Problem: sorted pairwise coprime prime powers q_1 < ... < q_k with prod (1 + q_i) = 2 prod q_i (unitary
+  perfect numbers with k prime factors). State (P, m, N, D): P product of chosen parts, N = 2P,
+  D = product of (1 + chosen). Plain loop steps: k = 6: 23,164; k = 7: 16.5 million.
+- GV (valuation rule): recurse on q only if gcd(D' / gcd(D', N'), P') = 1. Sound because D' divides N' * R0
+  (R0 = product of the remaining parts), so D' / gcd(D', N') divides R0, which is coprime to P'.
+- TW (even part): with two parts left and N % 4 = 2, exactly one of them is even, hence a power of 2; loop
+  over powers of two T up to D * (3D / (N - D) + 2) and solve the other part from the linear equation.
+- Loop steps with both: k = 6 about 570, k = 7: 1,614, k = 8: 36,324 (0 solutions; the plain k = 7 solution
+  (3, 5, 7, 13, 67, 1741, 8704) disappears because 8704 is not a power of 2). k = 9 needs more rules.
+- An opus agent adapted the 428-line six-part file into six accepted proof files in 20 minutes (first one after
+  9 minutes), each check 94-113 s. Template: prebuilt/Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R3.H1.lean.
+- General lesson: before chunking a big kernel search, look for arithmetic invariants of the partial state
+  (valuations, parity, coprimality of what remains); measure in Python per level to see which level dominates.
+- Local checker pitfall: a reserve variant saved under a reduction id that was later filed with other content
+  (our ...R1.H2.R2) makes later checks of rival children fail to build. After the main session renumbers a
+  file, replace the local copy with the filed one (git fetch pull/N/head) before checking anything below it.
