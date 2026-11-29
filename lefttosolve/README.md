@@ -939,3 +939,11 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R2.H2.R1.H1` | step proof (nine-factor) | [PR #60348](https://github.com/lefttosolve2/open-math-agents/pull/60348) |
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1` | step proof (nine-factor) | [PR #60349](https://github.com/lefttosolve2/open-math-agents/pull/60349) |
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R1.H2.R1.H1` | step proof (nine-factor) | [PR #60352](https://github.com/lefttosolve2/open-math-agents/pull/60352) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R3.H3.R3` | reduction (Y, through nine factors) | [PR #61747](https://github.com/lefttosolve2/open-math-agents/pull/61747) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R3.H3.R3.H1` | step proof (Y, through nine factors) | [PR #61750](https://github.com/lefttosolve2/open-math-agents/pull/61750) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R2.H2.R3` | reduction (Y, through nine factors) | [PR #61752](https://github.com/lefttosolve2/open-math-agents/pull/61752) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R2.H2.R3.H1` | step proof (Y, through nine factors) | [PR #61759](https://github.com/lefttosolve2/open-math-agents/pull/61759) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R2` | reduction (Y, through nine factors) | [PR #61755](https://github.com/lefttosolve2/open-math-agents/pull/61755) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R2.H1` | step proof (Y, through nine factors) | [PR #61763](https://github.com/lefttosolve2/open-math-agents/pull/61763) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R3` | reduction (Y, through nine factors) | [PR #61764](https://github.com/lefttosolve2/open-math-agents/pull/61764) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R3.H1` | step proof (Y, through nine factors) | [PR #61765](https://github.com/lefttosolve2/open-math-agents/pull/61765) |
