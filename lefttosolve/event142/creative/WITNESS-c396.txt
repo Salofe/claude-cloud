@@ -1,0 +1,2 @@
+WITNESS K=18 s=40993688820355 c=1 n=70020105129170771310930252
+found by helper 2 (range y in [2e13, 3e13)), committed 03:16:25 UTC 29 Nov 2026; verify396.py: CONFIRMED; check.sh: accepted, 107 s
