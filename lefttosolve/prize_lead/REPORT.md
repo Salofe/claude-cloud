@@ -690,3 +690,21 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - New from the main session: pre-filed #51086/#51089 under our #49121 (H1: finiteness for each fixed number of
   prime factors; slot R2, DPS0340 holds R1) and an Erdős 101 pair #50731/#50736.
 - Helper 3's "started" message did arrive (00:54), so at least one child send_message got through.
+
+### 01:30 UTC: seven and eight prime factors become certifiable; six reductions sent for pre-filing
+- New idea (prototype scratchpad seven/proto3.py, copied to moonshots by the scout agent's notes): two pruning rules
+  for the certified search behind our classification lemmas.
+  GV: recurse on a part q only if gcd(D' / gcd(D', N'), P') = 1 (D' / gcd(D', N') must divide the product of the
+  remaining parts, which is coprime to P'). TW: with two parts left and no even part chosen, exactly one of them
+  is even, hence a power of 2; enumerate powers of two and solve the other part from the linear equation.
+  Loop steps: six parts 23,164 -> about 570; seven parts 16.5 million -> 1,614; eight parts 36,324; all with
+  zero solutions. Nine parts did not finish in 15 minutes with these two rules (scout agent is working on it).
+- Free slots found by title search (01:10): node ...R1.H2.R1.H2.R2.H2 (open half of #49949) empty; node
+  ...R1.H2.R1.H2.R1.H2 (open half of #49334) has only our #49862; the node below #49862 is empty. Full: the
+  19-point node (#49119, #49121, DPS0340 #49291), the open half of #49121 (DPS0340 #50008, ours #51086,
+  weed1231 #51211) and the open half of #49119 (#49334, #49949, DPS0340 #50075, #50105).
+- Six reductions written and accepted by check.sh (01:19-01:26), sent to the main session at 01:28 for
+  pre-filing: A1/A2 on the open half of #49949 (card != 7 | >= 8; 7..8 impossible | >= 9), B1/B2 on the open half
+  of #49334 (6..7 | >= 8; 6..8 | >= 9), C1/C2 on the open half of #49862 (twins of A1/A2). Files in prebuilt/.
+- Workflow wf_9e9d5e3e-d0a builds the six H1 proofs (delivery per file via READY markers) and scouts nine parts.
+- Event rules re-read at 01:29: unchanged.
