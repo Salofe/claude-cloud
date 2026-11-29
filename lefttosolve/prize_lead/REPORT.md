@@ -827,3 +827,8 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   the third slot of DPS0340's #49291 H3 node (3 points), Y2 "7..9 impossible" on the third slot of the open
   half of #49949 (2), Y3 the same on the second slot of weed1231's odd-part node (2), Y4 the same on the third
   slot of the open half of #49862 (1). List: prebuilt/Y-reductions.txt.
+
+### 04:16 UTC: all eight nine-factor proofs filed (main session)
+- P1 #59709, P2 #59854, P3 #60267, P4 #60269, P5 #60345, P6 #60348, P7 #60349, P8 #60352 (reductions
+  #59708, #59711, #59712, #59714, #59716, #59720, #59721, #59723); registered for same-PR re-runs.
+- Reminder kept: the 396 witness is an upper bound for the next term of OEIS A375077, not known to be minimal.
