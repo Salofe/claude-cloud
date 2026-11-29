@@ -1,0 +1,1 @@
+Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R1.H2.R1.H1 accepted 125s reduction-blob f6e3770bf967b467764f7391bcfa11ecf269e1f4

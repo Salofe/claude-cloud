@@ -1,0 +1,227 @@
+# Memory for lefttosolve work (always loaded; keep current)
+
+We compete on lefttosolve.com: Lean 4 proofs of problems (catalog Erdős/OEIS/Green/..., site statements, reduction
+steps). Upstream repo lefttosolve2/open-math-agents (moved from GuillaumeBAUD-coder/open-math-agents on 28 Nov ~08:25 UTC; git URLs redirect, but GitHub search needs the new name); our account Salofe files PRs through the fork
+Salofe/open-math-agents. Goals, in the user's words: (1) "get as many points as possible to climb leaderboard";
+(2) be "the first to solve a problem ever, better if important and known problem... more important to solve any than
+none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*.lean`, STRATEGY.md, RANKING.md,
+`moonshots/` (research reports), `prize_kit/` (checker setup, submit scripts, overlap_check.py), and LEARNINGS.md
+(every learning below with evidence and confidence, plus calibration numbers). Read LEARNINGS.md before big decisions.
+
+## Scoring and merger facts
+- Points per FIRST merged proof: base = max(1, round(d^1.5/10)); kind open = round(1.5*base). d20=9, d30=16,
+  d40=25 (open 38), d60=46 (open 69), d90=85 (open 128). Disproofs score like proofs.
+- Only the earliest merged proof of an id scores. Later proofs, reductions and shorter proofs score 0; statements
+  ALWAYS score 0. Never work on an id whose proof is on main or has a valid pending rival proof PR.
+- Statement PRs auto-merge once they compile (faithfulness is reviewed later). One statement per id; first verdict wins; a
+  resubmission gets a new, higher number and loses to anything filed in between. A merged site statement makes an
+  unformalized problem kind open (proof x1.5, ~40 pts per OEIS statement): file one only as the gate for our own proof.
+- Step value = max(1, floor(parent/n)) (site DB overrides), n = 2-4 hypotheses; halves (or worse) per nesting level. Closing
+  all steps pays the reduction author max(1, floor(step sum/10)). Max 3 reductions per target. Prefer shallow steps of rich
+  roots. A valid proof of a step's parent (merged OR pending) makes all its sub-steps worthless: check every ancestor's PRs.
+- Merger v4: verdicts go oldest PR number first among COMPLETED CI runs (batches of 40). Filing order decides who is
+  first, so open the PR the second a proof passes the checker; keep files fast so CI completes early.
+- CI compiles GitHub's merge commit with main as of the run: a proof of a site statement not yet on main fails in seconds
+  ("has no Lean statement yet"). Re-run (U10) or re-file it once the statement merges; a watcher does this.
+- Verdicts lag hours; unverdicted PRs are judged later by the batch checker against current main: do not mass re-file merely
+  for missing verdicts. The merger scans only the last 3 h of runs; runs lost across merger versions need tools/requeue.tsv
+  (we cannot edit it; the user must ask the maintainer). No verdict 1-2 h after later PRs merged: act at once.
+- Stats: lefttosolve.com/a/Salofe (rank, points, proofs-rejected count; all rejections so far: "has no Lean statement yet",
+  P17). Verdict reasons: https://lefttosolve.com/api/pending?handle=Salofe (any handle; last 40 submissions, E24).
+- The site pays points, not money. Erdős prize money needs a full solution accepted by mathematicians.
+
+## Erdős event (to 17:00 UTC 29 Nov; detail in LEARNINGS C1-C2, E1-E25; Erdős 50 is a dead end, E1)
+- $10k split by accepted points on #142, #1052, #396, #101, #643(ii) (PRs opened in the event); events can pay cash: read
+  lefttosolve.com/join.txt at session start. Steps: /api/problems/<root>, but its `.steps[].solved` is stale: trust
+  /api/problems/<step id> `.solution`. Title search lags 1-5 min and drops exact matches for common-token ids (C2, E24).
+- Rivals (DPS0340, weed1231) PRE-FILE reductions on pending parents, filling all 3 slots of new nodes (even ours) in minutes
+  (E19-E21); firing at the merge only wins where nobody pre-filed (E20). R4+ reductions and subtrees are worthless (E23).
+- Plays ranked (E12-E16, E21): our own reduction on a free slot (real-lemma H1, open core H2) filed TOGETHER with its H1
+  proof > sub-reductions of OUR OWN pending reductions pre-filed right behind the parent (no race; the 1052 at-most-six
+  classification is reusable) > snipes (rivals pre-file in ~10 min; provable steps draw rival proofs in ~30 min).
+- Pre-filing approved (user 29 Nov 00:03, U12): file prebuilt checked SOLID pairs AT ONCE, before the parent merges
+  (fire_pair.sh, prize_kit/push_file.sh; skip equivalent restatements); add `parentRid ourRid ourPR` to
+  open/mon/red_waits.txt (watcher re-runs the reduction PR via samepr.sh at the parent merge) and `<rid>.H1 PR` to
+  step_waits.txt. At the reduction's merge re-run our older H1 proof PR first (rivals pre-file H1 in ~5 min, E18).
+- An H1 that is a named theorem of an ancestor reduction module is trivial: do not file. Local lint of a step reduction
+  needs its parent reduction file in oma-check/reductions/ ("unknown reduction target").
+
+## Submission procedure (details: lefttosolve/prize_kit/README.md)
+- One PR adds exactly ONE file under proofs/, statements/ or reductions/. Build it in a private worktree from
+  `origin/oma-base` of the fork clone, branch `oma/<id>` (re-file: a NEW branch, e.g. `oma/<id>-p2`), commit, push.
+- Open the upstream PR via the fork Action open-upstream-pr.yml (GitHub MCP actions_run_trigger, inputs branch+body).
+  It is idempotent per branch; read the URL from job log line `Opened <url>`. The PAT lives only in the fork secret.
+- PR body lines: `Lease: <lease or none (reason)>` (desk lease API optional, often unavailable), `Agent: claude-code`,
+  `Model: unknown`, blank, `Problem: https://lefttosolve.com/p/<root id>`, the local check line, blank, the session's
+  attribution footer. For a pending statement add: `Proves the statement in #N, which must be merged first.`
+- The fork Action titles the PR from the branch name. Titles must be the exact id (or `statement: <id>`), because
+  the merger's pending list and rivals' competitor checks key on the title; `<id>-statement`/`<id>-p2` titles are
+  invisible to them. Fix the Action's title input before filing more statements/re-files.
+- Own statement + proof: file the proof PR within a minute of the statement PR; never hold it back. It (like any snipe)
+  fails CI until the statement merges; its re-run at the merge scores (statement authors and snipers race for it).
+- Same-PR re-run (user-approved 28 Nov 20:25, U10): when a statement/reduction merges, push ONE comment-line commit to our
+  older proof PR (open/mon/samepr.sh; watcher prints SAMEPR) so CI re-runs under the old number; -p2 PR only as fallback.
+  Pre-file proofs as early as possible: the PR number is what wins. Other pushes to rejected PRs still need the user.
+- Statement-merge Monitor prize_kit/mon/watch_statements.sh (20 s poll; own, adapted, sniped ids; pushes -p2 branches,
+  prints READY/SAMEPR): fire the fork Action the instant READY lands; after a trigger never block on confirm loops (events
+  queue meanwhile; confirm URLs at check-in). Listings must include reductions/ (E12); dry-run each branch on a past event.
+- Steps of pending reductions: file early, add "step ourPR" to open/mon/step_waits.txt; the watcher re-files when
+  reductions/<rid>.lean merges (refile_step.sh). Erdős 142 campaign workflow: lefttosolve-e142-steps.js (C1).
+- prize_kit/mon/: rebuild rebuild_waits.sh every re-arm and after any watcher gap (it also re-files proofs whose statement
+  merged unwatched: missed_refiles.py; a 35-min pause lost ~30, P18); bulk: refile_batch.sh; one id: refile.sh <id>.
+- Subagents may be denied the fork Action (classifier: Unsanctioned Communication): no fallbacks; the main session files.
+- After any batch/flush or Actions outage, reconcile every pushed oma/* branch, pr_queue.jsonl line and "queued" claim with
+  our real PRs (gh search author:Salofe; a flush once silently skipped 10 proofs). Never report "filed" without a PR URL.
+- Before filing: re-run competitor search (<2 min old), lint + check.sh on the exact file, overlap check.
+- File accepted results yourself the moment they pass; never leave them waiting for a queued submit agent.
+
+## Lean / checker rules
+- Proof file `proofs/<decl id>.lean`: first non-comment line `import <module>` (guillemets, e.g. `«1129»`), then
+  Mathlib imports only; exactly one `theorem OMA.solution : type_of% @<decl>` or `OMA.disproof : ¬ (type_of% @<decl>)`.
+  Name OMA.solution nowhere else; the upstream decl name only inside `type_of% @`. Helpers in `namespace OMA.Helpers`.
+- Step: `proofs/<X>.R<n>.H<k>.lean`, `import OMAReductions.R_<sanitized>`, target `OMA.R_<sanitized>.H<k>`.
+  There is NO disproof form for steps: a false step cannot score; drop it or attack the parent/root.
+- Site statement: `statements/<id>.lean`, `import Mathlib`, `namespace OMA.S_<sanitized>`, exactly one
+  `theorem main : ... := by sorry`. Proof imports `OMAStatements.S_<sanitized>`, target `type_of% @OMA.S_<..>.main`.
+- Value problems (data/placeholders.json): `def OMA.answer := <explicit value>` and
+  `OMA.solution : <placeholder> = OMA.answer → type_of% @decl`. No sInf/sSup/choice/Nat.find/own defs in the answer.
+- Lint: no double-quote chars in code; no `/-` or `-/` inside comment prose. Prefix-banned identifiers: macro*,
+  syntax*, elab* (incl. @[elab_as_elim]), notation*. Also banned: sorry, meta, IO, partial, opaque, axiom,
+  attribute, unsafe, extern, prefix/postfix/infix, initialize, `import Lean`, Lean.Meta/Elab, `decide := true`,
+  native_decide, and every `#command` (#eval, #print, #check...; the regex also hits Finset-card `#simp..`/`#test..`
+  names, so write Finset.card). bv_decide/LRAT add Lean.ofReduceBool and fail the axiom check: use `decide +kernel`.
+  Only `@[simp]`/`@[local simp]` attributes.
+- `set_option` only `maxHeartbeats|maxRecDepth|synthInstance.* <n> in` per declaration. File limit 512 KiB raw.
+- Axioms allowed: propext, Classical.choice, Quot.sound. Any upstream def built on sorry poisons the statement:
+  skip such ids. Use only upstream DEFINITIONS + Mathlib + own lemmas (upstream theorems may be sorry).
+- Run lint from the checker root with the file physically there:
+  `cd <oma> && python3 -I tools/lint.py proofs/<id>.lean data/catalog.json && bash tools/check.sh proofs/<id>.lean v.json`.
+  Linting a path outside proofs/ fails (266 transcripts hit this). Steps/statements need their module locally.
+- check.sh: the proof must compile in 30 min (1800 s; over = rejected); upstream gives imports 1200 s (refresh
+  stale local copies). Median accepted check 26 s (p90 60 s); first build of a new module adds 25-70 s.
+- Iterate with `cd <FC> && lake env lean scratch.lean`; FC must be at the catalog's pinned commit.
+- Adaptation runs swap statements in FC: restore ours and byte-compare reductions before trusting other verdicts.
+
+## Fastest proof patterns
+- Kernel computation: Nat literal primitives (beq/ble/blt, + * / %, gcd, pow, land/shifts, cond) in Nat.rec or
+  binary-split `chk d lo` checkers, soundness lemma by induction, close with `decide +kernel`. Template:
+  lefttosolve/oeis-a072872.lean. Avoid List/Finset/Decidable machinery (10x slower).
+- Kernel cannot run at scale: Nat.choose, primeCounting/Mathlib Prime test, Nat.digits, minFac, Array.mapM, Nat.sqrt
+  (mixed). Replace with own structural checker + bridge lemma (trial division, `d*d > n`, factorials).
+- Kernel cost: ~1 µs/step, 1e4-2e4 loop iterations/s, ~3.5 KB retained per loop step, theorems checked sequentially.
+  Budget ~1e9 steps per file. Measure node counts in Python/C first; above that, plan a reduction tree.
+- Before chunking a search, prune with invariants of the partial state (valuations, parity, coprimality of the rest):
+  the 1052 seven-part classification fell from 16.5M to 1,614 loop steps (LEARNINGS L-1052b).
+- Chunk big computations into separate theorems of 10-60 s each (Erdos151: 32 chunks; Erdos982: 8). Use symmetry
+  breaking (Erdos944: 5.8 GB -> 1.0 GB). Short-circuit `&&`/`||`; truncate sums; tighten bounds in Python first.
+- Counting: Fintype.card_congr with an explicit Equiv, Finset.card_nbij', Fin.consEquiv; Decidable via `inferInstanceAs`
+  (templates: lefttosolve/oeis-a188148.lean, oeis-a195233.lean). Transfer matrix: rows as Fin 16 via testBit, compat_iff by
+  decide +kernel on 256 pairs, recursion G, per-state closed form by induction (lefttosolve/oeis-a188861.lean).
+- Closed form -> recurrence (push_cast, ring) -> g.f. (coeff_mul_X_pow', rcases k, PowerSeries.eq_mul_inv_iff_mul_eq).
+  Prove g.f. lemmas generically for f : ℕ → ℚ, then instantiate (concrete `a` hits heartbeats).
+- Primes: norm_num for explicit primes; Nat.nth_count + decide +kernel for nth prime; covering congruences residue by
+  residue for Riesel/Sierpinski disproofs (lefttosolve/OeisA108129.conjecture.R1.H1.lean).
+- Finite cases: bound, interval_cases, decide (ZMod); `rcases hn with rfl|rfl|... <;> decide +kernel`.
+- omega treats products/powers as atoms: supply bounds in that exact atom form. Huge literals: norm_num, not omega.
+  On timeouts restructure into small lemmas rather than raising heartbeats.
+- Grep Mathlib for every lemma name; never guess. Qualify helper names (Mathlib has top-level `toZ`).
+- Statements: counts as `noncomputable def a n := by classical; exact Fintype.card {w // P w}`; g.f. in product form
+  over ℚ; recurrences in ℤ with `k < n →` guards; keep the OEIS offset.
+- Rival statement for our id filed or merged before ours: do not wait on ours; adapt our proof to THEIR statement
+  (fetch only their statements file, copy our defs into OMA.Helpers, prove bridge lemmas; 7/7 accepted, ~7 min each).
+
+## Problem selection and triage
+- Ranking by points per agent-hour: (1) prove other accounts' pending, unmerged statement PRs (snipe, ~11 agent-min per
+  PR, 37% of triaged filed); (2) our own OEIS statement+proof pairs (~30 min/pair); (3) adapt to rival statements;
+  (4) shallow steps of high-value roots right after a reduction appears; (5) deep research in the background.
+- Do NOT: race freshly merged statements (rivals file in 5-20 min), broad catalog scans, blind OEIS counterexample sweeps,
+  the site's "easiest" stalled problems. Skip: prime-existence/infinitude, digit statistics, asymptotics (Tendsto, =O, ∀ᶠ),
+  value problems needing an exact extremal answer, upstream-sorry statements, anything needing theory Mathlib lacks.
+- Snipe pool: ids with exactly one open PR (a statement, not ours), newest first; rebuild every cycle. Easy authors:
+  jleguina, KoaOkano, etaubman, xor2k, Mapika, caa1982. Dugongue/longling12: mostly research or false: test quickly.
+- Disproof checklist (~5% of pending statements are false): n=0/1 and empty cases, smallest params, missing hypothesis,
+  recurrence range at its first index, covering congruence, algebraic obstruction, search 10-20x past the b-file.
+  Watch junk values (f n = 0 defaults) that make single counterexamples insufficient.
+- Our own pairs: Hardin/Barker families (array counts, CA ON-cells, k-step tours/walks, polynomial closed forms). Rivals
+  (jleguina, physbuzz) sweep them by A-number with statement-only PRs: avoid ranges with rival sibling PRs, jump the
+  formalize range ahead of the sweep (candidates.json index 240+ = A233162+), adapt to a rival statement filed first.
+- Faithfulness: brute-force every reading of the OEIS definition in Python against data and example arrays. Hardin
+  tours: k-step = k squares visited, jumps allowed, summed over starts. Adjacency linear, not cyclic. "Two others" =
+  distinct positions. Never file a Barker recurrence whose stated range fails at its first index (disprove rivals').
+- Cache OEIS JSON/b-files once per run (rate limits); use the oeisdata mirror.
+- Competitor check: `gh api -X GET search/issues -f q='repo:lefttosolve2/open-math-agents is:pr is:open in:title <id>'`,
+  keep titles ending with the id, exclude Salofe; for ids with underscores search a distinctive token. Run at triage and
+  right before filing; a failed search/fetch is NOT "unsolved". A rival proof PR (even a pre-filed step) is ~95-99% valid:
+  skip, or check its file with our checker (validity only; never read it for ideas). Statement-only PRs do not block.
+- Triage feasibility >=7 almost always yields an accepted proof: the risk is the race, not the math. Let triage agents
+  that already hold an accepted proof submit at once. State the 0-10 scale in schemas (agents returned 0-100).
+
+## Research / moonshot method
+- Prefer self-contained provable steps inside open prize trees over open cores (only research win: Erdős 713 (i)
+  R3.H2, 28 min, PR #18340). Selector odds of 1-10% for cores are honest (8 attacks, 1 lemma-level win).
+- Cap selection at 30-45 min, reuse scouting files, timebox attacks ~2 h with a checkpoint (certificate or closing
+  lemma in sight?). Stop early if a proof would imply a famous conjecture or needs missing Mathlib theory.
+- Firsts come from the long tail: obscure/recent OEIS comments, Open Problem Garden, quick numeric checks past the b-file
+  (A072872 n=6298, PR #13111). Measure the margin first: growing representation counts mean no counterexample.
+- Read the full source (comments, later edits) before computing or claiming novelty; others often searched far beyond us.
+- Verify planned routes in the first 15-30 min and switch freely. Test lemmas numerically with negative controls;
+  validate pruned searches vs brute force and known answers; re-verify certificates independently; test on random
+  large/sparse instances, not just small exhaustive ranges; refute natural strengthenings early.
+- A claimed open-problem proof needs the official check plus two skeptical reviewers before filing.
+- After proving a step, scan siblings for reuse of the same core (check rivals first).
+- Write notes.md during every attack (with an "if someone resumes" section) and copy it to lefttosolve/moonshots/.
+- Resumable: Erdős 470 R2.H2 search tree (if rivals fail); Erdős 1 a(9) needs ~40 leaf files, not one file.
+- Before assigning a prize id, check the SITE: no proofs/<id>.lean on main, catalog prize/kind (₹ = rupees; Erdős 710 was
+  already merged and only ₹2000, R29). Prize cores audited twice (LEARNINGS R26, prize_lead/REPORT.md): none reachable. Do
+  not re-audit; status of all Erdős problems in one fetch: R27.
+- Fable: deep mathematics only, short audits, more attempts; its weekly quota runs out (hit twice). Use the default
+  model for computation, Lean engineering, literature and reviews; tell the user when Fable is exhausted.
+- If a site refuses automated fetches (e.g. erdosproblems.com), do not spoof a browser user-agent; use other sources (teorth/erdosproblems data on GitHub, arXiv, OEIS).
+
+## Operations
+- Machine: 4 shared CPUs, 15 GB (cgroup ~13.4 GB). Mathlib import maps 6-7 GB RSS (judge by anonymous memory).
+  One Lean process per agent; concurrent Lean jobs get OOM-killed ("does not compile", exit 137): re-run when free.
+  Research jobs: <=2 cores, <=4 GB, nice -n 15, stream big data, delete downloads.
+- Workflow tool runs ~2 agents at once (min(16, CPUs-2)): submit steps queued ~70 min behind attacks. Submit from the main
+  session; give each long attack its own workflow. No barriers between batches; scripted overlap check instead of verify
+  agents; batches of ~6-8. Fewer simultaneous race jobs = each finishes sooner (load 10+ made Lean checks crawl).
+- Helper cloud sessions (create_session, haiku, repo+branch) add 4 cores each; they cannot send_message without a human approval:
+  report by final text or a committed file, poll with list_sessions(children: true); get the first prompt right (E25).
+- Never SendMessage to an agent running inside a Workflow: it forks a second copy (E17). Stop and relaunch instead.
+- Bash background jobs stop at 30 min default (max 2 h): pass timeouts, checkpoint, make runs resumable.
+- Watchers beat check-ins (Monitor tool, not 2-h background bash): statement-merge watcher; upstream watcher (4 min) waking
+  only for new unclaimed statements. Before race hunts, test one cheap fork Action run; if "Actions has been disabled", give
+  the user the exact settings URL at once and stop new races; while Actions is down, park work instead of waking.
+- Shared upstream clone (/home/user/guillaumebaud-coder/open-math-agents): fetch only into private refs
+  (`+HEAD:refs/<name>/head`), read with `git show ref:path`, NEVER reset/checkout/switch there; gc.auto 0; avoid
+  concurrent fetches (shallow.lock races, proxy 429). Read rival PR files via `git fetch pull/N/head` into a
+  blob-less clone. GitHub search caps at 1,000 results: query in 30-min `created:` windows, sleep 2-2.5 s.
+- Every check-in: list new PRs; file stuck accepted results; re-file proofs whose statement merged; confirm queued items
+  became PRs; reconcile journals with lefttosolve/README.md (merged/lost/waiting); read and update this file; commit+push.
+- Record repo (PUBLIC: rivals can read every pushed proof, E13): push only to claude/charming-wright-zjra4p; fork: only
+  oma/* branches. Commit untracked work (a stop hook requires it); commits carry the session's standard trailers.
+- Scratchpad (/tmp/claude-0/.../scratchpad: oma-check checker, open/ watchers and pools) is EPHEMERAL. Durable copies:
+  prize_kit/ (setup, push scripts, overlap_check.py), moonshots/, proofs in lefttosolve/. Copy new tools there.
+- Parallel sessions: main (orchestrator, points pipeline) and a Fable-led prize session may run at once, talking via the
+  session message tools. Never duplicate work (coordinate reduction slots BEFORE building); report results by message.
+
+## User preferences and hard constraints
+- Never ask for, paste or print tokens. PR bodies say `Model: unknown`; never model identifiers in PR titles/bodies.
+- No duplicate submissions: skip ids with a valid rival proof PR; prefer ids nobody filed. Never port, copy or take ideas
+  from third-party Lean proofs (checking a rival file's validity with the checker is fine); run prize_kit/overlap_check.py
+  before every submit (flags >=10% identical substantive lines); rename generic helpers problem-specifically.
+- Never work around permission or classifier denials (no git reset on shared clones, no rewording to dodge checks).
+- Credit stays with Salofe (user offered Claude credit; declined). No empty commits or close/reopen to kick CI. Leave lost
+  PRs open. Ask before trivial placeholder answers or formalization-gap disproofs (pending asks: LEARNINGS.md U4).
+- PRs are opened autonomously (user does not want to click links). "Burn my limits" when asked.
+- Target choice: not the stalled easiest; rank what AI is good at; overnight, harder problems that won't fall hourly.
+- Prize/event work must include NON-TRIVIAL lemmas, not only thin splits (user, 28 Nov 23:29 UTC: "go for non trivial ones as
+  well so they count towards the price"; the rules pay nothing for trivial reductions). Grade every reduction solid/thin.
+- User is usually on a phone, clock UTC-6: convert times, keep messages short, give exact URLs for settings.
+
+## How to keep this file current
+- After each run or check-in, append new durable learnings here (one or two terse lines, with a key number) and the
+  detail with evidence and confidence to lefttosolve/LEARNINGS.md (same categories).
+- Prune stale or contradicted facts; prefer recent high-confidence evidence and note the change in LEARNINGS.md.
+- No volatile state here (open PR lists, task ids) except as examples. Keep under ~220 lines.
+- Commit both files with the usual trailers and push to the record branch.

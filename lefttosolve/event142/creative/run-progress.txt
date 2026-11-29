@@ -1,0 +1,7 @@
+2026-11-28T21:43:12Z
+A.ckpt 17162669056
+B.ckpt 99585399168
+T.ckpt 1044540928
+A.err: [240s] y=15636385024 s_valid=4215451136 st1=4065223 (9.644e-04) cand=12195669 cheap_surv=95260 wit=0 rate=2.635e+07 y/sec
+B.err: [223s] y=98285541888 s_valid=173314304 st1=170123 (9.816e-04) cand=510369 cheap_surv=6986 wit=0 rate=1.166e+06 y/sec
+T.err: exit 124
