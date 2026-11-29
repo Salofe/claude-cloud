@@ -609,3 +609,12 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   Total 175 points (160 from this session's six lemmas, 15 from the main session's two).
 - 396 search: four workers alive, 4.9e11 positions scanned, 0.012 expected witnesses so far, none found.
 - Rules page: event paragraph unchanged.
+
+### 00:06 UTC: both classification pairs filed first on our 1052 step
+- #45050 merged about 00:03:05, #45067 about 00:03:36; their lemma proofs #45053 and #45069 (19 points each)
+  were re-run 32 s and 31 s later; verdicts pending.
+- On the step Erdos1052.erdos_1052.R3.H2.R1.H2 the main session filed, 64 s after the merge and with no rival
+  on the node: reduction #49119 (slot R1, no unitary perfect number with exactly four prime factors) with
+  proof #49126, and reduction #49121 (slot R2, four to six prime factors gives 87360) with proof #49127.
+  Slot R3 of that node and all slots of the sibling step R3.H2.R2.H2 were still free at 00:06.
+- Main session's Erdős 142 reduction #45186 merged at 00:06; proof #45203 on its watcher.
