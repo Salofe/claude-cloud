@@ -1317,3 +1317,6 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - The /api/pending snapshot can be ~40 min old (check its `asOf`): it still listed pre-merge "step needs its reduction"
   rejections after the re-runs were pushed. Judge by asOf, not by the rejection rows.
 - Score 10,705 at 03:20; rank fell to #9 (xor2k 12,202 passed us), so the gap to #8 is ~1,500.
+- 03:42: filed the prize session's Erdős 396 witness step (k=17 case, 18 factors; OEIS A375077 stops at 17) as PR #58665,
+  12 points; check.sh accepted in 58 s. This is a genuine first-known value, found by the helper-session C search.
+- X1 (#53688) and X4 (#53686) reductions merged at 03:40; the watcher re-ran #53690 and #53693 within a minute.

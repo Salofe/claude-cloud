@@ -922,3 +922,4 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R1.H1` | step proof (Erdős event) | [PR #43288](https://github.com/lefttosolve2/open-math-agents/pull/43288) |
 | `Erdos101.erdos_101.R1.H1.R3.H1` | step proof (Erdős event) | [PR #43297](https://github.com/lefttosolve2/open-math-agents/pull/43297) |
 | `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.H1` | step proof (Erdős event) | [PR #43301](https://github.com/lefttosolve2/open-math-agents/pull/43301) |
+| `Erdos396.erdos_396.R1.H2.R1.H2` | step proof (Erdős event): first known 18-factor witness n = 70020105129170771310930252 | [PR #58665](https://github.com/lefttosolve2/open-math-agents/pull/58665) |
