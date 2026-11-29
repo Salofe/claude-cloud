@@ -41,6 +41,14 @@ while true; do
       out=$($M/refile_step.sh $M/ev_step.txt $M/ev_step.out 2>&1)
       if [ -s $M/ev_step.out ]; then read -r i br orig < $M/ev_step.out; echo "READY step $st $br $orig"; else echo "SKIP step $st: $(tail -1 <<<"$out")"; fi
     done < $M/step_waits.txt
+    # reductions we PRE-FILED before their parent merged (red_waits.txt: parentRid ourRid ourPR; user yes 29 Nov 00:03 UTC)
+    while read -r pr rid ours; do
+      [ -z "$pr" ] && continue; grep -qx "RED:$rid" $SEEN && continue
+      grep -qx "reductions/$pr.lean" <<<"$files" || continue
+      echo "RED:$rid" >> $SEEN
+      if grep -qx "reductions/$rid.lean" <<<"$files"; then echo "SKIP red $rid: already on main"; continue; fi
+      sp=$($M/samepr.sh $rid $ours 2>&1 | tail -1); if [[ $sp == SAMEPR* ]]; then echo "$sp reduction (pre-filed; re-run on the old PR; no Action needed)"; else echo "REDFAIL $rid #$ours: $sp"; fi
+    done < $M/red_waits.txt
     # prebuilt pairs staged before their parent merges (pairs_at_merge.txt: parentRid parentBlob node stagedir)
     while read -r pr pb nd sd; do
       [ -z "$pr" ] && continue; grep -qx "PAIR:$sd" $SEEN && continue

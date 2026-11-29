@@ -26,17 +26,18 @@ if grep -qx "$id" $SP/open/own_statement_ids.txt 2>/dev/null && [ -f $SP/open/fo
 fi
 git -C $F fetch -q origin "+refs/heads/oma/$id:refs/samepr/$id" 2>/dev/null || { echo "NOSAME $id: no fork branch oma/$id"; exit 1; }
 sha=$(git -C $F rev-parse refs/samepr/$id)
-git -C $F cat-file -e refs/samepr/$id:proofs/$id.lean 2>/dev/null || { echo "NOSAME $id: no proofs/$id.lean on oma/$id"; exit 1; }
+P=proofs/$id.lean; git -C $F cat-file -e refs/samepr/$id:$P 2>/dev/null || P=reductions/$id.lean
+git -C $F cat-file -e refs/samepr/$id:$P 2>/dev/null || { echo "NOSAME $id: no proofs/ or reductions/$id.lean on oma/$id"; exit 1; }
 if git -C $F log -1 --format=%s refs/samepr/$id | grep -q "^$id: re-run the check"; then echo "$id $n $sha $(date -u +%FT%TZ) already" >> $M/samepr_done.tsv; echo "SAMEPR $id #$n (already re-run)"; exit 0; fi
 prh=$(git ls-remote $UPURL refs/pull/$n/head 2>/dev/null | cut -f1)
 [ "$prh" = "$sha" ] || { echo "NOSAME $id: PR #$n head ${prh:0:8} is not oma/$id ${sha:0:8}"; exit 1; }
 W=$SP/submit/$id-same; rm -rf $W; git -C $F worktree prune
 git -C $F worktree add -q -f --detach $W refs/samepr/$id || { echo "NOSAME $id: worktree"; exit 1; }
-nl=0; [ -n "$(tail -c1 $W/proofs/$id.lean)" ] && { printf '\n' >> $W/proofs/$id.lean; nl=1; }
-printf '%s\n' "-- Re-run after the statement or reduction merged upstream." >> $W/proofs/$id.lean
-git -C $W add proofs/$id.lean && git -C $W commit -q -m "$id: re-run the check now that the statement or reduction is on main" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+nl=0; [ -n "$(tail -c1 $W/$P)" ] && { printf '\n' >> $W/$P; nl=1; }
+printf '%s\n' "-- Re-run after the statement or reduction merged upstream." >> $W/$P
+git -C $W add $P && git -C $W commit -q -m "$id: re-run the check now that the statement or reduction is on main" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ" || { git -C $F worktree remove --force $W; echo "NOSAME $id: commit"; exit 1; }
-d=$(git -C $W diff --numstat HEAD~1 HEAD); exp=$(printf '1\t0\tproofs/%s.lean' "$id"); [ $nl = 1 ] && exp=$(printf '2\t1\tproofs/%s.lean' "$id")
+d=$(git -C $W diff --numstat HEAD~1 HEAD); exp=$(printf '1\t0\t%s' "$P"); [ $nl = 1 ] && exp=$(printf '2\t1\t%s' "$P")
 [ "$d" = "$exp" ] || { git -C $F worktree remove --force $W; echo "NOSAME $id: unexpected diff $d"; exit 1; }
 new=$(git -C $W rev-parse HEAD)
 if [ "${DRYRUN:-0}" = 1 ]; then git -C $F worktree remove --force $W; echo "DRY $id #$n ok (head verified ${sha:0:8})"; exit 0; fi

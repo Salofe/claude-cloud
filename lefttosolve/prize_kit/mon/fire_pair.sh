@@ -9,7 +9,7 @@ san(){ echo "$1" | sed 's/[^A-Za-z0-9]/_/g'; }
 j=$(grep -o "^namespace OMA.R_$(san $node)_R[0-9]" $st/red.lean | head -1 | sed 's/.*_R//'); [ -z "$j" ] && { echo "NOBUILTSLOT $st"; exit 5; }
 # one quoted phrase search per slot (a broad in:title search caps at 100 hits and missed weed1231's #47268, 28 Nov 23:53);
 # counts open PRs that are not rejected-and-stale too: any open PR with the exact title holds or contests the slot
-taken=$(cat $CL; for c in 1 2 3; do (cd /tmp && gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title \"$node.R$c\"" -f per_page=100 --jq '.items[].title' 2>/dev/null); sleep 1; done)
+taken=$(cat $CL; for c in 1 2 3; do (cd /tmp && gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title \"$node.R$c\"" -f sort=created -f order=desc -f per_page=100 --jq '.items[].title' 2>/dev/null); sleep 1; done)
 k=0; for c in 1 2 3; do grep -qx "$node.R$c" <<<"$taken" || { k=$c; break; }; done
 [ $k = 0 ] && { echo "NOSLOT $node"; exit 3; }
 rid=$node.R$k; b1=$node.R$j
