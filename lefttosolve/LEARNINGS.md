@@ -1320,3 +1320,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - 03:42: filed the prize session's Erdős 396 witness step (k=17 case, 18 factors; OEIS A375077 stops at 17) as PR #58665,
   12 points; check.sh accepted in 58 s. This is a genuine first-known value, found by the helper-session C search.
 - X1 (#53688) and X4 (#53686) reductions merged at 03:40; the watcher re-ran #53690 and #53693 within a minute.
+
+## E26 The 396 witness: structured search + helper machines paid off (29 Nov 03:16-03:40 UTC), confidence high
+- First known n with n (n-1) ... (n-17) | C(2n, n): n = 70020105129170771310930252, found by a helper cloud
+  session 2 h 23 min after its start (6 machines, about 24 cores; expected number of witnesses by then was only
+  about 0.15, so this was also luck). Pentagonal family n = (s^2 - 1)/24 + c with 7 of 18 shifts split.
+- Pipeline that worked end to end: helper commits one witness file to the record branch -> parent sees it at a
+  check-in (git fetch / autosync pull) -> verify396.py -> gen396_18.py -> lint + check.sh (107 s) -> main files.
+  From witness commit to hand-over took 22 minutes, 17 of them waiting for the hourly check-in: poll the branch
+  more often (a 2-minute git fetch loop in a Monitor) when a witness would be time-critical.
+- SIGTERM does not kill processes that are SIGSTOPped (the Lean builder pauses the search around its runs):
+  use pkill -KILL, or CONT first, when stopping a paused search.
