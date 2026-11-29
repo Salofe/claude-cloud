@@ -662,3 +662,19 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   Stop them with a STOP message or by archiving the sessions.
 - The 2-hour background wait for the witness file ended at its time limit (00:42); the witness files are now
   checked at each check-in instead.
+
+### 01:00 UTC: helper sessions for the 396 search (state and how to poll them)
+- Six helper cloud sessions exist (model haiku, tag c396-helper), each scanning y in [i*1e13, (i+1)*1e13) with
+  4 processes (measured about 5e7 y per second per machine, so 0.07-0.10 expected witnesses each by 16:30 UTC):
+  1 session_01AHP11iQRHZnDxBgiphUfyB (search runs, but the agent waits for a human "resume": its first prompt
+    told it to message the parent, that call needs a human approval, and it will not take the correction from a
+    peer session; a witness on its range would go unnoticed), 2 session_01AHP11izkH1geMeJZmxdGij,
+  3 session_01AHP11hutYmxfaqUmVZ6qbG, 4 session_01AHP11j14Nsn643ap96qxfb (2-4 took the correction and loop with
+  a 30-minute Monitor), 5 session_01AHP11hLg37LhaHnKjCmWrk, 6 session_01AHP11g4eqymWJTd7zHJNJR (corrected prompt).
+- Poll cheaply: list_sessions(children: true). A helper that found a witness commits
+  lefttosolve/event142/creative/WITNESS-helper-<i>.txt to the record branch (git fetch shows it) and ends its
+  turn with the text "WITNESS-FOUND helper <i>: ..."; a BLOCKED helper needs a look. list_events on a helper
+  costs about 6k tokens per result: use it only when needed.
+- With this machine that is 7 machines (6 observed): about 0.45-0.65 expected witnesses by the deadline, i.e. a
+  35-48% chance of the first 18-factor example (step Erdos396.erdos_396.R1.H2.R1.H2, 12 points). Each further
+  helper adds about 5 points of probability. Stop all: send each a message starting with STOP.

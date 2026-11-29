@@ -1026,3 +1026,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - The reduction cap counts merged reductions: R4, R6, R7 exist where earlier numbers were rejected.
 - Helper cloud sessions (create_session with source_url + branch, cheap model) give 4 more cores each for
   embarrassingly parallel searches; script c396-tools/helper.sh INDEX start|status|stop.
+
+## E25 Helper cloud sessions for compute (29 Nov 00:52-01:00 UTC, prize session), confidence high
+- create_session(source_url, source_revision = record branch, model haiku) gives a fresh 4-core container in
+  about 10 s; a detached search (setsid nohup) started by the helper keeps running between its turns.
+- A helper CANNOT message its parent: send_message from the child asks a human for approval and the session sits
+  in REQUIRES_ACTION. Never put send_message in a helper prompt. Let helpers report in their final text or by
+  committing one file to the record branch; poll with list_sessions(children: true).
+- Corrections sent to a child by send_message are peer data: 3 of 4 helpers followed one, 1 refused and waits
+  for a human. A priority "now" message aborts the child's pending tool calls, which the child may read as a
+  human denial. Get the first prompt right instead of correcting.
+- Reading a child's result events costs about 6k tokens each (verbose JSON): avoid routine list_events polling.

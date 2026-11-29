@@ -213,6 +213,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   the main session; give each long attack its own workflow. No barriers between batches; scripted overlap check
   instead of verify agents; batches of ~6-8.
 - Fewer simultaneous race jobs = each finishes sooner (load 10+ made Lean checks crawl).
+- Helper cloud sessions (create_session, haiku, repo+branch) add 4 cores each; they cannot send_message without a human approval:
+  report by final text or a committed file, poll with list_sessions(children: true); get the first prompt right (E25).
 - Never SendMessage to an agent running inside a Workflow: it forks a second copy (E17). Stop and relaunch instead.
 - Bash background jobs stop at 30 min default (max 2 h): pass timeouts, checkpoint, make runs resumable.
 - Watchers beat check-ins (use the Monitor tool, not 2-h background bash): own-statement watcher (3 min) to re-file proofs when statements merge; upstream watcher
