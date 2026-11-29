@@ -811,3 +811,19 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Filed by the main session at 04:04 (all slots and nodes free): P1 #59708 with proof #59709; P2 #59711
   (proof sent 03:58); P3 #59712; P4 #59714; P5 #59716; P6 #59720; P7 #59721; P8 #59723. Remaining six proofs
   go over in one batch when all are checked.
+
+### 04:20 UTC: nine-factor stage complete; ten factors not certified; four more pairs in the checker
+- All eight nine-factor pairs passed check.sh (proofs 965-968 lines, 123-135 s) and went to the main session
+  (P1 #59708/#59709, P2 #59711/#59854; proofs P3-P8 sent 04:08-04:10 for #59712, #59714, #59716, #59720, #59721,
+  #59723). The builder used a simpler proved rule set than FIX (no 2-adic count, no omega bound; pivot only with
+  two odd parts left on a prime from 2..97 or a small prime cofactor; feasibility check at every node):
+  235,554 model steps for nine parts, 25 s in the kernel. Scripts: moonshots/upn-classification/gen9/.
+- TEN factors: NOT certified. The builder's rule set does not finish ten parts in Python (over a billion steps);
+  the adaptive policy (11.4 million steps) needs three more rules proved in Lean and about 20 minutes of kernel
+  time, too close to the 30-minute limit for one file. Open idea: a batched pivot (treat the pivot power as an
+  interval and search the other parts against a ratio interval), or splitting the case space over several
+  step files. State of knowledge: two independent Python searches find no ten-factor solution; no Lean proof.
+- Four more pairs assembled from existing helpers (generation 04:15, checks running): Y1 "4..9 gives 87360" on
+  the third slot of DPS0340's #49291 H3 node (3 points), Y2 "7..9 impossible" on the third slot of the open
+  half of #49949 (2), Y3 the same on the second slot of weed1231's odd-part node (2), Y4 the same on the third
+  slot of the open half of #49862 (1). List: prebuilt/Y-reductions.txt.
