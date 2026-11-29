@@ -1349,3 +1349,12 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   there, so "our own statement + proof" was not possible for the classification.
 - U13 (user, relayed by the main session 04:42 UTC): account at 85% of the weekly limit, no resets left,
   conserve usage. Both sessions switched to low-usage mode; this session stopped scheduling check-ins.
+
+### E27 (29 Nov 17:10 UTC, event closed, high confidence)
+- Final: 10,854 points, rank #9 (xor2k #5 28,373; Solfanbtc #10 10,656, gaining ~75/h at the end). Last 40 submissions all
+  accepted; nothing pending at close. Event split is published by the site after the event (join.txt PAYOUT).
+- Event highlights: Erdős 396 18-factor witness (#58665, accepted, 12 pts; first known example, an upper bound for the
+  A375077 term, not the term itself); Erdős 1052 classification chain through nine prime factors (reductions + H1s, all
+  merged); share estimate 2-4% (85 of ~3,050 merged event PRs at 04:15, 481 step points).
+- Low-usage mode from 04:30 (weekly limit ~85%): 2-hourly check-ins + step_waits catch-up loop replaced the 30-min watcher
+  once nothing was pending; it still caught two stale re-runs (#39213, #18371). Weekly reset Thu 3 Dec 10:00 UTC.
