@@ -832,3 +832,23 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - P1 #59709, P2 #59854, P3 #60267, P4 #60269, P5 #60345, P6 #60348, P7 #60349, P8 #60352 (reductions
   #59708, #59711, #59712, #59714, #59716, #59720, #59721, #59723); registered for same-PR re-runs.
 - Reminder kept: the 396 witness is an upper bound for the next term of OEIS A375077, not known to be minimal.
+
+### 04:45 UTC: Y pairs filed; usage at 85% of the weekly limit; this session goes idle
+- Filed by the main session at 04:42: Y1 #61747 + proof #61750 (4..9 gives 87360), Y2 #61752 + #61759,
+  Y3 #61755 + #61763, Y4 #61764 + #61765 (7..9 impossible). All slots were free; proofs registered for same-PR
+  re-runs. Note from the main session: DPS0340 has an old open PR #50091 titled with the node of Y2 itself (the
+  open half of #49949); the site still shows that node unsolved.
+- USAGE (relayed by the main session at 04:42): the account is at 85% of the weekly limit with no resets left and
+  the user asked to conserve. Per the usage guard: no agents or workflows are running here (both workflows
+  finished), the witness search is stopped on this machine and on helpers 1-5 (completed); helper 6 still
+  showed a turn at 04:28 and was sent STOP again at 04:45 (close it by hand if it keeps looping).
+  No further check-ins are scheduled from this session; the main session keeps the watcher and files re-runs.
+- Parked for after the event: TEN prime factors (two Python searches find no solution; no Lean proof; needs the
+  adaptive policy proved in Lean and a split over several step files or a batched pivot). Notes:
+  moonshots/upn-classification-notes.md, code moonshots/upn-classification/ (gen9/core.lean is the nine-part
+  development).
+- Open at hand-off (all filed, waiting for merges and re-runs by the main session's watcher): 396 witness
+  #58665; X1 proof #53690; X4 proof #53693; nine-factor pairs #59708-#59723 with proofs #59709, #59854, #60267,
+  #60269, #60345, #60348, #60349, #60352; Y pairs #61747-#61765.
+- Session totals: lemma proofs merged first about 254 event points by 03:42, plus up to about 40 more pending
+  (witness 12, X1 3, X4 2, nine-factor proofs about 8, Y proofs about 8, others by step values).
