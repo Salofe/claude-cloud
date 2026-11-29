@@ -1056,3 +1056,239 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   (parent #49949), #52478, #52477 (parent #49334; our #49862 holds R1 there, so that node is all ours), #52480, #52485 (parent
   #49862; twins of A1/A2 on the sibling node). Exception to "reduction + H1 together" (E18): justified only because rivals cannot
   prove these H1s quickly (they need the new pruning). Watch for rival H1 proofs on these ids.
+
+## M1 CLAUDE.md prune (29 Nov 01:25 UTC)
+- CLAUDE.md had 261 lines (target ~220); pruned to 225 with no rule dropped. Each block below is the ORIGINAL
+  CLAUDE.md text, verbatim, followed by where its content lives now and what detail moved here. Lines not listed are
+  unchanged. The Lean / checker section is untouched. Approval records stay in CLAUDE.md: U10 (Submission, verbatim),
+  U11 (User preferences, verbatim), U12 (Erdős event: "Pre-filing approved (user 29 Nov 00:03, U12)").
+
+### M1 Scoring and merger facts
+```text
+- A merged site statement makes an unformalized problem kind open, so its proof gets x1.5 (~40 pts per OEIS statement).
+  File a statement only as the gate for our own proof.
+- Statement PRs auto-merge as soon as they compile; faithfulness is reviewed later. One statement per id; first verdict
+  wins; a resubmission gets a new, higher number and loses to anything filed in between.
+```
+-> Merged into one Scoring item ("Statement PRs auto-merge once they compile ... file one only as the gate for our own proof"). No condition dropped.
+```text
+- Step value = max(1, floor(parent/n)) (the site DB figure overrides), n = 2-4 hypotheses; halves (or worse) per
+  nesting level. Closing all steps pays the reduction author max(1, floor(step sum/10)). Max 3 reductions per
+  target. Prefer shallow steps of rich roots.
+- A valid proof of a step's parent (merged OR pending) makes all its sub-steps worthless: check every ancestor's PRs.
+```
+-> Step value and the parent-proof rule merged into one item; "(the site DB figure overrides)" shortened to "(site DB overrides)".
+```text
+- CI compiles GitHub's merge commit with main as of the run: a proof of a site statement not yet on main fails in
+  seconds ("has no Lean statement yet"). Re-file (new branch) once the statement merges; a watcher does this.
+```
+-> "Re-file (new branch)" now reads "Re-run (U10) or re-file it", matching the same-PR rule U10 (-p2 branch only as fallback).
+```text
+- Unverdicted PRs are judged later by the batch checker against current main (35 of ours merged 11:48-12:38 on 28 Nov):
+  re-file at statement merge, but do not mass re-file merely for missing verdicts.
+- The merger scans only the last 3 h of runs; runs lost across merger versions need tools/requeue.tsv (we cannot edit
+  it; the user must ask the maintainer). If a PR has no verdict 1-2 h after later PRs merged, act at once.
+- Expect verdict delays of hours (on 28 Nov the queue lagged ~5,000 PRs, then stalled).
+```
+-> Merged into one item ("Verdicts lag hours; unverdicted PRs ... act at once"). Moved out: the evidence "35 of ours merged 11:48-12:38 on 28 Nov" and "on 28 Nov the queue lagged ~5,000 PRs, then stalled". "re-file at statement merge" is covered by the CI item.
+```text
+- Stats page lefttosolve.com/a/Salofe: rank, points, proofs-rejected count. Rejections seen so far are all
+  "has no Lean statement yet" (proof checked before its statement merged; re-filed at merge), P17.
+```
+-> Condensed into "Stats: ..." together with the verdict-reasons URL (from Submission) and E24 (any handle, last 40 submissions). Moved out: "(proof checked before its statement merged; re-filed at merge)".
+
+### M1 Erdős event lines (were in Scoring and in Research; now one section "## Erdős event")
+```text
+- Erdős event (to 17:00 UTC 29 Nov): $10k split by accepted points on #142, #1052, #396, #101, #643(ii) (PRs opened in the
+  event). Best play: our own reduction of a node with a free slot (max 3) whose H1 is a REAL lemma, plus our H1 proof filed
+  right after; slots go within minutes (396.R2 lost by 8 min), title search lags 1-5 min (C2). Steps: /api/problems/<root>.
+```
+-> Event facts kept in the event section's first item and "Plays ranked". Moved out: "396.R2 lost by 8 min" (evidence for: slots go within minutes).
+```text
+- Local lint of a step reduction needs the parent reduction file in oma-check/reductions/ ("unknown reduction target").
+```
+-> Kept verbatim in meaning (last event item).
+```text
+- Rivals PRE-FILE reductions on pending parents (weed1231, DPS0340; E20, E21): slots of any pending node go within minutes.
+  Winnable: sub-reductions of OUR OWN reductions, pre-filed right behind the parent (1052 at-most-six classification reusable).
+- New node after a merge: DPS0340 takes all 3 slots in 2-6 min (E13). Win by having pairs checked and branches ready, firing
+  the Action within ~1 min of the merge (1052.R3.H2 R1+R2 filed 1 min after #40713 merged: uncontested). prize_kit/push_file.sh.
+```
+-> Superseded by E20-E21: kept as "Rivals (DPS0340, weed1231) PRE-FILE reductions on pending parents ... firing at the merge only wins where nobody pre-filed (E20)" and the U12 pre-file item (fire_pair.sh, prize_kit/push_file.sh). Moved out: "DPS0340 takes all 3 slots in 2-6 min (E13)", "firing the Action within ~1 min of the merge", and the evidence "1052.R3.H2 R1+R2 filed 1 min after #40713 merged: uncontested".
+```text
+- Rival pre-filed proof of a step/statement: run its file through our checker (validity only); if valid, do NOT file ours
+  (SUBMIT_PROCEDURE 0b, no-duplicates). DPS0340 pre-files H1 proofs of pending event reductions within minutes (28 Nov).
+```
+-> Merged into the Problem-selection competitor check ("A rival proof PR (even a pre-filed step) is ~95-99% valid: skip, or check its file with our checker (validity only ...)"). Moved out: "SUBMIT_PROCEDURE 0b, no-duplicates" reference and "DPS0340 pre-files H1 proofs of pending event reductions within minutes (28 Nov)" (kept as "rivals pre-file H1 in ~5 min, E18").
+```text
+- Coordinate slots with the prize session BEFORE building: both sides built 101.R1.H2.R1.H1.R3 and 1052.R1.H2.R1.H2.R3 (21:05).
+  A reduction whose H1 is a named theorem in an ancestor module is trivial: do not file.
+```
+-> Coordination moved to the Operations item "Parallel sessions ... (coordinate reduction slots BEFORE building)"; the trivial-H1 rule is the last event item. Moved out: the evidence "both sides built 101.R1.H2.R1.H1.R3 and 1052.R1.H2.R1.H2.R3 (21:05)".
+```text
+- A rival (DPS0340) takes all 3 reduction slots of any new node within 3-9 min, our own cores included (E19): prebuild
+  checked pairs and FILE THEM AT ONCE, before the parent merges (user yes 29 Nov 00:03, U12): fire_pair.sh, then add
+  `parentRid ourRid ourPR` to open/mon/red_waits.txt (watcher re-runs the reduction PR via samepr.sh at the parent merge) and
+  `<rid>.H1 PR` to step_waits.txt. Only solid pairs; skip equivalent restatements.
+```
+-> Now the U12 item "Pre-filing approved (user 29 Nov 00:03, U12): file prebuilt checked SOLID pairs AT ONCE ..." plus the Rivals item. Moved out: "within 3-9 min".
+```text
+- Own reduction + H1 proof are handed over and filed TOGETHER (rivals pre-file H1 of new reductions in ~5 min, E18); at the
+  reduction's merge our older proof PR must be re-run first (DPS0340 pre-filed on all 7 of our lemma steps).
+```
+-> Now in "Plays ranked" (filed TOGETHER) and the U12 item (re-run our older H1 proof PR first; rivals pre-file H1 in ~5 min, E18). Moved out: "handed over" and "DPS0340 pre-filed on all 7 of our lemma steps".
+```text
+- Event plays ranked (E12-E16): own reduction with a real lemma on a free slot (H1 must NOT be a named theorem of an
+  ancestor reduction module: 2 files withdrawn for that) > sub-reductions of our own pending cores (no race) > snipes
+  (rivals pre-file in ~10 min).
+```
+-> Now "Plays ranked (E12-E16, E21)" plus the last event item (named-theorem H1 is trivial). Moved out: "2 files withdrawn for that".
+```text
+- Tree API `.steps[].solved` is stale; trust /api/problems/<step id> `.solution`. Title search drops exact matches for ids with common tokens (E24).
+```
+-> Now in the event section's first item.
+```text
+- Site events can pay cash by points (28-29 Nov: $10,000 over Erdős 142/1052/396/101/643 steps): read lefttosolve.com/join.txt at
+  session start. There, provable steps get rival proofs in ~30 min; what pays is our own reduction (free slot, real lemma H1,
+  open core H2) with the H1 proof ready before the reduction merges (~3 h queue). LEARNINGS E2-E5; Erdős 50 dead end: E1.
+```
+-> Now in the event section's first item and "Plays ranked"; LEARNINGS pointer widened to E1-E25 in the section header. Moved out: "(28-29 Nov: $10,000 over Erdős 142/1052/396/101/643 steps)" (restated in the first item) and "(~3 h queue)".
+
+### M1 Submission procedure
+```text
+- PR body lines: `Lease: <lease or none (reason)>`, `Agent: claude-code`, `Model: unknown`, blank,
+  `Problem: https://lefttosolve.com/p/<root id>`, the local check line, blank, the session's attribution footer.
+  For a pending statement add: `Proves the statement in #N, which must be merged first.`
+- Desk lease API is optional and often unavailable; `Lease: none (<reason>)` is fine.
+```
+-> Merged: the lease note is now inside the PR body item ("(desk lease API optional, often unavailable)").
+```text
+- Our own statement + proof: file the proof PR within a minute of the statement PR. Never hold the proof back.
+```
+-> Now "Own statement + proof: file the proof PR within a minute of the statement PR; never hold it back. ...".
+```text
+- SNIPES TOO: since 28 Nov ~09:00 CI runs within minutes, so any proof of a statement not yet on main is rejected
+  in seconds ("has no Lean statement yet"). A snipe scores only if re-filed (oma/<id>-p2) right after the rival
+  statement merges; statement authors and other snipers race for it (45 of 90 stale ids already had rival re-files).
+  The watcher covers own, adapted and sniped ids (rebuild prize_kit/mon/rebuild_waits.sh every re-arm); bulk
+  re-file with prize_kit/mon/refile_batch.sh. Verdict reasons: https://lefttosolve.com/api/pending?handle=Salofe.
+```
+-> Split: the CI mechanism is the Scoring CI item; "a snipe scores only by the re-run at the merge, authors and snipers race for it" is in the Own-statement item; watcher coverage and rebuild_waits.sh/refile_batch.sh are in the Monitor and prize_kit/mon/ items; the verdict-reasons URL is in Scoring "Stats". Moved out: "since 28 Nov ~09:00" and "45 of 90 stale ids already had rival re-files".
+```text
+- That immediate proof PR always fails CI while merges lag (12/12 on 28 Nov); it only deters rivals. The proof that
+  scores is the re-file on oma/<id>-p2 the moment the statement merges: run the statement-merge Monitor
+  (prize_kit/mon/watch_statements.sh: 20 s poll, pushes the -p2 branch itself and prints READY lines; then only the
+  fork Action is left, fire it the instant a READY line lands; justusklocke-cloud/JamesSlash beat us by 10-73 s; do
+  not block on confirm loops after a trigger: events queue while a tool call runs; confirm URLs at the check-in)
+```
+-> Now the Own-statement item plus "Statement-merge Monitor prize_kit/mon/watch_statements.sh (20 s poll; ... prints READY/SAMEPR): fire the fork Action the instant READY lands; after a trigger never block on confirm loops ...". Moved out: "12/12 on 28 Nov", "it only deters rivals" (superseded by the U10 re-run), and "justusklocke-cloud/JamesSlash beat us by 10-73 s".
+```text
+- Watcher listings must include reductions/ (E12: missing it lost 9 steps); dry-run each branch on a past event.
+```
+-> Now in the Monitor item ("Listings must include reductions/ (E12)"). Moved out: "missing it lost 9 steps".
+```text
+- rebuild_waits.sh also re-files proofs whose statement merged while unwatched (missed_refiles.py; a 35-min pause
+  during a merge wave lost ~30 re-files, P18). Run it after any watcher gap. and prize_kit/mon/refile.sh <id>.
+```
+-> Now "prize_kit/mon/: rebuild rebuild_waits.sh every re-arm and after any watcher gap (...); bulk: refile_batch.sh; one id: refile.sh <id>".
+```text
+- Subagents may be denied triggering the fork Action (classifier: Unsanctioned Communication). Do not use fallbacks;
+  file from the main session.
+```
+-> Condensed to one line, same rule.
+```text
+- After any batch/flush or Actions outage, reconcile every pushed oma/* branch, every pr_queue.jsonl line and every
+  "queued" claim against our real PRs (gh search author:Salofe). A flush once silently skipped 10 proofs; never report
+  "filed" without a PR URL.
+```
+-> Condensed to two lines, same rule and numbers.
+```text
+- Same-PR re-run (user-approved 28 Nov 20:25, U10): when a statement/reduction merges, push ONE comment-line commit to our older
+  proof PR (open/mon/samepr.sh; watcher prints SAMEPR) so CI re-runs under the old number; -p2 PR only as fallback.
+  Pre-file proofs as early as possible: the PR number is what wins. Other pushes to rejected PRs still need the user.
+```
+-> Text unchanged (approval record U10); moved up next to the Own-statement item and re-wrapped.
+
+### M1 Fastest proof patterns
+```text
+- Counting: Fintype.card_congr with an explicit Equiv, Finset.card_nbij', Fin.consEquiv; Decidable via
+  `inferInstanceAs`. Templates: lefttosolve/oeis-a188148.lean, oeis-a195233.lean.
+- Transfer matrix: rows as Fin 16 via testBit, compat_iff by decide +kernel on 256 pairs, recursion G, per-state
+  closed form by induction (lefttosolve/oeis-a188861.lean).
+```
+-> Counting and transfer-matrix items merged into one; all lemma names and template paths kept.
+
+### M1 Problem selection and triage
+```text
+- Do NOT: race freshly merged statements (rivals file in 5-20 min; we lost ~20 accepted proofs), broad catalog scans
+  (~880-1,360 scanned, ~1 filed), blind OEIS counterexample sweeps (0/197), the site's "easiest" stalled problems.
+- Skip: prime-existence/infinitude, digit statistics, asymptotics (Tendsto, =O, ∀ᶠ), value problems needing an exact
+  extremal answer, upstream-sorry statements, anything needing theory Mathlib lacks.
+```
+-> "Do NOT" and "Skip" merged. Moved out: the evidence "we lost ~20 accepted proofs", "~880-1,360 scanned, ~1 filed" and "0/197".
+```text
+- Rivals sweep Hardin/Barker ids by A-number (28 Nov: jleguina A221xxx, physbuzz A223xxx, statement-only PRs): jump the
+  formalize range ahead of the sweep (candidates.json index 240+ = A233162+) and adapt to a rival statement filed first.
+- Our own pairs: Hardin/Barker families (array counts, CA ON-cells, k-step tours/walks, polynomial closed forms).
+  Avoid A-number ranges where a rival (jleguina sweeps by A-number) already has sibling PRs.
+```
+-> Merged into one item. Moved out: "28 Nov: jleguina A221xxx, physbuzz A223xxx".
+```text
+- Competitor check: `gh api -X GET search/issues -f q='repo:lefttosolve2/open-math-agents is:pr is:open
+  in:title <id>'`, keep titles ending with the id, exclude Salofe; for ids with underscores search a distinctive token.
+  Run at triage and again right before filing. A failed search/fetch is NOT "unsolved". A rival PR with a proof file
+  is ~95-99% valid (112/113 passed): skip, or run its file through our official checker before investing (judge
+  validity only, never read it for ideas). One with no proof file (statement only) does not block.
+```
+-> Condensed; now also covers rival pre-filed step/statement proofs (from the event lines). Moved out: "(112/113 passed)" (now 114/115, E24), "official", "before investing".
+
+### M1 Research / moonshot method
+```text
+- Before assigning a prize id, check the SITE: no proofs/<id>.lean on main, catalog prize/kind (₹ = rupees; Erdős 710
+  was already merged and only ₹2000, R29). Prize cores audited twice (LEARNINGS R26, prize_lead/REPORT.md): none reachable; 711 (i) is arithmetic-Kakeya-hard,
+  647 has no expected witness (searched to 1e22). Do not re-audit; status of all Erdős problems in one fetch: R27.
+```
+-> Condensed. Moved out: "711 (i) is arithmetic-Kakeya-hard, 647 has no expected witness (searched to 1e22)" (detail in R26 and prize_lead/REPORT.md).
+
+### M1 Operations
+```text
+- Workflow tool runs ~2 agents at once (min(16, CPUs-2)): submit steps queued ~70 min behind attacks. Submit from
+  the main session; give each long attack its own workflow. No barriers between batches; scripted overlap check
+  instead of verify agents; batches of ~6-8.
+- Fewer simultaneous race jobs = each finishes sooner (load 10+ made Lean checks crawl).
+```
+-> Workflow and race-job lines merged, text intact.
+```text
+- Watchers beat check-ins (use the Monitor tool, not 2-h background bash): own-statement watcher (3 min) to re-file proofs when statements merge; upstream watcher
+  (4 min) waking only for new unclaimed statements. While Actions is down, park work instead of waking.
+- Before race hunts, confirm a cheap fork Action run works. If "Actions has been disabled", give the user the exact
+  settings URL at once and stop starting new races.
+```
+-> Merged. The own-statement watcher is the statement-merge Monitor in Submission (20 s poll), so "own-statement watcher (3 min)" moved out as stale.
+```text
+- Record repo (PUBLIC: rivals can read every pushed proof; none copied so far, E13): push only to branch
+  claude/charming-wright-zjra4p; fork: only oma/* branches. Commit untracked work
+  (a stop hook requires it). Commits carry the session's standard trailers.
+```
+-> Condensed. Moved out: "none copied so far" and the word "branch".
+```text
+## Parallel sessions
+- The main session (orchestrator, points pipeline) and a Fable-led prize session may run in parallel and talk via the
+  session message tools. Do not duplicate each other's work; report results to the other session by message.
+```
+-> The "## Parallel sessions" section became one Operations item, with the slot-coordination rule from the event lines.
+
+### M1 User preferences and hard constraints (text intact, lines merged)
+```text
+- No duplicate submissions: skip ids with a valid rival proof PR; prefer ids nobody filed.
+- Never port, copy or take ideas from third-party Lean proofs (checking a rival file's validity with the checker is
+  fine); run prize_kit/overlap_check.py before every submit (flags >=10% identical substantive lines); rename generic
+  helpers problem-specifically.
+```
+-> "No duplicate submissions" and "Never port ..." merged into one item, words unchanged.
+```text
+- Credit stays with Salofe (user offered Claude credit; declined).
+- No empty commits or close/reopen to kick CI. Leave lost PRs open. Ask before trivial placeholder answers or
+  formalization-gap disproofs (pending asks: LEARNINGS.md U4).
+```
+-> "Credit stays with Salofe" and "No empty commits ..." merged into one item, words unchanged.
