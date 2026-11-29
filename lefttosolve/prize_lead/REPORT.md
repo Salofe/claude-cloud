@@ -745,3 +745,18 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Merged: #49119, #49121, #49334. Re-runs pushed on #49344, #49862, #52478, #52477.
 - The main session reports usage near the weekly warning and starts no new builds. Here: no new builds either,
   apart from deciding on the nine-factor scout result (the scout is already at ten parts, so nine looks done).
+
+### 02:35 UTC check-in
+- Six seven/eight-factor pairs and the two extra pairs are all filed (see above). Chain parents #49119, #49121,
+  #49334 merged; re-runs pushed by the main session.
+- Helpers 2-6 loop (last turns 02:24-02:28), helper 1 still waits for a human "resume". No witness file on the
+  branch or locally; this machine has scanned 1.085e12 of the y-line in total (expected witnesses 0.026).
+- Scout (still running, Python only): nine parts need 50,000-90,000 loop steps with two more rules (OM: the odd
+  part of E has at most as many primes as odd parts remain; PV: pivot on a known prime of E, one remaining part
+  is a power of it), zero solutions. TEN parts: 11-13.5 million steps, zero solutions (78-220 s in Python).
+- Literature check (web search, 02:33): Wall 1988 (Fibonacci Quart. 26, 312-317) proved a new unitary perfect
+  number has at least nine odd components; a 2026 arXiv paper (2605.20475) still quotes that as the best bound.
+  So "no unitary perfect number with exactly ten prime factors" would IMPROVE Wall's bound to ten odd components:
+  a candidate first-ever result, if the search rules are sound and it can be certified in Lean.
+- Decision pending on the scout's final notes: build nine (certain value, small points) and attempt ten
+  (new mathematics; 11 million kernel steps need chunking or a split into several step files).
