@@ -52,7 +52,11 @@ while true; do
     # prebuilt pairs staged before their parent merges (pairs_at_merge.txt: parentRid parentBlob node stagedir)
     while read -r pr pb nd sd; do
       [ -z "$pr" ] && continue; grep -qx "PAIR:$sd" $SEEN && continue
-      grep -qx "reductions/$pr.lean" <<<"$files" || continue
+      if ! grep -qx "reductions/$pr.lean" <<<"$files"; then
+        # pre-filing approved (U12): announce each newly staged pair once while its parent is still pending
+        grep -qx "PRE:$sd" $SEEN || { echo "PRE:$sd" >> $SEEN; echo "PREFILE $nd $sd (parent $pr pending: run fire_pair.sh, fire both Actions, add red_waits + step_waits)"; }
+        continue
+      fi
       echo "PAIR:$sd" >> $SEEN
       mb=$(git -C $PRR ls-tree refs/mon/head reductions/$pr.lean | awk '{print $3}')
       if [ "$mb" = "$pb" ]; then echo "PAIRREADY $nd $sd (run fire_pair.sh then fire both Actions)"; else echo "PAIRMISMATCH $nd: merged parent blob $mb differs from staged $pb"; fi
