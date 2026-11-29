@@ -1310,3 +1310,10 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Local checker pitfall: a reserve variant saved under a reduction id that was later filed with other content
   (our ...R1.H2.R2) makes later checks of rival children fail to build. After the main session renumbers a
   file, replace the local copy with the filed one (git fetch pull/N/head) before checking anything below it.
+
+### E26 (29 Nov 03:20 UTC, high confidence)
+- All six pre-filed 7/8-factor Erdős 1052 reductions (#52474-#52485) merged under our old PR numbers; the watcher pushed
+  every H1 re-run automatically (88 same-PR re-runs logged in prize_kit/mon/samepr_done.tsv, none missed across 3 restarts).
+- The /api/pending snapshot can be ~40 min old (check its `asOf`): it still listed pre-merge "step needs its reduction"
+  rejections after the re-runs were pushed. Judge by asOf, not by the rejection rows.
+- Score 10,705 at 03:20; rank fell to #9 (xor2k 12,202 passed us), so the gap to #8 is ~1,500.
