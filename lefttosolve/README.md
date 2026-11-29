@@ -933,3 +933,9 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1` | reduction (eight/nine-factor P7) | [PR #59721](https://github.com/lefttosolve2/open-math-agents/pull/59721) |
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R1.H2.R1` | reduction (nine-factor P8) | [PR #59723](https://github.com/lefttosolve2/open-math-agents/pull/59723) |
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R3.H2.R1.H1` | step proof (nine-factor P2) | [PR #59854](https://github.com/lefttosolve2/open-math-agents/pull/59854) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R2.H2.R1.H1` | step proof (nine-factor) | [PR #60267](https://github.com/lefttosolve2/open-math-agents/pull/60267) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R3.H3.R2.H2.R1.H1` | step proof (nine-factor) | [PR #60269](https://github.com/lefttosolve2/open-math-agents/pull/60269) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1` | step proof (nine-factor) | [PR #60345](https://github.com/lefttosolve2/open-math-agents/pull/60345) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R2.H2.R1.H1` | step proof (nine-factor) | [PR #60348](https://github.com/lefttosolve2/open-math-agents/pull/60348) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1` | step proof (nine-factor) | [PR #60349](https://github.com/lefttosolve2/open-math-agents/pull/60349) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R1.H2.R1.H1` | step proof (nine-factor) | [PR #60352](https://github.com/lefttosolve2/open-math-agents/pull/60352) |

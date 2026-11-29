@@ -1331,3 +1331,8 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   more often (a 2-minute git fetch loop in a Monitor) when a witness would be time-critical.
 - SIGTERM does not kill processes that are SIGSTOPped (the Lean builder pauses the search around its runs):
   use pkill -KILL, or CONT first, when stopping a paused search.
+- 04:15: all 8 nine-factor proofs filed (#59709 #59854 #60267 #60269 #60345 #60348 #60349 #60352) behind reductions
+  #59708-#59723. Event-share estimate: our merged event PRs since 17:00 UTC = 85 of ~3,050 merged event PRs (2.8%);
+  our merged event steps carry 481 step points (site API). Split is published only after the event.
+- overlap_check.py slows to minutes when several near-identical sibling proofs sit in oma-check/proofs; for byte-identical
+  lemma families run it once and lint the rest.
