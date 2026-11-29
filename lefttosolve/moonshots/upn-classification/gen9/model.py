@@ -6,6 +6,11 @@ from math import gcd
 
 PR = [3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97]
 
+def v2(x):
+    c = 0
+    while x > 0 and x % 2 == 0: x //= 2; c += 1
+    return c
+
 def oddpart(E):
     while E > 0 and E % 2 == 0: E //= 2
     return E
@@ -47,24 +52,33 @@ class M:
                 if C % p == 0:
                     cnt += 1; r = p
                     while C % p == 0: C //= p
-            if cnt + (1 if C > 1 else 0) > J: return
+            if not s.o.get('noom') and cnt + (1 if C > 1 else 0) > J: return
+            if s.o.get('cof') and 1 < C < 10201: r = C
             if r > 0:
                 return s.pivot(j, P, m, D, ch, r)
         s.plain(j, P, m, D, ch)
     def child(s, j, P, D, x, mn, ch):
         N = 2 * P
+        if s.o.get('v2') and P % 2 == 0:
+            r = v2(P) + 1 - v2(D)
+            if v2(x + 1) + (j - 1) > r: return
         if gcd(x, P) == 1 and (x + 1) * D < N * x and s.gv(P * x, D * (x + 1)):
             s.node(j - 1, P * x, mn, D * (x + 1), ch + [x])
     def plain(s, j, P, m, D, ch):
         N = 2 * P
         x = m if m % 2 == 1 else m + 1
+        Ta = 2 ** (v2(D) + j - 2)
         while True:
             s.t('lp%d' % j)
-            if (x + 1) ** j * D < N * x ** j: break
+            if s.o.get('v2ta') and P % 2 == 1:
+                f = max(x, Ta)
+                if (x + 1) ** (j - 1) * (f + 1) * D < N * x ** (j - 1) * f: break
+            elif (x + 1) ** j * D < N * x ** j: break
             s.child(j, P, D, x, x + 1, ch)
             x += 2
         if P % 2 == 1:
             T = 2
+            if s.o.get('v2'): T = max(2, 2 ** (v2(D) + j - 2))
             while T < m: s.t('dbl'); T *= 2
             while True:
                 s.t('T%d' % j)
@@ -84,9 +98,14 @@ class M:
         if N <= D: return
         cc = D // (N - D) + 1
         E = D // gcd(D, N); Eo = oddpart(E)
-        mm = max(m, cc, Eo)
+        mm = max(m, cc, 1 if s.o.get('noeo') else Eo)
         A = N * mm - D * (mm + 1); B = D * (mm + 1)
         T = 2
+        if s.o.get('v2'):
+            T = max(2, 2 ** v2(D))
+        if s.o.get('twlog'):
+            # jump to the largest power of two <= cc (one log2)
+            T = max(T, 2 ** (cc.bit_length() - 1))
         while True:
             s.t('tw')
             if T * A > B: break
