@@ -954,3 +954,23 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   soon as the new part shares a factor with the earlier ones; k = 7: 16.5 million even with the cut. Always
   count the loop steps in Python first and check the claim by exhaustive search before writing Lean (33, 674
   and 39,849 integer solutions for k = 4, 5, 6). Each build took an opus agent 5 to 11 minutes.
+
+## E20 Rivals pre-file reductions on pending parents; firing at the merge loses (29 Nov 00:00 UTC, high confidence)
+- Evidence, 28 Nov 23:52-23:58 UTC, five staged pairs whose parents merged (watcher PAIRREADY within 20 s, fire_pair +
+  both Actions within ~1 min each):
+  - 396.R3.H2.R1.H2: weed1231 pre-filed R1 (#46939) at 23:16, 40 min BEFORE the parent merged; it failed lint
+    ("unknown reduction target"), then passed on a re-run at the merge. DPS0340 took R2 (#48745) and R3 (#48766) at 23:56,
+    about 1 min after the merge. NOSLOT for our certificate pair.
+  - 396.R3.H2.R2.H2 and 396.R3.H2.R3.H2: weed1231 R1 pre-files (#46540, #46712) plus DPS0340 R1/R2/R3 within ~2 min.
+    NOSLOT for both certificate pairs.
+  - The three thin 396 R2.H2.* pairs got slots (#48624/#48622, #48719/#48720, #48812/#48814). #48624 shares its title with
+    weed1231's rejected pre-file #47268; their re-run would win with the older number.
+  - DPS0340 also pre-filed 1052.R3.H2.R3.H3.R1 (#48859) before that parent merged.
+- Conclusion: a checked pair fired at the merge only wins nodes nobody pre-filed. The winning move is pre-filing (file at
+  once, re-run with one pushed commit when the parent merges). For reductions that needs the user's yes (asked 21:46,
+  asked again 00:01).
+- fire_pair.sh bug found: a broad `in:title <node>.R` search caps at 100 hits and missed #47268. Fixed: one quoted-phrase search
+  per slot, sorted newest first, plus claimed_slots.txt for slots this session already pushed. It also reads the built slot
+  from the namespace, so pairs built as R2/R3 fire correctly.
+- Watcher fix: pairs are keyed by stage dir (PAIR:<dir>), so two pairs on one node both fire. Re-seed seen.txt when changing keys
+  (the first restart re-printed one fired pair; it was caught, not re-filed).
