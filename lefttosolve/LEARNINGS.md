@@ -1011,3 +1011,18 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   elementary Lean proof of Bourgain's sum-free bound (Erdős 792 variant, PR #4072; possibly a new elementary route, unconfirmed),
   Erdős 713 (i) forest case (above), Kříž trapezoids Ramsey (Erdős 174 variant), MathOverflow 95244 negative answer
   (small, likely first correct answer), OEIS A072872 counterexample n = 6298. Most work = formal proofs of known results.
+
+## E24 Tree scan at 00:24-00:45 UTC on 29 Nov (prize session), confidence high
+- The `solved` flag in /api/problems/<root> `.steps` is stale: 8 of 146 steps listed unsolved (9+ points) had a
+  `solution` on the per-step endpoint /api/problems/<step id>. Use the per-step endpoint before judging a step open.
+- GitHub title search for a step id is token-based and returns at most 100 hits per page: ids that share all
+  tokens with many siblings (R1, H1, H2...) lose exact matches (our merged #43297 was missing). A "no PR" result
+  from that search is not evidence.
+- /api/pending?handle=<any account> lists that account's last 40 submissions with states and rejection reasons:
+  usable to see whether a rival's proof was rejected.
+- 39 lemma-type (H1) steps of 9-22 points were genuinely unsolved; all but a handful are research-level
+  statements (rivals split open cores into two open halves). Rival proofs of the hard ones are valid too
+  (uniform Bezout bound: both rival files passed our checker; rival-proof validity now 114/115).
+- The reduction cap counts merged reductions: R4, R6, R7 exist where earlier numbers were rejected.
+- Helper cloud sessions (create_session with source_url + branch, cheap model) give 4 more cores each for
+  embarrassingly parallel searches; script c396-tools/helper.sh INDEX start|status|stop.

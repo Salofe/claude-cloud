@@ -194,6 +194,7 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - Event plays ranked (E12-E16): own reduction with a real lemma on a free slot (H1 must NOT be a named theorem of an
   ancestor reduction module: 2 files withdrawn for that) > sub-reductions of our own pending cores (no race) > snipes
   (rivals pre-file in ~10 min).
+- Tree API `.steps[].solved` is stale; trust /api/problems/<step id> `.solution`. Title search drops exact matches for ids with common tokens (E24).
 - Site events can pay cash by points (28-29 Nov: $10,000 over Erdős 142/1052/396/101/643 steps): read lefttosolve.com/join.txt at
   session start. There, provable steps get rival proofs in ~30 min; what pays is our own reduction (free slot, real lemma H1,
   open core H2) with the H1 proof ready before the reduction merges (~3 h queue). LEARNINGS E2-E5; Erdős 50 dead end: E1.
