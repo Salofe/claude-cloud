@@ -717,3 +717,18 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - No R4 on the open half of #49121 (worthless unless an earlier number is refused).
 - 01:25 check-in items: verdicts above (four lemma proofs accepted), search alive (4 processes here, helpers
   2-6 looping), rules unchanged, user approval of pre-filing recorded earlier (U12).
+
+### 02:03 UTC: all six seven/eight-factor proofs handed over; two more pairs on rival-created nodes
+- The builder delivered the six H1 proofs between 01:37 and 01:47 (each accepted by check.sh in 94-113 s,
+  standard axioms, overlap OK, 640-718 lines, helper prefix upw1052_). Forwarded one by one; the main session
+  filed them (seven-factor proof for A1 = #52830, B1 = #52887, C1 opened at 01:52, the eight-factor ones after).
+- Two further pairs assembled from the same helpers and accepted by check.sh (01:55-02:02), in prebuilt/:
+  X1  Erdos1052.erdos_1052.R3.H2.R1.H2.R3.H3.R2 (+ .H1, 1,701 lines, 127 s): H1 "4 <= card <= 8 gives 87360" |
+      H2 "9 <= card bounded"; node = third hypothesis of DPS0340's pending #49291 (6 points; the main session's
+      #51951 holds R1 there). Parent blob b7ee393ed0dea31ba30d6b7a4ee8873f89b05533.
+  X4  Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R1 (+ .H1, 692 lines, 113 s): H1 "7 <= card <= 8 impossible" |
+      H2 "odd part bounded for 9 <= card"; node = open half of weed1231's pending #51211 (4 points).
+      Parent blob 623563ba937a038974c39ff1cb6f42099ff67952.
+- Local checker state corrected: /root/oma/reductions/...R1.H2.R2.lean was our unsent "4 or 5" reserve variant;
+  it now holds the real #49121 file (blob 1fa75d15), and ...R1.H2.R3.lean holds DPS0340's #49291 file. None of
+  the pairs sent earlier imported the wrong file (the chain under #49119 is unaffected).
