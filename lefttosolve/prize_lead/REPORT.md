@@ -793,3 +793,14 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   up to 17 factors; our n is an upper bound for its next term, not known to be minimal.
 - Search stopped everywhere: local workers killed (total scanned here 1.33e12 of the y-line, no witness);
   STOP sent to helpers 1-6 (helper 1 may again wait on a human; its search stops with the helper.sh stop call).
+
+### 03:42 UTC: witness filed as #58665; the whole 1052 chain is merged (main session)
+- Erdos396.erdos_396.R1.H2.R1.H2 = PR #58665 (main session re-checked: parent blob matches main, lint, overlap,
+  check.sh accepted in 58 s there, no PR with that title).
+- MERGED against main at 03:40: #49344, #49862, #49865, #49949, #49952; all six reductions #52474-#52485 and
+  all six proofs #52830, #52887, #52934, #52993, #53067, #53138. X1 reduction #53688 and X4 reduction #53686
+  merged; their proofs #53690 and #53693 were re-run and wait for verdicts.
+- Account: 10,705 points, rank 9.
+- Tally of this session's lemma proofs merged first (event points, by step values): 216 at 01:00, plus the
+  1052 chain (#49126 and #49127 at 9 each if merged as reported earlier, #49344 4, #49865 2, #49952 4, the six
+  new proofs 2+2+1+2+2+1): about 254. Pending: #53690 (3), #53693 (2), witness #58665 (12).

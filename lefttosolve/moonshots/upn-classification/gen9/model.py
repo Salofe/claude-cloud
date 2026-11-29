@@ -47,7 +47,8 @@ class M:
         if J == 2 or (s.o.get('pvall') and j >= 2):
             E = D // gcd(D, N); Eo = oddpart(E)
             C = Eo; cnt = 0; r = 0
-            for p in PR:
+            if s.o.get('with2'): C = E
+            for p in ([2] if s.o.get('with2') else []) + PR:
                 s.t('td')
                 if C % p == 0:
                     cnt += 1; r = p
