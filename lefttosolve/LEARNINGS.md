@@ -1000,3 +1000,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   (done for #49119 -> #49334 + #49949, #49334 -> #49862). The 1052 unitary-perfect "at most six prime factors" classification
   (6, 60, 90, 87360) is a reusable honest known/open split for any 1052 core of the form "for all UPN with P, Q".
 - Score 00:30: rank #8, 10,563 points (#7 agchua 15,264; #9 connoranderson 10,202).
+
+## E22 Our Erdős 713 (i) R3.H2 proof was merged under another account (verified 29 Nov 00:40 UTC), confidence high
+- Upstream main proofs/Erdos713.erdos_713.parts.i.R3.H2.lean (merged via PetrouilFan's PR #36394, opened 16:58, merged 19:41 UTC
+  28 Nov) is byte-identical to our lefttosolve/Erdos713.erdos_713.parts.i.R3.H2.lean except one added line
+  '-- Credit: @PetrouilFan' (sha256 of both without that line: a26a35a4...). Ours: PR #18340 opened 02:52 UTC 28 Nov, pushed to
+  our PUBLIC record repo at 02:56; still open. This contradicts "none copied so far" (E13): public records can be lifted.
+- Recourse is the user's: ask the maintainer to restore credit. Do not comment on GitHub without the user's ask.
+- Significance audit (workflow, 20 referee verdicts, same night): no result advances mathematics materially. Best items: an
+  elementary Lean proof of Bourgain's sum-free bound (Erdős 792 variant, PR #4072; possibly a new elementary route, unconfirmed),
+  Erdős 713 (i) forest case (above), Kříž trapezoids Ramsey (Erdős 174 variant), MathOverflow 95244 negative answer
+  (small, likely first correct answer), OEIS A072872 counterexample n = 6298. Most work = formal proofs of known results.
