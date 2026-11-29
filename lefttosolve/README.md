@@ -923,3 +923,12 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `Erdos101.erdos_101.R1.H1.R3.H1` | step proof (Erdős event) | [PR #43297](https://github.com/lefttosolve2/open-math-agents/pull/43297) |
 | `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.H1` | step proof (Erdős event) | [PR #43301](https://github.com/lefttosolve2/open-math-agents/pull/43301) |
 | `Erdos396.erdos_396.R1.H2.R1.H2` | step proof (Erdős event): first known 18-factor witness n = 70020105129170771310930252 | [PR #58665](https://github.com/lefttosolve2/open-math-agents/pull/58665) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R2.H2.R2.H2.R1` | reduction (Erdős event, nine-factor split P1) | [PR #59708](https://github.com/lefttosolve2/open-math-agents/pull/59708) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R2.H2.R2.H2.R1.H1` | step proof (no unitary perfect number with exactly 9 prime factors) | [PR #59709](https://github.com/lefttosolve2/open-math-agents/pull/59709) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R3.H2.R1` | reduction (nine-factor P2) | [PR #59711](https://github.com/lefttosolve2/open-math-agents/pull/59711) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R2.H2.R1` | reduction (nine-factor P3) | [PR #59712](https://github.com/lefttosolve2/open-math-agents/pull/59712) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R3.H3.R2.H2.R1` | reduction (nine-factor P4) | [PR #59714](https://github.com/lefttosolve2/open-math-agents/pull/59714) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R2.H2.R1.H2.R1` | reduction (eight/nine-factor P5) | [PR #59716](https://github.com/lefttosolve2/open-math-agents/pull/59716) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R2.H2.R1` | reduction (eight/nine-factor P6) | [PR #59720](https://github.com/lefttosolve2/open-math-agents/pull/59720) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1` | reduction (eight/nine-factor P7) | [PR #59721](https://github.com/lefttosolve2/open-math-agents/pull/59721) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R1.H2.R1` | reduction (nine-factor P8) | [PR #59723](https://github.com/lefttosolve2/open-math-agents/pull/59723) |
