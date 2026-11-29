@@ -738,3 +738,10 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   B2 #52477 -> H1 #53067 | C2 #52485 -> H1 #53138. No rival PR on any id; re-runs registered.
 - 396 thin pairs: #48719 merged (H1 #48720 re-run); #48812 and #48624 lost their slots (rival files merged).
 - Pending with the main session: pairs X1 (4..8 gives 87360, under #49291) and X4 (7..8, under #51211).
+
+### 02:10 UTC: X1 and X4 filed; chain parents merging (main session)
+- X1 reduction ...R1.H2.R3.H3.R2 #53688 + H1 #53690 (parent #49291 already on main, slot R2).
+  X4 reduction ...R1.H2.R2.H2.R3.H2.R1 #53686 + H1 #53693 (parent weed1231 #51211 pending; re-run registered).
+- Merged: #49119, #49121, #49334. Re-runs pushed on #49344, #49862, #52478, #52477.
+- The main session reports usage near the weekly warning and starts no new builds. Here: no new builds either,
+  apart from deciding on the nine-factor scout result (the scout is already at ten parts, so nine looks done).
