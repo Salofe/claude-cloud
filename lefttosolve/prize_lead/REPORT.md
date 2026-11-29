@@ -642,3 +642,23 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   on the step under #45050: #49119/#49126 (not four) and #49121/#49127 (four to six gives 87360); one level
   down #49334/#49344 (exactly five gives 87360) and the pair just sent; two levels down #49862/#49865.
 - Nothing further is in the making in this session. Search workers resumed (four).
+
+### 00:55 UTC: full scan of the four trees; search scaled out to helper sessions
+- Scan (00:24-00:45): 1,319 steps in the four trees. The tree listing's `solved` flag is stale (8 of 146 steps
+  listed as unsolved were solved; e.g. Erdos101.erdos_101.R1.H1.R3.H1, 22 points, is ours via #43297). The
+  per-step endpoint /api/problems/<step id> (field `solution`) is the reliable source.
+- Result: no winnable rival step. Every provable lemma step worth 9+ points has rival proofs queued (mijuny files
+  on every new H1 in the minute of the merge; DPS0340 pre-files). The remaining unsolved steps are open halves
+  or research-level statements. Two rival proofs of the one hard lemma still open (uniform Bezout bound,
+  Erdos101.erdos_101.R1.H2.R1.H2.R3.H1, 11 points; #46838, #43775) both pass our checker: skipped.
+- Queue is fast again (site: 893 queued, about 2,900 verdicts per hour, 14 min wait at 00:07).
+- Reduction numbers above 3 exist (R4, R6, R7 on Erdős 142 nodes): the cap counts MERGED reductions, so a later
+  number gets in when earlier ones are rejected.
+- Banked per the tree at 00:24: 180 solved points inside our own reductions (plus steps of ours inside rival
+  reductions, such as the 22-point one above).
+- 396 witness search: 6.2e11 of the y-line scanned so far, 0 witnesses (expected 0.015). One 4-core machine has
+  a 9-13% chance by the deadline. Started helper cloud sessions (cheap model, tag c396-helper), each running
+  c396-tools/helper.sh on its own range [i*1e13, (i+1)*1e13); they only report a witness line back here.
+  Stop them with a STOP message or by archiving the sessions.
+- The 2-hour background wait for the witness file ended at its time limit (00:42); the witness files are now
+  checked at each check-in instead.
