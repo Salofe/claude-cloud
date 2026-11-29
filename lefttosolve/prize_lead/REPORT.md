@@ -678,3 +678,15 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - With this machine that is 7 machines (6 observed): about 0.45-0.65 expected witnesses by the deadline, i.e. a
   35-48% chance of the first 18-factor example (step Erdos396.erdos_396.R1.H2.R1.H2, 12 points). Each further
   helper adds about 5 points of probability. Stop all: send each a message starting with STOP.
+
+### 01:02 UTC: four more lemma proofs accepted (main session's 00:58 status)
+- ACCEPTED (merged and credited): #45053 (Erdos1052.erdos_1052.R3.H2.R1.H1, 19), #45069 (1052.R3.H2.R2.H1, 19),
+  #45321 (Erdos396.erdos_396.R1.H2.R3.H2.R1.H1, 9), #45326 (396.R1.H2.R3.H2.R2.H1, 9): +56.
+  Lemma proofs of this session merged first now total 216 event points (160 + 56).
+- Passed CI, waiting for the merger: reductions #49119, #49121 (1052.R3.H2.R1.H2.R1/R2), main's #49139, #49204
+  and the re-run pre-filed #49337, #49339, #49342. Pre-file + re-run works end to end.
+- Rejected for now by design (parent not on main yet; watcher re-runs at the merge): proofs #49126, #49127,
+  #49344, #49865, #49952 and reductions #49334, #49862, #49949 (ours), plus the main session's own.
+- New from the main session: pre-filed #51086/#51089 under our #49121 (H1: finiteness for each fixed number of
+  prime factors; slot R2, DPS0340 holds R1) and an Erdős 101 pair #50731/#50736.
+- Helper 3's "started" message did arrive (00:54), so at least one child send_message got through.
