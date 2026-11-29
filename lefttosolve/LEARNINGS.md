@@ -1336,3 +1336,16 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   our merged event steps carry 481 step points (site API). Split is published only after the event.
 - overlap_check.py slows to minutes when several near-identical sibling proofs sit in oma-check/proofs; for byte-identical
   lemma families run it once and lint the rest.
+
+## E27 Nine prime factors, extra slots, and the usage stop (29 Nov 03:50-04:45 UTC), confidence high
+- A simpler proved rule set than the scout's (feasibility check at every node, pivot only with two odd parts
+  left on a prime from 2..97 or a small prime cofactor, soundness by induction over a Finset invariant with
+  IsPrimePow) certifies nine parts in 235,554 model steps: 25 s in the kernel, proof file 965 lines, built by
+  one opus agent in about 20 minutes. Ten parts need the full adaptive policy (11.4 million steps) and were
+  parked.
+- Once a classification lemma exists, stronger variants (4..9 gives 87360; 7..9 impossible) can be assembled
+  by concatenating helper namespaces with different prefixes in minutes; 4 such pairs checked in 16 minutes.
+- A site statement can only be filed for ids in the site's backlog (data/extra*.json); OEIS A002827 is not
+  there, so "our own statement + proof" was not possible for the classification.
+- U13 (user, relayed by the main session 04:42 UTC): account at 85% of the weekly limit, no resets left,
+  conserve usage. Both sessions switched to low-usage mode; this session stopped scheduling check-ins.
