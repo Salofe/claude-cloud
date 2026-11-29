@@ -38,7 +38,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   event). Best play: our own reduction of a node with a free slot (max 3) whose H1 is a REAL lemma, plus our H1 proof filed
   right after; slots go within minutes (396.R2 lost by 8 min), title search lags 1-5 min (C2). Steps: /api/problems/<root>.
 - Local lint of a step reduction needs the parent reduction file in oma-check/reductions/ ("unknown reduction target").
-- Rivals PRE-FILE reductions on pending parents (weed1231, DPS0340; E20): 3 of 5 staged pairs found no slot at the merge.
+- Rivals PRE-FILE reductions on pending parents (weed1231, DPS0340; E20, E21): slots of any pending node go within minutes.
+  Winnable: sub-reductions of OUR OWN reductions, pre-filed right behind the parent (1052 at-most-six classification reusable).
 - New node after a merge: DPS0340 takes all 3 slots in 2-6 min (E13). Win by having pairs checked and branches ready, firing
   the Action within ~1 min of the merge (1052.R3.H2 R1+R2 filed 1 min after #40713 merged: uncontested). prize_kit/push_file.sh.
 

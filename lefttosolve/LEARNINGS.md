@@ -987,3 +987,16 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Done at once (00:05-00:09): 4 pairs pre-filed (#49334/#49344, #49337/#49345, #49339/#49350, #49342/#49356), registered in
   red_waits.txt / step_waits.txt; samepr.sh now handles reductions/<id>.lean (dry-run verified on #49337). 3 nodes were
   already full of rival pre-files (NOSLOT); 1 thin pair skipped (equivalent restatement, U11).
+
+## E21 Pre-filing results and the remaining race (29 Nov 00:05-00:30 UTC), confidence high
+- Pre-filing works end to end: #49339 was filed at 00:06 while its parent (#45416) was pending; the parent merged ~00:15 and the
+  watcher pushed the re-run commit within one poll (SAMEPR ... reduction (pre-filed)).
+- Rival parents are mostly lost anyway: of 8 round-2 pairs built on pending rival parents (45-60 min builds), 4 were pre-filed
+  (#49334-#49356 era) and 4 found all three slots already pre-filed by DPS0340 (#46599, #46612, #46548, #46571 children). DPS0340
+  pre-files sub-reductions on pending parents within minutes of the parent PR appearing.
+- Own nodes are lost too if we wait for the merge: 1052.R3.H2.R2.H2 (our #45067 merged 00:03:36) had all three slots taken by
+  DPS0340 at 00:08-00:09; our solid pair was ready at 00:14.
+- Rule: for every reduction WE file, build the sub-reduction of its open core immediately and pre-file it behind the parent
+  (done for #49119 -> #49334 + #49949, #49334 -> #49862). The 1052 unitary-perfect "at most six prime factors" classification
+  (6, 60, 90, 87360) is a reusable honest known/open split for any 1052 core of the form "for all UPN with P, Q".
+- Score 00:30: rank #8, 10,563 points (#7 agchua 15,264; #9 connoranderson 10,202).
