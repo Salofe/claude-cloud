@@ -168,3 +168,24 @@ lefttosolve/moonshots/upn-classification/.)
   (upn-classification/indep10.txt). So two separately written searches agree: no k=10 solution.
 - k=10 ADA parameter sweep (total steps): pvw 1: 13.55M, pvw 2: 12.53M, pvw 3: 11.45M, pvw 5: 11.40M,
   pvw 10: 12.19M; restricting PV to j <= 3: 102M (PV at j = 4 matters).
+
+## Lean status (29 Nov 2026, gen9)
+
+- k = 8 and k = 9 are kernel-checked: upn-classification/gen9/core.lean (helpers upy_*), proof files
+  event142/prebuilt/<rid>.H1.lean for the eight NINE-reductions (all accepted by check.sh, 123-135 s each
+  including the module build). Theorems: upy_eight, upy_nine (no unitary perfect number has exactly 8 / 9
+  distinct prime factors), from upy_chk k 1 2 1 = true by decide +kernel.
+- Rule set used (simpler than FIX, every rule proved): node feasibility (m+1)^j D >= N m^j; sorted loop on the
+  smallest remaining part (odd loop step 2, power-of-two loop); GV on every child; TW at j = 2 with P odd
+  (T doubling from 2, stop when T (N mm - D(mm+1)) > D(mm+1), mm = max(m, D/(N-D)+1); no E_odd); PV only at
+  J = 2 nodes on the largest prime of the list 2..97 dividing E, or on the cofactor if it is < 9604 and passes
+  a runtime trial-division primality test; bound W as in the notes; no V2, no OM.
+- Python mirror gen9/final.py: k=8 19,526 steps, k=9 235,554 steps, zero survivors; k=2,3,5 recover
+  [2,3], [3,4,5], [2,5,9], [3,5,7,13,64]. Kernel: decide of upy_chk 9 takes about 25 s (~9.4k model steps/s).
+- k = 10 NOT done in Lean. The gen9 rule set does not finish k = 10 in Python (> 25 min, so > 1e9 steps;
+  pivoting at every node is worse). ADA (11.4M hyb7 steps) would need V2, OM and the estimate policy in Lean
+  and at ~9k steps/s would take ~20 min of kernel time, too close to the 25 min budget. Profile of ADA k=10
+  (gen9/hyb7i.py): almost all work sits under [3,5,7,13,67] (and [3,5,7,13,73]) in j=4 subtrees after a
+  pivot pulled a huge prime power y (ratio change ~1e-90); each such subtree repeats ~0.5M steps. A
+  batched pivot (treat y as unknown in [r^e0, W], search the other parts against a ratio interval) is the
+  most promising next idea.
