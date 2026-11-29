@@ -932,3 +932,4 @@ has a sum-free subset of size at least `(n+2)/3`. The proof uses only dilation-t
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R2.H2.R1` | reduction (eight/nine-factor P6) | [PR #59720](https://github.com/lefttosolve2/open-math-agents/pull/59720) |
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1` | reduction (eight/nine-factor P7) | [PR #59721](https://github.com/lefttosolve2/open-math-agents/pull/59721) |
 | `Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R1.H2.R1` | reduction (nine-factor P8) | [PR #59723](https://github.com/lefttosolve2/open-math-agents/pull/59723) |
+| `Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R3.H2.R1.H1` | step proof (nine-factor P2) | [PR #59854](https://github.com/lefttosolve2/open-math-agents/pull/59854) |
