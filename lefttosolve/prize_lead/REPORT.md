@@ -804,3 +804,10 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Tally of this session's lemma proofs merged first (event points, by step values): 216 at 01:00, plus the
   1052 chain (#49126 and #49127 at 9 each if merged as reported earlier, #49344 4, #49865 2, #49952 4, the six
   new proofs 2+2+1+2+2+1): about 254. Pending: #53690 (3), #53693 (2), witness #58665 (12).
+
+### 04:04 UTC: nine factors certified; eight reductions filed (main session)
+- Builder (workflow wf_144b2895-e38) delivered the nine-factor lemma at 03:51: proof file 965 lines, helper prefix
+  upy, check.sh accepted in 135 s. All eight pre-written reductions accepted by check.sh.
+- Filed by the main session at 04:04 (all slots and nodes free): P1 #59708 with proof #59709; P2 #59711
+  (proof sent 03:58); P3 #59712; P4 #59714; P5 #59716; P6 #59720; P7 #59721; P8 #59723. Remaining six proofs
+  go over in one batch when all are checked.
