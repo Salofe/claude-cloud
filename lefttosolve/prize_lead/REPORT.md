@@ -732,3 +732,9 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Local checker state corrected: /root/oma/reductions/...R1.H2.R2.lean was our unsent "4 or 5" reserve variant;
   it now holds the real #49121 file (blob 1fa75d15), and ...R1.H2.R3.lean holds DPS0340's #49291 file. None of
   the pairs sent earlier imported the wrong file (the chain under #49119 is unaffected).
+
+### 02:06 UTC: all six pairs filed (main session, 01:58)
+- A1 #52474 -> H1 #52830 | B1 #52478 -> H1 #52887 | C1 #52480 -> H1 #52934 | A2 #52475 -> H1 #52993 |
+  B2 #52477 -> H1 #53067 | C2 #52485 -> H1 #53138. No rival PR on any id; re-runs registered.
+- 396 thin pairs: #48719 merged (H1 #48720 re-run); #48812 and #48624 lost their slots (rival files merged).
+- Pending with the main session: pairs X1 (4..8 gives 87360, under #49291) and X4 (7..8, under #51211).
