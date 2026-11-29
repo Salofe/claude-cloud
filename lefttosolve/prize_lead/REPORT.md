@@ -632,3 +632,13 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   at least seven. Both assemble lemmas already proved; values are small (about 2 and 4 points).
 - No solid split exists for the cores of the 396 pairs filed tonight, nor for "at least seven prime factors"
   (the seven-part classification is measured at 16.5 million loop steps and about 60 chunk theorems).
+
+### 00:22 UTC: last two classification pairs handed over
+- Pre-filed by the main session at 00:22: reduction #49862 with proof #49865 (no unitary perfect number has
+  exactly six prime factors; under our pending #49334; slot R1, no rivals).
+- Sent at 00:21 for pre-filing under our pending #49119 (slot R2 of its core): five or six prime factors gives
+  87360 (834-line proof), open half at least seven.
+- Erdős 1052 filings of ours now standing: lemma proofs #45053 and #45069 (19 each, re-run, verdicts pending);
+  on the step under #45050: #49119/#49126 (not four) and #49121/#49127 (four to six gives 87360); one level
+  down #49334/#49344 (exactly five gives 87360) and the pair just sent; two levels down #49862/#49865.
+- Nothing further is in the making in this session. Search workers resumed (four).
