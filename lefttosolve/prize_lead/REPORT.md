@@ -618,3 +618,17 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   proof #49126, and reduction #49121 (slot R2, four to six prime factors gives 87360) with proof #49127.
   Slot R3 of that node and all slots of the sibling step R3.H2.R2.H2 were still free at 00:06.
 - Main session's Erdős 142 reduction #45186 merged at 00:06; proof #45203 on its watcher.
+
+### 00:16 UTC: user approved pre-filing; one more node lost to a sweep; tail builds
+- The user approved pre-filing of reductions in the main session at 00:03 UTC ("For your question yes let's do
+  that", recorded there as U12). The main session pre-filed the chained 87360 pair (#49334/#49344, parent our
+  #49119) and three 1052 pairs on rival parents, and filed two more 396 pairs at merges.
+- Lost: node Erdos1052.erdos_1052.R3.H2.R2.H2 (open half of our #45067, merged 00:03:36). DPS0340 took its three
+  slots at 00:08:24, 00:09:12 and 00:09:46; our reduction for it (exponent of 2 at most 4 gives 6, 60, 90)
+  passed check.sh at 00:13. Not filed; the accepted reduction is kept in prebuilt/. A sub-reduction of our own
+  reduction has to be pre-filed while the parent is pending, not built after the merge.
+- In the making, to pre-file on arrival: (a) node of #49334's core: no unitary perfect number has exactly six
+  prime factors | at least seven; (b) node of #49119's core, slot R2: five or six prime factors gives 87360 |
+  at least seven. Both assemble lemmas already proved; values are small (about 2 and 4 points).
+- No solid split exists for the cores of the 396 pairs filed tonight, nor for "at least seven prime factors"
+  (the seven-part classification is measured at 16.5 million loop steps and about 60 chunk theorems).
