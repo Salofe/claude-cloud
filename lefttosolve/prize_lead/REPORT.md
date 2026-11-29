@@ -708,3 +708,12 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   of #49334 (6..7 | >= 8; 6..8 | >= 9), C1/C2 on the open half of #49862 (twins of A1/A2). Files in prebuilt/.
 - Workflow wf_9e9d5e3e-d0a builds the six H1 proofs (delivery per file via READY markers) and scouts nine parts.
 - Event rules re-read at 01:29: unchanged.
+
+### 01:33 UTC: the six reductions are filed (main session)
+- A1 N3.R2.H2.R1 #52474 | A2 N3.R2.H2.R2 #52475 | B1 N3.R1.H2.R2 #52478 | B2 N3.R1.H2.R3 #52477 |
+  C1 N3.R1.H2.R1.H2.R1 #52480 | C2 N3.R1.H2.R1.H2.R2 #52485 (N3 = Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2).
+  No slot holders on any node at 01:30. Each re-runs when its parent merges (#49949 for A, #49334 for B,
+  #49862 for C). The H1 proofs go to the main session one by one as they pass (files <rid>.H1.lean).
+- No R4 on the open half of #49121 (worthless unless an earlier number is refused).
+- 01:25 check-in items: verdicts above (four lemma proofs accepted), search alive (4 processes here, helpers
+  2-6 looping), rules unchanged, user approval of pre-filing recorded earlier (U12).
