@@ -589,3 +589,23 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   created during the event, 736 points are solved, 175 of them in our reductions (160 from the six lemma
   proofs of this session, 15 from the main session's two). That is an upper-end rough share (points on older
   steps are not in the figure, 17 hours remain).
+
+### 00:02 UTC (29 Nov) check-in
+- Rival parents merged 23:52-23:58. The main session fired the staged pairs within about a minute each:
+  * filed: 396.R2.H2.R1.H2 pair #48624/#48622 (slot R1, contested by an earlier pre-filed reduction of
+    weed1231), 396.R2.H2.R2.H2 pair #48719/#48720 (slot R2), 396.R2.H2.R3.H2 pair #48812/#48814 (slot R1).
+    These are the three thin digit-lemma pairs.
+  * NO SLOT for the three solid certificate pairs (396.R3.H2.R1.H2, .R2.H2, .R3.H2): the account weed1231 had
+    PRE-FILED reductions on those pending parents at 23:16 and re-ran them at the merge, and DPS0340 took the
+    remaining slots within a minute.
+- So rivals now pre-file reductions on pending parents (reject, then re-run in the same PR at the merge, older
+  number wins). Firing at the merge cannot beat that. Doing the same needs the user's approval, which the main
+  session asked for at 21:46 and again at 00:01 in its own session. Only our own parents (#45050, #45067,
+  #45237, #45236) are still races we can win at the merge; no rival filing on their open halves at 00:01.
+- Our 396 core R3.H2: the rival's reduction #44834 merged in slot R1 (ours, 12 s younger, lost).
+- Merged since 22:47 (event problems): main session's pairs #43245/#43258 (101, 11 points) and #43447/#43521
+  (1052, 4 points), its snipe #43297 and step #43288, reductions #43705 (142) and #44875 (396; its proof
+  #44876 re-run at 23:59). Site, steps solved inside our reductions: 101: 77, 396: 55, 1052: 43, 142: 0.
+  Total 175 points (160 from this session's six lemmas, 15 from the main session's two).
+- 396 search: four workers alive, 4.9e11 positions scanned, 0.012 expected witnesses so far, none found.
+- Rules page: event paragraph unchanged.

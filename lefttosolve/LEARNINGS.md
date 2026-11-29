@@ -974,3 +974,9 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   from the namespace, so pairs built as R2/R3 fire correctly.
 - Watcher fix: pairs are keyed by stage dir (PAIR:<dir>), so two pairs on one node both fire. Re-seed seen.txt when changing keys
   (the first restart re-printed one fired pair; it was caught, not re-filed).
+- E23 (29 Nov 00:01 UTC, high): rivals PRE-FILE reductions on the open halves of PENDING parents (weed1231 at
+  23:16 on three parents that merged 23:52-23:58; DPS0340 likewise on 1052.R3.H2.R3.H3), then re-run in the
+  same PR at the merge; the older number takes the slot. Our staged pairs, fired within a minute of the merge,
+  got slots on three of six nodes and none on the three where a rival had pre-filed. Firing at the merge only
+  wins on our own parents or where nobody pre-filed. Pre-filing reductions ourselves is the only counter and
+  needs the user's explicit yes (asked in the main session).
