@@ -760,3 +760,22 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   a candidate first-ever result, if the search rules are sound and it can be certified in Lean.
 - Decision pending on the scout's final notes: build nine (certain value, small points) and attempt ten
   (new mathematics; 11 million kernel steps need chunking or a split into several step files).
+
+### 03:45 UTC: scout result; nine-factor build started; ten factors as a stretch
+- Scout (workflow wf_9e9d5e3e-d0a, finished 03:17): rule set FIX certifies NINE parts in 38,207 steps with no
+  surviving candidate; an adaptive policy finishes TEN parts in 11.45 million steps with no solution, and a
+  separately written second search agrees (882.9 million work units). Validation: plain brute force for
+  k <= 6, planted solutions 300/300, four unsound mutations detected. Notes with rules and soundness proofs:
+  moonshots/upn-classification-notes.md; code in moonshots/upn-classification/.
+- Literature (web search): Wall 1988 is still the quoted bound (at least nine odd components); arXiv 2605.20475
+  (2026) restates it. Excluding ten prime factors would be new, pending a Lean certificate and review.
+- Not possible: an OEIS A002827 site statement (the id is not in the site's backlog of problems waiting for a
+  statement, so lint refuses it).
+- My extra prune (F = N / gcd(D, N) divides the product of the (1 + x) of the remaining parts) is sound but
+  only saves 5% at nine parts and does not make the fixed policy finish ten parts.
+- Without the pivot rule nine parts need 4-16 million steps and leave 12-15 non-prime-power candidates.
+- Build started (workflow wf_144b2895-e38, one opus agent): stage A nine parts, eight pairs (reductions
+  pre-written in prebuilt/, list in prebuilt/NINE-reductions.txt: R1 on the open halves of A2, B2, C2, X1, X4
+  and of A1, B1, C1); stage B ten parts as a stretch (three-hour cap). READY markers per pair.
+- Usage: the main session reported the weekly warning as near at 02:10; this build is the only agent running
+  here. On a usage warning: stop it (TaskStop we1p7eorz), push, go idle.
