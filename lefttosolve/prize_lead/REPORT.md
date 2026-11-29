@@ -779,3 +779,17 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   and of A1, B1, C1); stage B ten parts as a stretch (three-hour cap). READY markers per pair.
 - Usage: the main session reported the weekly warning as near at 02:10; this build is the only agent running
   here. On a usage warning: stop it (TaskStop we1p7eorz), push, go idle.
+
+### 03:40 UTC: WITNESS FOUND for Erdős 396 with 18 factors; proof accepted; search stopped
+- Helper 2 (range y in [2e13, 3e13)) found at 03:16 UTC: WITNESS K=18 s=40993688820355 c=1
+  n = 70020105129170771310930252 (about 7.0e25), i.e. n (n-1) ... (n-17) divides C(2n, n). It committed
+  creative/WITNESS-helper-2.txt to the record branch as instructed; seen at the 03:33 check-in.
+- Verified independently with creative/verify396.py (85 primes, largest 10228561149857): CONFIRMED.
+- Lean certificate from creative/gen396_18.py: event142/Erdos396.erdos_396.R1.H2.R1.H2.lean (1,366 lines, 155 KB,
+  28 Lucas certificates): lint ok, check.sh accepted in 107 s (kernel accepted, standard axioms), overlap OK.
+  Step Erdos396.erdos_396.R1.H2.R1.H2 (12 points; exists n with descFactorial n 18 dividing centralBinom n) was
+  unsolved with no PR at 03:34. Sent to the main session at 03:38 for immediate filing.
+- This is the first known 18-factor example for Erdős 396 (the k = 17 case). OEIS A375077 lists the least n for
+  up to 17 factors; our n is an upper bound for its next term, not known to be minimal.
+- Search stopped everywhere: local workers killed (total scanned here 1.33e12 of the y-line, no witness);
+  STOP sent to helpers 1-6 (helper 1 may again wait on a human; its search stops with the helper.sh stop call).

@@ -1317,3 +1317,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - The /api/pending snapshot can be ~40 min old (check its `asOf`): it still listed pre-merge "step needs its reduction"
   rejections after the re-runs were pushed. Judge by asOf, not by the rejection rows.
 - Score 10,705 at 03:20; rank fell to #9 (xor2k 12,202 passed us), so the gap to #8 is ~1,500.
+
+## E26 The 396 witness: structured search + helper machines paid off (29 Nov 03:16-03:40 UTC), confidence high
+- First known n with n (n-1) ... (n-17) | C(2n, n): n = 70020105129170771310930252, found by a helper cloud
+  session 2 h 23 min after its start (6 machines, about 24 cores; expected number of witnesses by then was only
+  about 0.15, so this was also luck). Pentagonal family n = (s^2 - 1)/24 + c with 7 of 18 shifts split.
+- Pipeline that worked end to end: helper commits one witness file to the record branch -> parent sees it at a
+  check-in (git fetch / autosync pull) -> verify396.py -> gen396_18.py -> lint + check.sh (107 s) -> main files.
+  From witness commit to hand-over took 22 minutes, 17 of them waiting for the hourly check-in: poll the branch
+  more often (a 2-minute git fetch loop in a Monitor) when a witness would be time-critical.
+- SIGTERM does not kill processes that are SIGSTOPped (the Lean builder pauses the search around its runs):
+  use pkill -KILL, or CONT first, when stopping a paused search.

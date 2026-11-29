@@ -1,4 +1,4 @@
-# Coverage of the pentagonal search (K=18), generated 2026-11-29T03:32:27Z
+# Coverage of the pentagonal search (K=18), generated 2026-11-29T03:37:11Z
 # y-line: s = 2y+1, n = (s^2-1)/24 + c, c in {0,1,2}.  Every listed range was scanned with 0 witnesses unless stated.
 Z0           y in [981, 340000000)  witnesses=0
 early-A(v2)  y in [340000000, 8214619264)  witnesses=0
@@ -30,8 +30,8 @@ C13          y in [699999999981, 740000000000)  witnesses=0
 C14          y in [739999999981, 780000000000)  witnesses=0
 C15          y in [779999999981, 820000000000)  witnesses=0
 C16          y in [819999999981, 860000000000)  witnesses=0
-C17          y in [859999999981, 884436015066)  witnesses=0
-C18          y in [899999999981, 911811160026)  witnesses=0
+C17          y in [859999999981, 887250393050)  witnesses=0
+C18          y in [899999999981, 915552479194)  witnesses=0
 D0           y in [8199999999981, 8240000000000)  witnesses=0
 D1           y in [8239999999981, 8280000000000)  witnesses=0
 D2           y in [8279999999981, 8320000000000)  witnesses=0
@@ -40,9 +40,9 @@ D4           y in [8359999999981, 8400000000000)  witnesses=0
 D5           y in [8399999999981, 8440000000000)  witnesses=0
 D6           y in [8439999999981, 8480000000000)  witnesses=0
 D7           y in [8479999999981, 8520000000000)  witnesses=0
-D8           y in [8519999999981, 8554259075034)  witnesses=0
+D8           y in [8519999999981, 8556104568794)  witnesses=0
 D9           y in [8559999999981, 8600000000000)  witnesses=0
-D11          y in [8639999999981, 8668420603866)  witnesses=0
-# merged: [981, 8.844e+11) + [9e+11, 9.118e+11) + [8.2e+12, 8.554e+12) + [8.56e+12, 8.6e+12) + [8.64e+12, 8.668e+12)
-# total y scanned: 1.319e+12  (candidates: 2 per y => 2.638e+12 ; expected witnesses at 1.2e-14 each: 0.0317)
+D11          y in [8639999999981, 8670467424218)  witnesses=0
+# merged: [981, 8.873e+11) + [9e+11, 9.156e+11) + [8.2e+12, 8.556e+12) + [8.56e+12, 8.6e+12) + [8.64e+12, 8.67e+12)
+# total y scanned: 1.329e+12  (candidates: 2 per y => 2.659e+12 ; expected witnesses at 1.2e-14 each: 0.0319)
 # witnesses found: 0
