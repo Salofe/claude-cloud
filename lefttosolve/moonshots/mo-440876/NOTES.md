@@ -40,3 +40,12 @@ tree (vertices = G, edge {p, p a_i} with label a_i). Involutions = reflections =
   that can be done by recursion on words in Lean; or a counterexample (then the statement is false and a disproof
   needs: no basis factorization exists).
 - Lean: elements of Monoid.CoprodI as words (Monoid.CoprodI.Word), recursion, construction of X and theta.
+
+## Update 10 Dec 04:58 UTC (mathematics task): the statement is FALSE - see plan.md
+
+- Counterexample n = 4, g = ababcdbadcdc = u^2 v^-1 u^-1 v^2 (u = ab, v = dc): no valid list exists. Complete
+  elementary proof and Lean design in plan.md (fold action along the walls of H; finite check that the folded path of
+  g closes only when H = G; S_4 quotient with rho(g) = 1 in which <= 4 transpositions with product 1 are never
+  transitive). Search program search.py, log search-log.txt. File a DISPROOF (after two skeptical reviews).
+- The conjecture above (minimal deletion sets are valid billiards) is false; billiards are not even sufficient from
+  n = 4 on (abacad = a * b * aca * d needs a non-canonical basis). For n = 3 every word up to length 17 has a billiard.
