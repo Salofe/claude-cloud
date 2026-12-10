@@ -1,0 +1,12 @@
+{
+ "id": "mo-218026",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "167776",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict_proof": "accepted",
+ "minutes": 15,
+ "notes": "DISPROOF: indiscrete categories D=1, E=2 objects, B=1, with q picking one object. Any functor to a one-object indiscrete category is GCF (lift = e, identity chi, unique isos), but q has no strict lift of the constant functor at the other object. CAVEAT for main: the counterexample uses the strict equation s comp q = b in the GCF definition (q is not an isofibration). The docstring calls it the proposed implication. Check accepted.",
+ "verdict": "DISPROOF"
+}
