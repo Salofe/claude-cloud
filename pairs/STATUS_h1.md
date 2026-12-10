@@ -257,4 +257,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 ## Old rival statement-only PRs, window 29 Nov (06:28 UTC slice)
 - Candidates: 2,794 single-id titles; 2,610 not excluded; 218 not on main or flagged; 121 single-PR; 55 statement-only; 51 pass lint.
 - STAGED mo-392985 (rival PR #110432): Kummer descent identity, check accepted.
-- STAGED mo-466820 (rival PR #114353): ODE X'=-X/t iff X=c/t, check accepted.
+- mo-466820: built and accepted, but xor2k has an open proof PR #130462 (outside window). Marked do_not_file in meta.json.
