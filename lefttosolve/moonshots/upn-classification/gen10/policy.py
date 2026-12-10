@@ -29,16 +29,16 @@ CFG = {
     'PVJ': 99,      # pivot only at nodes with j <= PVJ
     'DEFER': 1,     # deferred pivot (rule PVD + all DEF rules); 0 = enumerate powers up to W as in gen9
     'DPV': 1,       # pivot inside DEF states (rule DPV)
-    'TB': 10,       # deferral threshold: the first power y of r with y >= 2^TB * B^TP is deferred, where
+    'TB': 20,       # deferral threshold: the first power y of r with y >= 2^TB * B^TP is deferred, where
     'TP': 1,        #   B = c = D / (N - D) + 1 if TC else D
     'TC': 1,
-    'LPMIN': 4,     # look for a pivot only if the loop-length proxy Lp exceeds LPMIN
+    'LPMIN': 32,    # look for a pivot only if the loop-length proxy Lp exceeds LPMIN
     'PVW': 3,       # pivot iff PVW * (estimated number of pivot children) < Lp
-    'DPVW': 1,      # same inside DEF states
+    'DPVW': 3,      # same inside DEF states
     'D1K': 8,       # DEF j = 1: use the x-loop iff it has at most D1K + 1 candidates, else the y-loop
     'Z2': 1,        # j = 2: bound both parts by the TW-type bound Z instead of W (pivot loops, rule Z2)
     'STR': 1,       # j = 2, both parts odd: 2-adic stride for the plain loop (rule STRIDE)
-    'TP2': 3,       # exponent TP used when the pivot prime is 2
+    'TP2': 4,       # exponent TP used when the pivot prime is 2
     'DTW': 1,       # DEF j = 2, P odd, r odd: loop the power of two with the TW bound (rule DTW)
     'D1E': 1,       # DEF j = 1: x runs over multiples of the r-free part of E only
     'YT': 0,        # DEF j = 1 y-loop bound: 1 = D (1 + c), 0 = W(2, D)
