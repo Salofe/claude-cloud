@@ -14,3 +14,27 @@ Remaining OEIS pool (main at 00:04 UTC):
 
 h1 continues on that no-PR pool (statement already on main => proof-only items, stored as
 pairs/<id>/proof.lean with meta.json saying the statement is on main).
+
+## 10 Dec ~01:30 UTC: triage of the remaining pool (no pairs possible)
+
+- Catalog OEIS ids with no statement on main: 169; only 16 have no open PR, all research-level
+  (A216700 Rosser violations, A000373 Moufang loops, A348567 sandpiles, ...).
+- Unproved OEIS statements on main with no open PR naming the id: 3292; without primes/digits/
+  asymptotics: 895. Read all mains; nothing fits a 60-90 min proof. Families checked and dropped:
+  Sun representation conjectures (open), finiteness/IsGreatest claims (open), greedy subset-sum
+  sequences A065026/A126326 (rival reductions open), A039824, A062730 (non-consecutive AP, open),
+  A384132 (needs all primes; no polynomial families exist), A397501, A400802, A329230.
+
+Research notes (not proofs) for two no-PR statements, in case a long attack is wanted:
+- A290268 (terms of the n-th derivative of x^(x^2)). From f(x+s) = exp((x+s)^2 log(x+s)):
+  c(n,i,j) = n!/(j! d!) [u^m] (2+u)^j H(u)^d with p = (n+i)/2, d = p - j, m = n - p,
+  H(u) = (1+u)^2 log(1+u)/u. Then e(j,d,m) := [u^m](2+u)^j H^d = sum_{i=0..j} C(j,i) Q^(d)(2d+i)
+  with Q(x) = binomial(x, m+d) (d-th derivative). Numerically (j,d <= 13, m <= 60) e = 0 exactly
+  when d >= 1, j = d mod 2, m = j+3d+1; this zero is forced by the symmetry
+  Psi(1/w) = w^-(j+3d) Psi(w), Psi(w) = (1+w)^j w^(2d) (log w/(w-1))^d. The conjecture is
+  equivalent to e != 0 elsewhere: an Erdos-Niven-type nonvanishing of elementary symmetric
+  functions of signed reciprocals. Not attempted in Lean.
+- A322099 (Sun, MathOverflow 316208, unanswered): a block appended above n whose contribution
+  vanishes identically in n needs each edge-sum class s to satisfy sum 1/(a-b) = 0; odd-difference
+  classes need >= 4 edges spanning ~35 (e.g. d = 7,-15,-21,-35). SAT (pysat) finds no gadget
+  with block size <= 40 and classes of <= 5 edges. Base cases for every residue would also be needed.
