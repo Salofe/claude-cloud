@@ -1,0 +1,1 @@
+{"id": "mo-272126", "statement_pr": 170103, "statement_on_main": false, "verdict": "accepted (check.sh) against AndrewG179's exact statement", "polarity": "proof", "notes": "Fixed space of the involutive anti-automorphism = span{b_k + r b_k} (average x = (x + r x)/2 over Q; r(F^i a^j) = (a^4)^j V^i). Overlap OK; only PR titled mo-272126 is the statement PR."}
