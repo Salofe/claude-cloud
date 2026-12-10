@@ -224,3 +224,15 @@ Desk: mo-100261, mo-130128, mo-151399, mo-245482, mo-250798, mo-28098, mo-352357
 - mo-426149: free at desk, skip, feas 1: open model-theory question (unstable NSOP theory where invariant types are coheirs); no formalization shortcut found. Lease released.
 - mo-204613 (#124492): skip, feas 2-3. Needs the von Neumann lemma (combinatorial row/column transposition argument on arbitrary Young tableaux), multi-hour; rival proof PR #125032 (DanielZagaynov) is rejected but likely re-pushed at the merge.
 - mo-235288 (koganei batch #200593): skip, feas 1. Asymptotics of the volume ratio of n points sharing a unit ball as n->inf, uniformly over r(n)->inf, plus C(d)->0: research-level analysis. (The PR's other id, mo-453553, already has a proof on main.)
+
+## Counterexample hunt (05:25-06:00 UTC); all leases released at once, none held
+- mo-74632: desk proof_pending, skipped.
+- mo-96892: no search (needs Mordell-Weil ranks/generators of specific curves), feas 0.
+- mo-423652 (Sun's product congruences, p = 1 mod 8): all four congruences hold for every p < 1200. No counterexample.
+- mo-496091 (Kostka-Foulkes monotonicity, exists N0): not refutable by finite search, skipped.
+- arxiv-2611.17855: index-one arrays, exact max clique: n=3:2, n=4:3, n=5:5, n=6:10 (bounds 4,6,8,11), no violation; n=7 run did not finish.
+  Payne part: GF(2) signing system: s=2,3 signable; s=4 (11,5,2) and s=5 (Z2^4, Z4^2 (16,6,2) biplanes) unsignable, consistent with the conjecture.
+- mse-4941096 (digraph on Z, first = second out-degree, strongly connected, bounded arcs): exhaustive periodic search, arcs <= 2 with period <= 8, arcs <= 3 with period <= 5: no example. Statement (no such graph) untouched.
+- arxiv-2603.05100 (no minimally tough non-complete chordal graph with t > 1): all connected chordal graphs (perfect elimination generation) n <= 9: none (n=9: 29.0M generated, 681,738 with toughness > 1, none minimally tough).
+- arxiv-2503.01665 (generic volume rigidity rank via sSup/fderiv), arxiv-2610.37207 (quiver counting polynomial vs Lie algebra), mo-112527 (computability), mo-242067 (RSK uniqueness over all bijections): not testable in time, skipped.
+Nothing staged.
