@@ -1,0 +1,117 @@
+{
+ "batch": "rest00",
+ "results": [
+  {
+   "id": "aist-real-grothendieck-constant",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 119,
+   "plan": "Formal claim: (exists K < 1.77987164, Works K) and (all K < 1.773, not Works K), Works = real Grothendieck inequality over all m,n,d with sign vectors. No quirk (d=0, m=0, K<0 all behave). Upper half needs a computer-assisted improvement of Krivine's bound (Gaussian rounding, Hermite analysis); lower half needs a certified huge primal certificate beating 1.773 (classical explicit bounds stop at 1.677). Both rest on Oct 2026 preprints, no Mathlib support. Open steps R2.H1/H2 are the same cores. Not reachable."
+  },
+  {
+   "id": "PoincareConjecture.poincare_conjecture.variants.smooth_other_cases",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 134,
+   "plan": "Formal claim: for every n > 4 outside {5,6,12,56,61} there is a Hausdorff smooth n-manifold homotopy equivalent to S^n and not diffeomorphic to it. Checked for a gap: non-second-countable M cannot help (a connected noncompact Hausdorff n-manifold has H_n = 0, so M is compact); a re-charted standard sphere is diffeomorphic. So it is exactly Wang-Xu Conjecture 1.17: exotic spheres in all remaining dimensions, open in infinitely many even dimensions and needing stable homotopy theory absent from Mathlib."
+  },
+  {
+   "id": "aist-complex-grothendieck-constant",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 108,
+   "plan": "Formal claim: (exists K < 1.404898554746, Works K) and (all K <= 1.4, not Works K) for the complex Grothendieck inequality with unimodular s,t. No quirk (K<0, empty sizes fine). Upper half is below Haagerup's 1.40491 (elliptic-integral analysis plus a 2026 improvement); lower half 1.4 is far above Davie's 1.338 and needs a certified large construction from a Sept 2026 preprint. Neither is formalizable in hours; steps R1.H1/H2 are the same open cores."
+  },
+  {
+   "id": "aist-loebl-komlos-sos-conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 110,
+   "plan": "Formal claim: n >= 1, G on Fin n with n <= 2*#{v : k <= deg v} contains every tree on Fin (k+1). Faithful exact Loebl-Komlos-Sos conjecture; k=0 is fine (n >= 1), no junk case, small k (1,2,3) checked by hand to be true so no cheap disproof. Only approximate and special cases are known (dense case, paths, diameter <= 5). Existing reduction R1: H2 (4<=k<=7, n>2k) solved by others; H1 (k+2<=n<=2k) and H3 (k>=8, n>2k) are the open cores. 1 live agent."
+  },
+  {
+   "id": "Erdos142.erdos_142",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "points": 135,
+   "plan": "Already solved: site record has solution by richardsondx (PR 14031, proof, 114 points, 28 Nov)."
+  },
+  {
+   "id": "burdzy-brownian-trace-arcs-finite-intersection",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 81,
+   "plan": "Formal claim: for independent real Brownian motions X,Y (Mathlib IsBrownianReal = Gaussian finite-dim laws AND a.s. continuous paths), a.s. any two points off the trace on [0,1] lie on an injective continuous arc meeting the trace finitely often. Checked the modification loophole: IsBrownianReal requires a.s. continuity, so no pathological version exists; the planted-set disproof idea fails. Genuine open problem (Burdzy 2(i)) needing fine planar Brownian path geometry; Mathlib has almost no path theory."
+  },
+  {
+   "id": "gillibert-fair-traversal",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "points": 96,
+   "plan": "Proof implies Lovasz's Hamiltonian-path conjecture: hopeless. Disproof = a connected vertex-transitive G whose uniform edge vector is outside the Hamiltonian-path cone. Reduced to: orbit-usage target in convex hull of path usage vectors. Ran exact LP test (scratch fair.py, fair2.py) on about 3,400 connected Cayley graphs of degree <= 4, 28 groups of order <= 24: all fair. By hand: clique+matching truncations T(H) fail only if H has no Hamiltonian path; truncated Petersen and Coxeter are fair (9-cycle or 27-cycle plus pendant vertex). Uniform point lies in the path subtour LP, so no cut or degree obstruction. No counterexample in sight."
+  },
+  {
+   "id": "aist-transcendence-sum-n-over-lucas-2n",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 74,
+   "plan": "Formal claim: Transcendental Q (sum_{n>=1} n / L_{2n}), own lucas def, real tsum (summable, so no junk value). With q = phi^-2 the sum is sum_m q^m sum_{d|m} chi_4(d) m/d, a weight-2 Eisenstein-type series with odd character: wrong parity, not modular, so Nesterenko's theorem (which gives the 1/L_2n and n^2/L_2n cases) does not apply. Genuinely open; a disproof would need algebraicity. Mathlib has no Nesterenko-type results either."
+  },
+  {
+   "id": "Hilbert5.hilbert_smith_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 128,
+   "plan": "Formal claim: any locally compact topological group acting continuously and faithfully on a connected Hausdorff n-manifold (not assumed second countable) admits a Lie group structure. Looked for a gap: n = 0 forces a point and trivial G; non-metrizable X does not help (Newman's theorem localizes to invariant sigma-compact open sets, so small torsion and p-adic reductions still apply); discrete G is Lie by definition. So it is the open Hilbert-Smith conjecture (known only for n <= 3)."
+  },
+  {
+   "id": "opg-small-universal-point-sets-for-planar-graphs",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 92,
+   "plan": "Formal claim: exists C with, for all large n, a finite planar point set of at most C*n points on which every planar graph on Fin n has a straight-line crossing-free drawing. IsPlanar (arcs) and HasStraightLineDrawingOn are faithful, no junk case. Famous open problem: best upper bound is quadratic (n^2/4), best lower bound about 1.293 n. Neither a linear construction nor a superlinear lower bound is known."
+  },
+  {
+   "id": "Erdos52.erdos_52",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "points": 95,
+   "plan": "Formal claim: for each 0 < eps < 1 there is C > 0 with max(|A+A|,|A*A|) >= C*|A|^(2-eps) for all finite A in Z (empty A harmless: 0 >= 0). This is the Erdos-Szemeredi sum-product conjecture for integers, open; best known exponent is 4/3 + c. Other agents' notes confirm only weak exponents (about 1.34 to 1.5) are reachable. No formalization gap."
+  },
+  {
+   "id": "Hilbert5.hilbert_smith_padic_formulation",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 117,
+   "plan": "Formal claim: for every prime p, no continuous additive action of Z_p on a connected Hausdorff n-manifold is faithful. n = 0 is consistent (X is a point, action trivial, Z_p nontrivial). Equivalent to the open Hilbert-Smith conjecture; known only for n <= 3 (Pardon) with heavy geometric topology absent from Mathlib. No gap found."
+  },
+  {
+   "id": "aist-difference-bases-constant",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "points": 87,
+   "plan": "Already solved: site record has solution by xor2k (PR 52166, proof, 98 points, 29 Nov)."
+  },
+  {
+   "id": "Erdos41.erdos_41",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 92,
+   "plan": "Formal claim: for infinite A in N with all 3-fold multiset sums distinct, liminf |A cap [1,N]| / N^(1/3) = 0 (real liminf of a bounded nonnegative sequence, so no junk value; N = 0 term irrelevant). Exactly the open Erdos problem 41 (the B_2 case is Erdos's theorem; the B_3 analogue of that argument fails and is unresolved). An existing reduction tree leaves the same core open."
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+[
+{
+"id": "Erdos36.erdos_36",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 36",
+"excerpt": "Find the value of the limit of MinOverlapQuotient!"
+},
+{
+"id": "Jacobson.jacobson_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Jacobson Conjecture",
+"excerpt": "The Jacobson conjecture (in its modern form): In a (noncommutative) ring which is left and right Noetherian, the intersection of the powers of the Jacobson ideal is trivial"
+},
+{
+"id": "Kaplansky.idempotent_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "The idempotent conjecture",
+"excerpt": "The idempotent conjecture If G is torsion-free, then K[G] has no non-trivial idempotents."
+},
+{
+"id": "LanderParkinSelfridge.lander_parkin_selfridge",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Lander, Parkin, and Selfridge Conjecture",
+"excerpt": "The Lander–Parkin–Selfridge conjecture: if the sum of n positive integer k-th powers equals the sum of m positive integer k-th powers, with all values on the left distinct from all values on the right"
+},
+{
+"id": "LeinsterGroup.infinitely_many_leinster_groups",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Conjecture",
+"excerpt": "Conjecture: Are there infinitely many Leinster groups? This asks whether there exist infinitely many (non-isomorphic) finite groups that are Leinster groups. Formalized via the negation of \"Does there"
+},
+{
+"id": "LovaszConjecture.lovasz_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Lovász's conjecture (1970).",
+"excerpt": "Lovász's conjecture (1970). Every finite connected vertex-transitive graph has a Hamiltonian path."
+},
+{
+"id": "Mandelbrot.volume_frontier_multibrotSet_eq_zero",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Conjectures about the Mandelbrot and Multibrot sets — volume frontier multibrotSet eq zero",
+"excerpt": "The boundary of any Multibrot set is conjectured to have zero area. Note that we don't need to exclude the trivial cases n = 0 and n = 1 because the conjecture holds for them."
+},
+{
+"id": "ReconstructionConjecture.edge_reconstruction_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "The edge reconstruction conjecture",
+"excerpt": "The edge reconstruction conjecture (Harary [Ha64]). Every finite simple graph with at least four edges is determined up to isomorphism by its deck of edge-deleted subgraphs: any two edge-hypomorphic g"
+},
+{
+"id": "ReconstructionConjecture.reconstruction_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "The reconstruction conjecture",
+"excerpt": "The reconstruction conjecture (Kelly [Ke57], Ulam [Ul60]). Every finite simple graph on at least three vertices is determined up to isomorphism by its deck of vertex-deleted subgraphs: any two hypomor"
+},
+{
+"id": "RiemannZetaValues.irrational_odd",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Particular values of the Riemann zeta function — irrational odd",
+"excerpt": "ζ(2n + 1) is irrational for any n∈ℕ⁺."
+},
+{
+"id": "RudinsConjecture.rudins_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Rudin's conjecture.",
+"excerpt": "Rudin's conjecture. The maximal number of squares among the first N terms of a non-trivial arithmetic progression grows at most like √N: Q(N) = O(√N)."
+},
+{
+"id": "RudinsConjecture.rudins_conjecture_unique",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Rudin's conjecture on squares in arithmetic progressions — rudins conjecture unique",
+"excerpt": "The strongest form of Rudin's conjecture also asserts uniqueness: for N ≥ 6, any non-trivial arithmetic progression attaining the maximum Q(N) has common difference 24. (Its initial term is then force"
+},
+{
+"id": "Schinzel.schinzel_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Schinzel conjecture (H hypothesis)",
+"excerpt": "Schinzel conjecture (H hypothesis) If a finite set of polynomials fᵢ satisfies both Schinzel and Bunyakovsky conditions, there exist infinitely many natural numbers n such that fᵢ(n) are primes for al"
+},
+{
+"id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Positivity conjecture.",
+"excerpt": "Positivity conjecture. Let R be a regular local ring and let M, N be finitely generated R-modules such that M ⊗_R N has finite length. If dim M + dim N = dim R, then χ(M, N) > 0. The hypothesis on dim"
+}
+]

@@ -1,0 +1,133 @@
+{
+ "batch": "known05",
+ "results": [
+  {
+   "id": "Kakeya.kakeya_3d",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every S in R^3 containing a unit segment in every direction has dimH S = 3 (definitions genuine: no compactness, no junk value). This is Wang-Zahl 2025, about 130 pages of multi-scale incidence geometry; nothing close in Mathlib. No elementary route. Skip.",
+   "points": 53
+  },
+  {
+   "id": "Mills.mem_Ioo",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: A least in {x>1 | floor(x^(3^n)) prime for all n>=1} gives 1.3063778838 < A < 1.3063778839. Lower half is elementary: x^3>=2, L^9<12 forces floor(x^9)=11, then x^27 in [1331, L^27) with L^27 = 1360.9999993 < 1361 and no prime in [1331,1360] (rational norm_num, ~60 lines). Upper half needs SOME Mills number with floor(x^81)=2521008887 (U^81 = 2521008892.8), i.e. an infinite chain of primes p_next in [p^3,(p+1)^3). Unconditionally that is known only above exp(exp(33)) (Ingham, Dudek) or under RH; the file relies on a claimed RH proof. Not in Mathlib, not provable by us. Skip.",
+   "points": 25
+  },
+  {
+   "id": "OeisA247824.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: exists n>2 with a n >= n(n-1), a n = sInf{m>0 | (m+n) divides p_m+p_n}; sInf of the empty set is 0, so a proof needs BOTH an exact witness m and exclusion of every smaller m. Python: no counterexample for n<=3000 (max ratio 0.905 at n=7). Only known one: n=1322164, a(n)=2636932401176, forcing exact pi(x) at x=8.17e13 plus pi brackets at 1e8..3e13 for quotients k=16..31. A rival 45-step tree (Meissel-Lehmer split) already exists with exactly these pi leaves open; one recorded failure says the same. Kernel budget ~4e7 loop steps per file versus >=1e9 needed. Root only 18 pts and crowded. Skip.",
+   "points": 18
+  },
+  {
+   "id": "OeisA287616.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: every n = x(x+1)/2 + y(3y+1)/2 + z(5z+1)/2 with x,y,z in N (N-division exact, no quirk). Equivalent: 120n+23 = 15u^2+5v^2+3w^2 with u,v,w odd, v = 1 mod 6 and w = 1 mod 10 as POSITIVE integers (no sign freedom), so strictly harder than representation by the form. Needs a primitive representation (Hasse-Minkowski and genus theory of a ternary form, absent from Mathlib) and then a long residue descent (arXiv 2606.26035). Rivals hold a 30-step tree; the local-global leaf and most descent leaves are still open. Root only 16 pts. Skip.",
+   "points": 16
+  },
+  {
+   "id": "RamanujanTau.ramanujan_petersson",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every prime p, |tau(p)| <= 2 p^(11/2), tau = coefficients of X*prod(1-X^n)^24 over Z (definition genuine, multipliability proved in the file, no junk). This is Deligne 1974 via the Weil conjectures; no elementary proof is known and Mathlib has none of the machinery. Skip.",
+   "points": 55
+  },
+  {
+   "id": "RamseyNumbers.ramsey_number_five_five_upper_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every graph on Fin 46 has a 5-clique or an independent 5-set. Angeltveit-McKay 2024: computer gluing over catalogues of (4,5)-graphs plus linear programming, a very large computation; it also presupposes R(4,5)=25. Elementary recursion gives only R(5,5) <= 62. No quirk. Far beyond a 30-minute kernel file. Skip.",
+   "points": 25
+  },
+  {
+   "id": "RamseyNumbers.ramsey_number_four_five",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: classicalRamsey 4 5 = sInf{n | IsGraphRamsey n 4 5} = 25. Lower bound: a 24-vertex witness graph (kernel-checkable). Upper bound is McKay-Radziszowski 1995: gluing large catalogues of (3,5)- and (4,4)-graphs, CPU-years at the time; the later HOL4 formal proof needed heavy SAT (from memory). Elementary bound is 31. Not kernel-feasible. Skip.",
+   "points": 30
+  },
+  {
+   "id": "RamseyNumbers.ramsey_number_six_six_upper_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every graph on Fin 165 has a 6-clique or an independent 6-set. R(k,l) <= R(k-1,l)+R(k,l-1) with hand-provable base values gives only 222 (186 even granting R(4,5)=25). The bound 165 (Mackey 1994) rests on computer results R(4,5)=25, R(4,6)<=41, R(5,5)<=49, R(5,6)<=87 plus extra counting inequalities. Skip.",
+   "points": 33
+  },
+  {
+   "id": "RamseyNumbers.ramsey_number_three_eight",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: classicalRamsey 3 8 = 28. Lower bound: a triangle-free 27-vertex graph with no independent 8-set; kernel check by backtracking is feasible. Upper bound (McKay-Zhang 1992) needs catalogues of (3,7)-graphs on 20-22 vertices with few edges (e(3,7,22)=60 etc., themselves resting on R(3,7)=23 and e(3,6,n)); the modern SAT+CAS verification needs hours of CPU and very large DRAT proofs (from memory). Elementary bound is 31. Not checkable in a 30-minute kernel file; a multi-week layered formalization. Skip.",
+   "points": 25
+  },
+  {
+   "id": "RiemannHypothesis.li_criterion_rhs",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for all n>0, 0 < lambda n, lambda n = tsum over zeta zeros rho (0<Re<1, Im>0) of 2*Re(1-(1-1/rho)^n). The sum is absolutely summable (terms O(n^2/|rho|^2)), so no junk value; the statement for all n is equivalent to RH (Li 1997). Even n=1 needs summability of 1/|rho|^2 and existence of a zero, neither in Mathlib. Skip.",
+   "points": 53
+  },
+  {
+   "id": "Transcendental.transcendental_gamma_one_div_four",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: Real.Gamma (1/4) is transcendental over Q. Chudnovsky 1976: algebraic independence of pi and Gamma(1/4) from periods and quasi-periods of the CM curve y^2 = x^3 - x. Mathlib has no transcendence theory of elliptic functions. No quirk. Skip.",
+   "points": 36
+  },
+  {
+   "id": "Transcendental.transcendental_gamma_one_div_six",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: Real.Gamma (1/6) is transcendental over Q. Gamma(1/6) = 2^(-1/3) (3/pi)^(1/2) Gamma(1/3)^2, so it needs algebraic independence of pi and Gamma(1/3) (Chudnovsky, CM curve y^2 = x^3 - 1). Not in Mathlib, no elementary route. No quirk. Skip.",
+   "points": 30
+  },
+  {
+   "id": "Transcendental.transcendental_gamma_one_div_three",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: Real.Gamma (1/3) is transcendental over Q. Chudnovsky 1976: algebraic independence of pi and Gamma(1/3) from periods of the CM curve y^2 = x^3 - 1. Mathlib has no transcendence theory of elliptic functions. No quirk. Skip.",
+   "points": 36
+  },
+  {
+   "id": "BusyBeaver.BB_5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: BB 5 = sSup{N | some halting 2-symbol 5-state machine has haltingNumber N} = 47176870 (the transition into the halt state counts as a step, matching the standard S(5); no junk since the set is bounded). Needs non-halting proofs for every other 5-state machine: the bbchallenge Coq proof uses several verified deciders over on the order of 1e8 machines plus a handful of sporadic ones. Not feasible in one 30-minute Lean file. Skip.",
+   "points": 33
+  },
+  {
+   "id": "Constant14.c14_le_432",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: C14 = sInf{n | some n-state machine M has ZFC not proving halts M and not proving its negation} <= 432, over a deep-embedded one-sided LK calculus for ZFC (genuine, with cut; no provability bug found). sInf of the empty set = 0 would make it trivial, but emptiness is false if ZFC is consistent. A proof needs a concrete machine with at most 432 states, soundness and a ZFC model for this embedding, and Goedel II inside it: research-scale formalization (the file itself says so). Skip.",
+   "points": 21
+  },
+  {
+   "id": "Constant14.c14_le_748",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: C14 = sInf{n | some n-state machine M has ZFC not proving halts M and not proving its negation} <= 748, over a deep-embedded one-sided LK calculus for ZFC (genuine, with cut; no provability bug found). sInf of the empty set = 0 would make it trivial, but emptiness is false if ZFC is consistent. A proof needs a concrete machine with at most 748 states, soundness and a ZFC model for this embedding, and Goedel II inside it: research-scale formalization (the file itself says so). Skip.",
+   "points": 21
+  }
+ ]
+}

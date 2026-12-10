@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA217317.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of primes between n² and n² + (log₂ n)²",
+"excerpt": "Conjecture: For every n > 4765516, a(n) > 0."
+},
+{
+"id": "OeisA217785.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest integer s > n such that 1 + 2s + 3s² + … + n sⁿ⁻¹ is prime — conjecture 2",
+"excerpt": "Conjecture: For each n ≥ 2, a(n) < 12 n²."
+},
+{
+"id": "OeisA218585.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partitions n = x + y with x² + xy + y² prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 1 with the only exception n = 8."
+},
+{
+"id": "OeisA218656.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partitions 2n + 1 = x + y with x⁴ + y⁴ prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n ≥ 1."
+},
+{
+"id": "OeisA219023.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Primes p < n with n² - n + p and n² + n - p prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 2732."
+},
+{
+"id": "OeisA219055.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Representations of n using prime pairs with prime gaps of 6 — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all even n > 8012 and odd n > 15727."
+},
+{
+"id": "OeisA219838.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partitions of n into x + y with (xy)² + xy + 1 prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 1."
+},
+{
+"id": "OeisA223086.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Trajectory of 64 under the map n → A006368(n)",
+"excerpt": "It is conjectured that this trajectory does not close on itself."
+},
+{
+"id": "OeisA227923.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Representations using Sophie Germain primes and twin prime pairs — conjecture 1",
+"excerpt": "Conjecture (i), first part: a(n) > 0 for all n > 1."
+},
+{
+"id": "OeisA228425.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partitions of n into x + y with x(x+1)/2 + y² prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 1."
+},
+{
+"id": "OeisA228552.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Square root of the absolute value of the determinant of the prime sum indicator matrix",
+"excerpt": "We conjecture that a(n) > 0 for all n > 15."
+},
+{
+"id": "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 41,
+"title": "Imaginary part of ∏_(k=0)ⁿ (1 + k · i), i = √(-1) — moll p mod 4 eq 1",
+"excerpt": "Moll's conjecture 5.5 extends to this sequence and takes the form: (ii) for the other primes of type 2, the p-adic valuation νₚ(a(n)) ∼ n/(p - 1) as n → ∞. (Type 2 primes consists of primes p == 1 (mo"
+}
+]

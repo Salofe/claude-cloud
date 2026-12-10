@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA231577.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ways to write n = x + y with 2^x + y(y+1)/2 prime",
+"excerpt": "Conjecture: a(n) > 0 for all n > 1."
+},
+{
+"id": "OeisA231830.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sequence designed to show there are infinitely many primes congruent to 1 modulo 4",
+"excerpt": "Similarly to Sylvester's sequence (A000058), it is unknown if all terms are squarefree."
+},
+{
+"id": "OeisA232174.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Zhi-Wei Sun's Conjecture (A232174)",
+"excerpt": "Zhi-Wei Sun's Conjecture (A232174): Any integer n > 1 can be written as x + y with x, y > 0 such that both x + ny and x² + ny² are prime."
+},
+{
+"id": "OeisA232194.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ways to write n = x + y with nx + y and ny - x both prime — conjecture 1",
+"excerpt": "Conjecture (i), part 1: a(n) > 0 for all n > 2."
+},
+{
+"id": "OeisA232194.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ways to write n = x + y with nx + y and ny - x both prime — conjecture 2",
+"excerpt": "Conjecture (i), part 2: a(n) = 1 only for n = 3, 4, 6, 20, 24."
+},
+{
+"id": "OeisA233544.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Representations n = k² + m (0 < k² ≤ m) with σ(k²) + φ(m) prime — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 1. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA233549.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of ways to write n = p + q (q > 0) with p and (φ(p)φ(q))⁴ + 1 prime — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 2."
+},
+{
+"id": "OeisA233566.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of primes p < n such that p φ(n - p) - 1 is also prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 3."
+},
+{
+"id": "OeisA233864.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Values m = σ(k) (0 < m < 2n) with 2n - 1 - m and 2n - 1 + m prime — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 3."
+},
+{
+"id": "OeisA234246.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of integers 0 < k < n such that k φ(n - k) + 1 is a square — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 if n is not a divisor of 6."
+},
+{
+"id": "OeisA234642.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest x such that x mod φ(x) = n, or 0 if no such x exists",
+"excerpt": "Conjecture: a(n) > 0 for all n."
+},
+{
+"id": "OeisA234694.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Integers 0 < k < n with p = k + prime(n - k) and prime(p) - p + 1 prime — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 9."
+}
+]

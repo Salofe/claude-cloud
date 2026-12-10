@@ -1,0 +1,69 @@
+{
+  "batch": "arx8_02",
+  "results": [
+    {
+      "id": "arxiv-2103.13542",
+      "verdict": "skip",
+      "feasibility": 0,
+      "confidence": 9,
+      "nature": "real-open-conjecture",
+      "plan": "Asymptotic M_k(T;alpha) ~ c T (log T)^(k^2) for every real k>0 and rational alpha in (0,1]; alpha=1 is the moment conjecture for the Riemann zeta function (known only k=1,2). No slip found: integrand continuous, c>0 forced."
+    },
+    {
+      "id": "arxiv-2106.11416",
+      "verdict": "skip",
+      "feasibility": 0,
+      "confidence": 8,
+      "nature": "real-open-conjecture",
+      "plan": "Linear upper bound C*n on the number of equilibria of |w|^2/2 + sum m_i/|w-z_i| (finite case); paper only has 4^(n+2). Gradient equation and quantifiers are faithful; Maxwell-type open problem."
+    },
+    {
+      "id": "arxiv-2109.14488",
+      "verdict": "skip",
+      "feasibility": 0,
+      "confidence": 8,
+      "nature": "real-open-conjecture",
+      "plan": "No k-geodetic digraph of out-degree >= d on M(d,k)+1 vertices for all d,k >= 2. N-valued adjacency matrix is harmless (geodetic forces 0/1, no loops). Known only for special (d,k); general case open."
+    },
+    {
+      "id": "arxiv-2203.16658",
+      "verdict": "skip",
+      "feasibility": 0,
+      "confidence": 8,
+      "nature": "real-open-conjecture",
+      "plan": "Every finite subset of an abelian group without 0 is sequenceable (Alspach / CMPP combined conjecture). Formal definition matches (pair (0,k) exempt). Known only for small |S| and small groups; no counterexample exists below order 23."
+    },
+    {
+      "id": "arxiv-2206.06167",
+      "verdict": "disprove",
+      "feasibility": 3,
+      "confidence": 8,
+      "nature": "genuine-counterexample",
+      "plan": "Conjecture 9 (only forward completeness assumed; read in the paper) is false. State (a,b,y): b'=0, a'=a^2*th(Om(b-history,|a|)), y'=-y/(1+a^2), Om = sup over window pairs of (|b(s')-b(s)|-|a||s'-s|)+, th=clamp01(x-1). Uniform continuity stops growth (forward complete), |y| nonincreasing, y->0; ramps of width 1/n give a>=2n by t=1/2 so decay is not uniform on the ball of radius 4. Lean needs Picard-Lindelof on [0,3] plus right-derivative comparison lemmas: 600-900 lines. Full plan in plan-arxiv-2206.06167.md."
+    },
+    {
+      "id": "arxiv-2208.09939",
+      "verdict": "skip",
+      "feasibility": 0,
+      "confidence": 8,
+      "nature": "real-open-conjecture",
+      "plan": "Cylindrical BALL neighbourhood of every isolated critical point; open (possible failure only for infinitely degenerate points). Even the local-minimum case needs the Poincare conjecture; n=0,1 are fine, no slip found. Mathlib lacks the differential topology."
+    },
+    {
+      "id": "arxiv-2301.09804",
+      "verdict": "skip",
+      "feasibility": 0,
+      "confidence": 8,
+      "nature": "real-open-conjecture",
+      "plan": "log(1/c(V)) <= C_p*delta(V) for all primes p; proved in the paper only for p=2,3 via Verlinde categories, open for p>=5. Definitions (sSup of a Krull-Schmidt singleton, limUnder, liminf) look faithful; nothing reachable."
+    },
+    {
+      "id": "arxiv-2304.14167",
+      "verdict": "skip",
+      "feasibility": 1,
+      "confidence": 7,
+      "nature": "real-open-conjecture",
+      "plan": "4|F| <= 2^n for sum-intersecting families, all n; paper proves only 0.32*2^n. My clique search with colouring bound finds no family above 2^n/4 for n <= 10, so no small counterexample; no proof idea for all n."
+    }
+  ]
+}

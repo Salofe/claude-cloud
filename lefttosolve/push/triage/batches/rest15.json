@@ -1,0 +1,114 @@
+[
+{
+"id": "Erdos1113.erdos_1113.variants.filaseta_finch_kozek",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Filaseta–Finch–Kozek conjecture (2008).",
+"excerpt": "Filaseta–Finch–Kozek conjecture (2008). Every Sierpiński number is either a perfect power or possesses a finite covering set of primes."
+},
+{
+"id": "Erdos1169.erdos_1169.variants.finite_blue_target",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 1169 — finite blue target",
+"excerpt": "The finite-blue-target form asks whether ω₁² not → (ω₁², k)² for every k ≥ 3. The restriction excludes k ≤ 2, where the positive relation holds. A colouring witnessing the negative relation with blue "
+},
+{
+"id": "Erdos270.erdos_270.variants.monotone",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 270 — monotone",
+"excerpt": "It is still possible that this sum is always irrational if f is assumed to be non-decreasing; Crmarić and Kovač [CrKo25] show that the set of the possible values of such a sum has Lebesgue measure zer"
+},
+{
+"id": "Erdos323.erdos_323.variants.k_gt_2",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 323 — k gt 2",
+"excerpt": "For k>2 it is not known if f_(k,k)(x)=o(x)."
+},
+{
+"id": "Erdos373.erdos_373.variants.suranyi",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 373 — suranyi",
+"excerpt": "Surányi was the first to conjecture that the only non-trivial solution to a!b!=n! is 6!7!=10!."
+},
+{
+"id": "Erdos5.erdos_5.variants.limit_point_set",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 5 — limit point set",
+"excerpt": "Let S be the set of limit points of (pₙ₊₁-pₙ)/log n. This problem asks whether S=[0,∞]. Since ∞∈ S is known (see erdos₅.variants.westzynthius), the open content is the equality of the finite part of S"
+},
+{
+"id": "Erdos59.erdos_59.variants.big_o",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 59 — big o",
+"excerpt": "It is still possible (and conjectured by Morris and Saxton) that the weaker bound of 2^O(ex(n;G)) holds for all G containing a cycle."
+},
+{
+"id": "Erdos596.erdos_596.variants.K4_K3_exceptional_iff",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 596 — K4 K3 exceptional iff",
+"excerpt": "Whether (K₄, K₃) is Erdős–Hajnal exceptional is precisely the content of Erdős Problem 595. The finite Ramsey property holds (Folkman 1970, Nešetřil–Rödl [NeRo75]); the open part is whether every K₄-f"
+},
+{
+"id": "Erdos597.erdos_597.variants.finite",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 597, finite case",
+"excerpt": "Erdős Problem 597, finite case [Er87]. Is it true that ω₁² → (ω₁ ω, G)² for every finite K₄-free graph G? (A finite graph contains no K_(ℵ₀,ℵ₀), so that hypothesis is vacuous.)"
+},
+{
+"id": "Erdos626.erdos_626.variants.h_even_conjecture",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 626 — h even conjecture",
+"excerpt": "For even m, Erdős had no good guess for the value of the limit, other than that it should lie in [(2)/(m+2), 2/m]. He could not prove this even for m = 4. The existence of the limit is open, so we sta"
+},
+{
+"id": "Erdos660.erdos_660.variants.Er75f",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 660 — Er75f",
+"excerpt": "In [Er75f] Erdős claims that Altman proved that the vertices determine ≫ n many distinct distances, but gives no reference."
+},
+{
+"id": "Erdos733.erdos_733.variants.limit_exists",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 733 — limit exists",
+"excerpt": "Erdős [Er81] writes that it is 'easy' to prove there are at least exp(cn^(1/2)) many such sequences for some constant c>0, but expected proving the upper bound to be difficult. Once it is done, he ask"
+},
+{
+"id": "Erdos789.erdos_789.variants.sq_isBigO",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 789 — sq isBigO",
+"excerpt": "By the solved variant erdos₇89.variants.isBigO_sq, in order to prove erdos₇89.variants.sq it suffices to show √n=O(h(n))."
+},
+{
+"id": "Erdos977.erdos_977.variants.factorial",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 977 — factorial",
+"excerpt": "In [Er65b] Erdős also asks about P(n!+1): is it true that P(n!+1)/n→∞? This appears to be open still. Murty and Wong [MuWo02] proved that P(n!+1)>(1+o(1))nlog n assuming the abc conjecture."
+}
+]

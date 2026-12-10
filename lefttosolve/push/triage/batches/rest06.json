@@ -1,0 +1,114 @@
+[
+{
+"id": "Erdos1171.erdos_1171",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 1171.",
+"excerpt": "Erdős Problem 1171. Is it true that for all finite k < ω, ω₁² → (ω₁ · ω, underbrace 3, …, 3ₖ)²ₖ₊₁? In any (k+1)-coloring of the pairs of the complete graph on ω₁², either there is a color-0 set of ord"
+},
+{
+"id": "Erdos1175.erdos_1175",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 1175",
+"excerpt": "Let κ be an uncountable cardinal. Must there exist a cardinal λ such that every graph with chromatic number λ contains a triangle-free subgraph with chromatic number κ? Shelah proved that a negative a"
+},
+{
+"id": "Erdos153.erdos_153",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 153",
+"excerpt": "Let A be a finite Sidon set and A+A={s₁<…<sₜ}. Is it true that 1/t∑_(1≤ i<t)(sᵢ₊₁-sᵢ)² → ∞ as | A|→ ∞?"
+},
+{
+"id": "Erdos302.erdos_302.parts.i",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 302 — i",
+"excerpt": "Let f(N) be the size of the largest A⊆ {1,…,N} such that there are no solutions to 1/a= 1/b+1/c with distinct a,b,c∈ A? Estimate f(N). The colouring version of this is [303], which was solved by Brown"
+},
+{
+"id": "Erdos420.erdos_420.parts.ii",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 420 — ii",
+"excerpt": "Is it true that F(log n,n) is everywhere dense in (1,∞)? This asks that every point of (1,∞) lies in the closure of the set of values F(log n, n). Note that F(f,n) ≥ 1 always (Erdos420.one_le_F)."
+},
+{
+"id": "Erdos436.erdos_436.parts.ii",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 436 — ii",
+"excerpt": "Is Λ(k, 3) finite for all odd k? Lehmer, Lehmer, Mills and Selfridge [LLMS62] proved Λ(3, 3) = 23532. The question is open for odd k ≥ 5."
+},
+{
+"id": "Erdos472.erdos_472",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 472",
+"excerpt": "Given a finite sequence of primes q₁<…<qₘ, extend it by taking qₙ₊₁ to be the smallest prime of the form qₙ+qᵢ-1 for n≥ m. Is there an initial sequence for which this process continues forever?"
+},
+{
+"id": "Erdos495.erdos_495",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 495",
+"excerpt": "Let α,β ∈ ℝ. Is it true thatliminf_(n→ ∞) n \\| nα \\| \\| nβ\\| =0? This is also known as the Littlewood conjecture."
+},
+{
+"id": "Erdos508.HadwigerNelsonProblem",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 508 — HadwigerNelsonProblem",
+"excerpt": "The Hadwiger–Nelson problem asks: How many colors are required to color the plane such that no two points at distance 1 from each other have the same color? It is known that 6 ≤ χ(ℝ²) ≤ 7; see Hadwige"
+},
+{
+"id": "Erdos513.erdos_513",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 513",
+"excerpt": "Let f be a transcendental entire function. What is the greatest possible value of liminf (fun r: ℝ => ratio r f) atTop?"
+},
+{
+"id": "Erdos517.erdos_517",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 517",
+"excerpt": "If f(z) = ∑ aₖzⁿₖ is an entire function (with aₖ ≠ 0 for all k) such that nₖ / k → ∞, is it true that f assumes every value infinitely often?"
+},
+{
+"id": "Erdos596.erdos_596",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 596",
+"excerpt": "Erdős Problem 596 (Erdős–Hajnal, [Er87]). For which finite graph pairs (G₁, G₂) is it true that (1) for every n ≥ 1 there is a graph H without a G₁ such that any n-colouring of H's edges contains a mo"
+},
+{
+"id": "Erdos626.erdos_626.parts.ii",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 626 — ii",
+"excerpt": "Let h^((m))(n) be the maximal chromatic number of a graph on n vertices with girth > m. Does lim_(n→∞)(log h^((m))(n))/(log n) exist, and what is its value? The value is asked for in Erdos626.erdos₆26"
+},
+{
+"id": "Erdos627.erdos_627",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 627",
+"excerpt": "Let ω(G) denote the clique number of G and χ(G) the chromatic number. If f(n) is the maximum value of χ(G)/ω(G), as G ranges over all graphs on n vertices, then does lim_(n→∞)(f(n))/(n/(log_2n)²) exis"
+}
+]

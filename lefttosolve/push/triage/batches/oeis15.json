@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA238568.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of positive integers k < n such that n² - π(k n) is prime — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 1."
+},
+{
+"id": "OeisA238568.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of positive integers k < n such that n² - π(k n) is prime — conjecture 2",
+"excerpt": "Conjecture (i): a(n) = 1 only for n ∈ {2, 3, 4, 8, 10, 24, 41}."
+},
+{
+"id": "OeisA238585.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of primes p < n with prime(p)² + (prime(n) - 1)² prime — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 unless n divides 6."
+},
+{
+"id": "OeisA238902.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of integers 0 < k ≤ n such that π(π(k n)) is a square — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 0."
+},
+{
+"id": "OeisA239957.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Zhi-Wei Sun's Conjecture (A239957)",
+"excerpt": "Zhi-Wei Sun's Conjecture (A239957): Every prime p has a primitive root 0 < g < p of the form k² + 1, where k is an integer."
+},
+{
+"id": "OeisA240088.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ways of writing n as an ordered sum of a triangular, square, and pentagonal number",
+"excerpt": "It is conjectured that a(n) is always positive (Conjecture 1.1 of Sun (2009))."
+},
+{
+"id": "OeisA2407.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Cuban Primes",
+"excerpt": "This sequence is believed to be infinite."
+},
+{
+"id": "OeisA242174.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Least primitive prime divisor of the Franel numbers of order 4 — conjecture 1",
+"excerpt": "Conjecture: a(n) is prime for any n > 0."
+},
+{
+"id": "OeisA2426.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Central trinomial coefficients",
+"excerpt": "An integer n > 3 is prime if and only if a(n) ≡ 1 (mod n²). We have verified this for n up to 8 · 10⁵, and proved that a(p) ≡ 1 (mod p²) for any prime p > 3 (cf. A277640). - Zhi-Wei Sun, Nov 30 2016"
+},
+{
+"id": "OeisA242775.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest k ≥ 1 such that the concatenation of k threes and prime(n) is prime",
+"excerpt": "Conjecture: For n ≥ 4, a(n) > 0."
+},
+{
+"id": "OeisA243512.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Least index i for which num(σ₁(i)/i) - den(σ₁(i)/i) = n",
+"excerpt": "Motivated by the observation that some small numbers (2, 12, 14, 18, …) occur only very late in the recently added sequence A243473, but all numbers seem to appear sooner or later. (The definition is "
+},
+{
+"id": "OeisA24356.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinant of Hankel matrix of the first 2n-1 prime numbers",
+"excerpt": "\"I conjecture that a(4) is the only zero. - _Jon Perry_, Mar 22 2004\" Stated as a biconditional: the claim that a(4) is the only zero asserts both that a(4) = 0 and that no other index vanishes. A bar"
+}
+]

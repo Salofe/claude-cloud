@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA109845.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A109845",
+"excerpt": "Conjecture: There are infinitely many primes in this sequence."
+},
+{
+"id": "OeisA109905.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A109905",
+"excerpt": "a(n) = 0 for n = 1, 6, 30 and 54. Are there any others?"
+},
+{
+"id": "OeisA109908.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A109908",
+"excerpt": "Conjecture: a(n) > 0 for n > 3."
+},
+{
+"id": "OeisA109909.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A109909",
+"excerpt": "Conjecture: a(n) > 0 for n > 3."
+},
+{
+"id": "OeisA110835.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest m > 0 such that there are no primes between nm and n(m+1) inclusive.",
+"excerpt": "Sierpinski's conjecture (1958) is precisely that a(n) >= n for all n."
+},
+{
+"id": "OeisA110854.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A110854",
+"excerpt": "Do the absolute values cover A004275? A004275 is 1 together with the nonnegative even numbers. The conjecture asks whether every member of A004275 occurs as |a(n)| for some term of the sequence."
+},
+{
+"id": "OeisA111114.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Integer part of prime(n)/π(n)",
+"excerpt": "Conjecture: As n → ∞, there are infinitely many n's such that a(n) is greater than a(n+1)."
+},
+{
+"id": "OeisA113010.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of digits of n raised to the power of the sum of the digits of n",
+"excerpt": "n=1 and 32 are two fixed points. Are there any others?"
+},
+{
+"id": "OeisA113257.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ascending descending base exponent transform of squares — conjecture1",
+"excerpt": "The smallest prime in this sequence is a(2) = 5. What is the next prime?"
+},
+{
+"id": "OeisA113257.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ascending descending base exponent transform of squares — conjecture2",
+"excerpt": "What is the first square value after 1?"
+},
+{
+"id": "OeisA113271.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ascending descending base exponent transform of 2ⁿ",
+"excerpt": "The first prime terms in this (always odd) sequence are a(1) = 3, a(3) = 41, and a(4) = 593. What is the next prime? The OEIS comment currently says a(5) = 543, but this conflicts with its defining fo"
+},
+{
+"id": "OeisA114137.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Difference between first odd semiprime > 2ⁿ and 2ⁿ — conjecture1",
+"excerpt": "In this powers of 2 sequence, does 1 occur infinitely often?"
+}
+]

@@ -1,0 +1,101 @@
+{
+ "batch": "oeis23",
+ "results": [
+  {
+   "id": "OeisA109845.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: {n | (a n).Prime} infinite for the doubly exponential recurrence a0=2,a1=3,a(n+2)=a(n+1)^2-(a(n+1)+1) or a(n+1)^2+a(n+1)+1 (no junk: values 2,3,5,31,929 match OEIS). Infinitely many primes in a doubly exponential sequence is out of reach; terms are pairwise coprime (lcm plus/minus 1), so no covering disproof either. Open; skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA109905.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists n>0 outside {1,6,30,54} with no prime k(n-k)+1, 1<=k<=n/2. My search (deterministic Miller-Rabin) to n=3,000,000 finds zeros only at 1,6,30,54; largest minimal k needed is 702 (n=2120580). Others report none to 1e9-2e9. Statement is almost surely false, and its negation (a prime value of the quadratic k(n-k)+1 for every n) is a Schinzel-type open problem; no finite computation settles either side. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA109908.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for all n>3 some k in [1,n/2] has k(n-k)-1 prime (nat subtraction harmless, n=4 gives 3). My search to n=3,000,000: no counterexample, largest minimal k is 426 (n=2375710). A proof needs a prime value of a quadratic polynomial in a short range for every n (binary-Goldbach difficulty: n=a+b with ab-1 prime); no fixed prefix of k works (n multiple of lcm(k^2+1)). Open; skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA109909.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for all n>3 the count of distinct primes k(n-k)-1, 1<=k<n, is positive. Logically the same statement as OeisA109908.conjecture (symmetric k range), no junk at small n (a 4 = 2). Verified numerically to n=3,000,000 via the A109908 search; a proof is the same open quadratic-prime-value problem. Skip (if A109908 ever falls, this follows by a 10-line bridge).",
+   "points": 36
+  },
+  {
+   "id": "OeisA110835.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for all n>0, sInf{m>0 | no prime in [nm,n(m+1)]} >= n. The set is nonempty (long prime gaps), so no sInf junk; a 1 = 8, a 2 = 4. Equivalent to Sierpinski 1958: a prime in [nm,nm+n] for all 1<=m<n; m=n-1 alone is Oppermann (prime between n(n-1) and n^2), stronger than Legendre. Universal, no finite reduction, no counterexample known. Open; skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA110854.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every d in {1} or even (incl. 0) equals |a n| for some n>0, a n = (p(2n+2)-p(2n+1))-(p(2n)-p(2n-1)), p(k)=nth Prime (k-1). d=1 (n=1) and d=0 (n=2) are fine, but all even d need prescribed differences of two prime gaps at odd indices; even 'every even number is a difference of two consecutive primes' is open. Needs prime k-tuples. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA111114.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: frequently a n > a (n+1), a n = nth Prime (n-1) / primeCounting n. Descents only at prime n+1 and need an integer K with K*pi(n) <= p_n and p_(n+1) < K*(pi(n)+1). True heuristically: 653 descents for n<=1e6, most K hit, some K (177,181,186,193) never. Reduced it to a walk rho_j = p_(q_j) mod j with drift 2 log j and step size log^2 j that must dip below 0 after a wrap; forcing a dip needs lower bounds on primes in intervals of length log^C at sparse prescribed places. PNT-level averages cannot give it (the drift wins on long stretches). No unconditional route found; skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA113010.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: exists n not in {1,32} with (number of digits)^(digit sum) = n (a 0 = 0^0 = 1, no junk fixed point). Need L^s with exactly L digits and digit sum s; then s is about L/log10(L) while a typical digit sum is 4.5L, so no further solution is expected (others searched to 5,000,000 digits). The negation needs a lower bound digit sum(L^s) > s for all L; only per-L certificates exist (e.g. residues mod 10^k-1), no uniform argument. Open either way; skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA113257.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: answer = a(sInf{n>2 | a n prime}), a n = sum_{i<=n} i^(2(n-i+1)^2). No prime term is known after a(2)=5; other agents report the first unresolved index near 430-493 (millions of bits, no factor below 3.9e11). If none exists the formal answer is the junk value a 0 = 0, but that needs compositeness for all n>2, which has no covering or algebraic proof. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA113257.conjecture2",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Value problem: answer = a(sInf{n>1 | IsSquare (a n)}). My filter (mod 64, then odd primes < 400) shows no square for 2<=n<=3000; mod 64 kills 81 percent, the rest need witnesses up to 43 (3,5,7,11,13,17,19,23,29,43 in geometric decay). So the expected answer is the junk a 0 = 0 (sInf of empty set), requiring a proof for ALL n. No finite covering: a(n) mod p has period p^2(p-1)/2 and n = 1 mod 16 is always a 2-adic square class; size argument fails (second largest term far exceeds sqrt of largest). Skip; would also need owner approval as a junk-value answer.",
+   "points": 35
+  },
+  {
+   "id": "OeisA113271.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: answer = a(sInf{n>4 | a n prime}), a n = sum_{i<=n} 2^(i*2^(n-i)), about 2^(n-1) bits. I found a prime factor below 2e5 for every n in 5..44 (3 for n=1,2 mod 6; 7 for n=5 mod 6; etc.), but n=45,54,82,105,112 have none below 2e5, so no covering proof that all terms are composite (junk answer a 0 = 1), and a(45) has 1.7e13 bits, beyond any primality or factor search. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA114137.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: infinitely many n with a n = 1, i.e. 2^n+1 an (odd) semiprime, e.g. 3 times a Wagstaff prime. The sInf set is always nonempty, no junk. Infinitude of Wagstaff-type primes or semiprime 2^n+1 is open. Existing reduction leaves 'infinitely many prime p with (2^p+1)/3 a prime power' (open) and 3*q^k != 2^p+1 (Nagell-Ljunggren type, needs Baker or modular methods). Skip.",
+   "points": 36
+  }
+ ]
+}

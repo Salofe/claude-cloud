@@ -1,0 +1,13 @@
+{
+  "batch": "oeis28",
+  "results": [
+    {
+      "id": "OeisA103662.conjecture.variants.a_40",
+      "verdict": "skip",
+      "feasibility": 0,
+      "confidence": 9,
+      "points": 24,
+      "plan": "Exact claim: for every b > 1, digits 10 (b^40) contains 0 (no junk value, no quirk; solution null, no failures logged). Odd b and multiples of 10 are easy (b^40 = 1 mod 800; ...90625; trailing 0). Even b coprime to 5 is the open core: taking b = 2^k it contains 'every 2^(40k) has a digit 0', a case of the open zeroless-powers-of-2 problem. No modular proof: zeroless d-digit endings of 2^(40k) number 5, 22, 99, ..., 16633836 at d = 13 (growth 4.5 per digit, computed). No disproof: Python search of all b < 3*10^8 found none; heuristic expected count beyond is about 1e-9. All 8 existing steps (R1, R1.H1.R1, R1.H2.R1, R1.H2.R2) keep the same core. Site value is 24 points, not 53-68."
+    }
+  ]
+}

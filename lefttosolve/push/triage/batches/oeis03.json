@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA212496.conjecture_6",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 6",
+"excerpt": "\"He also guessed that b(n) > -log(log(n))/√n for n > 2008.\" - _Zhi-Wei Sun_, May 19 2012"
+},
+{
+"id": "OeisA215926.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest deficient multiplier for non-deficiency — conjecture 2",
+"excerpt": "Conjecture: The first occurrence of 2^m happens at [A014210](https://oeis.org/A014210)(m). We require m ≥ 1 because for m = 0, the first occurrence of 2⁰ = 1 is at n = 6, whereas A014210(0) = 2 gives "
+},
+{
+"id": "OeisA217703.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Recurrence a(n+1) = 2n(n+1)a(n) - n⁴ a(n-1) and associated polynomials — conjecture 1",
+"excerpt": "Conjecture, (i): Sₙ(x) is irreducible over the field of rational numbers for every n = 1, 2, 3, … - _Zhi-Wei Sun_, Mar 20 2013"
+},
+{
+"id": "OeisA217785.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest integer s > n such that 1 + 2s + 3s² + … + n sⁿ⁻¹ is prime — conjecture 1",
+"excerpt": "Conjecture: For each n ≥ 2, there are infinitely many primes of the form 1 + 2s + … + n sⁿ⁻¹ where s is a positive integer."
+},
+{
+"id": "OeisA217785.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest integer s > n such that 1 + 2s + 3s² + … + n sⁿ⁻¹ is prime — conjecture 3",
+"excerpt": "Conjecture: The polynomials sₙ(x) = ∑_(k=0)ⁿ (k+1) xᵏ for n ≥ 1 are all irreducible over the field of rational numbers."
+},
+{
+"id": "OeisA217785.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest integer s > n such that 1 + 2s + 3s² + … + n sⁿ⁻¹ is prime — conjecture 4",
+"excerpt": "Conjecture: For n ≥ 1, the polynomial sₙ(x) = ∑_(k=0)ⁿ (k+1) xᵏ is reducible modulo every prime if and only if n has the form 8k(k+1) where k is a positive integer."
+},
+{
+"id": "OeisA218585.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions n = x + y with x² + xy + y² prime — conjecture 2",
+"excerpt": "Conjecture: The number of primes of the form nx + (n - x)² with 0 < x < n / 3 is positive for n > 12. - _Zak Seidov_, Sep 25 2013"
+},
+{
+"id": "OeisA218656.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions 2n + 1 = x + y with x⁴ + y⁴ prime — conjecture 2",
+"excerpt": "Conjecture: If x⁴ + y⁴ in the definition of a(n) is replaced by x² + y², then the count is positive for all n ≥ 1. - _Thomas Ordowski_, Nov 03 2012"
+},
+{
+"id": "OeisA218656.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions 2n + 1 = x + y with x⁴ + y⁴ prime — conjecture 3",
+"excerpt": "Conjecture: If x⁴ + y⁴ in the definition of a(n) is replaced by x⁸ + y⁸, then the count is positive for all n ≥ 1 except for 2n + 1 ∈ {7, 9, 55, 73, 75, 105} (i.e., n ∈ {3, 4, 27, 36, 37, 52}). - _Tho"
+},
+{
+"id": "OeisA218656.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions 2n + 1 = x + y with x⁴ + y⁴ prime — conjecture 4",
+"excerpt": "Conjecture: If x⁴ + y⁴ in the definition of a(n) is replaced by x¹⁶ + y¹⁶, then the count is positive for all n ≥ 1 except for 2n + 1 ∈ {5, 9} (i.e., n ∈ {2, 4}). - _Thomas Ordowski_, Nov 03 2012; exc"
+},
+{
+"id": "OeisA219023.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Primes p < n with n² - n + p and n² + n - p prime — conjecture 2",
+"excerpt": "Conjecture: For n > 3512, there is a prime p ∈ (n, 2n) such that both n² - n + p and n² + n - p are prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA219023.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Primes p < n with n² - n + p and n² + n - p prime — conjecture 3",
+"excerpt": "Conjecture: For n > 1828, there is a prime p < n such that both n² - n - p and n² + n + p are prime. - _Zhi-Wei Sun_"
+}
+]

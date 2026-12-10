@@ -1,0 +1,69 @@
+{
+ "batch": "arx8_03",
+ "results": [
+  {
+   "id": "arxiv-2310.10000",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Brown-Schwartz Conj 1.2 stated faithfully (lifted isometric embedding of the flat Moebius band, knotted boundary via ambient isotopy => L>3). Hypotheses are satisfiable, no vacuity found (ContDiffOn top = analytic in current Mathlib only narrows to analytic bands, still open). Needs knot theory and developable-surface geometry absent from Mathlib."
+  },
+  {
+   "id": "arxiv-2312.01319",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "nature": "real-open-conjecture",
+   "plan": "Exactly the Erdos similarity conjecture for every infinite A (reduces to sequences decreasing to 0, open e.g. for 2^-n). No slip: E measurable of positive measure, all affine maps with d != 0."
+  },
+  {
+   "id": "arxiv-2403.14378",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Every analytic subset of a Polish space is a countable union of homogeneous subspaces: the paper's open problem (only the finite-dimensional case is proved, via decomposition into zero-dimensional pieces and Wadge theory). Overlapping pieces and empty or singleton pieces give no shortcut for strongly infinite-dimensional sets."
+  },
+  {
+   "id": "arxiv-2405.05677",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Conjecture 1.1 of Archer-Carrance-Menard (uniqueness and sphericity of the alpha-stable sphere as scaling limit of CVS quadrangulations). Hypotheses (stable Levy process, height process, snake, quotient metric) are satisfiable by standard theory, so not vacuous; both conjuncts are open research and need Levy trees and Gromov-Hausdorff-Prokhorov theory Mathlib lacks."
+  },
+  {
+   "id": "arxiv-2407.01198",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Diwan's conjecture for every finite abelian group A (order k>=2): min degree >= k+1 forces a zero-weight cycle; only 2k-1 is proved. k=2 follows from a K4-subdivision parity count but the statement quantifies over all A. Search found no zero-free weighting on K5, octahedron, K44, K45, 4-regular circulants up to 10 vertices (Z3), K6 (Z4 and Z2xZ2), K7 (Z5), while controls with min degree k do have one. No counterexample, no proof."
+  },
+  {
+   "id": "arxiv-2408.08178",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Dasgupta-Kakde Matrix Coefficient Conjecture, complex and p-adic, all n. The 2x2 complex case already contains the four exponentials conjecture. No linear-algebra counterexample: a rational space S of singular matrices always has rational v with S v proper (dimension count plus Zariski density of rational points), so M = sum of log(p_i) A_i cannot refute it. n=0,1 are trivial but n>=2 is open."
+  },
+  {
+   "id": "arxiv-2410.10147",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Yu's Conjectures 5.15/5.16: for balanced Boolean f the mean of sqrt(T_rho f) is minimized by dictators, all n and rho in [0,1]. Faithful statement. Exhaustive check for n<=4 over 14 values of rho: the maximizers are exactly the 2n dictators, no counterexample. Reverse hypercontractivity gives only 2^(-1/(2-rho^2)), strictly weaker inside (0,1). Open, Courtade-Kumar type."
+  },
+  {
+   "id": "arxiv-2412.03863",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "nature": "real-open-conjecture",
+   "plan": "Nagel's conjecture for all k>=1; the case k=1 is exactly Frankl's union-closed sets conjecture (some ground element in at least half the sets), which is open, and k=2 is open in a range of sizes. No edge-case slip (empty family and the family containing only the empty set fail the ground-set hypothesis); tight examples P([k-1]) plus the full set satisfy it."
+  }
+ ]
+}

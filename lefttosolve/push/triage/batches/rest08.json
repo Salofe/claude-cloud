@@ -1,0 +1,114 @@
+[
+{
+"id": "HopfAlgebraCohomology.cohomology_finite",
+"kind": "open",
+"source": "arXiv papers",
+"difficulty": 59,
+"title": "Finite generation conjecture — cohomology finite",
+"excerpt": "Finite generation conjecture (Etingof–Ostrik, Conjecture 2.18, module part). For every finite-dimensional Hopf algebra A over a field k and every finite-dimensional A-module M, the cohomology H^(A, M)"
+},
+{
+"id": "Kourovka.20.51.kourovka_20_51",
+"kind": "open",
+"source": "Kourovka Notebook",
+"difficulty": 59,
+"title": "Conjecture 20.51",
+"excerpt": "Is it true that for every odd integer t > 3 there exists a finite non-abelian group G of odd order with exactly t conjugacy classes?"
+},
+{
+"id": "NowhereDenseSpectralSet.exists_nowhereDense_spectralSet",
+"kind": "open",
+"source": "arXiv papers",
+"difficulty": 59,
+"title": "Spectral sets and weak tiling — exists nowhereDense spectralSet",
+"excerpt": "[KLM2023, Problem 7.1] asks whether a bounded, measurable, nowhere dense subset Ω ⊂ ℝ^d of positive measure can be spectral. The answer is known to be negative for d = 1, so the dimension is restricte"
+},
+{
+"id": "PfisterPythagorasNumber.pfister_problem",
+"kind": "open",
+"source": "Papers",
+"difficulty": 59,
+"title": "Pfister's problem",
+"excerpt": "Pfister's problem (Problem 1 of [Pfister1971, §4]): what is the true value of p(ℝ(X₁, …, Xₙ)), as a function of n? It is 1, 2, 4 for n = 0, 1, 2 (pfister_problem.variants.zero, pfister_problem.variant"
+},
+{
+"id": "ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs",
+"kind": "open",
+"source": "Papers",
+"difficulty": 59,
+"title": "Reed's omega, delta, and chi conjecture — reed omega delta chi conjecture for finite graphs",
+"excerpt": "For a finite graph G, we define Δ(G) to be the maximum degree, ω(G) to be the size of the largest clique subgraph, and χ(G) to be the chromatic number. Reed's omega, delta, and chi conjecture states t"
+},
+{
+"id": "RiemannZetaMoments.moment_isEquiv-122",
+"kind": "open",
+"source": "Papers",
+"difficulty": 59,
+"title": "Moments of the Riemann zeta function on the critical line — moment isEquivₖ",
+"excerpt": "The Keating–Snaith conjecture [KS00] for the kth moment of the Riemann zeta function, provides the value of cₖ in the asymptotic formula [Co26, §3.4.5]."
+},
+{
+"id": "ZagierMZV.zagier_conjecture",
+"kind": "open",
+"source": "Papers",
+"difficulty": 59,
+"title": "Zagier's conjecture",
+"excerpt": "Zagier's conjecture The ℚ-dimension of the vector space spanned by all multiple zeta values of weight n equals dₙ, where dₙ is the Zagier dimension sequence satisfying d₀ = 1, d₁ = 0, d₂ = 1, and dₙ ="
+},
+{
+"id": "AlgebraicGeometry.resolution_of_singularities",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Resolution of singularities in positive characteristic.",
+"excerpt": "Resolution of singularities in positive characteristic. Let k be a perfect field of characteristic p > 0 and let X be an integral scheme that is separated and of finite type over k. Then there is an i"
+},
+{
+"id": "Andrica.andrica_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Andrica's conjecture",
+"excerpt": "Andrica's conjecture The inequality √(pₙ₊₁)-√pₙ < 1 holds for all n, where pₙ is the n-th prime number."
+},
+{
+"id": "BabaiSeressConjectures.babai_seress_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Babai–Seress Conjecture (Conjecture 1.7)",
+"excerpt": "Babai–Seress Conjecture (Conjecture 1.7): There exists an absolute constant C such that every finite simple non-abelian group G satisfies diam(G) ≤ (log |G|)^C. Reference: [L. Babai and Á. Seress, On "
+},
+{
+"id": "Bloch.blochConstant_exact_value",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Bloch and Landau constants — blochConstant exact value",
+"excerpt": "Ahlfors and Grunsky also conjectured in [AG37] that this upper bound is the precise value of the Bloch constant."
+},
+{
+"id": "Bloch.landauConstant_exact_value",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Bloch and Landau constants — landauConstant exact value",
+"excerpt": "In [Ra43], Rademacher says that he strongly believed that this upper bound is the precise value of the Landau constant."
+},
+{
+"id": "Dickson.dickson_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Dickson's conjecture",
+"excerpt": "Dickson's conjecture If a finite set of linear integer forms fᵢ(n) = aᵢ n+bᵢ satisfies Schinzel condition, there exist infinitely many natural numbers m such that fᵢ(m) are primes for all i."
+},
+{
+"id": "EllipticDivisibilitySequence.einsiedler_everest_ward_finite_primes",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Prime values and primitive divisors in elliptic divisibility sequences — einsiedler everest ward finite primes",
+"excerpt": "Einsiedler–Everest–Ward Conjecture (2001): every non-periodic (∀ n ≠ 0, W n ≠ 0) normalized nonsingular elliptic divisibility sequence takes prime values |Wₙ| at finitely many indices n ≥ 1. (Einsiedl"
+}
+]

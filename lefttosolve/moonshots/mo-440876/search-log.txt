@@ -1,0 +1,248 @@
+mo-440876 search log (10 Dec 2026 UTC). Program: search.py in this folder (python3, nice -n 15, single core).
+
+=== search.py verify ===
+counterexample candidate w = ababcdbadcdc = u^2 v^-1 u^-1 v^2 with u = ab, v = dc; n = 4
+decision procedure: None (None = no valid list); whitehead_min length 12 ; regions: 0
+Lemma C (Lean-style, 4096 bounce/inside patterns): {'all bounce': 1, 'kept word not trivial': 4033, 'bounce wall = inside wall': 62}
+S_4 certificate: rho(a)=(2 3), rho(b)=(1 2), rho(c)=(2 3), rho(d)=(0 3): all odd involutions, rho(w)=1, rho(ab)=(0, 3, 1, 2) and rho(cd)=(2, 1, 3, 0) do not commute
+S_5 separation: theta(a)=(0 3), theta(b)=(1 3), theta(c)=(0 1)(3 4), theta(d)=(2 3) maps all 671 nontrivial reduced kept words to non-identity permutations
+control abacad: start factorizations 4, explored 4, valid list ['aba', 'a', 'aca', 'd']
+control ababcbad: start factorizations 12, explored 21, valid list ['a', 'b', 'abcba', 'd']
+control ababcbacdc: start factorizations 30, explored 71, valid list ['aba', 'bcb', 'a', 'cdc']
+control abcabcabc: start factorizations 19, explored 43, valid list ['aba', 'aca', 'b', 'cac', 'cbc']
+target ababcdbadcdc: start factorizations 63, explored 300014 Hurwitz-equivalent factorizations, valid list None (2 s)
+
+=== homomorphism counts and hand-checkable conflicts for the 62 closed patterns (scratch script v9.py) ===
+S_3: #Hom(W_4/<<w>>) = 46, #Hom(W_4/<<abcd>>) = 46
+S_4: #Hom(W_4/<<w>>) = 688, #Hom(W_4/<<abcd>>) = 472
+S_5: #Hom(W_4/<<w>>) = 10616, #Hom(W_4/<<abcd>>) = 4376
+closed non-empty kept sets of w=ababcdbadcdc and a conflict (bounce position, inside position, common wall):
+  kept positions [1, 3]                       bounce  8, inside  1, wall a
+  kept positions [2, 4]                       bounce  7, inside  2, wall b
+  kept positions [2, 7]                       bounce  4, inside  2, wall b
+  kept positions [4, 7]                       bounce  2, inside  4, wall b
+  kept positions [1, 3, 4, 7]                 bounce  8, inside  1, wall a
+  kept positions [1, 8]                       bounce  3, inside  1, wall a
+  kept positions [3, 8]                       bounce  1, inside  3, wall a
+  kept positions [1, 2, 4, 8]                 bounce  7, inside  2, wall aba
+  kept positions [1, 2, 7, 8]                 bounce  4, inside  2, wall aba
+  kept positions [1, 4, 7, 8]                 bounce  2, inside  4, wall aba
+  kept positions [3, 4, 7, 8]                 bounce  1, inside  3, wall a
+  kept positions [6, 9]                       bounce 11, inside  6, wall d
+  kept positions [1, 3, 6, 9]                 bounce 11, inside  6, wall d
+  kept positions [2, 4, 6, 9]                 bounce 11, inside  6, wall d
+  kept positions [5, 10]                      bounce 12, inside  5, wall c
+  kept positions [1, 3, 5, 10]                bounce 12, inside  5, wall c
+  kept positions [2, 4, 5, 10]                bounce 12, inside  5, wall c
+  kept positions [5, 6, 9, 10]                bounce 12, inside  5, wall c
+  kept positions [1, 3, 5, 6, 9, 10]          bounce 12, inside  5, wall c
+  kept positions [2, 4, 5, 6, 9, 10]          bounce 12, inside  5, wall c
+  kept positions [6, 11]                      bounce  9, inside  6, wall d
+  kept positions [1, 3, 6, 11]                bounce  9, inside  6, wall d
+  kept positions [2, 4, 6, 11]                bounce  9, inside  6, wall d
+  kept positions [9, 11]                      bounce  6, inside  9, wall d
+  kept positions [1, 3, 9, 11]                bounce  6, inside  9, wall d
+  kept positions [2, 4, 9, 11]                bounce  6, inside  9, wall d
+  kept positions [2, 7, 9, 11]                bounce  4, inside  2, wall b
+  kept positions [4, 7, 9, 11]                bounce  2, inside  4, wall b
+  kept positions [1, 3, 4, 7, 9, 11]          bounce  8, inside  1, wall a
+  kept positions [1, 8, 9, 11]                bounce  3, inside  1, wall a
+  kept positions [3, 8, 9, 11]                bounce  1, inside  3, wall a
+  kept positions [1, 2, 4, 8, 9, 11]          bounce  7, inside  2, wall aba
+  kept positions [1, 2, 7, 8, 9, 11]          bounce  4, inside  2, wall aba
+  kept positions [1, 4, 7, 8, 9, 11]          bounce  2, inside  4, wall aba
+  kept positions [3, 4, 7, 8, 9, 11]          bounce  1, inside  3, wall a
+  kept positions [5, 12]                      bounce 10, inside  5, wall c
+  kept positions [1, 3, 5, 12]                bounce 10, inside  5, wall c
+  kept positions [2, 4, 5, 12]                bounce 10, inside  5, wall c
+  kept positions [5, 6, 9, 12]                bounce 10, inside  5, wall c
+  kept positions [1, 3, 5, 6, 9, 12]          bounce 10, inside  5, wall c
+  kept positions [2, 4, 5, 6, 9, 12]          bounce 10, inside  5, wall c
+  kept positions [10, 12]                     bounce  5, inside 10, wall c
+  kept positions [1, 3, 10, 12]               bounce  5, inside 10, wall c
+  kept positions [2, 4, 10, 12]               bounce  5, inside 10, wall c
+  kept positions [2, 7, 10, 12]               bounce  4, inside  2, wall b
+  kept positions [4, 7, 10, 12]               bounce  2, inside  4, wall b
+  kept positions [1, 3, 4, 7, 10, 12]         bounce  8, inside  1, wall a
+  kept positions [1, 8, 10, 12]               bounce  3, inside  1, wall a
+  kept positions [3, 8, 10, 12]               bounce  1, inside  3, wall a
+  kept positions [1, 2, 4, 8, 10, 12]         bounce  7, inside  2, wall aba
+  kept positions [1, 2, 7, 8, 10, 12]         bounce  4, inside  2, wall aba
+  kept positions [1, 4, 7, 8, 10, 12]         bounce  2, inside  4, wall aba
+  kept positions [3, 4, 7, 8, 10, 12]         bounce  1, inside  3, wall a
+  kept positions [6, 9, 10, 12]               bounce  5, inside 10, wall c
+  kept positions [1, 3, 6, 9, 10, 12]         bounce  5, inside 10, wall c
+  kept positions [2, 4, 6, 9, 10, 12]         bounce  5, inside 10, wall c
+  kept positions [5, 6, 11, 12]               bounce  9, inside  6, wall cdc
+  kept positions [1, 3, 5, 6, 11, 12]         bounce  9, inside  6, wall cdc
+  kept positions [2, 4, 5, 6, 11, 12]         bounce  9, inside  6, wall cdc
+  kept positions [5, 9, 11, 12]               bounce  6, inside  9, wall cdc
+  kept positions [1, 3, 5, 9, 11, 12]         bounce  6, inside  9, wall cdc
+  kept positions [2, 4, 5, 9, 11, 12]         bounce  6, inside  9, wall cdc
+total 62
+
+=== search.py scan 3 13 ; scan 4 12 ===
+n=3 L=2 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=1
+   minimal deletion sets: 1, valid billiards among them: 1; classes with all minimal sets valid: 1, with at least one valid: 1
+   irreducible (first 8): [('ab', 'full basis')]
+n=3 L=3 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=1
+   minimal deletion sets: 1, valid billiards among them: 1; classes with all minimal sets valid: 1, with at least one valid: 1
+   irreducible (first 8): [('abc', 'full basis')]
+n=3 L=4 classes=2 basis_products=2 distinct_mirror_billiards=2 irreducible=0
+   minimal deletion sets: 3, valid billiards among them: 3; classes with all minimal sets valid: 2, with at least one valid: 2
+n=3 L=5 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=0
+   minimal deletion sets: 2, valid billiards among them: 2; classes with all minimal sets valid: 1, with at least one valid: 1
+n=3 L=6 classes=4 basis_products=4 distinct_mirror_billiards=4 irreducible=0
+   minimal deletion sets: 8, valid billiards among them: 8; classes with all minimal sets valid: 4, with at least one valid: 4
+n=3 L=7 classes=3 basis_products=3 distinct_mirror_billiards=3 irreducible=0
+   minimal deletion sets: 8, valid billiards among them: 8; classes with all minimal sets valid: 3, with at least one valid: 3
+n=3 L=8 classes=8 basis_products=8 distinct_mirror_billiards=8 irreducible=0
+   minimal deletion sets: 22, valid billiards among them: 17; classes with all minimal sets valid: 7, with at least one valid: 8
+n=3 L=9 classes=8 basis_products=8 distinct_mirror_billiards=8 irreducible=0
+   minimal deletion sets: 28, valid billiards among them: 28; classes with all minimal sets valid: 8, with at least one valid: 8
+n=3 L=10 classes=18 basis_products=18 distinct_mirror_billiards=18 irreducible=0
+   minimal deletion sets: 75, valid billiards among them: 59; classes with all minimal sets valid: 15, with at least one valid: 18
+n=3 L=11 classes=21 basis_products=21 distinct_mirror_billiards=21 irreducible=0
+   minimal deletion sets: 67, valid billiards among them: 67; classes with all minimal sets valid: 21, with at least one valid: 21
+n=3 L=12 classes=48 basis_products=48 distinct_mirror_billiards=48 irreducible=0
+   minimal deletion sets: 323, valid billiards among them: 231; classes with all minimal sets valid: 34, with at least one valid: 48
+n=3 L=13 classes=63 basis_products=63 distinct_mirror_billiards=63 irreducible=0
+   minimal deletion sets: 298, valid billiards among them: 251; classes with all minimal sets valid: 61, with at least one valid: 63
+n=4 L=2 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=1
+   minimal deletion sets: 1, valid billiards among them: 1; classes with all minimal sets valid: 1, with at least one valid: 1
+   irreducible (first 8): [('ab', 'full basis')]
+n=4 L=3 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=1
+   minimal deletion sets: 1, valid billiards among them: 1; classes with all minimal sets valid: 1, with at least one valid: 1
+   irreducible (first 8): [('abc', 'full basis')]
+n=4 L=4 classes=3 basis_products=3 distinct_mirror_billiards=3 irreducible=1
+   minimal deletion sets: 4, valid billiards among them: 4; classes with all minimal sets valid: 3, with at least one valid: 3
+   irreducible (first 8): [('abcd', 'full basis')]
+n=4 L=5 classes=2 basis_products=2 distinct_mirror_billiards=2 irreducible=0
+   minimal deletion sets: 3, valid billiards among them: 3; classes with all minimal sets valid: 2, with at least one valid: 2
+n=4 L=6 classes=9 basis_products=9 distinct_mirror_billiards=8 irreducible=1
+   minimal deletion sets: 18, valid billiards among them: 15; classes with all minimal sets valid: 8, with at least one valid: 8
+   no distinct-mirror billiard (first 8): ['abacad']
+   irreducible (first 8): [('abacad', 'full basis')]
+n=4 L=7 classes=10 basis_products=10 distinct_mirror_billiards=10 irreducible=0
+   minimal deletion sets: 18, valid billiards among them: 18; classes with all minimal sets valid: 10, with at least one valid: 10
+n=4 L=8 classes=34 basis_products=34 distinct_mirror_billiards=33 irreducible=1
+   minimal deletion sets: 89, valid billiards among them: 73; classes with all minimal sets valid: 30, with at least one valid: 33
+   no distinct-mirror billiard (first 8): ['ababcbad']
+   irreducible (first 8): [('ababcbad', 'full basis')]
+n=4 L=9 classes=57 basis_products=57 distinct_mirror_billiards=57 irreducible=0
+   minimal deletion sets: 166, valid billiards among them: 129; classes with all minimal sets valid: 49, with at least one valid: 57
+n=4 L=10 classes=169 basis_products=169 distinct_mirror_billiards=165 irreducible=2
+   minimal deletion sets: 523, valid billiards among them: 430; classes with all minimal sets valid: 147, with at least one valid: 163
+   no distinct-mirror billiard (first 8): ['abababcbad', 'ababacabad', 'ababcbacdc', 'abacabacad']
+   irreducible (first 8): [('ababacabad', 'full basis'), ('ababcbacdc', 'full basis')]
+n=4 L=11 classes=366 basis_products=366 distinct_mirror_billiards=363 irreducible=0
+   minimal deletion sets: 1578, valid billiards among them: 1082; classes with all minimal sets valid: 276, with at least one valid: 362
+   no distinct-mirror billiard (first 8): ['ababcabcbad', 'ababcadabac', 'abacadabacd']
+n=4 L=12 classes=1062 basis_products=1061 distinct_mirror_billiards=1053 irreducible=5
+   minimal deletion sets: 4027, valid billiards among them: 3120; classes with all minimal sets valid: 905, with at least one valid: 1037
+   NO VALID LIST: ['ababcdbadcdc']
+   no distinct-mirror billiard (first 8): ['abababacabad', 'abababcbabad', 'abababcbacdc', 'ababacabacdc', 'ababcadacbac', 'ababcbabcbad', 'ababcbacadac', 'ababcdbadcdc']
+   irreducible (first 8): [('abababcbabad', 'full basis'), ('ababacabacdc', 'full basis'), ('ababcadacbac', 'full basis'), ('ababcbacadac', 'full basis'), ('ababcdbadcdc', 'NOT a basis product')]
+
+=== search.py scan 5 11 ===
+n=5 L=2 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=1
+   minimal deletion sets: 1, valid billiards among them: 1; classes with all minimal sets valid: 1, with at least one valid: 1
+   irreducible (first 8): [('ab', 'full basis')]
+n=5 L=3 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=1
+   minimal deletion sets: 1, valid billiards among them: 1; classes with all minimal sets valid: 1, with at least one valid: 1
+   irreducible (first 8): [('abc', 'full basis')]
+n=5 L=4 classes=3 basis_products=3 distinct_mirror_billiards=3 irreducible=1
+   minimal deletion sets: 4, valid billiards among them: 4; classes with all minimal sets valid: 3, with at least one valid: 3
+   irreducible (first 8): [('abcd', 'full basis')]
+n=5 L=5 classes=3 basis_products=3 distinct_mirror_billiards=3 irreducible=1
+   minimal deletion sets: 4, valid billiards among them: 4; classes with all minimal sets valid: 3, with at least one valid: 3
+   irreducible (first 8): [('abcde', 'full basis')]
+n=5 L=6 classes=11 basis_products=11 distinct_mirror_billiards=10 irreducible=1
+   minimal deletion sets: 20, valid billiards among them: 17; classes with all minimal sets valid: 10, with at least one valid: 10
+   no distinct-mirror billiard (first 8): ['abacad']
+   irreducible (first 8): [('abacad', 'full basis')]
+n=5 L=7 classes=17 basis_products=17 distinct_mirror_billiards=16 irreducible=1
+   minimal deletion sets: 31, valid billiards among them: 28; classes with all minimal sets valid: 16, with at least one valid: 16
+   no distinct-mirror billiard (first 8): ['abacade']
+   irreducible (first 8): [('abacade', 'full basis')]
+n=5 L=8 classes=62 basis_products=62 distinct_mirror_billiards=60 irreducible=1
+   minimal deletion sets: 131, valid billiards among them: 112; classes with all minimal sets valid: 57, with at least one valid: 60
+   no distinct-mirror billiard (first 8): ['ababcbad', 'abacaded']
+   irreducible (first 8): [('ababcbad', 'full basis')]
+n=5 L=9 classes=151 basis_products=151 distinct_mirror_billiards=146 irreducible=4
+   minimal deletion sets: 408, valid billiards among them: 315; classes with all minimal sets valid: 128, with at least one valid: 146
+   no distinct-mirror billiard (first 8): ['ababcbade', 'ababcbdae', 'ababcdcec', 'abacabdbe', 'abacdacec']
+   irreducible (first 8): [('ababcbade', 'full basis'), ('ababcbdae', 'full basis'), ('abacabdbe', 'full basis'), ('abacdacec', 'full basis')]
+n=5 L=10 classes=539 basis_products=539 distinct_mirror_billiards=529 irreducible=2
+   minimal deletion sets: 1445, valid billiards among them: 1137; classes with all minimal sets valid: 467, with at least one valid: 524
+   no distinct-mirror billiard (first 8): ['abababcbad', 'ababacabad', 'ababacdcec', 'ababcbacdc', 'ababcbaded', 'abacabacad', 'abacabadae', 'abacabdbae']
+   irreducible (first 8): [('ababacabad', 'full basis'), ('ababcbacdc', 'full basis')]
+n=5 L=11 classes=1699 basis_products=1699 distinct_mirror_billiards=1660 irreducible=19
+   minimal deletion sets: 5572, valid billiards among them: 4108; classes with all minimal sets valid: 1371, with at least one valid: 1636
+   no distinct-mirror billiard (first 8): ['abababcbade', 'abababcbdae', 'abababcdcec', 'ababacabade', 'ababacabdae', 'ababacabdbe', 'ababcabcbad', 'ababcabdbae']
+   irreducible (first 8): [('ababacabade', 'full basis'), ('ababacabdae', 'full basis'), ('ababcadabae', 'full basis'), ('ababcbacdce', 'full basis'), ('ababcbacdec', 'full basis'), ('ababcbadcec', 'full basis'), ('ababcbcdcae', 'full basis'), ('ababcbdacec', 'full basis')]
+
+=== search.py scan 6 10 ===
+n=6 L=2 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=1
+   minimal deletion sets: 1, valid billiards among them: 1; classes with all minimal sets valid: 1, with at least one valid: 1
+   irreducible (first 8): [('ab', 'full basis')]
+n=6 L=3 classes=1 basis_products=1 distinct_mirror_billiards=1 irreducible=1
+   minimal deletion sets: 1, valid billiards among them: 1; classes with all minimal sets valid: 1, with at least one valid: 1
+   irreducible (first 8): [('abc', 'full basis')]
+n=6 L=4 classes=3 basis_products=3 distinct_mirror_billiards=3 irreducible=1
+   minimal deletion sets: 4, valid billiards among them: 4; classes with all minimal sets valid: 3, with at least one valid: 3
+   irreducible (first 8): [('abcd', 'full basis')]
+n=6 L=5 classes=3 basis_products=3 distinct_mirror_billiards=3 irreducible=1
+   minimal deletion sets: 4, valid billiards among them: 4; classes with all minimal sets valid: 3, with at least one valid: 3
+   irreducible (first 8): [('abcde', 'full basis')]
+n=6 L=6 classes=12 basis_products=12 distinct_mirror_billiards=11 irreducible=2
+   minimal deletion sets: 21, valid billiards among them: 18; classes with all minimal sets valid: 11, with at least one valid: 11
+   no distinct-mirror billiard (first 8): ['abacad']
+   irreducible (first 8): [('abacad', 'full basis'), ('abcdef', 'full basis')]
+n=6 L=7 classes=19 basis_products=19 distinct_mirror_billiards=18 irreducible=1
+   minimal deletion sets: 33, valid billiards among them: 30; classes with all minimal sets valid: 18, with at least one valid: 18
+   no distinct-mirror billiard (first 8): ['abacade']
+   irreducible (first 8): [('abacade', 'full basis')]
+n=6 L=8 classes=77 basis_products=77 distinct_mirror_billiards=73 irreducible=3
+   minimal deletion sets: 158, valid billiards among them: 133; classes with all minimal sets valid: 70, with at least one valid: 73
+   no distinct-mirror billiard (first 8): ['ababcbad', 'abacaded', 'abacadef', 'abacdaef']
+   irreducible (first 8): [('ababcbad', 'full basis'), ('abacadef', 'full basis'), ('abacdaef', 'full basis')]
+n=6 L=9 classes=213 basis_products=213 distinct_mirror_billiards=205 irreducible=4
+   minimal deletion sets: 503, valid billiards among them: 401; classes with all minimal sets valid: 187, with at least one valid: 205
+   no distinct-mirror billiard (first 8): ['ababcbade', 'ababcbdae', 'ababcdcec', 'abacabdbe', 'abacadedf', 'abacadefd', 'abacdacec', 'abacdaefe']
+   irreducible (first 8): [('ababcbade', 'full basis'), ('ababcbdae', 'full basis'), ('abacabdbe', 'full basis'), ('abacdacec', 'full basis')]
+n=6 L=10 classes=894 basis_products=894 distinct_mirror_billiards=863 irreducible=17
+   minimal deletion sets: 2330, valid billiards among them: 1793; classes with all minimal sets valid: 761, with at least one valid: 858
+   no distinct-mirror billiard (first 8): ['abababcbad', 'ababacabad', 'ababacdcec', 'ababcbacdc', 'ababcbaded', 'ababcbadef', 'ababcbdaef', 'ababcbdeaf']
+   irreducible (first 8): [('ababacabad', 'full basis'), ('ababcbacdc', 'full basis'), ('ababcbadef', 'full basis'), ('ababcbdaef', 'full basis'), ('ababcbdeaf', 'full basis'), ('ababcdbaef', 'full basis'), ('abacabdbef', 'full basis'), ('abacabdebf', 'full basis')]
+
+=== earlier runs of the same decision procedure (first version s1.py; columns: classes, basis products, distinct-mirror billiards, irreducible) ===
+--- n=3, lengths up to 17 ---
+n 3 L 2 words 1 basis 1 billiard 1 irreducible 1
+n 3 L 3 words 1 basis 1 billiard 1 irreducible 1
+n 3 L 4 words 2 basis 2 billiard 2 irreducible 0
+n 3 L 5 words 1 basis 1 billiard 1 irreducible 0
+n 3 L 6 words 4 basis 4 billiard 4 irreducible 0
+n 3 L 7 words 3 basis 3 billiard 3 irreducible 0
+n 3 L 8 words 8 basis 8 billiard 8 irreducible 0
+n 3 L 9 words 8 basis 8 billiard 8 irreducible 0
+n 3 L 10 words 18 basis 18 billiard 18 irreducible 0
+n 3 L 11 words 21 basis 21 billiard 21 irreducible 0
+n 3 L 12 words 48 basis 48 billiard 48 irreducible 0
+n 3 L 13 words 63 basis 63 billiard 63 irreducible 0
+n 3 L 14 words 133 basis 133 billiard 133 irreducible 0
+n 3 L 15 words 205 basis 205 billiard 205 irreducible 0
+n 3 L 16 words 412 basis 412 billiard 412 irreducible 0
+n 3 L 17 words 685 basis 685 billiard 685 irreducible 0
+--- n=5, length 12 ---
+n 5 L 12 words 6226 basis 6225 billiard 6140 irreducible 5
+  NOT basis product: ['ababcdbadcdc']
+--- n=4, length 13: n 4 L 13 words 2646 basis 2646 billiard 2637 irreducible 0 ---
+
+=== other cross-checks (scratch scripts) ===
+v3.py: 11,068,156 random basis products (random regions with <= 4 vertices, random Nielsen moves, random order): the decision procedure accepted every one (0 contradictions).
+v5.py: brute force over reflections p x p^-1: target w has no factorization into 4 reflections with |p| <= 3; 52 factorizations into 6 reflections with |p| <= 1, none valid; controls abacad (36 valid of 36), ababcbad (71 of 71).
+v7.py: Lemma B (fold) tested numerically on 300 random finite-index subgroups H = pi^-1(K): B0, B1 on 12,000 random (g, q), B2 on 5,006 reflections in H: all pass.
+v8.py: the exact Lean-style statements: run-style check over 4096 scripts: [4033, 62, 1]; pruned DFS returns True after 2300 nodes.
+v10.py: dfs of plan.md 3.5 with the Lean-style red (recursion from the right): True, 2300 nodes; controls: abcabc False, abcabcabc False (they have regions), abacad True, ababcbad True (irreducible full basis products), reversed w True.
+v11.py: cross-check with the Lean agent's independent validity test (Stallings folding, lean_agent_algo.py): its Lemma-C search inCn(w) returns None; all 63 deletion factorizations of w are rejected ('loops'); on 4411 factorizations of a Hurwitz-orbit sample the folding test and the Nielsen test agree (0 valid); control ababcbacdc: 5 of 30 deletion factorizations valid, tests agree.

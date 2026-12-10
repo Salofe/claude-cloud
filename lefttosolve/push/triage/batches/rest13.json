@@ -1,0 +1,114 @@
+[
+{
+"id": "WieferichMirimanoffPrime.isMirimanoffPrime_iff",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Can a prime p satisfy 2^(p-1) ≡ 1 (mod p²) and 3^(p-1) ≡ 1 (mod p²)? — isMirimanoffPrime iff",
+"excerpt": "Are 11 and 1006003 the only Mirimanoff primes? They are the only known ones: Dorais and Klyve found no other below 9.7 × 10¹⁴."
+},
+{
+"id": "WieferichPrime.exists_isWieferichPrimeBase_47",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Wieferich primes — exists isWieferichPrimeBase 47",
+"excerpt": "Are there any Wieferich primes to base 47? None is currently known."
+},
+{
+"id": "WieferichPrime.isWieferichPrime_iff",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Wieferich primes — isWieferichPrime iff",
+"excerpt": "Are 1093 and 3511 the only Wieferich primes? They are the only known ones: PrimeGrid's search, completed in 2022, shows that any other Wieferich prime exceeds 2⁶⁴. On the other hand, the heuristic cou"
+},
+{
+"id": "Erdos897.erdos_897.variants.parts.ii",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 52,
+"title": "Erdős Problem 897 — ii",
+"excerpt": "Let f(n) be an additive function (so that f(ab)=f(a)+f(b) if (a,b)=1) such that limsup_(p,k) f(pᵏ) / log(pᵏ) = ∞ and f(pᵏ) = f(p) or f(pᵏ) = kf(p). Is it true that limsupₙ f(n+1)/f(n) = ∞? The known c"
+},
+{
+"id": "Erdos699.erdos_szekeres_strengthening",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 51,
+"title": "Erdős Problem 699",
+"excerpt": "Erdős and Szekeres conjectured that, apart from a finite exceptional set of triples (n, i, j), one can always take p > i in the prime divisor statement."
+},
+{
+"id": "Erdos307.erdos_307",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 50,
+"title": "Erdős Problem 307",
+"excerpt": "Are there two finite set of primes P and Q such that 1 = (∑_(p ∈ P) 1/p) (∑_(q ∈ Q) 1/q) ? Asked by Barbeau [Ba76]. [Ba76] Barbeau, E. J., _Computer challenge corner: Problem 477: A brute force progra"
+},
+{
+"id": "Erdos677.erdos_677",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 50,
+"title": "Erdős Problem 677",
+"excerpt": "Denote by M(n, k) the least common multiple of the finite set {n+1, dotsc, n+k}. Is it true that for all m ≥ n + k, we get M(m, k) ≠ M(n, k)?"
+},
+{
+"id": "Erdos743.erdos_743",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 50,
+"title": "Erdős Problem 743",
+"excerpt": "Let T₂,…,Tₙ be a collection of trees such that Tₖ has k vertices. Can we always write Kₙ as the edge disjoint union of the Tₖ? A conjecture of Gyárfás, known as the tree packing conjecture. We state i"
+},
+{
+"id": "Erdos779.erdos_779",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 50,
+"title": "Erdős Problem 779",
+"excerpt": "A Conjecture of Marian Deaconescu, see p.120 in https://doi.org/10.2307/2975810 [Needed to index shift in order to avoid trivial case n = 0, where the conjecture is trivially false.]"
+},
+{
+"id": "Erdos1160.erdos_1160",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 49,
+"title": "Erdős Problem 1160",
+"excerpt": "Let g(n) denote the number of groups of order n. If n≤ 2^m then g(n)≤ g(2^m). This is [Va99, 5.71] and an open problem (Question 22.16) in [BNV07], where its origin could not be traced. It has been at"
+},
+{
+"id": "Erdos357.erdos_357.variants.infinite_set_density",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 49,
+"title": "Erdős Problem 357 — infinite set density",
+"excerpt": "Suppose A is an infinite set such that all finite sums of consecutive terms of A are distinct. Then it is conjectured that A has density 0."
+},
+{
+"id": "Erdos357.erdos_357.variants.infinite_set_sum",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 49,
+"title": "Erdős Problem 357 — infinite set sum",
+"excerpt": "Suppose A is an infinite set such that all finite sums of consecutive terms of A are distinct. Then it is conjectured that the sum ∑ₖ 1/aₖ converges."
+},
+{
+"id": "Erdos357.erdos_357.variants.monotone.parts.ii.bigTheta_version",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 49,
+"title": "Erdős Problem 357 — bigTheta version",
+"excerpt": "Let h(n) be the maximal k such that there exist integers 1 ≤ a₁ ≤ dotsc ≤ aₖ ≤ n such that all sums of the shape ∑_(u ≤ i ≤ v) aᵢ are distinct. How does h(n) grow? Can we find a (good) explicit functi"
+},
+{
+"id": "Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version_symm",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 49,
+"title": "Erdős Problem 357 — littleO version symm",
+"excerpt": "Let h(n) be the maximal k such that there exist integers 1 ≤ a₁ ≤ dotsc ≤ aₖ ≤ n such that all sums of the shape ∑_(u ≤ i ≤ v) aᵢ are distinct. How does h(n) grow? Can we find a (good) explicit functi"
+}
+]

@@ -1,0 +1,101 @@
+{
+ "batch": "oeis03",
+ "results": [
+  {
+   "id": "OeisA212496.conjecture_6",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: b(n) = sum_{k<=n} (-1)^(k+Omega k)/k > -log(log n)/sqrt(n) for all n > 2008 (b rational, cast to R; no junk value or offset issue). A bound of this shape for a Liouville-type weighted sum for ALL n is RH-strength (recorded: it implies RH) and a counterexample, if any, lies beyond 7.5e14 (Mossinghoff-Trudgian range per the failure log), far outside a kernel computation. Neither proof nor disproof reachable. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA215926.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for m>=1 the least n>=2 with a(n)=2^m is P=nextprime(2^m). I reduced it exactly: minimality (no n<P) is provable elementarily (2^(m-1)*n deficient forces odd part u > 2^m), and 2^m*P is non-deficient by Bertrand; but a(P)=2^m fails iff some k<2^m with sigma(k)=2k-1 has 2k>P, i.e. a non-power-of-2 almost perfect number in ((P+1)/2, 2^m). Existence of such numbers is a classical open problem (Guy B2), so both proof and disproof are open. Python: holds for m<=11; almost perfect numbers <=4.3e6 are only powers of 2. No quirk. Usable only as a solid reduction (H1 elementary, H2 = no almost perfect k in window).",
+   "points": 38
+  },
+  {
+   "id": "OeisA217703.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: S_n (monic, S_0=1, S_1=x, S_(k+2)=(x+2m(m+1))S_(k+1)-m^4 S_k, m=k+1) is irreducible over Q for every n>=1. Faithful, no quirk (S_2=x^2+4x-1). S_n is a continuous dual Hahn polynomial (a=b=c=1/2): S_n = sum_k (-1)^(n-k) C(n,k)(n!/k!)^2 prod_{j<k}(x+j(j+1)) up to sign/shift, so a Schur-Filaseta Newton-polygon proof would have to work in a non-monomial basis; no known uniform argument, others verified n<=850 by mod-p degree certificates only. Open research; no finite reduction. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA217785.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every n>=2, 1+2s+...+n s^(n-1) is prime for infinitely many s>0. n=2 is Dirichlet-trivial (odd primes), but n=3 already asks for infinitely many primes 3s^2+2s+1: Bunyakovsky for a quadratic, open. Disproof would need a reducible polyP n or fixed prime divisor: value at s=0 is 1 (no fixed divisor) and s_n is irreducible over Q for all n<=30 (sympy) and in the literature for all tested n. No quirk. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA217785.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: s_n(x)=sum_{k<=n}(k+1)x^k is irreducible over Q for all n>=1. This is the known open problem on the derivative of (x^(n+2)-1)/(x-1) (Borisov-Filaseta-Lam-Trifonov, from memory: proved only for special n and a density-one set). Sympy: irreducible for n<=30; an irreducible reduction mod some p exists for every n<=50 except 16 and 48. No uniform proof, no counterexample, no quirk. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA217785.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: s_n reducible mod every prime iff n=8k(k+1), k>0. I derived disc(s_n)=(-1)^(n(n-1)/2)*2*(n+1)^(n-2)*(n+2)^(n-1): a square iff n=8k(k+1), so the if-direction follows from Stickelberger parity (not in Mathlib) plus p | 2(n+1)(n+2) cases. The only-if direction needs, for every other n, a prime with s_n irreducible mod p, which implies irreducibility of s_n over Q for all those n (open, see conjecture_3; degree-drop primes p | n+1 give -(x^m-1)^(p^a)/(x-1)^2, irreducible only for n=2). Python n<=50, p<6000: exactly n=16,48 have no irreducible prime. Open. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA218585.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every n>12 there is 0<x<n/3 with x^2-nx+n^2 prime (n*x+(n-x)^2, Nat subtraction safe). One prime value of a quadratic in a window of length n/3 for EVERY n: Bunyakovsky-type, no known method. Python: no failing n in 13..1,233,971, so no counterexample; no quirk (range nonempty for n>12). Open. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA218656.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every n>=1 some 1<=x<=n has x^2+(2n+1-x)^2 prime; equivalently for each odd N>=3 some odd d<N with (N^2+d^2)/2 prime. Prime value of a quadratic in a short range for every N: open (Bunyakovsky-type). Python: witness exists for all n<=1,106,705 (never more than a few hundred tries). No counterexample, no quirk (subtraction safe for x<=n). Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA218656.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>=1, n not in {3,4,27,36,37,52}, some 1<=x<=n has x^8+(2n+1-x)^8 prime. Prime values of a degree-8 binary form on every odd antidiagonal: far beyond Friedlander-Iwaniec/Heath-Brown. Python: for n<=121,695 the failing n are exactly the six listed exceptions, so the exception list is right and there is no finite disproof; no quirk. Open. Skip.",
+   "points": 42
+  },
+  {
+   "id": "OeisA218656.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>=1, n not in {2,4}, some 1<=x<=n has x^16+(2n+1-x)^16 prime. Same obstruction as conjecture_3 at degree 16. Python (BPSW): for n<=31,717 the failing n are exactly 2 and 4; no counterexample, no quirk. Open. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA219023.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>3512 there is a prime p in (n,2n) with n^2-n+p and n^2+n-p both prime (subtraction safe since p<2n<n^2+n). Three simultaneous primes on a line for every n: prime-triple (Hardy-Littlewood) territory, open. Python to n=40000: failing n are exactly 110 values, the last 3512 (others report none to 1e5). No counterexample, no quirk. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA219023.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>1828 there is a prime p<n with n^2-n-p and n^2+n+p both prime (n^2-n-p>0, subtraction safe). Same simultaneous-prime obstruction as conjecture_2, open. Python to n=40000: 90 failing n, the last exactly 1828, so the threshold is sharp and no finite disproof exists. No quirk. Skip.",
+   "points": 38
+  }
+ ]
+}

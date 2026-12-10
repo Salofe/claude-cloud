@@ -1,0 +1,130 @@
+[
+{
+"id": "KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one",
+"kind": "known",
+"source": "Papers",
+"difficulty": 31,
+"title": "Vishik's theorem",
+"excerpt": "Vishik's theorem [Vishik2009, Corollary 5.2]: for every r ≥ 3 there is a field of u-invariant 2^r + 1."
+},
+{
+"id": "Kourovka.1.74.kourovka_1_74.variants.tarski_monster",
+"kind": "known",
+"source": "Kourovka Notebook",
+"difficulty": 31,
+"title": "Conjecture 1.74 (Minimal topological groups) — tarski monster",
+"excerpt": "There exists a Tarski monster group that admits a non-discrete Hausdorff group topology. This follows from Theorem 1.4 of Klyachko, Olshanskii and Osin, which gives a topologizable Tarski monster of e"
+},
+{
+"id": "TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 31,
+"title": "Molloy–Reed (1998): χ''(G) ≤ Δ(G) + C for an absolute constant C.",
+"excerpt": "Molloy–Reed (1998): χ''(G) ≤ Δ(G) + C for an absolute constant C. There is a constant C (Molloy and Reed obtain C = 10²⁶) such that every graph satisfies χ''(G) ≤ Δ(G) + C. Reference: [MR98]."
+},
+{
+"id": "Erdos210.erdos_210.variants.green_tao",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 210 — green tao",
+"excerpt": "Green and Tao [GrTa13] proved f(n)≥ n/2 for sufficiently large n."
+},
+{
+"id": "Erdos210.erdos_210.variants.green_tao_odd",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 210 — green tao odd",
+"excerpt": "Green and Tao [GrTa13] proved f(n)≥3⌊ n/4⌋ for sufficiently large odd n [GrTa13, Theorem 2.2]."
+},
+{
+"id": "Erdos325.erdos_325.variants.wooley",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 325 — wooley",
+"excerpt": "For k = 3, the best known is due to Wooley [Wo15], who proved f_(3, 3)(x) ≫ x^(0.91709477). [Wo15] Wooley, Trevor D., Sums of three cubes, II. Acta Arith. (2015), 73-100."
+},
+{
+"id": "Erdos5.erdos_5.variants.banks_freiberg_maynard",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 5 — banks freiberg maynard",
+"excerpt": "Banks, Freiberg, and Maynard [BFM16] showed that at least 12.5% of [0,∞) belongs to S. This is [BFM16, Theorem 1.1]: for any nine nonnegative reals β₁≤β₂≤…≤β₉, at least one of the differences βⱼ-βᵢ wi"
+},
+{
+"id": "Erdos5.erdos_5.variants.banks_freiberg_maynard_measure",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 5 — banks freiberg maynard measure",
+"excerpt": "The 12.5% claim itself, as deduced in [BFM16, Corollary 1.2]: λ([0,T]∩ S)≥ (1-o(1))T/8 as T→∞. Note that the constant 1/8 is only attained asymptotically and ineffectively; the bound [BFM16] obtain fo"
+},
+{
+"id": "Erdos5.erdos_5.variants.hildebrand_maier_measure",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 5 — hildebrand maier measure",
+"excerpt": "[HiMa88] in fact prove the stronger statement that there is a constant c>0 with λ([0,T]∩ S)≥ cT for all sufficiently large T."
+},
+{
+"id": "Erdos5.erdos_5.variants.merikoski",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 5 — merikoski",
+"excerpt": "Merikoski [Me20] showed that at least 1/3 of [0,∞) belongs to S. This is [Me20, Theorem 1]: for any reals β₁≤β₂≤β₃≤β₄, at least one of the differences βⱼ-βᵢ with i<j belongs to S. Note that, in contra"
+},
+{
+"id": "Erdos5.erdos_5.variants.merikoski_bounded_gaps",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 5 — merikoski bounded gaps",
+"excerpt": "Merikoski [Me20] showed that S has bounded gaps. This is [Me20, Corollary 3]: there is a (ineffective) constant C≥ 0 such that S∩[T,T+C]≠∅ for all T≥ 0."
+},
+{
+"id": "Erdos5.erdos_5.variants.merikoski_measure",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 5 — merikoski measure",
+"excerpt": "The 1/3 claim itself [Me20, Corollary 2]: λ([0,T]∩ S)≥ T/3 for all T>0. Unlike the 1/8 of [BFM16], this bound holds uniformly in T with no error term."
+},
+{
+"id": "Erdos5.erdos_5.variants.pintz",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 5 — pintz",
+"excerpt": "Pintz [Pi16] showed that there exists some small constant c>0 such that [0,c]⊂ S."
+},
+{
+"id": "Erdos504.erdos_504.variants.sendov",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Sendov (1995).",
+"excerpt": "Sendov (1995). The complete determination: for n ≥ 3, α_N = π(1 - 1/n) whenever 2ⁿ⁻¹ + 2ⁿ⁻³ < N ≤ 2ⁿ, and α_N = π(1 - (2)/(2n - 1)) whenever 2ⁿ⁻¹ < N ≤ 2ⁿ⁻¹ + 2ⁿ⁻³. This is the statement of [Se95] (as"
+},
+{
+"id": "Erdos507.erdos_507.variants.upper_cpz24",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 507 — upper cpz24",
+"excerpt": "Current best upper bound [CPZ24]: α(n) ≪ n^(-7/6 + o(1))."
+},
+{
+"id": "Erdos587.erdos_587.variants.nguyen_vu",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 587 — nguyen vu",
+"excerpt": "Nguyen and Vu proved that |A| ≪ N^(1/3) (log N)^(O(1))."
+}
+]

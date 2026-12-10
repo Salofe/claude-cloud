@@ -1,0 +1,101 @@
+{
+ "batch": "oeis20",
+ "results": [
+  {
+   "id": "OeisA69923.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: every n>=1 has a prime in [2^n, 2^n+p_n] (p_n = nth prime, no junk). Far beyond known prime-gap bounds, so no proof. Only route is a counterexample: OEIS (R. Israel) has a(n)>=1 for n<=2000 (near miss a(1403)=1); heuristic P(fail at n) ~ exp(-p_n/(n ln 2)) ~ 4e-6 at n=2000, about 1% total beyond 2000, and each n needs hundreds of 2000+-bit PRP tests. Site step n<=250 is solved; the tail step is the open core. Failure wiki unavailable (warming up) for the whole batch.",
+   "points": 41
+  },
+  {
+   "id": "OeisA7013.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: a(n) prime for all n, with a(5) = 2^(2^127-1)-1 (MM127). n<=4 is the solved step. Primality of MM127 is unknown, no factor is known, and the number cannot be handled by any computation; a disproof needs a factor of MM127. Hopeless either way.",
+   "points": 36
+  },
+  {
+   "id": "OeisA71524.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for all n>28 the n x n 0/1 matrix [i^2+j^2 prime] has nonzero determinant (Zhi-Wei Sun, open). Infinite family with no structural handle: det is +- the square of an odd-rows x even-columns block that behaves pseudo-randomly. I checked det mod 2147483629 for n<=260: zero only at n in {6..11, 13..19, 28}, so no counterexample (site step n<=401 already solved). The unsolved steps (m>=201 blocks, 2-adic kernel vectors) are restatements of the open tail.",
+   "points": 35
+  },
+  {
+   "id": "OeisA71524.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every m, generalDet m n != 0 for all large n (entries [i^(2^m)+j^(2^m) prime]). A proof needs all m, already m=0 (matrix [i+j prime], det = +- square of the Hankel-type matrix [2(a+b)-1 prime]) is open. A disproof needs one m with infinitely many singular n, i.e. provable compositeness patterns of generalized Fermat numbers (an empty row or dependent rows), unknown for every m. No quirk: entry (1,1) is always 1, n ranges over all naturals.",
+   "points": 36
+  },
+  {
+   "id": "OeisA71532.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: exists N, for all n>=N, a(n) > sqrt n, where a(n) = -sum_{k<=n} (-1)^floor((3/2)^k) (Nat division = floor, no junk). This is about the parity statistics of floor((3/2)^k) (Mahler Z-number territory): nothing provable. Heuristically false (random walk; a(331523) = -1 is known), but the negation needs infinitely many n with a(n) <= sqrt n, equally out of reach. Unsolved site steps restate the core.",
+   "points": 36
+  },
+  {
+   "id": "OeisA72200.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "a 24 = 0 iff no k has exactly 24 digits 6 in k!. My check: none for k<1200 (the count passes 24 for k about 127..200 and skips it); OEIS and the solved step cover k<=10000, so it is not false in reach. The tail needs at least 25 sixes in k! for ALL large k: no known technique bounds the count of one digit in factorials. The site's finite sub-step (20000<k<=10^6, last 800 nonzero digits) costs about 10^6 x several hundred kernel loop steps, over the 30 min limit, and still leaves k>10^6 open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA7406.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: n>3 implies gcd(n, num H2(n-1)) = n if n prime else 1, H2(M)=sum_{k<=M} 1/k^2. Prime case is Wolstenholme (step solved). I derived: for n=mp, p>=5 prime, m>=2, p | num H2(n-1) iff v_p(H2(m-1)) >= 3 (p=2,3 never divide). So the conjecture is equivalent to: no prime p>=5 and M>=1 with p^3 | num H2(M); M=p-1 alone is an open super-Wolstenholme question, so no proof. Counterexample: OEIS checked n<=10^5, my exact check n<2500 found none; heuristic chance beyond is about sum_{p>316} p^-2 = 0.05%.",
+   "points": 41
+  },
+  {
+   "id": "OeisA7468.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for n>0, a(n) (sum of the n primes in row n of the prime triangle) is a square iff n=38 (a(38)=456^2; n<=100 step solved). The tail, no square for n>100, is a probabilistic statement about prime sums (chance about n^-1.5 each) with no proof technique. OEIS checked 20000 terms; a later counterexample has about 0.2% chance and would need Nat.nth Prime at index about 2*10^8 inside the kernel. Unsolved steps (mod 3465 sieve conditions) are the open core.",
+   "points": 41
+  },
+  {
+   "id": "OeisA76495.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "a 5 = 0 iff no x>0 with sigma(x) mod x = 5. Needs x>=6; sigma(x)=x+5 is impossible (5 is untouchable); sigma(x)=kx+5 with k>=2 forces x = m^2 or 2m^2, or x odd with abundancy >3. Open in the same way as quasiperfect numbers. OEIS (Dec 2026): no solution below 10^54, so search is pointless, and there is no general argument. The site tree has 20 nested steps; every unsolved one keeps the open core. No quirk in the Nat.find definition.",
+   "points": 36
+  },
+  {
+   "id": "OeisA77408.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: no term of the base-3 reverse-and-add trajectory of 103 is a base-3 palindrome (a 0 = 103 = 10211_3 included, fine). I ran 3000 steps (1790 ternary digits): no palindrome, and the digit strings show no periodic or self-similar pattern (unlike the provable base-2 and base-4 trajectories), so there is no induction invariant; a Lychrel-type open problem. n<=40 step solved, two carry lemmas solved; the remaining steps (n>40; carry exists whenever length is kept) are the open tail.",
+   "points": 36
+  },
+  {
+   "id": "OeisA78680.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "First half a(2^16)=0 iff no Fermat prime F_k with k>=5 (open; only finitely many k have known factors, F20 and F24 need Pepin tests of 2^20 and 2^24 squarings on million-bit numbers). Second half needs a prime n*2^m+1 for every n<65536, including the open Sierpinski candidates 21181, 22699, 24737, 55459 and k such as 10223 whose only known prime has 9.4 million digits (not certifiable). A disproof needs a Sierpinski number below 65536 or a new Fermat prime. Hopeless both ways.",
+   "points": 36
+  },
+  {
+   "id": "OeisA78729.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>0, a(n)=0 iff n=4. The n=4 direction is the square identity (step solved). The other direction needs, for EVERY n != 4, some k>0 with (k+1)...(k+n)+1 prime: infinitely many Bunyakovsky-type prime-existence claims (irreducible polynomial, no fixed divisor), unprovable; and no n != 4 can be shown to have none. Side note: the finite step R2.H1 (n<=100, 12 pts; easy Lucas certificates because N-1 is fully factored) already has a rival proof PR #198051, so it is not free.",
+   "points": 36
+  }
+ ]
+}

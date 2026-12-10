@@ -1,0 +1,69 @@
+{
+ "batch": "arx8_00",
+ "results": [
+  {
+   "id": "arxiv-1805.05736",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Open question: is (S,T,W) a complete invariant of modular categories. Formal statement is faithful (rank, simples, twists and unitEndEquiv are forced by the structure, no junk); a proof is a classification result, a disproof needs two inequivalent ribbon braided categories built in Lean. Pointed categories give no cheap counterexample (S,T determine (A,q))."
+  },
+  {
+   "id": "arxiv-1807.04826",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "tau(E) <= (r-1) nu(E) for finite families of r consecutive lattice points, r>=3; faithful, no junk (sInf/sSup sets nonempty, bounded). Open (paper proves nu=1 only). Searched for counterexamples by exact ILP: r=3, nu<=2, tau>=5 infeasible in 4x4, 5x5, 4x6 grids; r=4, nu<=2, tau>=7 infeasible in 5x5; nu=1 infeasible as proved. Full grids have tau/nu about 1.5 for r=3 (cap set mod 3 gives edge-free density 4/9). No route to a proof."
+  },
+  {
+   "id": "arxiv-1809.08324",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Seymour-Spirkl Conjecture 1.5 for ALL k; faithful (nonempty parts, closed walk of length 2j, j<=k). It implies Caccetta-Haggkvist (A=B=V, identity matching A->B, beta=1/n, alpha=1/k), so not provable; paper proves only k=1,2. No known counterexample; extreme case beta near 1 checked by hand is consistent."
+  },
+  {
+   "id": "arxiv-1811.12857",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Faithful to Conjecture 3.1 (Davison-Ongaro-Szendroi): coloured plane partition series = M(prod t)^|H| times a series with NONNEGATIVE coefficients (the N-valued quotient is the whole content; over Z it is trivial). Known only for Z_r(1,-1,0) and Z2xZ2. Computed the Z-quotient for 20 groups (Z2..Z9 with several weights, Z2xZ2, Z2xZ4, Z3xZ3) up to 15 boxes: no negative coefficient, so no disproof by computation; proof is open."
+  },
+  {
+   "id": "arxiv-1901.05915",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Dimca-Sticlaru Conjecture 1.2 for all (d,r) with d/2<=r<=d-1: existence of maximal Tjurina curves, line arrangements when r<=d-2. Faithful (nat subtractions safe for d>=3, d<=2r). Needs an infinite family of curves with Jacobian-algebra Hilbert functions and minimal syzygy degree computed for all large k: far beyond Mathlib; a disproof would need a classification of arrangements. No slip found."
+  },
+  {
+   "id": "arxiv-1904.09392",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "nature": "real-open-conjecture",
+   "plan": "Schmidt/Lang conjecture: no real algebraic number of degree >=3 is badly approximable. Exact formalization (IsAlgebraic, minpoly degree >=3, C/q < |p - q theta|). Open for every single such number in both directions; no slip."
+  },
+  {
+   "id": "arxiv-1905.08683",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "nature": "real-open-conjecture",
+   "plan": "Graham pebbling conjecture pi(G box H) <= pi(G) pi(H) for all finite connected graphs. Definitions are correct (Move, Solvable, sInf over a nonempty upward-closed set; one-vertex graphs give pi=1, no junk). Famous open problem."
+  },
+  {
+   "id": "arxiv-1907.05379",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Ambrus-Barany conjecture: E L_n / n^(1/3) -> 3 for the longest convex chain in a triangle (known only 1.57 < alpha < 3.43). Faithful: integrand is bounded and semialgebraic hence measurable, so the Bochner integral is not a junk 0; normalisation by area^n is right. Open, and asymptotic probability far beyond Mathlib."
+  }
+ ]
+}

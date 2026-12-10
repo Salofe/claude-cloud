@@ -1,0 +1,114 @@
+[
+{
+"id": "PolyTime.isPolyTime_primeFactorsList",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "The integer factorization problem",
+"excerpt": "The integer factorization problem: Can the prime factorization of a positive integer be computed in polynomial time? We state the problem by asking if Nat.primeFactorsList is polynomial-time computabl"
+},
+{
+"id": "RamseyNumbers.ramsey_number_five_five",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Ramsey numbers — ramsey number five five",
+"excerpt": "The open problem: determine the Ramsey number R(5,5). It is known that 43 ≤ R(5,5) ≤ 46."
+},
+{
+"id": "RamseyNumbers.ramsey_number_six_six",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Ramsey numbers — ramsey number six six",
+"excerpt": "The diagonal Ramsey number R(6,6) is unknown. The best known bounds recorded in [Rad] are 102 ≤ R(6,6) ≤ 165."
+},
+{
+"id": "RiemannZetaValues.irrational_eleven",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Particular values of the Riemann zeta function — irrational eleven",
+"excerpt": "ζ(11) is irrational."
+},
+{
+"id": "RiemannZetaValues.irrational_nine",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Particular values of the Riemann zeta function — irrational nine",
+"excerpt": "ζ(9) is irrational."
+},
+{
+"id": "RiemannZetaValues.irrational_seven",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Particular values of the Riemann zeta function — irrational seven",
+"excerpt": "ζ(7) is irrational."
+},
+{
+"id": "RiemannZetaValues.transcendental_three",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Particular values of the Riemann zeta function — transcendental three",
+"excerpt": "Apéry's constant ζ(3) is transcendental over ℚ (cf. irrational_three for Apéry's irrationality theorem [Ap79]). Reference: [Wikipedia](https://en.wikipedia.org/wiki/Ap%C3%A9ry%27s_constant)"
+},
+{
+"id": "ScholzConjecture.scholz_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Scholz conjecture on addition chains",
+"excerpt": "The Scholz conjecture, also known as the Scholz-Brauer conjecture, asserts that for every positive integer n, the addition-chain length of 2ⁿ - 1 is at most n - 1 + ℓ(n)."
+},
+{
+"id": "SierpinskiNumber.selfridge_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "The Sierpiński problem (Selfridge's conjecture).",
+"excerpt": "The Sierpiński problem (Selfridge's conjecture). Is 78557 the smallest Sierpiński number? Selfridge conjectured that 78557 is the smallest Sierpiński number. He proved in 1962 that 78557 is indeed a S"
+},
+{
+"id": "SnakeInBox.snake_dim_nine",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Snake in the box — snake dim nine",
+"excerpt": "For dimension 9, the length of the longest snake in the box is not known. This is currently the smallest dimension where this question is open."
+},
+{
+"id": "SteinerSystems.large_steiner_systems",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Steiner Systems",
+"excerpt": "Construct an S(t, k, n)-Steiner system with n > k > t > 5, t < 10, and n < 200. No example of a Steiner system with t > 5 is known, despite a 2014 existence theorem by Keevash showing that such system"
+},
+{
+"id": "SternPrime.stern_primes_finite",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Stern Primes — stern primes finite",
+"excerpt": "Is the set of Stern primes finite? Euler's representation heuristic suggests that only finitely many primes avoid the form p + 2 b²."
+},
+{
+"id": "Taxicab.taxicab_for_5_2_2",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Taxicab numbers — taxicab for 5 2 2",
+"excerpt": "Taxicab number for k=5, m=2, and n=2 is not known. Whether such a number exists is also not known."
+},
+{
+"id": "Taxicab.taxicab_for_5_2_n",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Taxicab numbers — taxicab for 5 2 n",
+"excerpt": "Taxicab number for k=5 and m=2 is not-known for any n ≥ 2. Whether such a number exists is also not known."
+}
+]

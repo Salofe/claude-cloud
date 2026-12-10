@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA233864.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Values m = σ(k) (0 < m < 2n) with 2n - 1 - m and 2n - 1 + m prime — conjecture 2",
+"excerpt": "Conjecture (ii): For any even number 2n > 0, 2n + σ(k) is prime for some 0 < k < 2n."
+},
+{
+"id": "OeisA234246.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of integers 0 < k < n such that k φ(n - k) + 1 is a square — conjecture 2",
+"excerpt": "Conjecture (i): The only values of n with a(n) = 1 are 4, 5, 8, 9, 12, 13, 24, 33, 49."
+},
+{
+"id": "OeisA234246.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of integers 0 < k < n such that k φ(n - k) + 1 is a square — conjecture 3",
+"excerpt": "Conjecture (ii): If n ≥ 60, then k + φ(n - k) is a square for some 0 < k < n."
+},
+{
+"id": "OeisA234246.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of integers 0 < k < n such that k φ(n - k) + 1 is a square — conjecture 4",
+"excerpt": "Conjecture (ii): If n > 60, then σ(k) + φ(n - k) is a square for some 0 < k < n, where σ(k) is the sum of all positive divisors of k."
+},
+{
+"id": "OeisA234246.conjecture_5",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of integers 0 < k < n such that k φ(n - k) + 1 is a square — conjecture 5",
+"excerpt": "Conjecture (iii): If n > 7 is not equal to 10 or 20, then φ(k)φ(n - k) + 1 is a square for some 0 < k < n."
+},
+{
+"id": "OeisA234246.conjecture_6",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of integers 0 < k < n such that k φ(n - k) + 1 is a square — conjecture 6",
+"excerpt": "Conjecture (iv): If n > 7 is not equal to 10 or 19, then (φ(k) + φ(n - k)) / 2 is a triangular number for some 0 < k < n."
+},
+{
+"id": "OeisA234360.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of integers 0 < k < n such that (k + 1)^(φ(n - k)) + k is prime — conjecture 3",
+"excerpt": "Conjecture (ii): If n > 1, then k(k + 1)^(φ(n - k)) + 1 is prime for some 0 < k < n."
+},
+{
+"id": "OeisA234694.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Integers 0 < k < n with p = k + prime(n - k) and prime(p) - p + 1 prime — conjecture 2",
+"excerpt": "Conjecture (i): For any integer n > 51 there is a positive integer k < n such that p = k + prime(n - k) and prime(p) + p + 1 are both prime."
+},
+{
+"id": "OeisA234694.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Integers 0 < k < n with p = k + prime(n - k) and prime(p) - p + 1 prime — conjecture 3",
+"excerpt": "Conjecture (ii): If n > 9, then there is a positive integer k < n such that m - 1 and prime(m) + m are both prime, where m = k + prime(n - k)."
+},
+{
+"id": "OeisA234694.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Integers 0 < k < n with p = k + prime(n - k) and prime(p) - p + 1 prime — conjecture 4",
+"excerpt": "Conjecture (ii): If n > 21, then there is a positive integer k < n such that m - 1 and prime(m) - m are both prime, where m = k + prime(n - k)."
+},
+{
+"id": "OeisA234694.conjecture_5",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Integers 0 < k < n with p = k + prime(n - k) and prime(p) - p + 1 prime — conjecture 5",
+"excerpt": "Conjecture (iii): If n > 483, then for some 0 < k < n both prime(m) + m and prime(m) - m are prime, where m = k + prime(n - k)."
+},
+{
+"id": "OeisA234694.conjecture_6",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Integers 0 < k < n with p = k + prime(n - k) and prime(p) - p + 1 prime — conjecture 6",
+"excerpt": "Conjecture (iv): If n > 3, then there is a positive integer k < n such that prime(k + prime(n - k)) + 2 is prime."
+}
+]

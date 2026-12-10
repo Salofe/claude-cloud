@@ -1,0 +1,117 @@
+{
+ "batch": "rest07",
+ "results": [
+  {
+   "id": "Erdos640.erdos_640",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal: for all k>=3 exists N, every G on Fin n with chromaticNumber >= N has an odd cycle whose support induces chi >= k. Faithful, no junk (k=3 is the solved variant). Erdos-Hajnal problem, open since 1997 (status table: open). Equivalent to finding an odd cycle through all vertices of some k-chromatic subgraph; BFS-layer induction and DFS-path greedy arguments do not close (high girth makes k-chromatic subgraphs arbitrarily large, so connectivity/Dirac-type cycle lemmas fail). No route.",
+   "points": 57
+  },
+  {
+   "id": "Erdos680.erdos_680.parts.ii",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for all eps>0 exists C>0 with infinitely many n such that every k>=1 has minFac(n+k) <= exp((1+eps)sqrt k)+C. Taking n+k = next prime p forces p-n >= (log(p-C)/(1+eps))^2, i.e. infinitely many prime gaps of Cramer size c*log^2 p; best known gaps are o(log^2). The negation needs integers with no prime factor below n^c in every interval of length c*log^2 n, also far out of reach (Jacobsthal/Iwaniec bounds need length >> z^2). Open both ways, no quirk.",
+   "points": 57
+  },
+  {
+   "id": "Erdos70.erdos_70",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for every countable ordinal beta and n>=2, every symmetric 2-colouring of triples of reals has a red order-embedded copy of beta or a blue n-set (Set.Triplewise on distinct triples; n=2,3 trivial, beta=0 trivial). Faithful. Only (omega+m, n) cases and omega*2+1 with n=4 (for omega_1) are known (Erdos-Rado, Milner-Prikry, Jones); the file itself lists (omega*2,4) as open. General countable beta is the open Erdos-Hajnal partition conjecture. No quirk.",
+   "points": 57
+  },
+  {
+   "id": "Erdos706.erdos_706",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: exists C, for all large r, every finite P in the plane and every set A of r positive reals gives chromaticNumber(DistancePlaneGraph A P) <= r^C (adjacent iff distinct and dist in A). Faithful. Known only: product of hexagonal colourings gives 7^r; lower bound about r*sqrt(log r) from point sets with few distances. Polynomial bound is open (r=1 is Hadwiger-Nelson). No quirk, no finite computation.",
+   "points": 57
+  },
+  {
+   "id": "Erdos774.erdos_774",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: infinite A in N such that every finite B in A has a subset of size >= c|B| with distinct subset sums implies A is a finite union of sets with distinct subset sums. Faithful (0 cannot lie in A; density forces only O(log N) elements per dyadic block, not O(1)). By Pisier this is exactly: is every Sidon set of Z (harmonic-analysis sense) a finite union of quasi-independent sets, a classical open problem (known only for bounded-exponent groups, Bourgain). Greedy gives log many pieces only. No route.",
+   "points": 57
+  },
+  {
+   "id": "Erdos876.erdos_876.parts.ii",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: maxRecipSum = answer, where maxRecipSum is the supremum of sum 1/a over infinite sets with no element a sum of distinct smaller elements (HasSum, no junk; sup over infinite sets equals sup over all). Exact value unknown: 2.064 < R < 4 (Abbott; Levine-OSullivan, later about 2.86). No explicit answer can be supplied. (Sibling part i is already solved on the site.)",
+   "points": 57
+  },
+  {
+   "id": "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: give answer : PNat -> N with answer n = least m such that every rank-n finite locally free commutative Hopf algebra (rings in Type) has m-th convolution power of id trivial (0 if none). Known: n=1 gives 1, primes p give p (Tate-Oort), rank 4 is not 4 (Mathlib counterexample, killed by 8 there). Whether any universal exponent exists for composite n, and its value even for n=4, is open; the answer must cover all n. No quirk (zero ring vacuous).",
+   "points": 59
+  },
+  {
+   "id": "Green18.green_18",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for alpha>0 exist c>0, m0 such that every finite group G with |G|>=m0 and A in GxG with |A|>=alpha|G|^2 has >= c|G|^3 triples (x,y,g), g != 1, with (x,y),(gx,y),(x,gy) in A. Faithful (g != 1 included, universe-polymorphic). Austin Question 2: open for non-abelian G; Solymosi only handles the (xg,y),(x,gy) variant, and x -> x^-1 turns naive corners into (uh,y),(u,h^-1 y), a different pattern. No quirk.",
+   "points": 68
+  },
+  {
+   "id": "Green28.green_28",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal: X,Y PMFs on Z with finite support and X+Y (bind convolution) uniform on a finset implies both uniform. Faithful. Equivalent to: monic nonnegative real polynomials P,Q with PQ a 0-1 polynomial are 0-1 (MO 339137), open. Any counterexample has irrational coefficients (Gauss lemma forces rational factors to be integral, hence 0-1). Ran a numeric search over all 0-1 polynomials of degree <= 18 and all real factor splittings (65 s): no counterexample, as in earlier public searches. A disproof needs a lucky high-degree find; a proof is a research problem.",
+   "points": 63
+  },
+  {
+   "id": "Green46.green_46.improve_lower",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: explicit f with x log x logloglog x / loglog x = o(f) and f = O(maxY), maxY(x) = largest y with [1,y] covered by one residue class per prime <= x (set bounded by the primorial, so sSup is a true max; no junk). This forces maxY/bestLower to tend to infinity, i.e. an improvement of Ford-Green-Konyagin-Maynard-Tao long prime gap covering, which is open. No quirk.",
+   "points": 62
+  },
+  {
+   "id": "Green5.green_5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: least upper bound of exponents a such that every nontrivial finite group of order n has a product-free set (S*S disjoint from S) of size >= c n^a. Known only 11/14 <= value <= 8/9 (Kedlaya via CFSG; Gowers for SL2(p)). Exact exponent open; no quirk (singletons g != 1 make the set nonempty and downward closed).",
+   "points": 72
+  },
+  {
+   "id": "Green61.green_61",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: exists f -> 0 such that for n>=1 and finite A in N with {1,4,...,n^2} inside A+A, |A| >= n^(1-f n). Faithful. Erdos-Newman: only n^(2/3-o(1)) is known, constructions give n/log^C n. Root already reduced on main by others; the core n^(1-o(1)) bound is open. No quirk.",
+   "points": 59
+  },
+  {
+   "id": "Green87.green_87.asymptotic",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: the limit p(k) of the proportion of permutations of [n] fixing a k-set satisfies p ~ C k^(-delta) (log k)^(-3/2) for some C>0. Definitions faithful (Nat.card ratio, no junk). Green-Sawhney 2026: p(k) = (1+o(1)) f(frac(log2 k)) k^(-delta) (log k)^(-3/2) with max f / min f < 1+2e-7; the claim holds iff f is constant, conjectured false but unproved. Either direction needs their full machinery plus an unproved analytic fact. No route.",
+   "points": 62
+  },
+  {
+   "id": "Homogeneous.homogeneousSpace_exists_inj_tendsto",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every infinite compact Hausdorff space X : Type with a homeomorphism moving any point to any other has an injective convergent sequence. Faithful. W. Rudin 1956 / Arhangelskii Problem 13: open in ZFC (no counterexample known even consistently; proofs exist only under extra hypotheses such as first countability or special classes). No quirk.",
+   "points": 59
+  }
+ ]
+}

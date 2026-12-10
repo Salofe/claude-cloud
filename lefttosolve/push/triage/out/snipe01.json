@@ -1,0 +1,85 @@
+{
+ "batch": "snipe01",
+ "results": [
+  {
+   "id": "mo-269913",
+   "verdict": "disprove",
+   "feasibility": 5,
+   "confidence": 8,
+   "flag_risk": "medium",
+   "plan": "Claim: for every metric space Z, r0<=1/6, maximal r0^k-separated V k, vertex x0: ofReal((1/R)logb(1/r0)(ball count)) -> dimH Z. False genuinely (growth = box dimension). Z = rationals in [0,1) (subtype of Q, dimH_countable gives 0), r0=1/6, V k = multiples of 6^-k, x0=(0,0). Floor point gives maximality and a parent edge; level n has 6^n vertices within n steps; ball finite (levels in [-R,R], each finite), so vol>=6^floor R and expr >= 1/2 for R>=2. ~350 lines, Sigma/subtype friction. Plan file written. Simulated OK."
+  },
+  {
+   "id": "mo-255229",
+   "verdict": "disprove",
+   "feasibility": 7,
+   "confidence": 9,
+   "flag_risk": "low",
+   "plan": "Claim: lhs t p phi = incBeta p (t phi)(1+phi(1-t)) for all t,p in (0,1), phi>0, OR the same with the regularized form. Both false at t=99/100, p=1/2, phi=1 (numerics: lhs 0.01005, both rhs 0.507). Crude bounds suffice: betaFn(1+s,2-s) >= int u(1-u) = 1/6 so |lhs| <= 6/100 via norm_integral_le_of_norm_le_const; incBeta >= (1/2)(1/2)^t/t >= 25/99 via integral_rpow; betaFn(t,..) <= 1/t and >= incBeta > 0, ratio >= 1/4. ~150 lines of interval-integral bookkeeping. Plan file written."
+  },
+  {
+   "id": "mo-199267",
+   "verdict": "prove",
+   "feasibility": 5,
+   "confidence": 9,
+   "flag_risk": "medium",
+   "plan": "Claim: d-regular G on Fin n, W = span of eigenvectors of I-A/d with eigenvalue < lam, 4-vs-2 norm bound C on W, S nonempty with |S| <= delta n: lam(1-sqrt(C delta)) <= cut/(d min(|S|,n-|S|)). True (standard spectral proof; S=univ, C<0, |S|>n/2 checked). f=1_S in eigenbasis, g = part with eigenvalue<lam in W, N=|g|^2=<f,g>; PSD + spectrum: cut/d >= lam(|S|-N); Cauchy-Schwarz twice + hyp: N <= |S| sqrt(C|S|/n). ~350 lines (Matrix.IsHermitian.eigenvectorBasis, double sums). Plan file written."
+  },
+  {
+   "id": "mo-499930",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "flag_risk": "medium",
+   "plan": "Verchota's smooth inner approximation of bounded Lipschitz domains with all five properties (cones, homeomorphisms, chart convergence, surface-measure weights, normals). Faithful and true as far as checked (D empty, d=0 fine); a deep geometric-measure theorem far beyond Mathlib, no shortcut."
+  },
+  {
+   "id": "mo-415664",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "flag_risk": "medium",
+   "plan": "Five-part conjunction on Littlewood-Richardson coefficients defined via bialternants (Schur expansion in any number of variables, support, symmetric-matrix alternating formula, Durfee-square shift, hook case = 1 or 2). All parts checked true on paper, no junk-value slip; needs the whole Schur/LR theory incl. stability in the number of variables: 1000+ lines."
+  },
+  {
+   "id": "mo-266461",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "flag_risk": "medium",
+   "plan": "Huge conjunction on Bessel/Dini expansions: zeros of J1 enumerated by sInf, orthogonality, endpoint convergence for C1/C2 functions, I0 coefficients, a continuous counterexample, Fourier cosine and Chebyshev endpoint convergence. Trivial parts (terms vanish at forced endpoints) are fine, but infinitely many zeros of J1 and Dini-series convergence are far beyond Mathlib. No false conjunct found."
+  },
+  {
+   "id": "mo-13538",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 6,
+   "flag_risk": "high",
+   "plan": "Claims a finite Borel measure on a compact metrizable X is a Hausdorff measure of a compatible metric (s>0) iff X is finite-dimensional and mu atomless, plus non-uniqueness. Part 3 (truncate the metric) is provable, but part 1 needs Szpilrajn (dim <= dimH) and a research-level metric construction for arbitrary atomless mu; possibly not even a known theorem. No quick counterexample found."
+  },
+  {
+   "id": "mo-308218",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "flag_risk": "medium",
+   "plan": "Number of convergence classes of transfinite automorphism towers among group structures on an infinite X equals 2^|X|. Needs 2^kappa pairwise non-isomorphic complete groups of every infinite cardinality plus transfinite tower existence in a heavy dependent encoding: research-level, no Mathlib support."
+  },
+  {
+   "id": "mo-90076",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 6,
+   "flag_risk": "medium",
+   "plan": "H_2 of F_n / (mod-p lower central series term k) with Z and F_p coefficients as elementary abelian of Witt-formula rank. Consistent in the cases checked (k=1, n<=1, n=2 k=2), but needs the Hopf formula and the free restricted Lie algebra structure of the exponent-p central series; Mathlib groupHomology has none of it."
+  },
+  {
+   "id": "mo-138111",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "flag_risk": "medium",
+   "plan": "Seven-part statement on pi_1 of the Alexandrov space of proper nontrivial subgroups (free for non-simple G, trivial for free or non-3-generated G, examples with free groups of rank 0, 1, p). True on paper (homotopy complementation, non-generating complex), but needs McCord, Quillen fiber lemma and pi_1 computations of finite spaces, all absent from Mathlib."
+  }
+ ]
+}

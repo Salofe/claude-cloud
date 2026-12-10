@@ -1,0 +1,130 @@
+[
+{
+"id": "HopfAlgebraCohomology.cohomologyRing_finiteType_monoidAlgebra",
+"kind": "known",
+"source": "arXiv papers",
+"difficulty": 43,
+"title": "Evens–Venkov",
+"excerpt": "Evens–Venkov. For a finite group G and a field k, the cohomology ring H^(G, k) = Ext^_(k[G])(k, k) of the group algebra k[G] is a finitely generated k-algebra."
+},
+{
+"id": "HopfAlgebraCohomology.cohomologyRing_finiteType_of_isCocomm",
+"kind": "known",
+"source": "arXiv papers",
+"difficulty": 43,
+"title": "Friedlander–Suslin",
+"excerpt": "Friedlander–Suslin. If A is a finite-dimensional cocommutative Hopf algebra over a field k, that is, the group algebra of a finite group scheme over k, then H^(A, k) is a finitely generated k-algebra."
+},
+{
+"id": "HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top",
+"kind": "known",
+"source": "Other",
+"difficulty": 43,
+"title": "Residual finiteness of hyperbolic groups — hyperbolic exists finiteIndex ne top",
+"excerpt": "Does every nontrivial hyperbolic group have a proper subgroup of finite index? This is Problem (H1)(b) in [BMS]. The trivial group has no proper subgroup, so we assume that G is nontrivial. No. By [Ka"
+},
+{
+"id": "HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top",
+"kind": "known",
+"source": "Other",
+"difficulty": 43,
+"title": "Residual finiteness of hyperbolic groups — hyperbolic residuallyFinite iff exists finiteIndex ne top",
+"excerpt": "Every hyperbolic group is residually finite if and only if every nontrivial hyperbolic group has a proper subgroup of finite index. This is the theorem of [KaWi00] that Problems (H1)(a) and (H1)(b) ar"
+},
+{
+"id": "InscribedSquare.exists_inscribed_rectangle_of_smooth",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Inscribed square problem — exists inscribed rectangle of smooth",
+"excerpt": "It is known that every smooth Jordan curve admits inscribed rectangles of all aspect ratios. Here a smooth Jordan curve is a smooth embedding of the circle into the plane, i.e. a smooth simple closed "
+},
+{
+"id": "Kourovka.8.8.kourovka_8_8a",
+"kind": "known",
+"source": "Kourovka Notebook",
+"difficulty": 43,
+"title": "Conjecture 8.8 — kourovka 8 8a",
+"excerpt": "Does there exist a non-cyclic finitely-generated group G containing an element a such that every element of G is conjugate to a power of a? Here a power of a means aⁿ for some n ∈ ℤ. Answered affirmat"
+},
+{
+"id": "LatinSquare.oddOrderLeq9LatinSquareTransversal",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Conjectures about Latin Squares — oddOrderLeq9LatinSquareTransversal",
+"excerpt": "The conjecture is known to be true for n ≤ 9."
+},
+{
+"id": "LegendreConjecture.legendre_conjecture.ferreira_large_n",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Legendre's conjecture — ferreira large n",
+"excerpt": "Ferreira proved that the conjecture is true for sufficiently large n."
+},
+{
+"id": "LocalUniformization.local_uniformization_of_charZero",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Zariski's local uniformization theorem.",
+"excerpt": "Zariski's local uniformization theorem. Every valuation ring of a finitely generated field extension F | k that contains a field k of characteristic zero admits local uniformization over k. This is th"
+},
+{
+"id": "LocalUniformization.local_uniformization_of_trdeg_le_three",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Local uniformization",
+"excerpt": "Local uniformization holds in transcendence degree at most three over any field. In characteristic zero this is [Zar1940]. In positive characteristic, surfaces are [Abh1956]; threefolds over an algebr"
+},
+{
+"id": "NLSCritical.NLS_apriori",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Energy-critical NLS in three dimensions.",
+"excerpt": "The L¹0_(t,x) a priori estimate for local schwartz solutions."
+},
+{
+"id": "Oppermann.oppermann_conjecture.ferreira_large_x",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Oppermann's Conjecture — ferreira large x",
+"excerpt": "Ferreira proved that Oppermann's conjecture is true for sufficiently large x."
+},
+{
+"id": "PartitionParity.ahlgren.odd",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Parities of partition numbers — odd",
+"excerpt": "For every arithmetic progression r (mod t), the number of n ≤ X with n ≡ r (mod t) and p(n) odd is ≫ √X / log X. Ahlgren proved this for every progression containing at least one n with p(n) odd; by R"
+},
+{
+"id": "PartitionParity.bellaiche_green_soundararajan.odd",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Parities of partition numbers — odd",
+"excerpt": "The number of n ≤ X with p(n) odd is ≫ √X / log log X. (Bellaïche–Green–Soundararajan)"
+},
+{
+"id": "PartitionParity.bellaiche_nicolas.even_explicit",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Parities of partition numbers — even explicit",
+"excerpt": "The number of n ≤ x with p(n) even is at least 0.069 √x log log x for every x > 1. (Bellaïche–Nicolas)"
+},
+{
+"id": "PartitionParity.bellaiche_nicolas.odd_explicit",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Parities of partition numbers — odd explicit",
+"excerpt": "The number of n ≤ x with p(n) odd is at least 0.037 √x / (log x)^(7/8) for every x ≥ 2. (Bellaïche–Nicolas)"
+}
+]

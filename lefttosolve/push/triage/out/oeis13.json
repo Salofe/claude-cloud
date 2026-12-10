@@ -1,0 +1,101 @@
+{
+ "batch": "oeis13",
+ "results": [
+  {
+   "id": "OeisA231577.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: for all n>1 some x in [1,n) has 2^x+T(n-x) prime (no quirk, division exact). Proof is a Sun Goldbach-type open problem (rivals hold R2 with open Mobius-sum steps). Disproof route tested: GMP search (sieve + BPSW) found a prime for every n in 7001..120000 (b-file covers n<=7000; min there a(6631)=1); first prime x<=1214 for n<=22000, six n in 25291..104059 need x in 4631..7149. A zero at n>120000 could not be certified in a 30 min file (needs ~n/20 Fermat tests on n-bit numbers). No covering congruence possible (x mod p coordinates independent). Dead both ways.",
+   "points": 36
+  },
+  {
+   "id": "OeisA231830.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: every a(n) (a0=1,a1=5,a(n+2)=(a(n+1)-1)a(n+1)^2+1) is squarefree; no quirk (a>=1, a(0)=1 squarefree). OEIS (Alekseyev 2023): unknown, same status as Sylvester. Disproof needs a prime p with p^2 | a(n): C search with Brent cycle detection over all primes p=1 mod 4 below 2*10^7 found 544 primes dividing some term, none with p^2 dividing it. Heuristic count of further hits ~ sum 1/p over dividing primes ~1e-5. A general proof is hopeless. If a hit ever appears, Lean side is easy (iterate the map mod p^2, n<~1e4 steps).",
+   "points": 36
+  },
+  {
+   "id": "OeisA232174.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every n>1 is x+y (x,y>0) with x+ny and x^2+ny^2 both prime. Sun conjecture with a 200 dollar prize, open; simultaneous primality of a linear and a quadratic form, far beyond Mathlib or known methods. Formal statement matches OEIS (brute-force check n<=1500, no violation), no quirk.",
+   "points": 38
+  },
+  {
+   "id": "OeisA232194.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>2 some x in [1,n) has (n-1)x+n and n^2-(n+1)x both prime (natural subtraction harmless: n*y-x>=y>0). Sun twin-linear-form conjecture, Goldbach strength, open. Checked n<=1500: zeros only at n=0,1,2. No quirk, no counterexample (count grows like n/log^2 n).",
+   "points": 36
+  },
+  {
+   "id": "OeisA232194.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: a(n)=1 iff n in {3,4,6,20,24}. The reverse direction needs a(n)>=2 for all other n>2, strictly harder than conjecture_1 (open, Sun). Python check n<=1500: a(n)=1 exactly at 3,4,6,20,24 and a(n)=0 only at 0,1,2; b-file to 10000 agrees; counts grow, so no counterexample. No quirk.",
+   "points": 36
+  },
+  {
+   "id": "OeisA233544.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>1 some k>=1 with 2k^2<=n has sigma(k^2)+phi(n-k^2) prime. Sun conjecture, open; only ~sqrt(n/2) candidates and no structure. Formal definition matches OEIS (filter 2k^2<=n is k^2<=m); brute force n<=1500 finds no violation. No quirk.",
+   "points": 36
+  },
+  {
+   "id": "OeisA233549.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>2 some prime p<n has (phi(p)phi(n-p))^4+1 prime. Sun conjecture; needs primes of the form m^4+1 on demand, open (even infinitude of such primes is unknown). Brute force n<=1500: no violation; no quirk (range n excludes p=n).",
+   "points": 36
+  },
+  {
+   "id": "OeisA233566.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>3 some prime p<n has p*phi(n-p)-1 prime. Sun Goldbach-type conjecture. Wiki failure log: rivals already merged the finite part (R1 split at 10000, witnesses to 3*10^6) and the tail is the open core; nothing left for us. No quirk (p*phi>=2 so truncated subtraction is harmless).",
+   "points": 36
+  },
+  {
+   "id": "OeisA233864.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>3 some sigma-value m<2n-1 has 2n-1-m and 2n-1+m both prime. Goldbach-strength (prime pair symmetric about 2n-1 with offset restricted to sigma values). Wiki failure log: finite part merged by rivals, leaf R1.H2.R1.H2 is the open core. Formal definition matches OEIS; brute force n<=1500 no violation; no quirk.",
+   "points": 36
+  },
+  {
+   "id": "OeisA234246.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: for n>0 not dividing 6 some 0<k<n has k*phi(n-k)+1 a perfect square. Looked for a uniform witness: families n=m+c^2*phi(m)+-2c (k=c(c*phi(m)+-2)), phi(m)=1,2,4 give only O(sqrt n) values each; expected number of solutions per n is O(polylog), so no density or covering proof; needs m with (n-m)phi(m)+1 square on demand. Sun conjecture, open. Python n<1200: zeros exactly at 1,2,3,6 and a(n)=1 only at the 9 listed values, min 4 on 600..1200: no counterexample, no quirk.",
+   "points": 36
+  },
+  {
+   "id": "OeisA234642.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every n some x has phi(x)>0 and x mod phi(x)=n (a n = sInf of that set, positive iff nonempty; n=0 fine via x=1). OEIS: would follow from a Goldbach form, verified to 10^9; Pomerance only gives x=n mod phi(x) with x<n. My analysis: every one-prime family is n = m + (m mod phi(m))*(p-1), p prime not dividing m, so odd n needs a prime in a prescribed sparse set (m prime gives exactly Goldbach for n+1); two-prime families give factorization constraints; even n reduces to odd. Rivals have R1/R2 on main. No unconditional route, no disproof route (x unbounded).",
+   "points": 36
+  },
+  {
+   "id": "OeisA234694.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>9 some 0<k<n has p=k+prime(n-k) prime and prime(p)-p+1 prime (nth is 0-indexed in the formalization, offsets correct; subtraction harmless since prime(p)>p). Sun conjecture on primes of prime indices, open, no analytic handle. Brute force n<=1500 with the exact formal semantics: no violation; no quirk.",
+   "points": 36
+  }
+ ]
+}

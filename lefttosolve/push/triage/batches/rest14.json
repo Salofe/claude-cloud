@@ -1,0 +1,114 @@
+[
+{
+"id": "Erdos723.erdos_723",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 49,
+"title": "Erdős Problem 723: The prime power conjecture.",
+"excerpt": "If there is a finite projective plane of order n then must n be a prime power?"
+},
+{
+"id": "Erdos931.erdos_931.variants.additional_condition",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 49,
+"title": "Erdős Problem 931 — additional condition",
+"excerpt": "Erdős thought perhaps if the two products have the same factors then n₂ > 2(n₁ + k₁). It is an open question whether this is true when allowing a finite number of counterexamples."
+},
+{
+"id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 48,
+"title": "The Oberwolfach problem (Ringel 1967).",
+"excerpt": "The Oberwolfach problem (Ringel 1967). For odd n and a 2-regular graph F on n vertices, can Kₙ be decomposed into (n-1)/2 spanning subgraphs isomorphic to F? The decomposition is known to be impossibl"
+},
+{
+"id": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound",
+"kind": "open",
+"source": "arXiv papers",
+"difficulty": 48,
+"title": "The Maxwell conjecture — polynomial bound",
+"excerpt": "Is the number of equilibria of n point charges bounded by a polynomial in n? With the quadratic bound of Maxwell's conjecture gone, the gap between the known bounds is wide: the constructions of Arath"
+},
+{
+"id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 48,
+"title": "Berge's conjecture: five perfect matchings covering every edge.",
+"excerpt": "Berge's conjecture: five perfect matchings covering every edge. Every bridgeless cubic graph has five perfect matchings whose union is the whole edge set. Mazzuoccolo [Ma11] proved this to be equivale"
+},
+{
+"id": "Erdos269.erdos_269.variants.irrational",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 269 — irrational",
+"excerpt": "Let P be a finite set of primes with |P| ≥ 2 and let {a₁ < a₂ < …} be the set of positive integers whose prime factors are all in P. Is the sum ∑_(n=1)^∞ (1)/([a₁,…,aₙ]) irrational?"
+},
+{
+"id": "Erdos282.erdos_282.variants.sq",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 282 — sq",
+"excerpt": "Graham has also shown that x is the sum of distinct unit fractions with square denominators if and only if x∈ [0,π²/6-1)∪ [1,π²/6). Does the greedy algorithm for this always terminate? Erdős and Graha"
+},
+{
+"id": "Erdos288.erdos_288.variants.exists_k_gt_2",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 288 — exists k gt 2",
+"excerpt": "Is it true for any k > 2 that only finitely many k intervals satisfy this condition?"
+},
+{
+"id": "Erdos329.erdos_329.variants.converse_implication",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 329: Maximum Density of Sidon Sets — converse implication",
+"excerpt": "The converse: if the maximum density is 1, then any finite Sidon set can be embedded in a perfect difference set modulo n > 0. Since the consequent is false (due to the counterexamples in [Ha47] and ["
+},
+{
+"id": "Erdos338.erdos_338.variants.eq_order",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 338 — eq order",
+"excerpt": "What are necessary and sufficient conditions that the restricted order of a basis A is equal to the order of A? For a basis, basisOrder A is finite, so the equality also says that the restricted order"
+},
+{
+"id": "Erdos490.erdos_490.variants.limit",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 490 — limit",
+"excerpt": "Erdős [Er72] asks whether lim_(N→ ∞)max_(A,B⊆ [N])(| A|| B|log N)/(N²) exists, where the maximum is over A and B with all the products ab distinct, and to determine its value."
+},
+{
+"id": "Erdos967.erdos_967.variants.finite",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 967 — finite",
+"excerpt": "It remains open whether this is true for every finite sequence of integers."
+},
+{
+"id": "Erdos967.erdos_967.variants.two_three_five",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 967 — two three five",
+"excerpt": "A question of Erdős and Ingham [ErIn64]. The simplest case they could not decide this question for was the finite sequence {2,3,5}."
+},
+{
+"id": "Green47.green_47.variants.finite_exceptions",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 48,
+"title": "Green's Open Problem 47 — finite exceptions",
+"excerpt": "In Green and Harper's formulation [GH14, Conjecture 1.7], the quadratic containment is allowed to fail on a finite subset of A."
+}
+]

@@ -1,0 +1,1 @@
+{"id": "mo-447306", "kind": "proof-only", "statement_pr": 162530, "polarity": "disproof", "check": "accepted: kernel accepted; axioms within propext, Classical.choice, Quot.sound", "seconds": 45.58}

@@ -1,0 +1,114 @@
+[
+{
+"id": "Erdos712.erdos_712",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 75,
+"title": "Erdős Problem 712",
+"excerpt": "Determine, for any k>r>2, the limiting value as n→∞ of frac exᵣ(n,Kₖ^r)C(n, r), where exᵣ(n,Kₖ^r) is the largest number of r-edges which can placed on n vertices so that there exists no set of k verti"
+},
+{
+"id": "burdzy-twin-peaks-grid",
+"kind": "open",
+"source": "Open problems of Krzysztof Burdzy",
+"difficulty": 74,
+"title": "Do the two peaks of a random labeling of the square grid repel each other?",
+"excerpt": "A labeling of a finite graph is a bijection from its vertex set to 1, …, |V|; a vertex is a peak if all its neighbours have smaller labels. Take a uniformly random labeling of the n × n square grid gr"
+},
+{
+"id": "Erdos77.erdos_77",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 74,
+"title": "Erdős Problem 77",
+"excerpt": "If R(k) is the Ramsey number for Kₖ, the minimal n such that every 2-colouring of the edges of Kₙ contains a monochromatic copy of Kₖ, then find the value of lim_(k→ ∞)R(k)^(1/k). This problem is #3 i"
+},
+{
+"id": "opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture",
+"kind": "open",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "A sextic counterexample to Euler's sum of powers conjecture",
+"excerpt": ""
+},
+{
+"id": "opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number",
+"kind": "open",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "Cyclic spanning subdigraph with small cyclomatic number",
+"excerpt": ""
+},
+{
+"id": "opg-signing-a-graph-to-have-small-magnitude-eigenvalues",
+"kind": "open",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "Signing a graph to have small magnitude eigenvalues",
+"excerpt": ""
+},
+{
+"id": "opg-turan-number-of-a-finite-family",
+"kind": "open",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "Turán number of a finite family.",
+"excerpt": ""
+},
+{
+"id": "Erdos78.erdos_78",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 72,
+"title": "Erdős Problem 78",
+"excerpt": "Let R(k) be the Ramsey number for Kₖ. Give a constructive proof that R(k) > Cᵏ for some constant C > 1. Equivalently, give an explicit construction of graphs on n vertices which contain no clique and "
+},
+{
+"id": "Erdos142.erdos_142.variants.isTheta",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 71,
+"title": "Erdős Problem 142 — isTheta",
+"excerpt": "Determine the order of magnitude of rₖ(N), the largest possible size of a subset of {1, …, N} that does not contain any non-trivial k-term arithmetic progression. That is, find fₖ with rₖ(N) asymp ₖ f"
+},
+{
+"id": "Erdos142.erdos_142.variants.three",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 71,
+"title": "Erdős Problem 142 — three",
+"excerpt": "Prove an asymptotic formula for r₃(N), the largest possible size of a subset of {1, …, N} that does not contain any non-trivial 3-term arithmetic progression. That is, find f with r₃(N) / f(N) → 1 as "
+},
+{
+"id": "Erdos64.erdos_64",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 68,
+"title": "Erdős Problem 64",
+"excerpt": "Does every finite graph with minimum degree at least 3 contain a cycle of length 2ᵏ for some k ≥ 2?"
+},
+{
+"id": "Erdos126.erdos_126.variants.isLittleO",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 61,
+"title": "Erdős Problem 126 — isLittleO",
+"excerpt": "Erdős says that f(n) = o((n)/(log n)) has never been proved."
+},
+{
+"id": "Erdos312.erdos_312",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 61,
+"title": "Erdős Problem 312",
+"excerpt": "Does there exist a constant c > 0 such that, for any K > 1, whenever A is a sufficiently large finite multiset of integers with ∑_(n ∈ A) 1/n > K there exists some S ⊆ A such that 1 - exp(-(cK)) < ∑_("
+},
+{
+"id": "Erdos357.erdos_357.parts.ii.bigO_version_symm",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 61,
+"title": "Erdős Problem 357 — bigO version symm",
+"excerpt": "Let f(n) be the maximal k such that there exist integers 1 ≤ a₁ < dotsc < aₖ ≤ n such that all sums of the shape ∑_(u ≤ i ≤ v) aᵢ are distinct. How does f(n) grow? Can we find a (good) explicit functi"
+}
+]

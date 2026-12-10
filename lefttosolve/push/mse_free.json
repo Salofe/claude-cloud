@@ -1,0 +1,1314 @@
+[
+{
+"idx": 0,
+"id": "mse-209470",
+"kind": "open",
+"difficulty": 50,
+"title": "Asymptotic FLT \u21d2FLT using ABC Conjecture",
+"excerpt": "Edit: I'm beginning to suspect I either misread the sources or perhaps something wasn't stated, but it's my guess now that there is no nontrivial way of showing the ABC conjecture implies Fermat's Las"
+},
+{
+"idx": 1,
+"id": "mse-5153990",
+"kind": "open",
+"difficulty": 50,
+"title": "Is there a Fibonacci number that is the area of a right triangle with integer sides? (Mohanty\u2013Mohanty Conjecture 4)",
+"excerpt": "Definition. A positive integer N is a Pythagorean number if it is the area of a right triangle whose three sides are positive integers, i.e. N=ab/2 with a\u00b2+b\u00b2=c\u00b2 for positive integers a,b,c. Equivalen"
+},
+{
+"idx": 2,
+"id": "mse-3040258",
+"kind": "known",
+"difficulty": 50,
+"title": "Is there any two variable function which has no representation of the form \u2211limits _(n=1)^(\u221e) f\u2099(x)g\u2099(y)?",
+"excerpt": "Is there any functionf:Bbb R\u00b2\u2192Bbb R which has no representation of the form below? f(x,y)=\u2211_(n=1)^(\u221e) g\u2099(x)h\u2099(y) (x,y\u2208 Bbb R).Editor's note: A possible source of motivation for this question lies in a"
+},
+{
+"idx": 3,
+"id": "mse-3200433",
+"kind": "open",
+"difficulty": 50,
+"title": "New results on Identical Binomial Coefficient?",
+"excerpt": "Are there any nontrivial identical binomial coefficients found other than: 16 choose 2=10 choose 3=120 \\ 21 choose 2=10 choose 4=210 \\ 56 choose 2=22 choose 3=1540 \\ 120 choose 2=36 choose 3=7140 \\ 15"
+},
+{
+"idx": 4,
+"id": "mse-1264972",
+"kind": "open",
+"difficulty": 50,
+"title": "Is it true that \u2211_(n=0)^(\u221e)(1)/(n\u00b2+2an+b)\u2208 Bbb Q \u21d4 \u2203 k\u2208 Bbb N\u207a such that a\u00b2-b=k\u00b2 ?",
+"excerpt": "This is a curiosity question: Question Given two positive integers a and b do we have the following equivalence: \u2211_(n=0)^(\u221e)(1)/(n\u00b2+2an+b)\u2208 Bbb Q \u21d4 \u2203 k\u2208 Bbb N\u207a such that a\u00b2-b=k\u00b2 ? My attempt \u2022 (Leftar"
+},
+{
+"idx": 5,
+"id": "mse-3198101",
+"kind": "open",
+"difficulty": 50,
+"title": "Pairs of palindromic primes without 1 and have a palindromic product",
+"excerpt": "While discussing about prime numbers with other users, I noticed that: (1) There are very few pairs of palindromic prime numbers that do not contain the digit 1 and that have products which are palind"
+},
+{
+"idx": 6,
+"id": "mse-453864",
+"kind": "open",
+"difficulty": 50,
+"title": "A conjecture about Lucas series",
+"excerpt": "Let L\u2099 be the Lucas series: L\u2080=2,L\u2081=1,L\u2099=L\u2099\u208b\u2081+L\u2099\u208b\u2082(n>1). p is a prime number and p\u22613,7 (mod 20), hence \u2203 x,y\u2208 \u2124:2p=x\u00b2+5y\u00b2. Is it true that begin eqnarray L_frac p+14\u2261 begin cases (-2)^frac p+14pmod p "
+},
+{
+"idx": 7,
+"id": "mse-3692582",
+"kind": "open",
+"difficulty": 50,
+"title": "What is the current status of the snark theorem?",
+"excerpt": "Wikipedia writes \"W. T. Tutte conjectured that every snark has the Petersen graph as a minor... In 1999, Neil Robertson, Daniel P. Sanders, Paul Seymour, and Robin Thomas announced a proof of this con"
+},
+{
+"idx": 8,
+"id": "mse-2161989",
+"kind": "open",
+"difficulty": 50,
+"title": "Can we prove this conjecture concerning Pell equations?",
+"excerpt": "For every positive integer n, not being a perfect square, denote the fundamental solution of the Pell equation x\u00b2-ny\u00b2=1 with (a,b). In other words, b is the smallest positive integer such that nb\u00b2+1 i"
+},
+{
+"idx": 9,
+"id": "mse-3385196",
+"kind": "open",
+"difficulty": 50,
+"title": "A generalization of the abc-conjecture?",
+"excerpt": "For a natural number a define X_a:= {a/k| 1\u2264 k \u2264 a }. Then it is not difficult to show that |X_a \u2229 X_b| = gcd(a,b). Using this one can define similarities over the natural numbers, using similarities "
+},
+{
+"idx": 10,
+"id": "mse-2069657",
+"kind": "open",
+"difficulty": 50,
+"title": "Complete this table of formulas for \u2082F\u2081(a,b;c;u) =v with algebraic numbers u,v and a+b=c?",
+"excerpt": "(This extends this post.) Given fixed rationals a,b,c, the problem of determining, \u2082F\u2081(a,b;c;u) =v such that both u,v are algebraic numbers may be solved by appealing to modular functions/forms like t"
+},
+{
+"idx": 11,
+"id": "mse-3196785",
+"kind": "open",
+"difficulty": 50,
+"title": "Are there infinitely many solutions such that the digit sum of a prime power is a smaller power of the same prime?",
+"excerpt": "While discussing prime powers and divisors, I came up with the following problem. Examples \u2192 prime p=3 \u2022 digit sum (in base ten) of p\u00b3=27 is p\u00b2=9, a power of p,. \u2192 prime p=7 \u2022 digit sum of p\u2074=2401 is "
+},
+{
+"idx": 12,
+"id": "mse-1854187",
+"kind": "open",
+"difficulty": 50,
+"title": "For any x\u2208 \u2115 does there exist m\u2208 \u2115 such that 2x+1+2m, 2x+1+4m are both prime?",
+"excerpt": "Could someone please give me a proof (or counter example) for this (I believe it is true): For any x (Whole Number) there exists some m (Also Whole) such that 2x+1+2m and 2x+1+4m are both prime. An eq"
+},
+{
+"idx": 13,
+"id": "mse-3043380",
+"kind": "open",
+"difficulty": 50,
+"title": "Is there a substitution which transforms every Fermat curve into an elliptic curve?",
+"excerpt": "A Fermat Curve of degree n is the set of solutions to x\u207f+y\u207f=z\u207f, x,y,z\u2208 \u211d. In this question, the OP provides a substitution which relates a Fermat Curve of degree n=3,4 to two different elliptic curves"
+},
+{
+"idx": 14,
+"id": "mse-3325995",
+"kind": "open",
+"difficulty": 50,
+"title": "Is there a integer that makes e^(\u03c0\u221an) closer to an integer than 163?",
+"excerpt": "e^(\u03c0\u221a163) is almost an integer about 262537412640768744. Let \u03b4 = -log\u2081\u2080|[x] -x|, where [x] means round x. \u03b4(e^(\u03c0\u221a163)) \u2248 12.125, I searched for integers less than one million and did not find a larger"
+},
+{
+"idx": 15,
+"id": "mse-922134",
+"kind": "open",
+"difficulty": 50,
+"title": "Is it true that \u03b3_(\u230alog\u0393(x)\u230b)\u223c 2\u03c0 x?",
+"excerpt": "I realise that Gram points can approximate the imaginary part on the xth zeta zero (\u03b3\u2093) accurately, and indeed, Guilherme Fran\u00e7a, Andr\u00e9 LeClair give another formula, namely (2\u03c0(x-11/8))/(W(e\u207b\u00b9(x-11/8)"
+},
+{
+"idx": 16,
+"id": "mse-4806891",
+"kind": "open",
+"difficulty": 50,
+"title": "Does there exist a midsquare with natural sides and diagonal?",
+"excerpt": "A midsquare is an orthodiagonal and equidiagonal quadrilateral. Are there naturals a,b,c,d,e such that the quadrilateral with sides a,b,c,d and diagonal e is a midsquare ? e\u00b2 is a solution for 2e\u2074-2(a"
+},
+{
+"idx": 17,
+"id": "mse-4984647",
+"kind": "open",
+"difficulty": 50,
+"title": "Prove or disprove: \u2200 a \u2260 k\u00b2, \u2203 b, a\u00b3 - b\u00b2 \u2208 \u2119",
+"excerpt": "In a forum post the following conjecture was proposed with no background information. For all positive non-perfect-square number a, there exists integer b such that a\u00b3 - b\u00b2 is a prime number. By prime"
+},
+{
+"idx": 18,
+"id": "mse-3257042",
+"kind": "open",
+"difficulty": 50,
+"title": "Is there an identity between the Clausen function rm Cl\u2088(frac \u03c03) and \u2211_(n=1)^\u221e frac 1n\u2079 binom 2nn?",
+"excerpt": "Given the log sine integral, rm Ls\u2098(frac \u03c03) = \u222b\u2080^(\u03c0/3)(ln(2sin(\u03b8)/(2)))^(m-1) d\u03b8 we have in this post, begin aligned frac \u03c02! rm Ls\u2082(frac \u03c03) &=-3/4\u2211_(n=1)^\u221e frac 1n\u00b3 binom 2nn -\u03b6(3)\\\\ (2\u00b3\u03c0)/(3!)rm L"
+},
+{
+"idx": 19,
+"id": "mse-4781942",
+"kind": "open",
+"difficulty": 50,
+"title": "Conjecture: If a\u2081\u2208\u2124 and a\u2099=sec (a\u2099\u208b\u2081) then the proportion of positive terms approaches (1)/(\u221a(2\u03c0)) as n\u2192\u221e.",
+"excerpt": "I made up the following family of sequences: a\u2081\u2208\u2124 and a\u2099=sec (a\u2099\u208b\u2081) for n>1. I conjecture that, for any a\u2081\u2208\u2124, the proportion of positive terms approaches (1)/(\u221a(2\u03c0)) as n\u2192\u221e. Is my conjecture true? Evi"
+},
+{
+"idx": 20,
+"id": "mse-5100758",
+"kind": "open",
+"difficulty": 51,
+"title": "Is it true that the sequence {n sin(n\u207f/2)} is unbounded but doesn't tend to infinity?",
+"excerpt": "Is it true that the sequence {n sin(n\u207f/2)} is unbounded but does not tend to infinity? The question was from an introductory calculus class. Here, in this class, \u201ca sequence {a\u2099} tends to infinity\u201d me"
+},
+{
+"idx": 21,
+"id": "mse-4632595",
+"kind": "open",
+"difficulty": 51,
+"title": "Conjecture about difference of Fibonacci numbers and primes",
+"excerpt": "I'm curious to see if this conjecture is true: if m > 4 is a positive integer not divisible by 2 or 3, it's possible to find a positive integer n such that the difference of the 2 Fibonacci numbers F\u2098"
+},
+{
+"idx": 22,
+"id": "mse-3257373",
+"kind": "open",
+"difficulty": 51,
+"title": "Is \u230a \u03b6(-n) \u230b only prime for n=23?",
+"excerpt": "I searched for primes of the form of \u230a \u03b6(-n) \u230b, where n \u2208 Bbb N, for a range of n \u2264 10\u2074 on PARI/GP and found \u230a \u03b6(-n) \u230b is only prime for n=23. My PARI code: [code] Note that \u03b6(-n) for odd n (for even "
+},
+{
+"idx": 23,
+"id": "mse-2066932",
+"kind": "open",
+"difficulty": 51,
+"title": "Infinitely more algebraic numbers \u03b3 and \u03b4 for \u2082F\u2081(a,b;1/2;\u03b3)=\u03b4?",
+"excerpt": "Given the Elliptic integral singular value K(k\u2098), Dedekind eta \u03b7(\u03c4), j-function j(\u03c4), and hypergeometric \u2082F\u2081(a,b;c;z) with color browna+b=c=1/2. Conjecture: \"The proposed equalities below hold for rea"
+},
+{
+"idx": 24,
+"id": "mse-3286093",
+"kind": "open",
+"difficulty": 51,
+"title": "Conjecture: No positive integer can be written as a^b+b^a in more than one way",
+"excerpt": "Today, I came up with the following problem when trying to solve this. Are there distinct integers a,b,m,n>1 such that the equation a^b+b^a=m\u207f+n^m holds? That is, is there ever an integer that can be "
+},
+{
+"idx": 25,
+"id": "mse-23945",
+"kind": "open",
+"difficulty": 51,
+"title": "Reconstruction Conjecture and Partial 2-trees",
+"excerpt": "Reconstruction conjecture says that graphs (with at least three vertices) are determined uniquely by their vertex deleted subgraphs. This conjecture is five decades old. Searching relevant literature,"
+},
+{
+"idx": 26,
+"id": "mse-49627",
+"kind": "open",
+"difficulty": 51,
+"title": "Weak version of Fortune's conjecture",
+"excerpt": "Let p#=2\u00b73\u00b75\u2026 p denote the primorial and N(x) the smallest prime greater than or equal to x. Then Fortune's conjecture is that N(p#+2)-p# is prime for all p. (Heuristic: to be composite the difference"
+},
+{
+"idx": 27,
+"id": "mse-4815847",
+"kind": "open",
+"difficulty": 51,
+"title": "Can this be done? Split Pascal's triangle (without the 1s) with a straight line into two regions of equal sums.",
+"excerpt": "Consider Pascal's triangle with n rows, without the 1s, with each number corresponding to a vertex on a pyramid of equilateral triangles, as shown below with example n=5. Does there exist an n such th"
+},
+{
+"idx": 28,
+"id": "mse-263131",
+"kind": "open",
+"difficulty": 51,
+"title": "Is there a Steiner system S(6,9,45)?",
+"excerpt": "Background: the Belgian Lottery switched its main game this year to a draw of 6 balls out of a pool of 45, plus a bonus number which doesn't matter for the sake of this question. Assuming someone woul"
+},
+{
+"idx": 29,
+"id": "mse-1348354",
+"kind": "open",
+"difficulty": 51,
+"title": "What steps have been taken so far to solve Brocard's Problem?",
+"excerpt": "The equation is n!+1=m\u00b2 where n and m are natural numbers. Brocard's Problem asks whether there are solutions for n other than 4, 5, 7. The only improvement I have found that people have done toward s"
+},
+{
+"idx": 30,
+"id": "mse-4769164",
+"kind": "open",
+"difficulty": 51,
+"title": "Is there a metric on the plane for which (unit) circles are triangles?",
+"excerpt": "If we use the Euclidean metric on \u211d\u00b2, (unit) circles are circles; if we use the Manhattan distance or \u2113\u00b9 distance, (unit) circles are squares. We can also get polygons with an even number of sides: fo"
+},
+{
+"idx": 31,
+"id": "mse-1416221",
+"kind": "open",
+"difficulty": 51,
+"title": "Conjectured new primality test for Mersenne numbers",
+"excerpt": "How to prove that this conjecture about a new primality test for Mersenne numbers is true ? Definition: Let M_q=2^q-1, S\u2080 = 3\u00b2 + 1/3\u00b2, and: S\u1d62\u208a\u2081 = S\u1d62\u00b2-2 pmod M_q Conjecture: M_q is a prime iff: S_(q-1"
+},
+{
+"idx": 32,
+"id": "mse-4941096",
+"kind": "open",
+"difficulty": 51,
+"title": "Is there a digraph with these 3 properties?",
+"excerpt": "I'm wondering if there exists a digraph on the vertex set \u2124 satisfying these conditions: \u2022 Each vertex has first outdegree equal to second outdegree \u2022 (Note: The second outdegree of a vertex v is the "
+},
+{
+"idx": 33,
+"id": "mse-4173323",
+"kind": "open",
+"difficulty": 51,
+"title": "Is there an ellipse with rational major and minor axes which has a \"simple\" closed form perimeter?",
+"excerpt": "Other than the trivial case of an ellipse with equivalent major and minor axes (a circle) or the degenerate case where one axis is 0, is there any known ellipse that has rational length major and mino"
+},
+{
+"idx": 34,
+"id": "mse-3336724",
+"kind": "open",
+"difficulty": 51,
+"title": "Are there any 3-Fermat-pseudoprimes of the form k\u2074+1?",
+"excerpt": "Suppose k is a positive integer and N:=k\u2074+1 is composite. Can N be a 3-Fermat-pseudoprime; that is, can the congruence 3^(N-1)\u2261 1 mod N hold ? I checked up to k=10\u2078 and found no example. Is this simpl"
+},
+{
+"idx": 35,
+"id": "mse-3369746",
+"kind": "open",
+"difficulty": 51,
+"title": "Rare gaps between integers having the same number of co-primes",
+"excerpt": "Let \u03c6(x) be the Euler totient function. For k = 1,2,3,\u2026 I calculated the number of solutions of \u03c6(x) = \u03c6(x+k). I observed that we have very few solutions when k = 3,9,15,21,\u2026 and a very large number o"
+},
+{
+"idx": 36,
+"id": "mse-2993076",
+"kind": "open",
+"difficulty": 51,
+"title": "A conjecture about the connection between a Penrose tiling and the Fibonacci word fractal",
+"excerpt": "Consider the Penrose tiling P3, inflated up to 6 generations: We draw a line passing through the center of the tiling (red dot) and the outer vertex of the rightmost starting tile (black dot). Some of"
+},
+{
+"idx": 37,
+"id": "mse-2674160",
+"kind": "open",
+"difficulty": 52,
+"title": "Is there an endofunctor of the category of sets that maps \u03ba to \u03ba\u207a?",
+"excerpt": "For already some time I am slightly bothered by the following question about endofunctors of the category of sets: Is there an endofunctor of set which maps each infinite cardinal \u03ba to a set of size \u03ba"
+},
+{
+"idx": 38,
+"id": "mse-3925067",
+"kind": "open",
+"difficulty": 53,
+"title": "Is there a group G for which Aut(G) \u2243 (\u211d,+)?",
+"excerpt": "I know the classic theorem that (\u211a,+) cannot be expressed as an automorphism group, i.e. there is no group G such that Aut(G)\u2243 (\u211a,+). Theorem A. If L is a locally cyclic group with no element of order"
+},
+{
+"idx": 39,
+"id": "mse-2621776",
+"kind": "open",
+"difficulty": 54,
+"title": "The sequence a\u2099=\u230a e\u207f\u230b contains infinitely many odd and infinitely many even terms",
+"excerpt": "PROBLEM. Show that the sequence a\u2099=\u230a e\u207f\u230b contains infinitely many odd and infinitely many even terms. It suffices to show that the terms of the sequence b\u2099=e\u207f mod 2, n\u2208\u2115, are dense in [0,2]. Unfortuna"
+},
+{
+"idx": 40,
+"id": "mse-1022617",
+"kind": "open",
+"difficulty": 55,
+"title": "A similar, but hopefully easier problem than Gilbreath's conjecture",
+"excerpt": ""
+},
+{
+"idx": 41,
+"id": "mse-4977548",
+"kind": "open",
+"difficulty": 55,
+"title": "Conjecture: Every Non-Zero Integer as the Difference of a Semiprime and a Prime",
+"excerpt": ""
+},
+{
+"idx": 42,
+"id": "mse-2392150",
+"kind": "open",
+"difficulty": 55,
+"title": "Yet an other conjecture about odd numbers n=a+b such that a\u00b2+b\u00b2 is prime",
+"excerpt": ""
+},
+{
+"idx": 43,
+"id": "mse-4740065",
+"kind": "open",
+"difficulty": 55,
+"title": "Five new results on Conway's 99-graph problem",
+"excerpt": ""
+},
+{
+"idx": 44,
+"id": "mse-4781908",
+"kind": "known",
+"difficulty": 55,
+"title": "Is there an algorithm for this variant of the dominating set problem?",
+"excerpt": ""
+},
+{
+"idx": 45,
+"id": "mse-3099983",
+"kind": "open",
+"difficulty": 55,
+"title": "5 \u00d7 5 \"square additive set\"",
+"excerpt": ""
+},
+{
+"idx": 46,
+"id": "mse-1542692",
+"kind": "open",
+"difficulty": 55,
+"title": "Covering unit square",
+"excerpt": ""
+},
+{
+"idx": 47,
+"id": "mse-4655227",
+"kind": "open",
+"difficulty": 55,
+"title": "Marjorie Senechal (2011): \"The question of packing tetrahedra is still unsolved\" Is it still unsolved?",
+"excerpt": ""
+},
+{
+"idx": 48,
+"id": "mse-2615963",
+"kind": "open",
+"difficulty": 55,
+"title": "A congruence involving Chebyshev polynomials",
+"excerpt": ""
+},
+{
+"idx": 49,
+"id": "mse-100293",
+"kind": "open",
+"difficulty": 55,
+"title": "Tiling with polyominos",
+"excerpt": ""
+},
+{
+"idx": 50,
+"id": "mse-2700254",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there infinite many positive integers n such that n\u00b2 + n +1 is prime?",
+"excerpt": ""
+},
+{
+"idx": 51,
+"id": "mse-4906692",
+"kind": "open",
+"difficulty": 55,
+"title": "The convergence of the Flint Hills series vs the convergence of lim_(n\u2192\u221e)(1)/(n\u00b3sin\u00b2(n))",
+"excerpt": ""
+},
+{
+"idx": 52,
+"id": "mse-4499061",
+"kind": "open",
+"difficulty": 55,
+"title": "Is there any other known relationship between even perfect numbers and odd perfect numbers, apart from their multiplicative forms?",
+"excerpt": ""
+},
+{
+"idx": 53,
+"id": "mse-3683851",
+"kind": "open",
+"difficulty": 55,
+"title": "Grimm's Weak Conjecture",
+"excerpt": ""
+},
+{
+"idx": 54,
+"id": "mse-2886597",
+"kind": "open",
+"difficulty": 55,
+"title": "Question about a result on odd perfect numbers",
+"excerpt": ""
+},
+{
+"idx": 55,
+"id": "mse-69325",
+"kind": "open",
+"difficulty": 55,
+"title": "Social Golfer Problem - Quintets",
+"excerpt": ""
+},
+{
+"idx": 56,
+"id": "mse-5049175",
+"kind": "open",
+"difficulty": 55,
+"title": "Conjecture about gcd of Faulhaber's Polynomials.",
+"excerpt": ""
+},
+{
+"idx": 57,
+"id": "mse-1688329",
+"kind": "open",
+"difficulty": 55,
+"title": "Existence of a cycle of length 2\u1d4f?",
+"excerpt": ""
+},
+{
+"idx": 58,
+"id": "mse-5042058",
+"kind": "known",
+"difficulty": 55,
+"title": "Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes?",
+"excerpt": ""
+},
+{
+"idx": 59,
+"id": "mse-2148523",
+"kind": "open",
+"difficulty": 55,
+"title": "Find all numbers whose factorial equals the product of (more than 1) consecutive numbers greater than that number.",
+"excerpt": ""
+},
+{
+"idx": 60,
+"id": "mse-2861089",
+"kind": "open",
+"difficulty": 55,
+"title": "Is there any function whose limit at x\u2080 is unknown?",
+"excerpt": ""
+},
+{
+"idx": 61,
+"id": "mse-5097283",
+"kind": "open",
+"difficulty": 55,
+"title": "Are 1,2,5,10 the only solutions of 3\u207f\u207a\u00b9 (mod 2\u207f) > 2\u207f-1.5\u207f?",
+"excerpt": ""
+},
+{
+"idx": 62,
+"id": "mse-5153000",
+"kind": "open",
+"difficulty": 55,
+"title": "Are twin prime middles m = p\u2096+1 = p\u2096\u208a\u2081-1 > 348 always midpoints of two other twin prime middles?",
+"excerpt": ""
+},
+{
+"idx": 63,
+"id": "mse-3230707",
+"kind": "open",
+"difficulty": 55,
+"title": "Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10?",
+"excerpt": ""
+},
+{
+"idx": 64,
+"id": "mse-4549942",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there infinitely many composite Euclid numbers of the second kind (Kummer numbers)?",
+"excerpt": ""
+},
+{
+"idx": 65,
+"id": "mse-158293",
+"kind": "open",
+"difficulty": 55,
+"title": "Density of odd numbers in a sequence relating base 2 and base 3 expansion",
+"excerpt": ""
+},
+{
+"idx": 66,
+"id": "mse-2751545",
+"kind": "open",
+"difficulty": 55,
+"title": "A conjecture about 8n+6",
+"excerpt": ""
+},
+{
+"idx": 67,
+"id": "mse-5133875",
+"kind": "open",
+"difficulty": 55,
+"title": "Signs of polynomials in e and \u03c0",
+"excerpt": ""
+},
+{
+"idx": 68,
+"id": "mse-3261953",
+"kind": "open",
+"difficulty": 55,
+"title": "Refinement of Bertrand's Postulate",
+"excerpt": ""
+},
+{
+"idx": 69,
+"id": "mse-1464339",
+"kind": "open",
+"difficulty": 55,
+"title": "Up to which value is Rassias' conjecture verified?",
+"excerpt": ""
+},
+{
+"idx": 70,
+"id": "mse-4877902",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there infinitely many primes that are a highly composite number \u00b1 1?",
+"excerpt": ""
+},
+{
+"idx": 71,
+"id": "mse-2751881",
+"kind": "open",
+"difficulty": 55,
+"title": "Why 9k \u00b1 4 can't be written as sum of four cubes",
+"excerpt": ""
+},
+{
+"idx": 72,
+"id": "mse-2749067",
+"kind": "open",
+"difficulty": 55,
+"title": "Disprove m!=100x\u00b2+20x using an estimation for factorial.",
+"excerpt": ""
+},
+{
+"idx": 73,
+"id": "mse-4157573",
+"kind": "open",
+"difficulty": 55,
+"title": "On odd perfect numbers p\u1d4f m\u00b2 with special prime p, satisfying m\u00b2 - p\u1d4f = 2^r t",
+"excerpt": ""
+},
+{
+"idx": 74,
+"id": "mse-3589121",
+"kind": "open",
+"difficulty": 55,
+"title": "Pattern in Number of Conjugacy Classes of p-groups",
+"excerpt": ""
+},
+{
+"idx": 75,
+"id": "mse-214319",
+"kind": "open",
+"difficulty": 55,
+"title": "When is \u230a (7\u207f)/(2\u207f) \u230b mod 2\u207f \u2260 0 ?",
+"excerpt": ""
+},
+{
+"idx": 76,
+"id": "mse-3089560",
+"kind": "open",
+"difficulty": 55,
+"title": "Does the Graceful tree conjecture refer to all or only some trees?",
+"excerpt": ""
+},
+{
+"idx": 77,
+"id": "mse-3271457",
+"kind": "open",
+"difficulty": 55,
+"title": "Conjectures on the primality of \u2211limits _(i=1)\u207f p\u1d62^(p\u1d62) and \u2211limits _(i=1)\u207f (-1)\u2071p\u1d62^(p\u1d62)",
+"excerpt": ""
+},
+{
+"idx": 78,
+"id": "mse-5150791",
+"kind": "open",
+"difficulty": 55,
+"title": "Is every prime P \u2265 5 of the form ab + c \u2212 1 with a, b, c prime? (Marnell's prime + semiprime conjecture for n = P + 1)",
+"excerpt": ""
+},
+{
+"idx": 79,
+"id": "mse-4373284",
+"kind": "open",
+"difficulty": 55,
+"title": "Conjecture: between any two consecutive squares, there are integers matching each of 2p, 3p, and 4p; also, more terms with higher degrees",
+"excerpt": ""
+},
+{
+"idx": 80,
+"id": "mse-2689843",
+"kind": "open",
+"difficulty": 55,
+"title": "Has it yet been proven that x\u2099\u208a\u2081=x\u2099-(1)/(x\u2099) with x\u2080=2 is unbounded?",
+"excerpt": ""
+},
+{
+"idx": 81,
+"id": "mse-3206134",
+"kind": "open",
+"difficulty": 55,
+"title": "Can the product of n positive integers, where n gt 5 in A.P. be a palindrome?",
+"excerpt": ""
+},
+{
+"idx": 82,
+"id": "mse-4987006",
+"kind": "open",
+"difficulty": 55,
+"title": "Are cage graphs Hamiltonian?",
+"excerpt": ""
+},
+{
+"idx": 83,
+"id": "mse-5099977",
+"kind": "open",
+"difficulty": 55,
+"title": "For every whole number n \u2265 2, there is at least one k with 1 \u2264 k \u2264 n such that n + k and nk + 1 are prime numbers.",
+"excerpt": ""
+},
+{
+"idx": 84,
+"id": "mse-2431879",
+"kind": "open",
+"difficulty": 55,
+"title": "Two new conjectures related to Lemoine's and Goldbach's",
+"excerpt": ""
+},
+{
+"idx": 85,
+"id": "mse-4263930",
+"kind": "open",
+"difficulty": 55,
+"title": "On odd perfect numbers p\u1d4f m\u00b2 with special prime p satisfying m\u00b2 - p\u1d4f = 2^r t - Part IV",
+"excerpt": ""
+},
+{
+"idx": 86,
+"id": "mse-2076778",
+"kind": "open",
+"difficulty": 55,
+"title": "Sequential square plane-tiling patches",
+"excerpt": ""
+},
+{
+"idx": 87,
+"id": "mse-1971626",
+"kind": "open",
+"difficulty": 55,
+"title": "What is the state of Carmichael's totient function conjecture?",
+"excerpt": ""
+},
+{
+"idx": 88,
+"id": "mse-2960850",
+"kind": "open",
+"difficulty": 55,
+"title": "Could a Fermat prime divide an odd perfect number?",
+"excerpt": ""
+},
+{
+"idx": 89,
+"id": "mse-4887134",
+"kind": "open",
+"difficulty": 55,
+"title": "Is N=3\u00b7 2\u1d4f+1 prime if and only if 2^(N-1)\u2261 1 pmod N?",
+"excerpt": ""
+},
+{
+"idx": 90,
+"id": "mse-95119",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there infinitely many primes of the form 6\u00b2\u207f+1 or only finitely many?",
+"excerpt": ""
+},
+{
+"idx": 91,
+"id": "mse-1697145",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there infinitely many primes in any sequence determined by a k that is not a Sierpinski number?",
+"excerpt": ""
+},
+{
+"idx": 92,
+"id": "mse-3626667",
+"kind": "open",
+"difficulty": 55,
+"title": "If q\u1d4f n\u00b2 is an odd perfect number with special prime q, then k \u2260 1 (MSE version)",
+"excerpt": ""
+},
+{
+"idx": 93,
+"id": "mse-2931716",
+"kind": "open",
+"difficulty": 55,
+"title": "Is there are similar conjecture like this??",
+"excerpt": ""
+},
+{
+"idx": 94,
+"id": "mse-453261",
+"kind": "open",
+"difficulty": 55,
+"title": "tan (n) > n for infinitely many positive integers",
+"excerpt": ""
+},
+{
+"idx": 95,
+"id": "mse-4946715",
+"kind": "open",
+"difficulty": 55,
+"title": "Collatz sequence but multiplying by a large odd number rather than 3. What is the simplest way to prove that a sequence goes off to infinity?",
+"excerpt": ""
+},
+{
+"idx": 96,
+"id": "mse-1973585",
+"kind": "open",
+"difficulty": 55,
+"title": "Does a basis b exist such that only a finite number of palindromes in base b are primes?",
+"excerpt": ""
+},
+{
+"idx": 97,
+"id": "mse-419004",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there infinitely many semi primes of the form x\u00b2 + 2x for integral x?",
+"excerpt": ""
+},
+{
+"idx": 98,
+"id": "mse-1402023",
+"kind": "open",
+"difficulty": 55,
+"title": "A relation related with odd perfect numbers",
+"excerpt": ""
+},
+{
+"idx": 99,
+"id": "mse-1838931",
+"kind": "open",
+"difficulty": 55,
+"title": "Conjecture about primes and the factorial: for all primes p>5, must there exist a prime q<p such that q\u2261 m!pmod p for some 2<m<p?",
+"excerpt": ""
+},
+{
+"idx": 100,
+"id": "mse-3550096",
+"kind": "open",
+"difficulty": 55,
+"title": "Minimal counterexample to (p - 1)/(p\u00b2)-conjecture",
+"excerpt": ""
+},
+{
+"idx": 101,
+"id": "mse-3268475",
+"kind": "open",
+"difficulty": 55,
+"title": "Collatz conjecture, Tao-Collatz remainder and mod n.",
+"excerpt": ""
+},
+{
+"idx": 102,
+"id": "mse-833507",
+"kind": "open",
+"difficulty": 55,
+"title": "What do we know about Sorli's Conjecture and Odd Perfect Numbers?",
+"excerpt": ""
+},
+{
+"idx": 103,
+"id": "mse-4848183",
+"kind": "open",
+"difficulty": 55,
+"title": "Minimum number of edges for a tree that joins the 27 nodes of a 3 \u00d7 3 \u00d7 3 regular grid",
+"excerpt": ""
+},
+{
+"idx": 104,
+"id": "mse-3897185",
+"kind": "open",
+"difficulty": 55,
+"title": "Is X = (n-1)\u207f + n always composite for n \u2265 4 \u2208 Bbb Z?",
+"excerpt": ""
+},
+{
+"idx": 105,
+"id": "mse-5150281",
+"kind": "open",
+"difficulty": 55,
+"title": "A simple sum of powers conjecture \u2211_(i=1)^p a\u1d62^p = u",
+"excerpt": ""
+},
+{
+"idx": 106,
+"id": "mse-3626640",
+"kind": "known",
+"difficulty": 55,
+"title": "How were the five large solutions to the Fermat-Catalan conjecture found?",
+"excerpt": ""
+},
+{
+"idx": 107,
+"id": "mse-2490483",
+"kind": "open",
+"difficulty": 55,
+"title": "The set of numbers of the form q\u2081+q\u2082\u00b2+q\u2083\u00b3+q\u2084\u2074+q\u2085\u2075 where all q\u2096 are primes.",
+"excerpt": ""
+},
+{
+"idx": 108,
+"id": "mse-5094186",
+"kind": "open",
+"difficulty": 55,
+"title": "On the difference between consecutive maximal prime gaps",
+"excerpt": ""
+},
+{
+"idx": 109,
+"id": "mse-104012",
+"kind": "open",
+"difficulty": 55,
+"title": "Cube nets hexomino tilings.",
+"excerpt": ""
+},
+{
+"idx": 110,
+"id": "mse-2084716",
+"kind": "open",
+"difficulty": 55,
+"title": "Connecting \u2211limits _(n=0)^\u221e(n! (2n)!)/((3n+2)!) and \u2211limits _(n=1)^\u221e(1)/(n C(3n, n))",
+"excerpt": ""
+},
+{
+"idx": 111,
+"id": "mse-122690",
+"kind": "known",
+"difficulty": 55,
+"title": "symmetric difference of languages - both are in NP and coNP",
+"excerpt": ""
+},
+{
+"idx": 112,
+"id": "mse-1426354",
+"kind": "open",
+"difficulty": 55,
+"title": "A mixture with ingredients of two equivalences with Riemann Hypothesis",
+"excerpt": ""
+},
+{
+"idx": 113,
+"id": "mse-882559",
+"kind": "open",
+"difficulty": 55,
+"title": "On the indivisibility of odd perfect numbers by small numbers",
+"excerpt": ""
+},
+{
+"idx": 114,
+"id": "mse-698138",
+"kind": "known",
+"difficulty": 55,
+"title": "Can the twin prime conjecture be solved in this way?",
+"excerpt": ""
+},
+{
+"idx": 115,
+"id": "mse-4269988",
+"kind": "open",
+"difficulty": 55,
+"title": "On odd perfect numbers p\u1d4f m\u00b2 with special prime p satisfying m\u00b2 - p\u1d4f = 2^r t - Part VI",
+"excerpt": ""
+},
+{
+"idx": 116,
+"id": "mse-298217",
+"kind": "open",
+"difficulty": 55,
+"title": "What turmite runs the longest before becoming predictable?",
+"excerpt": ""
+},
+{
+"idx": 117,
+"id": "mse-3131506",
+"kind": "open",
+"difficulty": 55,
+"title": "Which other unsolved problems, have necessary restrictions on the prime gaps?",
+"excerpt": ""
+},
+{
+"idx": 118,
+"id": "mse-4649148",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there an infinity of consecutive primes that have no common digit?",
+"excerpt": ""
+},
+{
+"idx": 119,
+"id": "mse-4571438",
+"kind": "open",
+"difficulty": 55,
+"title": "Coman's Last Conjecture stating that every prime q \u2265 11 can be written as 3 \u00b7 (p\u2081-1) + p\u2082, where both p\u2081 and p\u2082 are prime numbers.",
+"excerpt": ""
+},
+{
+"idx": 120,
+"id": "mse-3534503",
+"kind": "open",
+"difficulty": 55,
+"title": "Conjecture: an odd perfect square n>1 raised to the m-th power is never divisible by the sum of n's divisors",
+"excerpt": ""
+},
+{
+"idx": 121,
+"id": "mse-5142361",
+"kind": "open",
+"difficulty": 55,
+"title": "Do there exist finitely many primes p such that there exists k \u2208 [1,p] with ord\u209a(k) = q such that k^(p-1) \u2261 1 (mod p\u00b2)?",
+"excerpt": ""
+},
+{
+"idx": 122,
+"id": "mse-5038841",
+"kind": "open",
+"difficulty": 55,
+"title": "Is this \"easier\" Collatz conjecture (in particular, it is the Collatz conjecture with an additional rule) provable by elementary means?",
+"excerpt": ""
+},
+{
+"idx": 123,
+"id": "mse-3779447",
+"kind": "open",
+"difficulty": 55,
+"title": "Does the equation \u03c3(\u03c3(x\u00b2))=2x\u03c3(x) have any odd solutions?",
+"excerpt": ""
+},
+{
+"idx": 124,
+"id": "mse-2049089",
+"kind": "open",
+"difficulty": 55,
+"title": "Packing squares 1 to 38 in a size 138 square",
+"excerpt": ""
+},
+{
+"idx": 125,
+"id": "mse-4745174",
+"kind": "open",
+"difficulty": 55,
+"title": "Can all primes greater than 5 be decomposed into the difference of a primorial and a prime?",
+"excerpt": ""
+},
+{
+"idx": 126,
+"id": "mse-1148543",
+"kind": "open",
+"difficulty": 55,
+"title": "Does any sum of twin primes, where the sum is greater than 12, also represents the sum of 2 other distinct primes?",
+"excerpt": ""
+},
+{
+"idx": 127,
+"id": "mse-903936",
+"kind": "open",
+"difficulty": 55,
+"title": "Problem solving: project crashing time",
+"excerpt": ""
+},
+{
+"idx": 128,
+"id": "mse-3202090",
+"kind": "open",
+"difficulty": 55,
+"title": "Prove there is only one solution to the Diophantine equation p\u207f - p = q^m - q where p and q are odd primes pgt q",
+"excerpt": ""
+},
+{
+"idx": 129,
+"id": "mse-1159159",
+"kind": "open",
+"difficulty": 55,
+"title": "Weakening Goldbach hypothesis by allowing finitely many composites and 1",
+"excerpt": ""
+},
+{
+"idx": 130,
+"id": "mse-253518",
+"kind": "open",
+"difficulty": 55,
+"title": "Dissecting a polyomino to tile a copy rotated 45^\u2218 and scaled by \u221a2",
+"excerpt": ""
+},
+{
+"idx": 131,
+"id": "mse-1088563",
+"kind": "open",
+"difficulty": 55,
+"title": "On p^(log_q n), where p and q are distinct primes",
+"excerpt": ""
+},
+{
+"idx": 132,
+"id": "mse-2045783",
+"kind": "open",
+"difficulty": 55,
+"title": "Prove that if n | 1 + \u2211_(k=0)\u207f\u207b\u00b9 k\u207f\u207b\u00b9 then n is prime.",
+"excerpt": ""
+},
+{
+"idx": 133,
+"id": "mse-403786",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there infinitely many primes p\u2096 such that (p\u2096-1)!+p\u2096 is a also prime?",
+"excerpt": ""
+},
+{
+"idx": 134,
+"id": "mse-1803721",
+"kind": "open",
+"difficulty": 55,
+"title": "A very difficult Diophantine problem n\u00b2 | 3\u207f+2\u207f+1",
+"excerpt": ""
+},
+{
+"idx": 135,
+"id": "mse-4498168",
+"kind": "open",
+"difficulty": 55,
+"title": "On the eighth powers A\u2078+B\u2078=C\u2078+D\u2078. Are there non-trivial solutions to it?",
+"excerpt": ""
+},
+{
+"idx": 136,
+"id": "mse-5135958",
+"kind": "open",
+"difficulty": 55,
+"title": "A conjecture on twin prime indices within the interval of their squares: ((6k-1)\u00b2, (6k+1)\u00b2)",
+"excerpt": ""
+},
+{
+"idx": 137,
+"id": "mse-4644698",
+"kind": "open",
+"difficulty": 55,
+"title": "Every twin prime average x gt 6 is the sum of two twin prime averages (Code checked up to x \u2264 1,000,000).",
+"excerpt": ""
+},
+{
+"idx": 138,
+"id": "mse-3145465",
+"kind": "open",
+"difficulty": 55,
+"title": "Proof of Validity of My Polynomial Time Algorithm for co-NP Complete Problem",
+"excerpt": ""
+},
+{
+"idx": 139,
+"id": "mse-2021539",
+"kind": "open",
+"difficulty": 55,
+"title": "Is there a maximal prime number not being a sum of consecutive primes?",
+"excerpt": ""
+},
+{
+"idx": 140,
+"id": "mse-5102549",
+"kind": "open",
+"difficulty": 55,
+"title": "Is there is a Jordan curve that approximates a circle, so that any \u201csquare inscribed in the curve\u201d must be a tiny square and cannot be a large one?",
+"excerpt": ""
+},
+{
+"idx": 141,
+"id": "mse-2410720",
+"kind": "open",
+"difficulty": 55,
+"title": "Even numbers has the form a+b where (a\u00b2+b\u00b2)/(2) is prime",
+"excerpt": ""
+},
+{
+"idx": 142,
+"id": "mse-3219050",
+"kind": "open",
+"difficulty": 55,
+"title": "Are 3, 9 the only natural numbers n for which both 2\u207f-n and 2\u207f+n are prime?",
+"excerpt": ""
+},
+{
+"idx": 143,
+"id": "mse-4782732",
+"kind": "known",
+"difficulty": 55,
+"title": "Is the weak Goldbach conjecture proved?",
+"excerpt": ""
+},
+{
+"idx": 144,
+"id": "mse-468037",
+"kind": "open",
+"difficulty": 55,
+"title": "Can an odd perfect number be divisible by 101?",
+"excerpt": ""
+},
+{
+"idx": 145,
+"id": "mse-217774",
+"kind": "open",
+"difficulty": 55,
+"title": "Has every finite group a minimal presentation?",
+"excerpt": ""
+},
+{
+"idx": 146,
+"id": "mse-548549",
+"kind": "open",
+"difficulty": 55,
+"title": "When is a number like \"ddd...ddd\"+1 (where d is a digit) a perfect square or a prime?",
+"excerpt": ""
+},
+{
+"idx": 147,
+"id": "mse-5011086",
+"kind": "open",
+"difficulty": 55,
+"title": "Is there a formula to generate all n - step odd numbers that all reduce to 1?",
+"excerpt": ""
+},
+{
+"idx": 148,
+"id": "mse-511378",
+"kind": "open",
+"difficulty": 55,
+"title": "Apery's constant",
+"excerpt": ""
+},
+{
+"idx": 149,
+"id": "mse-2271294",
+"kind": "known",
+"difficulty": 55,
+"title": "Is the Traveling Salesman Problem with Precedence Constraints NP-hard?",
+"excerpt": ""
+},
+{
+"idx": 150,
+"id": "mse-5154430",
+"kind": "open",
+"difficulty": 55,
+"title": "Are there any known counterexamples or heuristics for a prime in (n\u00b2, n\u00b2 + \u230a(n+1)/2\u230b] for n \u2260 5?",
+"excerpt": ""
+},
+{
+"idx": 151,
+"id": "mse-3587363",
+"kind": "open",
+"difficulty": 55,
+"title": "For any k gt 3, if n!+k is a perfect power then does there exist any ngt k?",
+"excerpt": ""
+},
+{
+"idx": 152,
+"id": "mse-4265002",
+"kind": "open",
+"difficulty": 55,
+"title": "On odd perfect numbers p\u1d4f m\u00b2 with special prime p satisfying m\u00b2 - p\u1d4f = 2^r t - Part V",
+"excerpt": ""
+},
+{
+"idx": 153,
+"id": "mse-1065941",
+"kind": "open",
+"difficulty": 55,
+"title": "Two conjectures regarding \u03c6(n)",
+"excerpt": ""
+},
+{
+"idx": 154,
+"id": "mse-1595838",
+"kind": "open",
+"difficulty": 55,
+"title": "Are all totient values of Fibonacci Numbers distinct?",
+"excerpt": ""
+},
+{
+"idx": 155,
+"id": "mse-4520132",
+"kind": "open",
+"difficulty": 55,
+"title": "Express any positive integer as \u230a (\u221a)^m (4(!\u207f))\u230b?",
+"excerpt": ""
+},
+{
+"idx": 156,
+"id": "mse-4756846",
+"kind": "open",
+"difficulty": 55,
+"title": "Conjecture about prime numbers and fibonacci numbers",
+"excerpt": ""
+},
+{
+"idx": 157,
+"id": "mse-1726236",
+"kind": "open",
+"difficulty": 55,
+"title": "How close are we to knowing the rate of convergence to 0 of \u220f_(p\u2264 x)(1-1/p)\u207b\u00b9-e^\u03b3log x ?",
+"excerpt": ""
+},
+{
+"idx": 158,
+"id": "mse-1861380",
+"kind": "open",
+"difficulty": 56,
+"title": "Does every power of two arise as the difference of two primes?",
+"excerpt": ""
+},
+{
+"idx": 159,
+"id": "mse-5008052",
+"kind": "open",
+"difficulty": 56,
+"title": "Is it known that all primes can be expressed as a square number minus a prime number?",
+"excerpt": ""
+},
+{
+"idx": 160,
+"id": "mse-437110",
+"kind": "open",
+"difficulty": 56,
+"title": "Odd perfect squares whose decimal representation consist only of 1's and 0's",
+"excerpt": ""
+},
+{
+"idx": 161,
+"id": "mse-470527",
+"kind": "open",
+"difficulty": 57,
+"title": "Does the sum \u2211_(n=1)^(\u221e)(tan n)/(n\u00b2) converge?",
+"excerpt": ""
+},
+{
+"idx": 162,
+"id": "mse-1061115",
+"kind": "open",
+"difficulty": 57,
+"title": "On the problem of polynomial bijection from \u211a\u00d7\u211a to \u211a",
+"excerpt": ""
+},
+{
+"idx": 163,
+"id": "mse-16887",
+"kind": "open",
+"difficulty": 57,
+"title": "Does the equation x\u2074+y\u2074+1 = z\u00b2 have a non-trivial solution?",
+"excerpt": ""
+}
+]

@@ -1,0 +1,101 @@
+{
+ "batch": "oeis17",
+ "results": [
+  {
+   "id": "OeisA261876.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for n>0 some x,y,w in [0,n], z in [1,n] with x^2+y^2+z^2+w^2=n and (5x^2+7y^2+9z^2)yz a square (Nat.sqrt test, no junk). y=0 settles every n that is a sum of three squares (Legendre; rivals already merged that reduction); doubling settles 4n from n. Open core: n = 7 mod 8 needs y,z>0, a genuine Sun four-square conjecture; no ternary-form route (families like x=2y,z=y only give 6y^2+w^2). My check: all n = 7 mod 8 below 6000 have a representation, minimum count 1 (7,23,647,863). No quirk, no counterexample. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA262403.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for n>4 some 2<=k<m<=n-1 with pi(T(n)) = pi(T(k))+pi(T(m)); definition matches OEIS exactly (no junk, ranges right). Exact additive relation among prime-counting values: Sun-type open conjecture, no known method. Heuristic mean count is about (pi/2) ln n, so a far counterexample is conceivable but would sit beyond n=10^5 where Lean cannot certify pi(T(n)) (sieve of 5*10^9+). My check to n=4000: no zero. Rivals already reduced and proved the finite range. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA262403.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for n>4, a(n)=1 iff n in {5,6,7,10,12,32,38,445,727}. I recomputed the formal a(n) to n=4000: the set of n with a(n)=1 is exactly this list and a(n)>0 throughout, so no formalization mismatch. Forward direction needs a(n)>=2 for every n>727, strictly harder than conjecture_1 (open, Sun). A far counterexample (mean count ~1.57 ln n) could not be certified in the kernel. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA262446.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for n>3 some 1<=k<m<n with b(n)=b(k)+b(m), b(j)=pi(T(j)+1); matches OEIS, no junk. Same exact prime-counting additive problem as A262403; rivals merged R1 (finite range to 3000 proved, n>3000 is the open core). My check to 4000: no zero. No analytic method gives exact hits. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA262446.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for n>3, a(n)=1 iff n in {4,6,11,21,54,253,325}. Recomputed formal a(n) to 4000: singleton set is exactly the list (no mismatch). Needs a(n)>=2 for all n>325, harder than conjecture_1; rivals hold the proved backward direction, open core remains. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA262781.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for n>6 some x in [0,n], 1<=y<=z<=n, y or z prime, x^2+phi(y^2)+phi(z^2)=n (ranges do not truncate). C count to n=300000: zeros only at n=0,1,2,6; minimum count per dyadic block grows 2,2,3,4,6,7,9,16,21, so no counterexample in sight. Proof would need a square plus p(p-1) plus z*phi(z) representation for all n: binary-Goldbach-strength, no known method. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA262781.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for ALL n (no hypothesis), a(n)=1 iff n in the 18 listed values. n=0,1,2 give a=0 (consistent), a(3)=1. My count to 300000: a(n)=1 exactly on the listed 18 values, a(n)>=2 otherwise except zeros at 0,1,2,6; minimum grows (21 near 263609). So no mismatch and no disproof; proof needs a(n)>=2 for all n>649, open like conjecture_1.",
+   "points": 36
+  },
+  {
+   "id": "OeisA262813.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for n>0 some x,y>=0, z>=1 with x^3+y^2+T(z)=n. Equivalent: some cube x^3<=n with 8(n-x^3)+1 = u^2+2v^2, u>=3: a cube plus a norm form, not reachable by known methods (cf. cube plus two squares). numpy check to 3*10^6: no zero; block minima 2,2,3,3,2,4,8,12,14,18,27,31 (growth ~n^(1/3)). No quirk. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA262813.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for n>0, a(n)=1 iff n in {1,9,21,35,98,152,306}. My count to 3*10^6: singleton set is exactly this list, counts grow afterwards. No mismatch, no counterexample; proof needs a(n)>=2 for all n>306, harder than conjecture_1. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA262824.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: every n is w^2+x^3+2y^3+z^4 over naturals (pure existence, no quirk). Verified here for all n<=2*10^7 (w<200 always suffices). Mixed-power representation with exponent sum 17/12; no circle-method or form-theoretic route to ALL n, and no local obstruction to exploit for a disproof. Open (Sun).",
+   "points": 36
+  },
+  {
+   "id": "OeisA280831.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: every n is x^2+y^2+z^2+w^2 with IsSquare(x^4+1680 y^3 z). y=0 or z=0 handles sums of three squares, doubling handles 4n, so the core is n = 7 mod 8 with y,z>0: Sun 1680-conjecture (prize problem, open, verified very far by others). My check for n = 7 mod 8 below 6000: always representable, counts stay tiny (1 at 5999; heuristic growth n^(1/4)). Families like z=105 y s^2 (Pythagorean) are not complete. No quirk. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA280864.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Formal: the unique greedy sequence (a0=1,a1=2; next = least unused c divisible by primes new at the previous term and coprime to primes shared by the last two) is onto the positives. Existence/uniqueness fine, no quirk. With N_n = new primes at n: c eligible iff N_{n-1} subset P(c) and P(c) disjoint from N_{n-2}. A least missing k forces, for all large n, N_{n-1} not in P(k) or N_{n-2} meets P(k); refuting that needs control of the prime-set dynamics that I could not get (no EKG-style monotone argument). Sloane open conjecture since 2017; rivals hold R1 and only a conditional density result. Open.",
+   "points": 36
+  }
+ ]
+}

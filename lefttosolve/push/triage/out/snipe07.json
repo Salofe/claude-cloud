@@ -1,0 +1,53 @@
+{
+ "batch": "snipe07",
+ "results": [
+  {
+   "id": "mo-160695",
+   "verdict": "prove",
+   "feasibility": 3,
+   "confidence": 8,
+   "flag_risk": "medium",
+   "plan": "True for every finite k, but a 700+ line build. (1) finrank of degree-r binary forms = r+1 (not in Mathlib; homogeneousSubmodule_eq_finsupp_supported). (2) gcd factorisation x=g*y in the UFD MvPolynomial: #nonzero solutions = (q-1)*sum_e N_e*#Map_(r-e); needs own lemma: factors of homogeneous polys are homogeneous. (3) N_e=(q^(e+1)-1)/(q-1), coefficientwise. (4) negation: d=1,n=3: A_r=1 and (2)+(3) give (1-1/q)B_r=(1-t)(1-qt), t=q^-3, r>=2; difference = t(1-q^2)/(1-q^2 t), nonzero constant, not O(q^(-3r)). (2) brute-force checked q=2,3."
+  },
+  {
+   "id": "mo-166286",
+   "verdict": "prove",
+   "feasibility": 5,
+   "confidence": 9,
+   "flag_risk": "medium",
+   "plan": "(A) natDegree(minpoly Z a)=n and Polynomial.discr = discr K iff Z[a]=O_K; (B) search wrapper. Key lemma: discr(minpoly Z a) = Algebra.discr Z (a^i), via resultant_deriv, resultant_map_map, resultant_eq_prod_eval over the algebraic closure, norm_eq_prod_embeddings, discr_powerBasis_eq_norm, trace_localization. Then discr_of_matrix_vecMul: discr(a^i)=det(P)^2 discr K, det^2=1, is_basis_iff_det gives span=top; converse by PowerBasis.ofAdjoinEqTop' and NumberField.discr_eq_discr. All lemma names grepped. 250-400 lines. Plan file written."
+  },
+  {
+   "id": "mo-178695",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "flag_risk": "medium",
+   "plan": "Clauses 1, 2a, 3 are provable (commutation and norm equality follow from exchange by C*-identity arguments), but clause 2b is the Morita theorem B = K(E_A): needs the C*-algebra of adjointable operators on a Hilbert module and injective *-homs being isometric, absent from Mathlib. No quirk found that makes it false."
+  },
+  {
+   "id": "mo-181336",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 5,
+   "flag_risk": "medium",
+   "plan": "Clauses 2 and 3 are easy (lift f to f tensor uniform; one-vertex gadget), but IteratedExpansion asks for an explicit one-sided expander family from unsquared iterated zig-zag with a fixed gadget: research-level and its truth is doubtful (RVW bound tends to 1, gap shrinks unless B kills the cross term); neither proof nor disproof in reach."
+  },
+  {
+   "id": "mo-381139",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "flag_risk": "low",
+   "plan": "Needs a nontrivial covering from a CW complex onto a non-Hausdorff space (e.g. punctured plane mod (x,y)->(2x,y/2)) plus non-homotopy-equivalence to any CW complex; Mathlib has CWComplex instances only for discrete spaces. Far out of reach."
+  },
+  {
+   "id": "mo-386516",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 6,
+   "flag_risk": "low",
+   "plan": "Any rigid proper complete inclusion forces rigid atomless fibres (finitely or countably generated extensions always admit a swap automorphism over A), so a witness needs a rigid complete atomless Boolean algebra (McAloon/Shelah-type construction), absent from Mathlib."
+  }
+ ]
+}

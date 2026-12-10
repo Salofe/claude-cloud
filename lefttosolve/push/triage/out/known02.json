@@ -1,0 +1,133 @@
+{
+ "batch": "known02",
+ "results": [
+  {
+   "id": "KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every r>=3 some field F:Type with 2!=0 has IsGreatest (anisotropicDims F) (2^r+1). Definitions are genuine (anisotropic nondegenerate forms on Fin n -> F; no junk value). This is Vishik's theorem; the only known proof uses algebraic cobordism, symmetric operations and generic-point field towers, none of which Mathlib has. No finite or elementary route. No recorded failures.",
+   "points": 19
+  },
+  {
+   "id": "Kourovka.1.74.kourovka_1_74.variants.tarski_monster",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: a group G:Type that is infinite, has every nontrivial proper subgroup of prime order p, and carries a non-discrete Hausdorff group topology. No quirk: an infinite group always has nontrivial proper subgroups, so a real Tarski monster is required (Olshanskii, hundreds of pages of small-cancellation theory), plus Klyachko-Olshanskii-Osin topologizability. Not reachable.",
+   "points": 15
+  },
+  {
+   "id": "TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: one constant C with totalChromaticNumber G <= maxDegree G + C for all finite graphs (totalChromaticNumber = Nat sInf of n with a Fin n total colouring; the set is never empty, so no junk). Elementary methods give only Delta+O(sqrt Delta)-type or 2Delta+1 bounds; a constant needs the Molloy-Reed probabilistic proof (iterated Local Lemma, 40 pages). Not reachable in Lean in days, let alone hours.",
+   "points": 29
+  },
+  {
+   "id": "Erdos210.erdos_210.variants.green_tao",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: eventually n <= 2*f n, f n = min number of ordinary lines over non-collinear n-point Finsets of the plane (ordinaryLines is a deduplicated Finset of lines with exactly 2 points; genuine). This is the Green-Tao theorem, via their structure theorem for sets with few ordinary lines (cubic curves, 60 pages). Elementary methods stop at Kelly-Moser 3n/7 and Csima-Sawyer 6n/13. Skip.",
+   "points": 19
+  },
+  {
+   "id": "Erdos210.erdos_210.variants.green_tao_odd",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: eventually, for odd n, 3*(n/4) <= f n (natural division; same f as above). Green-Tao Theorem 2.2, same deep structure theorem as the n/2 bound. No quirk (f is the true minimum for n>=3). Skip.",
+   "points": 19
+  },
+  {
+   "id": "Erdos325.erdos_325.variants.wooley",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: x^0.91709477 = O(number of n<=x that are a^3+b^3+c^3 with a,b,c natural). Genuine definition (ncard of a finite set). Elementary diminishing-ranges counting gives exponents well below 0.9; 0.917 needs Wooley's smooth Weyl sum mean-value estimates. Skip.",
+   "points": 13
+  },
+  {
+   "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "limitPointSet = cluster points of primeGap n / log n along atTop (primeGap = p_{n+1}-p_n; log 0, log 1 junk irrelevant at atTop). Claim: for monotone nonnegative beta : Fin 9 -> R some beta j - beta i (i<j) is a limit point. Constant beta already forces 0 in S (Goldston-Pintz-Yildirim); general case is the Maynard sieve plus Erdos-Rankin construction. Skip.",
+   "points": 15
+  },
+  {
+   "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard_measure",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "limitPointSet = cluster points of primeGap n / log n along atTop (primeGap = p_{n+1}-p_n; log 0, log 1 junk irrelevant at atTop). Claim: for every eps, eventually volume(S cap [0,T]) >= (1-eps)T/8. Corollary of Banks-Freiberg-Maynard (Maynard-Tao sieve); no elementary route to any positive proportion. Skip.",
+   "points": 15
+  },
+  {
+   "id": "Erdos5.erdos_5.variants.hildebrand_maier_measure",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "limitPointSet = cluster points of primeGap n / log n along atTop (primeGap = p_{n+1}-p_n; log 0, log 1 junk irrelevant at atTop). Claim: some c>0 with volume(S cap [0,T]) >= cT eventually. Hildebrand-Maier (Maier matrix method plus sieve upper bounds); even positive measure (Erdos-Ricci) needs Brun-type sieve bounds for prime pairs that Mathlib lacks. Skip.",
+   "points": 15
+  },
+  {
+   "id": "Erdos5.erdos_5.variants.merikoski",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "limitPointSet = cluster points of primeGap n / log n along atTop (primeGap = p_{n+1}-p_n; log 0, log 1 junk irrelevant at atTop). Claim: for any monotone beta : Fin 4 -> R some difference beta j - beta i is a limit point. Constant beta forces 0 in S (GPY), so no shortcut; full result is Merikoski 2020 (Maynard sieve with refined Chen-type inputs). Skip.",
+   "points": 15
+  },
+  {
+   "id": "Erdos5.erdos_5.variants.merikoski_bounded_gaps",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "limitPointSet = cluster points of primeGap n / log n along atTop (primeGap = p_{n+1}-p_n; log 0, log 1 junk irrelevant at atTop). Claim: exists C>=0 with S cap [T,T+C] nonempty for all T>=0. Nothing elementary forces normalized gaps to land in a given window (they can jump over it); needs Merikoski Corollary 3. Skip.",
+   "points": 15
+  },
+  {
+   "id": "Erdos5.erdos_5.variants.merikoski_measure",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "limitPointSet = cluster points of primeGap n / log n along atTop (primeGap = p_{n+1}-p_n; log 0, log 1 junk irrelevant at atTop). Claim: volume(S cap [0,T]) >= T/3 for all T>0. Merikoski Corollary 2; depends on the four-point theorem above. Skip.",
+   "points": 15
+  },
+  {
+   "id": "Erdos5.erdos_5.variants.pintz",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "limitPointSet = cluster points of primeGap n / log n along atTop (primeGap = p_{n+1}-p_n; log 0, log 1 junk irrelevant at atTop). Claim: some c>0 with [0,c] contained in S. Pintz 2016, built on Zhang/Maynard bounded gaps plus Polignac-number arguments. Skip.",
+   "points": 15
+  },
+  {
+   "id": "Erdos504.erdos_504.variants.sendov",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: for n>=3 and 2^(n-1)<N<=2^n, minimaxAngle N (sSup of alpha in [0,pi] such that every N-point Finset of C has 3 distinct points with angle >= alpha) equals (1-1/n)pi if N>2^(n-1)+2^(n-3), else (1-2/(2n-1))pi. Index shift from the Zbl statement checked; n=3 gives 108 deg (N=5) and 120 deg (N=6..8), correct. Ran a numpy local search for min-max angle (controls N=5,6 hit 108, 120): N=9,10,11 never went below the claimed 128.57/135 deg, so no disproof by explicit configuration. A proof needs Sendov's full 20-page lower bound for all n plus new constructions (the Erdos-Szekeres special cases alone took a 6500-line Lean file by others). Skip.",
+   "points": 12
+  },
+  {
+   "id": "Erdos507.erdos_507.variants.upper_cpz24",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists o -> 0 with alpha(n) = O(n^(-7/6) * n^(o n)), alpha = Heilbronn sup of min triangle area over non-collinear n-point sets in the closed unit disk (sInf/sSup are over nonempty bounded sets for n>=3, no junk). o -> 0 cannot absorb the gap to the trivial 1/n bound, so this is exactly the Cohen-Pohoata-Zakharov theorem (incidence lower bounds, high-low method). Skip.",
+   "points": 19
+  },
+  {
+   "id": "Erdos587.erdos_587.variants.nguyen_vu",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: constants O, O' > 0 with MaxNotSqSum N <= O' * N^(1/3) * (log N)^O eventually (MaxNotSqSum = computable Finset sup over subsets of [1,N] with no nonempty subset sum a square; genuine). Needs Nguyen-Vu's structure theorem for subset sums (long progressions, inverse Littlewood-Offord); earlier bounds N^(2/3), sqrt N are also non-elementary. Skip.",
+   "points": 19
+  }
+ ]
+}

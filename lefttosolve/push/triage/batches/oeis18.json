@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA281976.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Zhi-Wei Sun's Conjecture (A281976)",
+"excerpt": "Zhi-Wei Sun's Conjecture (A281976): Any integer n ≥ 0 can be written as x² + y² + z² + w² with x, y, z, w nonnegative integers and z ≤ w, such that both x and x + 24y are squares."
+},
+{
+"id": "OeisA303656.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Zhi-Wei Sun's Conjecture (A303656)",
+"excerpt": "Zhi-Wei Sun's Conjecture (A303656): Any integer n > 1 can be written as the sum of two squares, a power of 3, and a power of 5."
+},
+{
+"id": "OeisA308734.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Zhi-Wei Sun's Four-Square Conjecture (A308734)",
+"excerpt": "Zhi-Wei Sun's Four-Square Conjecture (A308734): Any integer n > 1 can be written as (2^a · 3^b)² + (2^c · 5^d)² + x² + y² for nonnegative integers a, b, c, d, x, y."
+},
+{
+"id": "OeisA34693.exists_k",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest number k such that kn + 1 is prime — exists k",
+"excerpt": "Conjecture: for every n > 1 there exists a number k < n such that nk + 1 is a prime."
+},
+{
+"id": "OeisA34694.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest prime ≡ 1 pmod n",
+"excerpt": "\"Conjecture: a(n) < n² for n > 1. - _Thomas Ordowski_, Dec 19 2016\""
+},
+{
+"id": "OeisA37274.home_prime_conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Home primes (OEIS A037274)",
+"excerpt": "Every integer at least two reaches a home prime."
+},
+{
+"id": "OeisA38552.mod_24_of_isA038552",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A038552 — mod 24 of isA038552",
+"excerpt": "All terms of A038552 are congruent to 19 (mod 24)."
+},
+{
+"id": "OeisA38771.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest composite c such that primorial(n) + c is prime — conjecture2",
+"excerpt": "All the terms in this sequence have exactly two prime factors. This conjecture is true for the first 133 terms. - [Dmitry Kamenetsky](https://oeis.org/wiki/User:Dmitry_Kamenetsky), Jan 06 2019"
+},
+{
+"id": "OeisA401006.eventually_prime",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Decimal concatenation of a cofactor and the largest prime factor",
+"excerpt": "If we start at n ≥ 2, and repeatedly apply the map k ↦ a(k), we will eventually reach a prime, which is then a fixed point. — [OEIS A401006](https://oeis.org/A401006)"
+},
+{
+"id": "OeisA41.noPowerPartitionNumber",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "No powers as partition numbers",
+"excerpt": "There are no partition numbers a(k) of the form x^m, with x,m integers >1. See comment by Zhi-Wei Sun (Dec 02 2013)."
+},
+{
+"id": "OeisA4290.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Least positive multiple of n in base 10 with digits 0 and 1",
+"excerpt": "It is known that a(10ᵏ - 1) = (10⁹ᵏ - 1) / 9 for all k. Is a(n) < a(10ᵏ - 1) for all n < 10ᵏ - 1? - David Radcliffe, Aug 01 2025"
+},
+{
+"id": "OeisA5132.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Recamán's sequence",
+"excerpt": "“I conjecture that every number eventually appears” — N. J. A. Sloane, [OEIS A005132](https://oeis.org/A005132). Sloane later added that he was no longer sure every number appears. The coverage questi"
+}
+]

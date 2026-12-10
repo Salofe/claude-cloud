@@ -1,0 +1,130 @@
+[
+{
+"id": "Hilbert5.hilbert_fifth_problem",
+"kind": "known",
+"source": "Hilbert's Problems",
+"difficulty": 61,
+"title": "Hilbert's fifth problem",
+"excerpt": "Hilbert's fifth problem (Gleason–Montgomery–Zippin, 1952): every Hausdorff topological group modeled on a finite-dimensional Euclidean space is continuously isomorphic to a real-analytic Lie group. Th"
+},
+{
+"id": "opg-what-is-the-largest-graph-of-positive-curvature",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 66,
+"title": "What is the largest graph of positive curvature?",
+"excerpt": ""
+},
+{
+"id": "Erdos142.erdos_142.variants.lower",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 71,
+"title": "Erdős Problem 142 — lower",
+"excerpt": "Show that rₖ(N) = oₖ(N / log N), where rₖ(N) the largest possible size of a subset of {1, …, N} that does not contain any non-trivial k-term arithmetic progression."
+},
+{
+"id": "opg-approximation-ratio-for-maximum-edge-disjoint-paths-problem",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "Approximation Ratio for Maximum Edge Disjoint Paths problem",
+"excerpt": ""
+},
+{
+"id": "opg-erdos-posa-property-for-long-directed-cycles",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "Erdős-Posa property for long directed cycles",
+"excerpt": ""
+},
+{
+"id": "opg-ptas-for-feedback-arc-set-in-tournaments",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "PTAS for feedback arc set in tournaments",
+"excerpt": ""
+},
+{
+"id": "opg-subgroup-formed-by-elements-of-order-dividing-n",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "Subgroup formed by elements of order dividing n",
+"excerpt": ""
+},
+{
+"id": "opg-textbf-convex-fair-partitions-of-convex-polygons",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 72,
+"title": "Convex 'Fair' Partitions Of Convex Polygons",
+"excerpt": ""
+},
+{
+"id": "PoincareConjecture.poincare_conjecture.variants.dimension_four",
+"kind": "known",
+"source": "Related to the Millennium Prize problems",
+"difficulty": 72,
+"title": "PoincareConjecture — dimension four",
+"excerpt": "The Generalized Poincaré Conjecture holds in dimension 4."
+},
+{
+"id": "PoincareConjecture.poincare_conjecture.variants.dimension_two",
+"kind": "known",
+"source": "Related to the Millennium Prize problems",
+"difficulty": 72,
+"title": "PoincareConjecture — dimension two",
+"excerpt": "The Generalized Poincaré Conjecture holds for surfaces."
+},
+{
+"id": "PoincareConjecture.poincare_conjecture.variants.smooth_for_three",
+"kind": "known",
+"source": "Related to the Millennium Prize problems",
+"difficulty": 72,
+"title": "PoincareConjecture — smooth for three",
+"excerpt": "A reformulation of the Millennium Problem in terms of smooth 3-folds."
+},
+{
+"id": "PoincareConjecture.poincare_conjecture.variants.dimension_ge_five",
+"kind": "known",
+"source": "Related to the Millennium Prize problems",
+"difficulty": 73,
+"title": "PoincareConjecture — dimension ge five",
+"excerpt": "The Generalized Poincaré Conjecture holds for dimensions at least 5."
+},
+{
+"id": "PoincareConjecture.poincare_conjecture.variants.smooth_implication",
+"kind": "known",
+"source": "Related to the Millennium Prize problems",
+"difficulty": 73,
+"title": "PoincareConjecture — smooth implication",
+"excerpt": "The smooth formulation of the Millennium Problem implies the general case. This follows from the fact that every topological 3-fold admits a smooth structure [mo296171]."
+},
+{
+"id": "PoincareConjecture.poincare_conjecture.variants.smooth_known_cases",
+"kind": "known",
+"source": "Related to the Millennium Prize problems",
+"difficulty": 73,
+"title": "PoincareConjecture — smooth known cases",
+"excerpt": "The smooth version of the Poincaré conjecture is known to hold in dimensions 1, 2, 3, 5, 6, 12, 56, 61. See [Wang2017]."
+},
+{
+"id": "opg-goldbergs-conjecture",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 78,
+"title": "Goldberg's conjecture",
+"excerpt": ""
+},
+{
+"id": "opg-rank-vs-genus",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 78,
+"title": "Rank vs. Genus",
+"excerpt": ""
+}
+]

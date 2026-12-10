@@ -1,0 +1,101 @@
+{
+ "batch": "oeis18",
+ "results": [
+  {
+   "id": "OeisA281976.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every n is x^2+y^2+z^2+w^2 with z<=w, x and x+24y squares (faithful, no junk). This is Sun's 24-conjecture ($2400 prize), open; wiki: no counterexample to 3*10^6 (Sun checked far beyond). No finite route, no known method for the polynomial side condition.",
+   "points": 36
+  },
+  {
+   "id": "OeisA303656.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every n>1 is a^2+b^2+3^c+5^d (faithful; c,d>=0). Sun's open conjecture ($3500 prize), verified by Sun to about 2*10^10. Only log^2 n shifts 3^c+5^d: no sieve or local-global argument; a counterexample is not expected.",
+   "points": 36
+  },
+  {
+   "id": "OeisA308734.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every n>1 is (2^a 3^b)^2+(2^c 5^d)^2+x^2+y^2 (faithful). Sun's open conjecture ($2500 prize). Root already reduced on main (R1, R1.H1 proved); the open tail is the conjecture itself (sparse offsets, wiki dead ends agree).",
+   "points": 44
+  },
+  {
+   "id": "OeisA34693.exists_k",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>1 -> exists k<n with n*k+1 prime (k=0 gives 1, not prime; no junk). Equivalent to least prime = 1 mod n being below n^2-n+1: far stronger than Linnik's bound and beyond GRH for all n. Open; no finite computation covers all n.",
+   "points": 44
+  },
+  {
+   "id": "OeisA34694.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: a(n)=sInf{p prime, n | p-1} < n^2 for n>1 (set nonempty by Dirichlet, so no junk). Ordowski's conjecture, stronger than Linnik and GRH bounds. Root reduced on main: R1.H1 (n<=10000) proved, R1.H2 tail is the open problem. Nothing left to win.",
+   "points": 44
+  },
+  {
+   "id": "OeisA37274.home_prime_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every n>=2 reaches a prime under iterated concatenation of prime factors (definition faithful: foldl decimalAppend 0 over primeFactorsList). HP(49) is unresolved after 119+ steps, so a proof is impossible by computation and a disproof would need a provably infinite orbit. Root reduced on main; core open.",
+   "points": 41
+  },
+  {
+   "id": "OeisA38552.mod_24_of_isA038552",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: if k is the largest squarefree m with class number of Q(sqrt(-m)) equal to n (MaximalFor), then k % 24 = 19. n=0 or classes with no field are vacuous, n=1 gives 163 = 19 mod 24: no quirk. For all n this needs control of the extremal discriminant for every class number (2 and 3 inert): open; a disproof would need a class-number table beyond Watkins (n<=100) certified in Lean. Mathlib has no class-number computation.",
+   "points": 36
+  },
+  {
+   "id": "OeisA38771.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: a(n)=least composite c with primorial(n)+c prime is semiprime for every n (a(0)=4, faithful). c must be coprime to the primorial, so it is semiprime iff a prime occurs among Q+c with c<p_(n+1)^3: an open existence statement for every n. Root and subtree reduced on main; finite indices to 160 already certified by others. Heuristically true, no counterexample.",
+   "points": 36
+  },
+  {
+   "id": "OeisA401006.eventually_prime",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal: for n>=2 iterating a(n)=concat(n/P, P), P=largest prime factor, hits a prime. Composites strictly increase (lt_a_of_not_prime), so no cycles: a disproof needs a provably prime-free infinite orbit (no invariant found mod 3, 9, 11 or for prime powers), a proof needs all n. Ran n<=3000 with sympy: all reach a prime quickly except 308, 432, 602, 1443, 1622, 2384, 2811, 2862 (still composite at 34-43 digits after 66-85 steps, 2 s cap). Open, home-prime type.",
+   "points": 36
+  },
+  {
+   "id": "OeisA41.noPowerPartitionNumber",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: no p(k) is x^m with x>1, m>1. Checked the definition: IsPerfectPower needs both base and exponent >1, so p(0)=p(1)=1 is NOT a counterexample (no quirk). This is Sun's open conjecture on partition numbers; no modular obstruction is known and no finite check suffices.",
+   "points": 41
+  },
+  {
+   "id": "OeisA4290.conjecture",
+   "verdict": "skip",
+   "feasibility": 2,
+   "confidence": 7,
+   "plan": "Claim: all k, n<10^k-1: a(n)<R_{9k} (a(0)=0, k=0 vacuous; no quirk). BFS for all n<=99999: least slack 9k-digits(a(n)) is 2 at 76923=(10^6-1)/13. For n=(10^h-1)/d: digits(a(n))=min_j[1+max_i(i+h(c_i-1))], c=digits of j*n; counterexample iff every j/d has a 9 in its first 9(D-1) decimals. Scanned all d<=2*10^5 with 2^a cofactors: slack 0 at d=103 (h=34) and d=139 (h=46) (a(n) has exactly 9k digits, still below R_9k), slack 1 at 4(10^13-1)/53, none negative. Barely true, no counterexample; a proof needs a 9*log10(n) digit bound for all n, no known method.",
+   "points": 41
+  },
+  {
+   "id": "OeisA5132.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: Recaman's sequence (faithful: subtract when step < current and the result is unseen, else add) is surjective. Open in both directions: 852655 is not known to appear after 10^230 terms, and no method shows a value is never hit. No quirk (a(0)=0 so 0 is covered).",
+   "points": 36
+  }
+ ]
+}

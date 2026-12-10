@@ -1,0 +1,117 @@
+{
+ "batch": "rest04",
+ "results": [
+  {
+   "id": "Erdos36.erdos_36",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: Tendsto (M N / N) atTop (nhds erdos_36.answer), answer := sorry placeholder. Definitions audited (Overlap, MaxOverlap as bounded iSup, M as sInf over balanced splittings of Icc 1 2N): faithful, no junk. The limit exists but its value is unknown (0.379005 <= c <= 0.3809268...); an explicit closed-form answer is required, so no admissible OMA.answer exists. Open.",
+   "points": 59
+  },
+  {
+   "id": "Jacobson.jacobson_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every R : Type, left Noetherian (IsNoetherianRing) and right Noetherian (IsNoetherian R^mop R), (iInf n, jacobson R ^ n) = 0. Checked parsing: the iInf body binds at precedence 60, so it is (iInf ...) = 0, not a Prop-valued iInf; n = 0 term is top, harmless. Faithful to the two-sided Jacobson conjecture, which is open (known: commutative, FBN, Krull dim 1; one-sided fails by Herstein). No quirk. Root already has reductions on main; their open leaf is the conjecture itself.",
+   "points": 68
+  },
+  {
+   "id": "Kaplansky.idempotent_conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: for every field K and torsion-free group G (Monoid.IsTorsionFree), an idempotent a of MonoidAlgebra K G is 0 or 1. Faithful; open. Only lead: the same file records a 2026 counterexample to direct finiteness (finite field of char 2, finitely generated G, ab = 1, ba != 1). Then e = ba is an idempotent with e != 1 and e != 0 (a e b = 1), so IF that group were torsion-free the conjecture would be disproved. The file states only FG (not torsion-free) and still tags idempotent as open, so the group presumably has torsion; I could not read the paper (repo not reachable). Even then a Lean construction of our own would be large. Zero-divisor counterexample gives no idempotent.",
+   "points": 89
+  },
+  {
+   "id": "LanderParkinSelfridge.lander_parkin_selfridge",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for all k, n, m > 0 and positive x : Fin n -> N, y : Fin m -> N with x i != y j for all i, j, equal k-th power sums force k <= n + m (repeats within a side allowed, counted with multiplicity). Faithful. k <= 4 is fine, but k >= 5 with n + m = 3 is Fermat and with 4 terms (5,1,3), (5,2,2) is open; a disproof needs a new equal-power-sum solution with fewer than k terms, none known after decades of distributed search (best: (4,1,3), (5,1,4), (6,3,3), (8,3,5), (8,4,4) all have n + m >= k). Open both ways.",
+   "points": 77
+  },
+  {
+   "id": "LeinsterGroup.infinitely_many_leinster_groups",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: no n bounds the order of all finite groups G : Type with sum over normal subgroups of |H| = 2|G|. Faithful; open. Tried to find a parametric family: condition is sum over proper normal N of 1/[G:N] = 1; D(G) = sum|N|/|G| is multiplicative on centrally coprime direct products, D(S) = 1 + 1/|S| for nonabelian simple S, D(V x| H) = D(H) + 1/|G| for a faithful irreducible module V (so a monolithic group is never Leinster). Every family (S x C_m, D_2p x C_m, (V1+..+Vk) x| H giving prod(1 + 1/|Vi|) = 1 + 2|H| - sigma_n(H)) reduces to a sporadic abundancy equation like sigma(m)/m = 2s/(s+1); no identity yields infinitely many.",
+   "points": 54
+  },
+  {
+   "id": "LovaszConjecture.lovasz_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every finite connected vertex-transitive SimpleGraph on V : Type (automorphism group transitive) has a walk with IsHamiltonian (each vertex exactly once). Faithful, no junk (empty V excluded by Connected, one vertex uses the nil walk). Open since 1970; no counterexample is known (the five known vertex-transitive graphs without a Hamiltonian cycle all have Hamiltonian paths, small orders have been searched by others), so a computational disproof is not realistic; general proof unknown (special orders and the dense case only). Site frontier leaves are the open core.",
+   "points": 83
+  },
+  {
+   "id": "Mandelbrot.volume_frontier_multibrotSet_eq_zero",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every n : N, Lebesgue measure of frontier {c | orbit of 0 under z^n + c does not tend to cobounded} is 0. Checked n = 0 (set = univ, empty frontier) and n = 1 (set = {0}): true, no quirk. For n = 2 this is the open question whether the boundary of the Mandelbrot set has zero area (Hausdorff dimension 2 by Shishikura; area unknown), same for every n >= 2, so neither proof nor disproof is available. Open; needs holomorphic dynamics far beyond Mathlib.",
+   "points": 68
+  },
+  {
+   "id": "ReconstructionConjecture.edge_reconstruction_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: G, H on the same Fintype V, at least 4 edges in G, a bijection sigma of edge sets with G - e iso H - sigma e for all e, then G iso H. This is the multiset-deck form on equal vertex sets (isolated vertices included); the known counterexamples have 2 or 3 edges and are excluded. Faithful; Harary's edge reconstruction conjecture is open (known for m > n(n-1)/4 by Lovasz, 2^(m-1) > n! by Mueller, and small orders by computer). No finite computation or quirk.",
+   "points": 83
+  },
+  {
+   "id": "ReconstructionConjecture.reconstruction_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: V, W : Type finite, |V| >= 3, a bijection sigma : V equiv W with G - v iso H - sigma v for all v, then G iso H. Standard multiset-deck hypomorphism; the 2-vertex counterexample is excluded, infinite graphs excluded by Fintype. Faithful; the Kelly-Ulam conjecture is open (verified by computer only up to 13 vertices; trees, disconnected, regular graphs known). No counterexample search is realistic and no quirk.",
+   "points": 95
+  },
+  {
+   "id": "RiemannZetaValues.irrational_odd",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every n >= 1 there is an irrational real x with riemannZeta (2n+1 : C) = x, i.e. zeta(3), zeta(5), zeta(7), ... are all irrational. Faithful (cast to C, hn excludes the pole case). Only zeta(3) is known (Apery); zeta(5) alone is a famous open problem (Zudilin: one of zeta(5..11) irrational), so the universal statement is open and cannot be disproved either. No quirk.",
+   "points": 89
+  },
+  {
+   "id": "RudinsConjecture.rudins_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: Qmax N = O(sqrt N), where Qmax N = sSup of the number of squares among q n + a, n < N, over q, a >= 1 coprime, (q, a) != (1, 1). The set is nonempty and bounded by N, so sSup is genuine (no junk). Faithful. Lower bound sqrt(8N/3) from 24n + 1; best upper bounds are N^(2/3) (Bombieri-Granville-Pintz) and N^(3/5) (Bombieri-Zannier), both needing Faltings-type input absent from Mathlib; O(sqrt N) itself is open.",
+   "points": 63
+  },
+  {
+   "id": "RudinsConjecture.rudins_conjecture_unique",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Already solved: live record shows a merged disproof by another account (27 Nov, upstream PR 1906, 68 points). Nothing to do.",
+   "points": 68
+  },
+  {
+   "id": "Schinzel.schinzel_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for a Finset fs of integer polynomials, each of degree >= 1, irreducible, positive leading coefficient, and for every prime p some n : N with p dividing no f(n), the set {n : N | all |f(n)| prime} is infinite. Conditions audited: Finset removes repeats, constants and negative leading coefficients are excluded, the local condition is the standard no-fixed-prime-divisor one; only the empty family is trivial. Contains twin primes ({X, X+2}) and n^2+1, so it is open; no loophole for a disproof.",
+   "points": 104
+  },
+  {
+   "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: R regular local (Mathlib IsRegularLocalRing), M, N finite R-modules in the same universe, M tensor N of finite length, supportDim M + supportDim N = ringKrullDim R (WithBot ENat, so zero modules are excluded), then chi(M,N) = finsum (-1)^i length(Tor_i).toNat > 0. Finsum has finite support and lengths are finite under the hypotheses, so no junk. Faithful to Serre positivity, open for ramified mixed characteristic (Serre: equicharacteristic and unramified; Gabber: nonnegativity). Even the known cases need machinery Mathlib lacks.",
+   "points": 83
+  }
+ ]
+}

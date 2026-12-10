@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA153330.conjecture4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 54,
+"title": "Collatz step differences — conjecture4",
+"excerpt": "Conjecture 4 (Ya-Ping Lu, 2024): For an m that appears in the sequence, the ratio of the number of terms with value m to that of -m approaches 1 as n → ∞, for any |m| ∉ {1, 3, 6, 16}."
+},
+{
+"id": "OeisA237348.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 54,
+"title": "Ordered ways to write n = k + m with pₖ + 4 and p_(pₘ) + 4 both prime — conjecture 2",
+"excerpt": "In particular, we may take (N(1), N(2), …, N(10)) = (2, 11, 4, 15, 31, 4, 2, 77, 4, 7) in the conjecture."
+},
+{
+"id": "OeisA238281.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 54,
+"title": "Equal prime counts in adjacent intervals (kn, (k+1)n) and ((k+1)n, (k+2)n) — conjecture 3",
+"excerpt": "Conjecture (ii): For any integer n > 4, there is a positive integer k < pₙ such that all the three intervals (kn, (k+1)n), ((k+1)n, (k+2)n), ((k+2)n, (k+3)n) contain the same number of primes, i.e., π"
+},
+{
+"id": "OeisA262403.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 54,
+"title": "Additive decompositions of π(T(n)) — conjecture 4",
+"excerpt": "Conjecture (ii), second assertion: If ∑_(i=j)ᵏ (1)/(π(T(i))) and ∑_(r=s)^t (1)/(π(T(r))) with 1 < j ≤ k and j ≤ s ≤ t have the same fractional part but (j, k) ≠ (s, t), then j = 2, k = 5, and s = t = "
+},
+{
+"id": "OeisA38098.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 54,
+"title": "Number of primes < n³ — conjecture2",
+"excerpt": "Conjecture (ii): all the numbers π(n²)/n² (n = 1, 2, 3, …) are pairwise distinct. Moreover, we have π(n²)/n² > π((n+1)²)/(n+1)² for all n > 15646. - Zhi-Wei Sun, Oct 17 2015"
+},
+{
+"id": "OeisA38552.largestEven_lt_largestOdd_negFundDisc",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 54,
+"title": "Conjectures associated with A038552 — largestEven lt largestOdd negFundDisc",
+"excerpt": "For even class number n, let k be the largest odd number such that the quadratic field with discriminant -k has class number n, and let k' be the largest even such number, when they exist. Then k > k'"
+},
+{
+"id": "OeisA105020.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Array read by upward antidiagonals",
+"excerpt": "A \"Goldbach Conjecture\" for this sequence: when there are n terms between consecutive odd integers 2n+1 and 2n+3 for n > 0, at least one will be the product of 2 primes (not necessarily distinct). Exa"
+},
+{
+"id": "OeisA105210.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Conjectures associated with A105210",
+"excerpt": "This suggests that there may be infinitely many different (non-merging) sequences obtained by choosing different starting values."
+},
+{
+"id": "OeisA105210.conjecture_disjoint_starting_values",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Conjectures associated with A105210 — conjecture disjoint starting values",
+"excerpt": "Cormier and Selfridge found 5 starting values for which the sequences appear to not merge. The sequences were checked up to 10⁸."
+},
+{
+"id": "OeisA108866.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Numerator of ∑_(k=1)ⁿ 2ᵏ/k.",
+"excerpt": "Conjecture: for n > 3, numerator(-2/n + ∑_(k=1)ⁿ (2ᵏ)/(k)) == 0 (mod n²) if and only if n is prime."
+},
+{
+"id": "OeisA110475.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of symbols '' and '^' to write the canonical prime factorization of n",
+"excerpt": "It is conjectured that 1,2,3,4,5,6,7,9,11 are the only positive integers which cannot be represented as the sum of two elements of indices n such that a(n) = 1."
+},
+{
+"id": "OeisA113213.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest number m such that 2ⁿ - m and 2ⁿ + m are primes",
+"excerpt": "Conjecture: a(n) = O(n³). The source defines a(n) as the least m with 2ⁿ - m and 2ⁿ + m prime, so it implicitly asserts that such an m exists. Since a n = 0 when no such m exists, the existence of a p"
+}
+]

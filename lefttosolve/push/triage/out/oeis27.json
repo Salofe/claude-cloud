@@ -1,0 +1,101 @@
+{
+ "batch": "oeis27",
+ "results": [
+  {
+   "id": "OeisA217317.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: for n>4765516 a prime lies in (n^2, floor(n^2+(log2 n)^2)]. Faithful, no quirk. Unprovable (stronger than Legendre). Only route = counterexample. Cramer estimate P(fail at n)~n^-1.04, calibrated on the 3 known zeros 1165, 4292936, 4765516 (my C scan to 6e6 reproduces exactly these), gives ~0.2-0.3 further zeros per decade of n: probably false, but far out. OEIS: checked to n=5e10 (Greathouse). Next decade = 5e11 values of n with 128-bit Miller-Rabin, ~400 core-hours for ~25% chance. If a zero n were found the Lean disproof is easy (~1100 divisor witnesses, rational bound on logb, primeCounting monotone; ~150 lines).",
+   "points": 36
+  },
+  {
+   "id": "OeisA217785.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: for n>=2 some s in (n,12n^2) has P_n(s)=sum_{k<n}(k+1)s^k prime. Open (prime value of a polynomial for every n). Disproof route studied: if q is an odd prime with q(q-1) | n or n+1, then q | P_n(s) for every s not divisible by q (closed form (n s^(n+1)-(n+1)s^n+1)/(s-1)^2). This thins candidates, but the product of such q is at most ~n/2, so >=24n candidates stay. Expected prime count E(n) from local densities (q<300): minimum over n<=2600 is 5.3 at n=1806; b-file (n<=1000) has no violation, tightest is a(20)=4500<4800. Violation chance <1% per n, and a certificate at n=1806 (43k numbers of 13k digits, ~800 Fermat tests) exceeds 30 min.",
+   "points": 36
+  },
+  {
+   "id": "OeisA218585.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for n>1, n!=8 some x in [1,n/2] has x^2+x(n-x)+(n-x)^2 prime. Faithful, no quirk. Needs a prime value of the quadratic x^2-nx+n^2 in a window of length n/2 for every n: open (Bunyakovsky/Landau type in a short range). No local obstruction (only q=2,3 could block and do not). Others verified to 1e6; count grows like n/log n, so no counterexample route.",
+   "points": 36
+  },
+  {
+   "id": "OeisA218656.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for n>=1 some x in [1,n] has x^4+(2n+1-x)^4 prime. Faithful. Open: prime value of a quartic in a short range for every n. No local obstruction (checked q=2,3,5,17). My C check: no counterexample for n<=25000; count grows like n/(4 log n), so none expected later.",
+   "points": 36
+  },
+  {
+   "id": "OeisA219023.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: n>2732 implies some prime p<n with n^2-n+p and n^2+n-p both prime. Faithful (Nat subtraction harmless). Open: two simultaneous primes in short intervals for every n. My C check reproduces the 82 exceptions up to 2732 (last one 2732) and finds none in 2733..250000; counts grow like n/log^3 n, so no counterexample route and no proof route.",
+   "points": 36
+  },
+  {
+   "id": "OeisA219055.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: even n>8012 or odd n>15727 has a prime q with (2+n%2)q<n and q+6, p=n-(1+n%2)q, p-6 all prime. Faithful to OEIS (p>q encoded correctly). Open: Goldbach-type statement with two sexy-prime constraints for every n. My C check to 3e6: exceptions end exactly at 8012 (even) and 15727 (odd), none afterwards; counts grow like n/log^4 n.",
+   "points": 41
+  },
+  {
+   "id": "OeisA219838.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: n>1 implies some x in [1,n/2] with t=x(n-x) and t^2+t+1 prime. Faithful. Open: prime value of a quartic in x in a short range for every n. No local obstruction (q=3,7,13 block at most 4 residue classes, q=5 none). My C check: no counterexample for 2<=n<=60000; counts grow.",
+   "points": 36
+  },
+  {
+   "id": "OeisA223086.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: the forward orbit of 64 under Conway's permutation A006368 (2k->3k, 4k+1->3k+1, 4k-1->3k-1) is injective, i.e. never returns to 64. Faithful. This is the classical open question of infinite cycles of the amusical permutation (same status as the orbit of 8): no invariant or potential function is known, the 3/2 versus 3/4 growth argument is only heuristic. A finite computation cannot settle it (others excluded periods up to 5.9e8).",
+   "points": 38
+  },
+  {
+   "id": "OeisA227923.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: n>1 implies some x in [1,n) with 6x-1, 12x-1, 6(n-x)-1, 6(n-x)+1 all prime. Faithful. Implies infinitely many twin primes and Sophie Germain primes, so no proof. No local obstruction mod 5 or 7 (4 excluded classes each); verified by others to 3e5 and counts grow like n/log^4 n, so no counterexample.",
+   "points": 36
+  },
+  {
+   "id": "OeisA228425.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: n>1 implies some x in [1,n) with x(x+1)/2+(n-x)^2 prime (the Nat division is exact). Faithful. Open: prime value of the quadratic (3x^2+(1-4n)x+2n^2)/2 in a window of length n for every n. No local obstruction at 2 or 3. My C check: no failure for 2<=n<=300000; counts grow.",
+   "points": 36
+  },
+  {
+   "id": "OeisA228552.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: det of the n x n 0/1 matrix [i+j prime] is nonzero for all n>15 (a(n)=Nat.sqrt|det|). Faithful. By parity the matrix is bipartite apart from the (1,1) entry, so det = +-(Hankel determinant of c_k=[2k+1 prime])^2, using c_1..c_(2m-1) for n=2m and c_2..c_2m for n=2m+1. Nonvanishing of all Hankel determinants of the prime indicator has no known technique; a zero for large n is heuristically impossible (typical size grows super-exponentially), so no disproof either. Others checked n<=400.",
+   "points": 36
+  },
+  {
+   "id": "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "plan": "Claim: for every prime p=1 mod 4, (p-1)v_p(a(n))/n -> 1 with a(n)=Im prod_{k<=n}(1+ki). Faithful. In Z_p with r^2=-1: v_p(a(n))=v_p(u-v), u=prod(1+kr), v=prod(1-kr); v_p(u), v_p(v) are Legendre-type sums n/(p-1)+O(log n), so v_p(a(n))=min of them when they differ (lower bound always holds). When they coincide (a positive share of n) one needs an o(n) bound on the extra cancellation v_p(u/p^A - v/p^A); the size bound only gives O(n log n). That is a p-adic non-approximation statement for Pochhammer quotients (1-r)_n/(1+r)_n: open research, no elementary route found.",
+   "points": 26
+  }
+ ]
+}

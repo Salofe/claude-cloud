@@ -1,0 +1,101 @@
+{
+ "batch": "oeis01",
+ "results": [
+  {
+   "id": "OeisA113609.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: some q>=10^6 with q=p^a, q+2=r^b, a,b>=2 (q=1 is excluded by the bound; no junk). This is Pillai's equation x^a-y^b=2 in proper prime powers; the only known solution is 25,27. Existence needs a new solution (gaps of 2 between perfect powers are excluded far past the OEIS range); the negation needs Pillai for difference 2 (even x^2-2=y^n is unresolved). The site reduction R1 only restates it. Note: wiki failures API answered warming_up during the whole run, so recorded failures were not consulted for this batch.",
+   "points": 38
+  },
+  {
+   "id": "OeisA114362.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: zeta(2n)/zeta(n)^2 irrational for odd n>1. zeta(2n) is a rational multiple of pi^(2n), so this is irrationality of (zeta(n)/pi^n)^2, unknown even for n=3 (Apery gives only zeta(3) irrational). No quirk: riemannZeta at integers >=3 is the true real value and .re is harmless. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA1146.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: k>1 and k^4-1 | 2^k-1 imply k=2^(2^n), n>=2 (k=0,1 excluded; no truncation quirk). Easy parts: k even; 4|k (if k=2 mod 4 then k^2+1=5 mod 8 has a prime p=5 mod 8, 2 is a non-residue so 4|ord_p(2)|k); if k=2^s then 4s|2^s so s=2^n, n>=2. Open part: k is a power of 2. Each single condition has sporadic solutions (k^2+1: 8208, 649800, 1382400; k^2-1: 36, 456, 1296...), so no structural proof. Disproof needs a new common term: k+1 must be prime or a 2-pseudoprime, so a C sieve to 1e12 is about a core-hour, but the heuristic hit chance is a few percent. Not run.",
+   "points": 38
+  },
+  {
+   "id": "OeisA115366.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: #{k<=10^n : k^2+3k+1 prime}/#{primes<10^n} converges to L in [1.77,1.78]. This is Bateman-Horn for one quadratic polynomial; even infinitude of such primes is unknown. No disproof route either: sieve upper bounds lose a factor 2 and the heuristic constant sits inside the window. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA11545.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every n no integer lies in (pi*10^n, pi/arctan(10^-n)). The interval has length about (pi/3)*10^-n, so it says decimal digits n+1..2n of pi are never all 9 (n=0: interval (pi,4), fine; 10^n.cast is just 10^n, no quirk). A proof needs |pi-k/10^n| > c*10^(-2n) for all n, i.e. irrationality-measure-2 strength along denominators 10^n; best known exponent is about 7.1. It holds for all computed n (small n checked by hand), so there is no counterexample route. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA1157.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "plan": "For k>=2, 1 <= sigma_k(n)/n^k < zeta(2) < 2, so the floor is always 1 and the claim is exactly: n -> sigma_k(n)/n^k is injective for every k>=2 (false for k=1: 6, 28). One collision for one k would disprove it. Ran hash searches (mod 2^61-1 and mod 10^18+9, code validated on k=1): all n<=2e8 for k=2, all n<=1e8 for k=3..6; 47-smooth n<=1e16, 31-smooth n<=1e19 (k=3), 19-smooth n<=1e26 for k=2,3: no collision. No proof idea: the largest prime can divide sigma_k of smaller prime powers exactly as for k=1, only size heuristics differ. Open (Z.-W. Sun 2015).",
+   "points": 38
+  },
+  {
+   "id": "OeisA117545.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every n>=1 some k>0 has |Phi_k(n)| prime (n=1: k=2). For general n this asks for a prime among the cyclotomic values of every base (generalised unique/repunit primes): open. No disproof route: for perfect powers n=m^j, Phi_k(n)=Phi_(kj)(m) whenever rad(j)|k, and Aurifeuillian factorisations only hit K in one class mod 4s, so no base has all k covered algebraically.",
+   "points": 38
+  },
+  {
+   "id": "OeisA120424.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Claim: even terms have density 1/2. Derived the exact block structure: parities are OO E^r with r=v2(v-u) for each odd pair (u,v); next odd pair is (2v-m*J_(r+1), u+2v), m=(v-u)/2^r, J = Jacobsthal numbers. So the claim says the mean of r=v2(w_i) is 2 along one orbit of the 2-adic map (v,w) -> (3v-w, v-J_r*w/2^r). Numerics: 0.50028 at n=1e5, 0.49982 at n=2e5; terms grow like 2^(0.355n), no periodicity. This is a Collatz-type equidistribution statement for a single integer orbit; no known method. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA153330.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: liminf of the share of i<=n with collatzSteps(i+1)=collatzSteps(i) (both terminating) exceeds 1/2. Needs positive density of terminating Collatz starts (known: only x^0.84) plus fine statistics. Numerics: 0.365 (1e3), 0.450 (1e5), 0.496 (1e7), 0.504 (3e7), slowly rising, so the negation is not plausible either. Open.",
+   "points": 45
+  },
+  {
+   "id": "OeisA153330.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "With u odd steps and d halvings, 2^d = 3^u*n*Res(n), Res(n)=prod(1+1/(3x)) over odd iterates x. a(n)=1 with n>=2 forces Res(n+1)>=4/3 (case du=0, dd=1) or Res(n)>=3; the values 6, 16, 3 need similar residue ratios. So the claim has the strength of a uniform residue bound such as Roosendaal's residue conjecture (Res<=Res(993)=1.2531; my run to 3e7 gives max 1.253142 at n=1986), which is open: the induction over the Collatz tree has no monotone potential (doubling keeps Res, the potential 1+1/(2m) only handles 3m+1 steps). Checked to n=3e7: 1, 6, 16 occur once, 3 twice.",
+   "points": 38
+  },
+  {
+   "id": "OeisA153330.conjecture3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Same mechanism as conjecture2: a(n)=du+dd with 2^dd = 3^du*((n+1)/n)*Res(n+1)/Res(n). The values to exclude (2,4,7,9,11,12,14,17,19,22,27 and -1,-3,-6) correspond to residue ratios near 4/3, 3/2 etc. and need an unproved uniform bound on Collatz residues; the hypothesis a n = some v gives termination only. No counterexample for n<=3e7 (265 distinct values; the only ones with |v| not of the form 5x+8y are 1, 3, 6 at n=1, 4, 5, 2). Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA159829.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every k>=3 infinitely many primes n^k+m^k+1. No disproof: there is no local obstruction for any k (taking n=m divisible by any finite set of primes gives value 1 mod each; parity fine) and x^k+y^k+1 is irreducible. A proof is a Schinzel/Bunyakovsky-type result for a thin two-variable form of every degree k (only N^(2/k) values up to N), far beyond Heath-Brown's x^3+2y^3. Open.",
+   "points": 45
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+
+/-! ### From the list form to sums over `Fin` -/
+
+theorem ms9C_range_sum (f : ℕ → ℝ) : ((List.range 9).map f).sum = ∑ i : Fin 9, f i := by
+  simp [List.range_succ, Fin.sum_univ_succ]
+
+theorem ms9C_form (p y : List ℕ) (hc : ms9C_check p y = true) (t : Fin 10 → ℝ)
+    (ht : ∑ m, t m = 0) (par : Fin 9 → Fin 10)
+    (hpar : ∀ i : Fin 9, (par i : ℕ) = parentOf p ((i : ℕ) + 1)) :
+    0 ≤ ∑ i : Fin 9, (y.getD i 0 : ℝ) * (t i.succ * (t i.succ - t (par i))) ∧
+      (∑ i : Fin 9, (y.getD i 0 : ℝ) * (t i.succ * (t i.succ - t (par i))) = 0 → ∀ m, t m = 0) := by
+  simp only [ms9C_check, Bool.and_eq_true, Nat.ble_eq] at hc
+  obtain ⟨hpd, hlen⟩ := hc
+  set s : List ℝ := [t 1, t 2, t 3, t 4, t 5, t 6, t 7, t 8, t 9] with hs
+  have h0 : t 0 = -(t 1 + t 2 + t 3 + t 4 + t 5 + t 6 + t 7 + t 8 + t 9) := by
+    simp only [Fin.sum_univ_succ, Fin.sum_univ_zero] at ht
+    have : t 0 + (t 1 + (t 2 + (t 3 + (t 4 + (t 5 + (t 6 + (t 7 + (t 8 + t 9)))))))) = 0 := by
+      simpa using ht
+    linarith
+  have hT : ∀ q : Fin 10, ms9C_T q s = t q := by
+    intro q
+    fin_cases q <;> simp [ms9C_T, hs, h0] <;> try ring
+  have hg : ∀ i : Fin 9, s.getD i 0 = t i.succ := by
+    intro i
+    fin_cases i <;> rfl
+  have hF := ms9C_F_patU p y s
+  rw [ms9C_range_sum] at hF
+  have hF2 : ms9C_F (ms9C_patU p y) s =
+      2 * ∑ i : Fin 9, (y.getD i 0 : ℝ) * (t i.succ * (t i.succ - t (par i))) := by
+    rw [hF, Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    rw [hg i, ← hpar i, hT]
+    ring
+  have hlen' : s.length ≤ (ms9C_patU p y).length := by simpa [hs] using hlen
+  obtain ⟨hnn, hz⟩ := ms9C_pd_sound 9 _ hpd s hlen'
+  refine ⟨by linarith, fun h => ?_⟩
+  have hs0 := hz (by rw [hF2, h]; ring)
+  have h1 : ∀ i : Fin 9, t i.succ = 0 := fun i => by
+    rw [← hg i]
+    apply hs0
+    fin_cases i <;> simp [hs]
+  intro m
+  cases m using Fin.cases with
+  | zero =>
+    have e1 : t 1 = 0 := h1 0
+    have e2 : t 2 = 0 := h1 1
+    have e3 : t 3 = 0 := h1 2
+    have e4 : t 4 = 0 := h1 3
+    have e5 : t 5 = 0 := h1 4
+    have e6 : t 6 = 0 := h1 5
+    have e7 : t 7 = 0 := h1 6
+    have e8 : t 8 = 0 := h1 7
+    have e9 : t 9 = 0 := h1 8
+    rw [h0, e1, e2, e3, e4, e5, e6, e7, e8, e9]
+    norm_num
+  | succ i => exact h1 i
+
+theorem ms9C_gen_ok : ∀ p ∈ gen 9, ∃ y, ms9C_check p y = true := sorry
+
+theorem pattern_impossible (p : List ℕ) (hp : p ∈ gen 9) (x : Fin 10 → Fin 9 → ℝ)
+    (hsum : ∀ c, ∑ m, x m c = 0) (hne : ∃ m, x m ≠ 0)
+    (h : ∀ m : Fin 10, m ≠ 0 →
+      ∃ q : Fin 10, (q : ℕ) = parentOf p m ∧ dot (x m) (x m) ≤ dot (x m) (x q)) : False := by
+  obtain ⟨y, hy⟩ := ms9C_gen_ok p hp
+  choose par hpar hle using fun i : Fin 9 => h i.succ (Fin.succ_ne_zero i)
+  have hpar' : ∀ i : Fin 9, (par i : ℕ) = parentOf p ((i : ℕ) + 1) := fun i => by
+    rw [hpar i, Fin.val_succ]
+  let Q : Fin 9 → ℝ := fun c =>
+    ∑ i : Fin 9, (y.getD i 0 : ℝ) * (x i.succ c * (x i.succ c - x (par i) c))
+  have hQ : ∀ c, 0 ≤ Q c ∧ (Q c = 0 → ∀ m, x m c = 0) := fun c =>
+    ms9C_form p y hy (fun m => x m c) (hsum c) par hpar'
+  obtain ⟨m0, hm0⟩ := hne
+  obtain ⟨c0, hc0⟩ : ∃ c, x m0 c ≠ 0 := by
+    by_contra hcon
+    exact hm0 (funext fun c => by_contra fun hh => hcon ⟨c, hh⟩)
+  have hpos : 0 < Q c0 := lt_of_le_of_ne (hQ c0).1 (fun he => hc0 ((hQ c0).2 he.symm m0))
+  have htot : 0 < ∑ c, Q c :=
+    lt_of_lt_of_le hpos (Finset.single_le_sum (f := Q) (fun c _ => (hQ c).1) (Finset.mem_univ c0))
+  have hswap : ∑ c, Q c = ∑ i : Fin 9, (y.getD i 0 : ℝ) *
+      (dot (x i.succ) (x i.succ) - dot (x i.succ) (x (par i))) := by
+    simp only [Q, dot]
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro i _
+    rw [← Finset.sum_sub_distrib, Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro c _
+    ring
+  have hneg : ∑ i : Fin 9, (y.getD i 0 : ℝ) *
+      (dot (x i.succ) (x i.succ) - dot (x i.succ) (x (par i))) ≤ 0 := by
+    apply Finset.sum_nonpos
+    intro i _
+    exact mul_nonpos_of_nonneg_of_nonpos (Nat.cast_nonneg _) (by linarith [hle i])
+  linarith
+
+end OMA.Physics.MonostableSimplexNine

@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA262824.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Sums of a square and three weighted cubes — conjecture 4",
+"excerpt": "Conjecture (ii): Every nonnegative integer n can be written as w² + x³ + 2y³ + 6z⁴ for some nonnegative integers w, x, y, z."
+},
+{
+"id": "OeisA262824.conjecture_5",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Sums of a square and three weighted cubes — conjecture 5",
+"excerpt": "Conjecture (ii): Every nonnegative integer n can be written as 2w² + x³ + 4y³ + z⁴ for some nonnegative integers w, x, y, z."
+},
+{
+"id": "OeisA262880.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Sums of a triangular number and three weighted cubes — conjecture 1",
+"excerpt": "Conjecture (i): Any positive integer can be written as (w(w+1))/(2) + x³ + by³ + cz³ with w > 0 and x, y, z ≥ 0, provided that (b, c) ∈ {(1,2), (1,3), (1,4), (1,6), (2,2), (2,3), (2,4), (2,5), (2,6), "
+},
+{
+"id": "OeisA262880.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Sums of a triangular number and three weighted cubes — conjecture 2",
+"excerpt": "Conjecture (ii): For (b, c) ∈ {(3,4), (3,6), (4,8)}, every nonnegative integer n is of the form (w(w+1))/(2) + 2x³ + by³ + cz³ for some nonnegative integers w, x, y, z."
+},
+{
+"id": "OeisA34693.a_isBigO",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest number k such that kn + 1 is prime — a isBigO",
+"excerpt": "Conjecture: a(n) = O(log(n)log(log(n)))."
+},
+{
+"id": "OeisA34693.a_unbounded",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest number k such that kn + 1 is prime — a unbounded",
+"excerpt": "Counter-conjecture to a_isBigO: a(n) / (log n log log n) is unbounded."
+},
+{
+"id": "OeisA34693.exists_k_stronger",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest number k such that kn + 1 is prime — exists k stronger",
+"excerpt": "A stronger conjecture: for every n there exists a number k < 1 + n^(0.75) such that nk + 1 is a prime."
+},
+{
+"id": "OeisA38098.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of primes < n³ — conjecture1",
+"excerpt": "Conjecture (i): for any integer k > 2, the sequence π(nᵏ)/nᵏ (n = 2, 3, …) is strictly decreasing, where π(x) denotes the number of primes not exceeding x. - Zhi-Wei Sun, Oct 17 2015"
+},
+{
+"id": "OeisA38107.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of primes < n²",
+"excerpt": "Conjecture: all the numbers ∑_(i=j)ᵏ (1)/(a(i)) with 1 < j ≤ k have pairwise distinct fractional parts. - Zhi-Wei Sun, Sep 24 2015"
+},
+{
+"id": "OeisA38552.isA038552_eq_largestNegFundDisc",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Conjectures associated with A038552 — isA038552 eq largestNegFundDisc",
+"excerpt": "A038552 also gives the largest absolute value of negative fundamental discriminant for each class number."
+},
+{
+"id": "OeisA38771.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest composite c such that primorial(n) + c is prime — conjecture1",
+"excerpt": "Conjecture: liminf_(n → ∞) (a(n))/(pₙ₊₁²) = 1 < limsup_(n → ∞) (a(n))/(pₙ₊₁²) = 2. - Charles R Greathouse IV and Thomas Ordowski, Apr 24 2015"
+},
+{
+"id": "OeisA40.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Conjecture from Thomas Ordowski (2023)",
+"excerpt": "Conjecture from Thomas Ordowski (2023): log log a(n+1) - log log a(n) < 1/n for n > 0."
+}
+]

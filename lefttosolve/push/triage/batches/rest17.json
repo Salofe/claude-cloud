@@ -1,0 +1,98 @@
+[
+{
+"id": "Erdos1074.erdos_1074.variants.EHSNumbers_one",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 1074 — EHSNumbers one",
+"excerpt": "Regarding the first question, Hardy and Subbarao computed all EHS numbers up to 2¹⁰, and write \"...if this trend conditions we expect [the limit] to be around 0.5, if it exists. The frequency with whi"
+},
+{
+"id": "Arxiv.math.0608009.dixmier_conjecture.variants.dimension_two",
+"kind": "open",
+"source": "arXiv papers",
+"difficulty": 46,
+"title": "The Dixmier Conjecture — dimension two",
+"excerpt": "The Dixmier Conjecture in dimension 2 (DC₂) is open. It implies Keller's two-variable Jacobian conjecture JC₂ [BCW82]. It is implied by JC₄ ([AvdE07], Theorem 7), but JC₄ and PC₂ are false ([Alp26], ["
+},
+{
+"id": "Erdos102.erdos_102.variants.five",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 46,
+"title": "Erdős Problem 102 — five",
+"excerpt": "It is not known whether h_c(n) ≥ 5 for all sufficiently large n."
+},
+{
+"id": "Green100.green_100.variants.higman_isHyperlinear",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 46,
+"title": "Ben Green's Open Problem 100 — higman isHyperlinear",
+"excerpt": "Is the Higman group hyperlinear? [Gr24] notes that the Higman group is not known to be either hyperlinear or sofic."
+},
+{
+"id": "Green100.green_100.variants.higman_isSofic",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 46,
+"title": "Ben Green's Open Problem 100 — higman isSofic",
+"excerpt": "Is the Higman group sofic? [Gr24] notes that the Higman group is not known to be either hyperlinear or sofic."
+},
+{
+"id": "Green72.green_72.variants.eventually",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 46,
+"title": "Ben Green's Open Problem 72 — eventually",
+"excerpt": "Is 2N attained for all sufficiently large N? This is not the negation of green₇2. Negating that one gives ∃^f N where this asks ∀^f N, so both can be answered False if the behaviour oscillates. Green "
+},
+{
+"id": "KaplanskyUInvariant.u_invariant_values",
+"kind": "open",
+"source": "Papers",
+"difficulty": 46,
+"title": "The values of the u-invariant",
+"excerpt": "The values of the u-invariant, stated as in [MerkurjevParimala2025, §5.1]: which integers are u-invariants of fields (of characteristic not 2)? The question goes back to [Kaplansky1953], who conjectur"
+},
+{
+"id": "KaplanskyUInvariant.u_invariant_values.variants.fifteen",
+"kind": "open",
+"source": "Papers",
+"difficulty": 46,
+"title": "Kaplansky's problem on the values of the u-invariant — fifteen",
+"excerpt": "The smallest open case of the form 2^r - 1: is there a field of u-invariant 15?"
+},
+{
+"id": "KaplanskyUInvariant.u_invariant_values.variants.odd",
+"kind": "open",
+"source": "Papers",
+"difficulty": 46,
+"title": "Kaplansky's problem on the values of the u-invariant — odd",
+"excerpt": "The expectation recorded in [MerkurjevParimala2025, §5.1]: every odd integer ≥ 9 is a u-invariant. By u_invariant_values.variants.karpenko this is open exactly for the integers 2^r - 1 and 2^r - 3 wit"
+},
+{
+"id": "KaplanskyUInvariant.u_invariant_values.variants.thirteen",
+"kind": "open",
+"source": "Papers",
+"difficulty": 46,
+"title": "Kaplansky's problem on the values of the u-invariant — thirteen",
+"excerpt": "The smallest open case of the form 2^r - 3: is there a field of u-invariant 13?"
+},
+{
+"id": "Erdos506.erdos_506.variants.small_n",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 38,
+"title": "Erdős Problem 506 — small n",
+"excerpt": "The problem appears to remain open for small n: Elliott's answer is established only for n > 393, so the minimum number of circles determined by n points, not all on a line and not all on a circle, is"
+},
+{
+"id": "Erdos1160.erdos_1160.variants.sum",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 37,
+"title": "Erdős Problem 1160 — sum",
+"excerpt": "Question 22.18 of [BNV07] suggests the even stronger conjecture ∑_(n<2^m)g(n) ≤ g(2^m) for all sufficiently large m (perhaps even as soon as m≥ 7). The sum is over 1≤ n<2^m."
+}
+]

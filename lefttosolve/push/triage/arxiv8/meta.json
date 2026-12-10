@@ -1,0 +1,483 @@
+{
+"arxiv-1803.11168": {
+"title": "Dual graded graphs and Bratteli diagrams of towers of groups",
+"excerpt": "In this paper I prove that when $r$ is one or prime, wreath products of a fixed group with the symmetric groups are the only $r$-dual tower of groups, and conjecture that this is the case for general values of $r$.\n\nAn $r$-dual tower of groups is a nested sequence of finite groups, like the symmetric groups, whose Bratteli diagram forms an $r$-dual graded graph. Miller and Reiner introduced a special case of these towers in order to study the Smith forms of the up and down maps in a differential poset. Agarwal and the author have also used these towers to compute critical groups of representations of groups appearing in the tower. In this paper I prove that when $r$ is one or prime, wreath p",
+"open_exact_title_prs": [
+[
+240108,
+"open",
+"cdev9",
+"2026-12-09"
+]
+]
+},
+"arxiv-1805.05736": {
+"title": "On invariants of Modular categories beyond modular data",
+"excerpt": "Whether or not the triple $(S,T,W)$ constitutes a complete invariant of modular categories remains an open question.\n\nWe study novel invariants of modular categories that are beyond the modular data, with an eye towards a simple set of complete invariants for modular categories. Our focus is on the $W$-matrix--the quantum invariant of a colored framed Whitehead link from the associated TQFT of a modular category. We prove that the $W$-matrix and the set of punctured $S$-matrices are strictly beyond the modular data $(S,T)$. Whether or not the triple $(S,T,W)$ constitutes a complete invariant of modular categories remains an open question.",
+"open_exact_title_prs": []
+},
+"arxiv-1807.04826": {
+"title": "The geometry and combinatorics of discrete line segment hypergraphs",
+"excerpt": "We conjecture that for $r \\ge 3$, the covering number $\u03c4(H)$ is at most $(r - 1)\u03bd(H)$, where $\u03bd(H)$ denotes the matching number of $H$.\n\nAn $r$-segment hypergraph $H$ is a hypergraph whose edges consist of $r$ consecutive integer points on line segments in $\\mathbb{R}^2$. In this paper, we bound the chromatic number $\u03c7(H)$ and covering number $\u03c4(H)$ of hypergraphs in this family, uncovering several interesting geometric properties in the process. We conjecture that for $r \\ge 3$, the covering number $\u03c4(H)$ is at most $(r - 1)\u03bd(H)$, where $\u03bd(H)$ denotes the matching number of $H$. We prove our conjecture in the case where $\u03bd(H) = 1$, and provide improved (in fact, optimal) bounds on $\u03c4(H)$ fo",
+"open_exact_title_prs": []
+},
+"arxiv-1809.08324": {
+"title": "Short directed cycles in bipartite digraphs",
+"excerpt": "More generally, we conjecture that for every integer $k\\ge 1$, and every pair of reals $\u03b1, \u03b2> 0$ with $k\u03b1+\u03b2>1$, if $G$ is a bipartite digraph with bipartition $(A,B)$, where every vertex in $A$ has out-degree at least $\u03b2|B|$, and every vertex in $B$ has out-degree at least $\u03b1|A|$, then $G$ has a directed cycle of length at most $2k$.\n\nThe Caccetta-H\u00e4ggkvist conjecture implies that for every integer $k\\ge 1$, if $G$ is a bipartite digraph, with $n$ vertices in each part, and every vertex has out-degree more than $n/(k+1)$, then $G$ has a directed cycle of length at most $2k$. If true this is best possible, and we prove this for $k = 1,2,3,4,6$ and all $k\\ge 224,539$. More generally, we conjec",
+"open_exact_title_prs": []
+},
+"arxiv-1811.12857": {
+"title": "Enumerating coloured partitions in 2 and 3 dimensions",
+"excerpt": "After reviewing known results for the case of ordinary partitions, we formulate a conjecture concerning a factorisation property of the generating function of coloured plane partitions that can be thought of as an orbifold analogue of a conjecture of Maulik et al., now a theorem, in three-dimensional Donaldson-Thomas theory.\n\nWe study generating functions of ordinary and plane partitions coloured by the action of a finite subgroup of the corresponding special linear group. After reviewing known results for the case of ordinary partitions, we formulate a conjecture concerning a factorisation property of the generating function of coloured plane partitions that can be thought of as an orbifold",
+"open_exact_title_prs": []
+},
+"arxiv-1901.05915": {
+"title": "Jacobian syzygies and plane curves with maximal global Tjurina numbers",
+"excerpt": "Moreover, we conjecture that such curves exist for any pair $(d,r)$, and that, in addition, they may be chosen to be line arrangements when $r\\leq d-2$.\n\nFirst we give a sharp upper bound for the cardinal $m$ of a minimal set of generators for the module of Jacobian syzygies of a complex projective reduced plane curve $C$. Next we discuss the sharpness of an upper bound, given by A. du Plessis and C.T.C. Wall, for the global Tjurina number of such a curve $C$, in terms of its degree $d$ and of the minimal degree $r\\leq d-1$ of a Jacobian syzygy. We give a homological characterization of the curves whose global Tjurina number equals the du Plessis-Wall upper bound, which implies in particular",
+"open_exact_title_prs": []
+},
+"arxiv-1904.09392": {
+"title": "Rational Approximations to Certain Algebraic Numbers",
+"excerpt": "W.M.Schmit[11] conjectured that for any$\\;\u03b8$ with deg$\\;\u03b8\\geq 3,$ there is no constant$\\;C=C(\u03b8)$ so that$\\;|p-q\u03b8|>Cq^{-1}$ for every rationa$\\;p/q.$ [12,p26] states that the computations of the first several thousand partial quotients for such numbers as$\\;\\sqrt[3]{2}$ and$\\;\\sqrt[3]{3}$ support the conjecture that the sequence of partial quotients is unbounded.\n\nW.M.Schmit[11] conjectured that for any$\\;\u03b8$ with deg$\\;\u03b8\\geq 3,$ there is no constant$\\;C=C(\u03b8)$ so that$\\;|p-q\u03b8|>Cq^{-1}$ for every rationa$\\;p/q.$ [12,p26] states that the computations of the first several thousand partial quotients for such numbers as$\\;\\sqrt[3]{2}$ and$\\;\\sqrt[3]{3}$ support the conjecture that the sequence of p",
+"open_exact_title_prs": []
+},
+"arxiv-1905.08683": {
+"title": "Computing Bounds on Product-Graph Pebbling Numbers",
+"excerpt": "While the conjecture has been verified for specific families of graphs, in general it remains open.\n\nGiven a distribution of pebbles to the vertices of a graph, a pebbling move removes two pebbles from a single vertex and places a single pebble on an adjacent vertex. The pebbling number $\u03c0(G)$ is the smallest number such that, for any distribution of $\u03c0(G)$ pebbles to the vertices of $G$ and choice of root vertex $r$ of $G$, there exists a sequence of pebbling moves that places a pebble on $r$. Computing $\u03c0(G)$ is provably difficult, and recent methods for bounding $\u03c0(G)$ have proved computationally intractable, even for moderately sized graphs. Graham conjectured that $\u03c0(G ~\\square~ H) \\leq",
+"open_exact_title_prs": []
+},
+"arxiv-1907.05379": {
+"title": "Analytic and Probabilistic Problems in Discrete Geometry",
+"excerpt": "We prove that the expectation of $L_n$ is asymptotically $\u03b1\\, n^{1/3}$, where $\u03b1$ is a constant between 1.5 and 3.5 -- we conjecture that the correct value is 3.\n\nThe thesis concentrates on two problems in discrete geometry, whose solutions are obtained by analytic, probabilistic and combinatoric tools. The first chapter deals with the strong polarization problem. This states that for any sequence $u_1,\\dots, u_n$ of norm 1 vectors in a real Hilbert space $\\mathscr H$, there exists a unit vector $v \\in \\mathscr H$, such that $$ \\sum \\frac{1}{\\langle u_i, v \\rangle^2} \\leq n^2. $$ The 2-dimensional case is proved by complex analytic methods. For the higher dimensional extremal cases, we prove",
+"open_exact_title_prs": []
+},
+"arxiv-1909.07141": {
+"title": "Disproportionate division",
+"excerpt": "We also offer a topological conjecture that implies that $2n-2$ cuts suffice in general, which would be optimal.\n\nWe study the disproportionate version of the classical cake-cutting problem: how efficiently can we divide a cake, here $[0,1]$, among $n$ agents with different demands $\u03b1_1, \u03b1_2, \\dots, \u03b1_n$ summing to $1$? When all the agents have equal demands of $\u03b1_1 = \u03b1_2 = \\dots = \u03b1_n = 1/n$, it is well-known that there exists a fair division with $n-1$ cuts, and this is optimal. For arbitrary demands on the other hand, folklore arguments from algebraic topology show that $O(n\\log n)$ cuts suffice, and this has been the state of the art for decades. Here, we improve the state of affairs in ",
+"open_exact_title_prs": []
+},
+"arxiv-1911.10590": {
+"title": "A proof of the Conjecture of Lehmer",
+"excerpt": "Whether Lehmer's number is the smallest Salem number remains open.\n\nThe Conjecture of Lehmer is proved to be true. The proof mainly relies upon: (i) the properties of the Parry Upper functions $f_{\\house\u03b1}(z)$ associated with the dynamical zeta functions $\u03b6_{\\house\u03b1}(z)$ of the R\u00e9nyi--Parry arithmetical dynamical systems ($\u03b2$-shift), for $\u03b1$ a reciprocal algebraic integer of house $\\house\u03b1$ greater than 1, (ii) the discovery of lenticuli of poles of $\u03b6_{\\house\u03b1}(z)$ which uniformly equidistribute at the limit on a limit \"lenticular\" arc of the unit circle, when $\\house\u03b1$ tends to $1^+$, giving rise to a continuous lenticular minorant ${\\rm M}_{r}(\\house\u03b1)$ of the Mahler measure ${\\rm M}(\u03b1)$,",
+"open_exact_title_prs": []
+},
+"arxiv-2001.08705": {
+"title": "The Eternal Game Chromatic Number of Random Graphs",
+"excerpt": "The upper bound applies for even $n$ and any other value of $p$ as well, but we conjecture in this case this upper bound is not sharp.\n\nThe eternal graph colouring problem, recently introduced by Klostermeyer and Mendoza, is a version of the graph colouring game, where two players take turns properly colouring a graph. In this note, we study the eternal game chromatic number of random graphs. We show that with high probability $\u03c7_{g}^{\\infty}(G_{n,p}) = (\\frac{p}{2} + o(1))n$ for odd $n$, and also for even $n$ when $p=\\frac{1}{k}$ for some $k \\in \\mathbb{N}$. The upper bound applies for even $n$ and any other value of $p$ as well, but we conjecture in this case this upper bound is not sharp.",
+"open_exact_title_prs": []
+},
+"arxiv-2003.11441": {
+"title": "A small collection of open problems",
+"excerpt": "This paper collects some problems that I have encountered during the years, have puzzled me and which, to the best of my knowledge, are still open.\n\nThis paper collects some problems that I have encountered during the years, have puzzled me and which, to the best of my knowledge, are still open. Most of them are well-known and have been first stated by other authors. In this sad season of lockdown, I modestly try to contribute to scientific interaction at a distance. Therefore all comments and exchange of information are most welcome.",
+"open_exact_title_prs": []
+},
+"arxiv-2005.09989": {
+"title": "Continuity of the Value Function for Deterministic Optimal Impulse Control with Terminal State Constraint",
+"excerpt": "The issue of whether the value function is characterized as the unique viscosity solution to this QVI is carefully addressed and the answer is left open challengingly.\n\nDeterministic optimal impulse control problem with terminal state constraint is considered. Due to the appearance of the terminal state constraint, the value function might be discontinuous in general. The main contribution of this paper is the introduction of an intrinsic condition under which the value function is continuous. Then by a Bellman dynamic programming method, the corresponding Hamilton-Jacobi-Bellman type quasi-variational inequality (QVI, for short) is derived for which the value function is a viscosity solutio",
+"open_exact_title_prs": [
+[
+140918,
+"open",
+"marcusbuffett",
+"2026-11-30"
+]
+]
+},
+"arxiv-2007.01490": {
+"title": "Poincar\u00e9 polynomials of a map and a relative Hilali conjecture",
+"excerpt": "In the final section we pose a question whether a \"Hilali\"-type inequality $HP^\u03c0_X(r_X) \\leqq P_X(r_X)$ holds for a rationally hyperbolic space $X$, provided the the homotopical Hilbert--Poincare series $HP^\u03c0_X(r_X)$ converges at the radius $r_X$ of convergence.\n\nIn this paper we introduce homological and homotopical Poincar\u00e9 polynomials $P_f(t)$ and $P^\u03c0_f(t)$ of a continuous map $f:X \\to Y$ such that if $f:X \\to Y$ is a constant map, or more generally, if $Y$ is contractible, then these Poincar\u00e9 polynomials are respectively equal to the usual homological and homotopical Poincar\u00e9 polynomials $P_X(t)$ and $P^\u03c0_X(t)$ of the source space $X$. Our relative Hilali conjecture $P^\u03c0_f(1) \\leqq P_f(",
+"open_exact_title_prs": []
+},
+"arxiv-2009.03418": {
+"title": "On a conjecture by Anthony Hill",
+"excerpt": "It became a conjecture that this number is minimum possible and, despite serious efforts, the conjecture is still widely open.\n\nIn the 1950's, English painter Anthony Hill described drawings of complete graphs $K_n$ in the plane having precisely $$H(n) = \\tfrac{1}{4}\\lfloor \\tfrac{n}{2}\\rfloor \\, \\lfloor \\tfrac{n-1}{2}\\rfloor \\, \\lfloor \\tfrac{n-2}{2}\\rfloor \\,\\lfloor \\tfrac{n-3}{2}\\rfloor$$ crossings. It became a conjecture that this number is minimum possible and, despite serious efforts, the conjecture is still widely open. Another way of drawing $K_n$ with the same number of crossings was found by Bla\u017eek and Koman in 1963. In this note we provide, for the first time, a very general const",
+"open_exact_title_prs": []
+},
+"arxiv-2010.15941": {
+"title": "A finiteness property of postcritically finite unicritical polynomials",
+"excerpt": "We conjecture that the same statement is true without the technical hypothesis.\n\nLet $k$ be a number field with algebraic closure $\\bar{k}$, and let $S$ be a finite set of places of $k$ containing all the archimedean ones. Fix $d\\geq 2$ and $\u03b1\\in \\bar{k}$ such that the map $z\\mapsto z^d+\u03b1$ is not postcritically finite. Assuming a technical hypothesis on $\u03b1$, we prove that there are only finitely many parameters $c\\in\\bar{k}$ for which $z\\mapsto z^d+c$ is postcritically finite and for which $c$ is $S$-integral relative to $(\u03b1)$. That is, in the moduli space of unicritical polynomials of degree d, there are only finitely many PCF $\\bar{k}$-rational points that are $((\u03b1),S)$-integral. We conjec",
+"open_exact_title_prs": []
+},
+"arxiv-2101.09718": {
+"title": "On the Density of Spoof Odd Perfect Numbers",
+"excerpt": "Furthermore, we find irregularities in the ending digits of integers $n\\in\\mathcal{S}$ and study aspects of its density, leading us to conjecture that the amount of numbers in $\\mathcal{S}$ below $k$ is $\\sim10 \\log(k)$.\n\nWe study the set $\\mathcal{S}$ of odd positive integers $n$ with the property ${2n}/{\u03c3(n)} - 1 = 1/x$, for positive integer $x$, i.e., the set that relates to odd perfect and odd \"spoof perfect\" numbers. As a consequence, we find that if $D=pq$ denotes a spoof odd perfect number other than Descartes' example, with pseudo-prime factor $p$, then $q>10^{12}$. Furthermore, we find irregularities in the ending digits of integers $n\\in\\mathcal{S}$ and study aspects of its density",
+"open_exact_title_prs": []
+},
+"arxiv-2103.13542": {
+"title": "Moments of the Hurwitz zeta function on the critical line",
+"excerpt": "We conjecture, in analogy with the Riemann zeta function, that $M_k(T;\u03b1) \\sim c_k(\u03b1) T (\\log T)^{k^2}$ .\n\nWe study the moments $M_k(T;\u03b1) = \\int_T^{2T} |\u03b6(s,\u03b1)|^{2k}\\,dt$ of the Hurwitz zeta function $\u03b6(s,\u03b1)$ on the critical line, $s = 1/2 + it$ with a rational shift $\u03b1\\in \\mathbb Q$. We conjecture, in analogy with the Riemann zeta function, that $M_k(T;\u03b1) \\sim c_k(\u03b1) T (\\log T)^{k^2}$ . Using heuristics from analytic number theory and random matrix theory, we conjecturally compute $c_k(\u03b1)$. In the process, we investigate moments of products of Dirichlet $L$-functions on the critical line. We prove our conjectures for the cases $k = 1,2$.",
+"open_exact_title_prs": []
+},
+"arxiv-2106.11416": {
+"title": "On the Number of Equilibria Balancing Newtonian Point Masses with a Central Force",
+"excerpt": "We conjecture that the maximum number of equilibria grows linearly with the number of point masses.\n\nWe consider the critical points (equilibria) of a planar potential generated by $n$ Newtonian point masses augmented with a quadratic term (such as arises from a centrifugal effect). Particular cases of this problem have been considered previously in studies of the circular restricted $n$-body problem. We show that the number of equilibria is finite for a generic set of parameters, and we establish estimates for the number of equilibria. We prove that the number of equilibria is bounded below by $n+1$, and we provide examples to show that this lower bound is sharp. We prove an upper bound on ",
+"open_exact_title_prs": []
+},
+"arxiv-2107.09272": {
+"title": "Left orderability, foliations, and transverse $(\u03c0_1,\\mathbb{R})$ structures for $3$-manifolds with sphere boundary",
+"excerpt": "(c) We conjecture that there always exists a resulting foliation of our process in $M - Int(B^{3})$ which can extend to a taut foliation in $M$.\n\nLet $M$ be a closed orientable irreducible $3$-manifold such that $\u03c0_1(M)$ is left orderable. (a) Let $M_0 = M - Int(B^{3})$, where $B^{3}$ is a compact $3$-ball in $M$. We have a process to produce a co-orientable Reebless foliation $\\mathcal{F}$ in $M_0$ such that: (1) $\\mathcal{F}$ has a transverse $(\u03c0_1(M),\\mathbb{R})$ structure, (2) there exists a simple closed curve in $M$ that is co-orientably transverse to $\\mathcal{F}$ and intersects every leaf of $\\mathcal{F}$. More specifically, given a pair $(<,\u0393)$ composed of a left-invariant order \"$<",
+"open_exact_title_prs": [
+[
+241819,
+"open",
+"bigdegenenergy",
+"2026-12-09"
+]
+]
+},
+"arxiv-2109.14488": {
+"title": "The structure of digraphs with excess one",
+"excerpt": "We conjecture that there are no digraphs with excess one for $d,k \\geq 2$ and in this paper we investigate the structure of minimal counterexamples to this conjecture.\n\nA digraph $G$ is \\emph{$k$-geodetic} if for any (not necessarily distinct) vertices $u,v$ there is at most one directed walk from $u$ to $v$ with length not exceeding $k$. The order of a $k$-geodetic digraph with minimum out-degree $d$ is bounded below by the directed Moore bound $M(d,k) = 1+d+d^2+\\dots +d^k$. The Moore bound can be met only in the trivial cases $d = 1$ and $k = 1$, so it is of interest to look for $k$-geodetic digraphs with out-degree $d$ and smallest possible order $M(d,k)+\u03b5$, where $\u03b5$ is the \\emph{excess}",
+"open_exact_title_prs": []
+},
+"arxiv-2112.02445": {
+"title": "Must the Spectrum of a Random Schr\u00f6dinger Operator Contain an Interval?",
+"excerpt": "We ask whether it is true that almost surely its spectrum contains an interval.\n\nWe consider Schr\u00f6dinger operators in $\\ell^2(\\mathbb{Z})$ whose potentials are given by independent (not necessarily identically distributed) random variables. We ask whether it is true that almost surely its spectrum contains an interval. We provide an affirmative answer in the case of random potentials given by a sum of a perturbatively small quasi-periodic potential with analytic sampling function and Diophantine frequency vector and a term of Anderson type, given by independent identically distributed random variables. The proof proceeds by extending a result about the presence of ground states for atypical ",
+"open_exact_title_prs": [
+[
+157072,
+"open",
+"oddscope11",
+"2026-11-30"
+]
+]
+},
+"arxiv-2203.16658": {
+"title": "On Sequences in Cyclic Groups with Distinct Partial Sums",
+"excerpt": "This represents progress on a variety of questions and conjectures in the literature concerning the sequenceability of subsets of abelian groups, which we combine and summarize into the conjecture that if a subset of an abelian group does not contain 0 then it is sequenceable.\n\nA subset of an abelian group is {\\em sequenceable} if there is an ordering $(x_1, \\ldots, x_k)$ of its elements such that the partial sums $(y_0, y_1, \\ldots, y_k)$, given by $y_0 = 0$ and $y_i = \\sum_{j=1}^i x_i$ for $1 \\leq i \\leq k$, are distinct, with the possible exception that we may have $y_k = y_0 = 0$. We demonstrate the sequenceability of subsets of size $k$ of $\\mathbb{Z}_n \\setminus \\{ 0 \\}$ when $n = mt$ ",
+"open_exact_title_prs": []
+},
+"arxiv-2206.06167": {
+"title": "The ISS framework for time-delay systems: a survey",
+"excerpt": "We finally provide a list of questions which remain open until now.\n\nAt the occasion of Eduardo D. Sontag's 70 th birthday, we provide here an overview of the tools available to study input-to-state stability (ISS) and related notions for time-delay systems. After a hopefully pedagogical presentation of the main differences with respect to the finite-dimensional theory, we review basic stability concepts for input-free time-delay systems, as well as instruments to guarantee them in practice, including the Lyapunov-Krasosvkii, Lyapunov-Razumikhin, and Halanay approaches. We then consider the influence of inputs through the notions of ISS, integral ISS, and input-to-output stability and provid",
+"open_exact_title_prs": []
+},
+"arxiv-2208.09939": {
+"title": "The minimal number of critical points of a smooth function on a closed manifold and the ball category",
+"excerpt": "We conjecture that every isolated critical point of a smooth function admits a cylindrical ball neighborhood.\n\nIntroduced by Seifert and Threlfall, cylindrical neighborhoods of isolated critical points of smooth functions is an essential tool in the Lusternik- Schnirelmann theory. We conjecture that every isolated critical point of a smooth function admits a cylindrical ball neighborhood. We show that the conjecture is true for cone-like critical points, Cornea reasonable critical points, and critical points that satisfy the Rothe H hypothesis. In particular, the conjecture holds true at least for those critical points that are not infinitely degenerate. If, contrary to the assertion of the ",
+"open_exact_title_prs": []
+},
+"arxiv-2210.10159": {
+"title": "Note on the density of ISE and a related diffusion",
+"excerpt": "We conjecture that $f_{ISE}$ can be represented as a second-order diffusion of the form $$df'_{ISE}(t) = \\sqrt{2f_{ISE}(t)}\\, dB_t + g\\left(f'_{ISE}(t), f_{ISE}(t),\\int_{-\\infty}^t f_{ISE}(s)ds\\right)dt,$$ for some continuous function $g$, for $t>0$, and we give a number of remarks and questions in that direction.\n\nThe integrated super-Brownian excursion (ISE) is the occupation measure of the spatial component of the head of the Brownian snake with lifetime process the normalized Brownian excursion. It is a random probability measure on $\\mathbb{R}$, and it is known to describe the continuum limit of the distribution of labels in various models of random discrete labelled trees. We show that",
+"open_exact_title_prs": [
+[
+226999,
+"open",
+"LiJiaHua1024",
+"2026-12-08"
+]
+]
+},
+"arxiv-2301.09804": {
+"title": "Asymptotic properties of tensor powers in symmetric tensor categories",
+"excerpt": "Furthermore, we conjecture that in fact $$ \\log(c(V)^{-1})=O(\u03b4(V)) $$ (which would be sharp), and prove this for p=2,3; in particular, for p=2 we show that $c(V)\\ge 3^{-\\frac{4}{3}\u03b4(V)+1}$. We also conjecture a classification of semisimple symmetric tensor categories of moderate growth which is interesting in its own right and implies the above conjecture for all $p$, and illustrate this conjecture by describing the semisimplification of the modular representation category of a cyclic p-group.\n\nLet G be a group and V a finite dimensional representation of G over an algebraically closed field k of characteristic p>0. Let $d_n(V)$ be the number of indecomposable summands of $V^{\\otimes n}$ of ",
+"open_exact_title_prs": []
+},
+"arxiv-2303.05723": {
+"title": "New Results on Edge-coloring and Total-coloring of Split Graphs",
+"excerpt": "These both variants are still open for split graphs.\n\nA split graph is a graph whose vertex set can be partitioned into a clique and an independent set. A connected graph $G$ is said to be $t$-admissible if admits a special spanning tree in which the distance between any two adjacent vertices is at most $t$. Given a graph $G$, determining the smallest $t$ for which $G$ is $t$-admissible, i.e. the stretch index of $G$ denoted by $\u03c3(G)$, is the goal of the $t$-admissibility problem. Split graphs are $3$-admissible and can be partitioned into three subclasses: split graphs with $\u03c3=1, 2 $ or $3$. In this work we consider such a partition while dealing with the problem of coloring a split graph. ",
+"open_exact_title_prs": [
+[
+229002,
+"open",
+"dynamicwebpaige",
+"2026-12-08"
+],
+[
+205296,
+"open",
+"faddat",
+"2026-12-06"
+],
+[
+209502,
+"open",
+"faddat",
+"2026-12-06"
+],
+[
+215298,
+"open",
+"kent234535",
+"2026-12-06"
+],
+[
+169841,
+"open",
+"AndrewG179",
+"2026-12-01"
+],
+[
+99442,
+"open",
+"JeremyDevs",
+"2026-11-29"
+]
+]
+},
+"arxiv-2304.14167": {
+"title": "On sum-intersecting families of positive integers",
+"excerpt": "We conjecture that any such sum-intersecting family must have size at most $\\frac14 \\cdot 2^{n}$ (which would be tight if correct).\n\nWe study the following natural arithmetic question regarding intersecting families: how large can a family of subsets of integers from $\\{1, \\ldots n\\}$ be such that, for every pair of subsets in the family, the intersection contains a sum $x + y = z$? We conjecture that any such sum-intersecting family must have size at most $\\frac14 \\cdot 2^{n}$ (which would be tight if correct). Towards this conjecture, we show that every sum-intersecting family has at most $0.32 \\cdot 2^n$ subsets.",
+"open_exact_title_prs": []
+},
+"arxiv-2307.00440": {
+"title": "Friezes over $\\mathbb Z[\\sqrt{2}]$",
+"excerpt": "We identify a family of dissections that give rise to unitary friezes and conjecture that this gives a complete classification of dissections which admit a unitary frieze.\n\nA frieze on a polygon is a map from the diagonals of the polygon to an integral domain which respects the Ptolemy relation. Conway and Coxeter previously studied positive friezes over $\\mathbb{Z}$ and showed that they are in bijection with triangulations of a polygon. We extend their work by studying friezes over $\\mathbb Z[\\sqrt{2}]$ and their relationships to dissections of polygons. We largely focus on the characterization of unitary friezes that arise from dissecting a polygon into triangles and quadrilaterals. We ide",
+"open_exact_title_prs": [
+[
+239561,
+"open",
+"bigdegenenergy",
+"2026-12-09"
+],
+[
+97715,
+"open",
+"ceejcake",
+"2026-11-29"
+]
+]
+},
+"arxiv-2309.13370": {
+"title": "Rayleigh-Taylor Instability in Stratified Compressible Fluids with/without the Interfacial Surface Tension",
+"excerpt": "It is a long-standing open problem, however, whether Guo--Tice's conclusion can be rigorously verified by the (original) nonlinear equations.\n\nGuo--Tice formally established in 2011 that the Rayleigh--Taylor instability inevitably occurs within stratified compressible viscous fluids in a slab domain $\\mathbb{R}^2\\times (h_-,h_+)$, irrespecive of the presence of interfacial surface tension, where the instability solutions are non-periodic with respect to both horizontal spacial variables $x_1$ and $x_2$, by applying a so-called ''normal mode'' method and a modified variational method to the linearized (motion) equations. It is a long-standing open problem, however, whether Guo--Tice's conclus",
+"open_exact_title_prs": [
+[
+241306,
+"open",
+"Interne52105110",
+"2026-12-09"
+],
+[
+146704,
+"open",
+"DanielZagaynov",
+"2026-11-30"
+]
+]
+},
+"arxiv-2310.10000": {
+"title": "The Crisscross and the Cup: Two Short 3-Twist Paper Moebius Bands",
+"excerpt": "We conjecture that any smooth embedded paper Moebius band with knotted boundary has aspect ratio greater than $3$.\n\nWe introduce the crisscross and the cup, both of which are immersed $3$-twist polygonal paper Moebius band of aspect ratio $3$. We explain why these two objects are limits of smooth embedded paper Moebius bands having knotted boundary. We conjecture that any smooth embedded paper Moebius band with knotted boundary has aspect ratio greater than $3$. The crisscross is planar but the cup is not.",
+"open_exact_title_prs": []
+},
+"arxiv-2312.01319": {
+"title": "Erd\u0151s similarity problem via bi-Lipschitz embedding",
+"excerpt": "The problem is still open, in particular for all fast decaying sequences.\n\nThe Erd\u0151s similarity conjecture asserted that an infinite set of real numbers cannot be affinely embedded into every measurable set of positive Lebesgue measure. The problem is still open, in particular for all fast decaying sequences. In this paper, we relax the problem to the bi-Lipschitz embedding and obtain some sharp criteria about the bi-Lipschitz Erd\u0151s similarity problem for strictly decreasing sequences.",
+"open_exact_title_prs": []
+},
+"arxiv-2401.11015": {
+"title": "Topological complexity of Milnor fibration",
+"excerpt": "We conjecture that the topological complexity of Milnor fibration coincides with the topological complexity of its base.\n\nIn this paper we discover a connection between the Milnor fibration theory and current research trends in topological robotics. The configuration space and workspace are often described as subspaces of some Euclidean spaces. The work map is a continuous map which assigns to each state of the configuration space the position of the end-effector at that state. The tasking planning problem consists in study the complexity and design of algorithms controlling the task performed by the robot manipulator. We study the tasking planning problem for the Milnor fibration of analyti",
+"open_exact_title_prs": [
+[
+240546,
+"open",
+"bigdegenenergy",
+"2026-12-09"
+],
+[
+112939,
+"open",
+"marcusbuffett",
+"2026-11-29"
+]
+]
+},
+"arxiv-2403.14378": {
+"title": "Every finite-dimensional analytic space is $\u03c3$-homogeneous",
+"excerpt": "It is an open problem whether every analytic space is $\u03c3$-homogeneous.\n\nAll spaces are assumed to be separable and metrizable. Building on work of van Engelen, Harrington, Michalewski and Ostrovsky, we obtain the following results: (1) Every finite-dimensional analytic space is $\u03c3$-homogeneous with analytic witnesses, (2) Every finite-dimensional analytic space is $\u03c3$-homogeneous with pairwise disjoint $\\mathbf\u0394^1_2$ witnesses. Furthermore, the complexity of the witnesses is optimal in both of the above results. This completes the picture regarding $\u03c3$-homogeneity in the finite-dimensional realm. It is an open problem whether every analytic space is $\u03c3$-homogeneous. We also investigate finit",
+"open_exact_title_prs": []
+},
+"arxiv-2405.05677": {
+"title": "Stable quadrangulations and stable spheres",
+"excerpt": "We conjecture that the limits are unique and spherical, and we introduce a candidate for the limit that we call the $\u03b1$-stable sphere.\n\nWe consider scaling limits of random quadrangulations obtained by applying the Cori-Vauquelin-Schaeffer bijection to Bienaym\u00e9-Galton-Watson trees with stably-decaying offspring tails with an exponent $\u03b1$ in (1, 2). We show that these quadrangulations admit subsequential scaling limits wich all have Hausdorff dimension $\\frac{2\u03b1}{\u03b1-1}$ almost surely. We conjecture that the limits are unique and spherical, and we introduce a candidate for the limit that we call the $\u03b1$-stable sphere. In addition, we conduct a detailed study of volume fluctuations around typica",
+"open_exact_title_prs": []
+},
+"arxiv-2407.01198": {
+"title": "Cycles of weight divisible by $k$",
+"excerpt": "We conjecture that this holds for undirected graphs with minimum degree $k+1$.\n\nA weighted (directed) graph is a (directed) graph with integer weights assigned to its vertices and edges. The weight of a subgraph is the sum of weights of vertices and edges in the subgraph. The problem of determining the largest order $f(k)$ of a weighted complete directed graph that does not contain a directed cycle of weight divisible by $k$, for an integer $k \\ge 2$, was raised by Alon and Krivelevich [J. Graph Theory 98 (2021) 623-629]. They showed that $f(k)$ is $O(k\\log k)$ and $f(k) \\le 2k-2$ if $k$ is prime. The best bounds known to us are $f(k) \\le 2k-2$ for all $k$ and $f(k) < (3k-1)/2$ for prime $k$",
+"open_exact_title_prs": []
+},
+"arxiv-2408.08178": {
+"title": "Ranks of Matrices of Logarithms of Algebraic Numbers II: The Matrix Coefficient Conjecture",
+"excerpt": "We present a new conjecture that states that if such a matrix has vanishing determinant, then after a rational change of basis on the left and right, it can be made to have a vanishing coefficient.\n\nMany questions in number theory concern the nonvanishing of determinants of square matrices of logarithms (complex or p-adic) of algebraic numbers. We present a new conjecture that states that if such a matrix has vanishing determinant, then after a rational change of basis on the left and right, it can be made to have a vanishing coefficient.",
+"open_exact_title_prs": []
+},
+"arxiv-2410.10147": {
+"title": "Local Optimality of Dictator Functions with Applications to Courtade--Kumar and Li--M\u00e9dard Conjectures",
+"excerpt": "We conjecture that dictator functions maximize both the symmetric and asymmetric $\\frac{1}{2}$-stability over all balanced Boolean functions.\n\nGiven a convex function $\u03a6:[0,1]\\to\\mathbb{R}$, the $\u03a6$-stability of a Boolean function $f$ is defined as $\\mathbb{E}[\u03a6(T_\u03c1f(\\mathbf{X}))]$, where $\\mathbf{X}$ is a random vector uniformly distributed on the discrete cube $\\{\\pm1\\}^{n}$ and $T_\u03c1$ is the Bonami-Beckner operator. In this paper, we prove that dictator functions are locally optimal in maximizing the $\u03a6$-stability of $f$ over all balanced Boolean functions. When focusing on the symmetric $q$-stability, combining this result with our previous bound, we use computer-assisted methods to prove",
+"open_exact_title_prs": []
+},
+"arxiv-2412.03863": {
+"title": "Further analysis on the second frequency of union-closed set families",
+"excerpt": "In 2022, Nagel posed a stronger conjecture that within any union-closed family whose ground set size is at least $k$, there are always $k$ elements in the ground set that appear in at least $\\frac{1}{2^{k-1}+1}$ proportion of the sets in the family.\n\nThe Union-Closed Sets Conjecture, also known as Frankl's conjecture, asks whether, for any union-closed set family $\\mathcal{F}$ with $m$ sets, there is an element that lies in at least $\\frac{1}{2}\\cdot m$ sets in $\\mathcal{F}$. In 2022, Nagel posed a stronger conjecture that within any union-closed family whose ground set size is at least $k$, there are always $k$ elements in the ground set that appear in at least $\\frac{1}{2^{k-1}+1}$ proport",
+"open_exact_title_prs": []
+},
+"arxiv-2501.09455": {
+"title": "Countable dense homogeneity and topological groups",
+"excerpt": "We also conjecture that every countable dense homogenous Baire topological group with no isolated points contains a copy of the Cantor set, and give a proof in a very special case.\n\nBuilding on results of Medvedev, we construct a $\\mathsf{ZFC}$ example of a non-Polish topological group that is countable dense homogeneous. Our example is a dense subgroup of $\\mathbb{Z}^\u03c9$ of size $\\mathfrak{b}$ that is a $\u03bb$-set. We also conjecture that every countable dense homogenous Baire topological group with no isolated points contains a copy of the Cantor set, and give a proof in a very special case.",
+"open_exact_title_prs": []
+},
+"arxiv-2502.16202": {
+"title": "A Markov model for factorisation of iterated cubic polynomials",
+"excerpt": "Finally, we conjecture that the constructed groups coincide with the Galois groups outside a thin set of parameters at each fixed level, and provide computational evidence supporting this conjecture.\n\nWe introduce a Markov model for the factorisation of iterates of post-critically finite (PCF) cubic polynomials, extending the approach of Boston-Jones and Goksel for quadratic polynomials. Using the information encoded in the critical orbits, we study PCF cubic polynomials with combined critical orbits of lengths one, two and three. We construct groups $M_n$ and prove that their cycle data follow our Markov model. In certain cases, relations involving critical and co-critical points allow us t",
+"open_exact_title_prs": [
+[
+164969,
+"open",
+"MattGaiser",
+"2026-12-01"
+]
+]
+},
+"arxiv-2504.04897": {
+"title": "The Minimum Eternal Vertex Cover Problem on a Subclass of Series-Parallel Graphs",
+"excerpt": "Moreover, we also conjecture that this problem is NP-hard on series-parallel graphs.\n\nEternal vertex cover is the following two-player game between a defender and an attacker on a graph. Initially, the defender positions k guards on k vertices of the graph; the game then proceeds in turns between the defender and the attacker, with the attacker selecting an edge and the defender responding to the attack by moving some of the guards along the edges, including the attacked one. The defender wins a game on a graph G with k guards if they have a strategy such that, in every round of the game, the vertices occupied by the guards form a vertex cover of G, and the attacker wins otherwise. The etern",
+"open_exact_title_prs": []
+},
+"arxiv-2504.17184": {
+"title": "On the existence and non-existence of spherical $m$-stiff configurations",
+"excerpt": "Finally, we conjecture that there is no $m$-stiff configuration in $S^{d-1}$ for $(d,m)$ with $d\\geq 3$ and $m\\geq 6$.\n\nThis paper investigates the existence of $m$-stiff configurations in the unit sphere $S^{d-1}$, which are spherical $(2m-1)$-designs that lie on $m$ parallel hyperplanes. We establish two non-existence results: (1) for each fixed integer $m > 5$, there exists no $m$-stiff configuration in $S^{d-1}$ for sufficiently large $d$; (2) for each fixed integer $d > 10$, there exists no $m$-stiff configuration in $S^{d-1}$ for sufficiently large $m$. Furthermore, we provide a complete classification of the dimensions where $m$-stiff configurations exist for $m=2,3,4,5$. We also dete",
+"open_exact_title_prs": []
+},
+"arxiv-2505.22556": {
+"title": "Products of exact dynamical systems and Lorentzian continued fractions",
+"excerpt": "In addition, we describe new CF systems in $\\mathbb R^{1,1}$ and $\\mathbb R^{2,1}\\cong \\mathrm{Sym}_2(\\mathbb R)$ that, based on experimental evidence, we conjecture to be convergent and ergodic with respect to a finite invariant measure.\n\nWe describe a new continued fraction system in Minkowski space $\\mathbb R^{1,1}$, proving convergence, ergodicity with respect to an explicit invariant measure, and Lagrange's theorem. The proof of ergodicity leads us to the question of exactness for products of dynamical systems. Under technical assumptions, namely Renyi's condition, we show that products of exact dynamical systems are again exact, allowing us to study $\u03b1$-type perturbations of the system",
+"open_exact_title_prs": [
+[
+241781,
+"open",
+"xor2k",
+"2026-12-09"
+],
+[
+115001,
+"open",
+"ceejcake",
+"2026-11-29"
+]
+]
+},
+"arxiv-2506.19195": {
+"title": "Stallings' Group is Simply Connected at Infinity",
+"excerpt": "We conjecture that for $n\\geq 2$, $B_n$ is $(n-2)$-connected at infinity.\n\nLet $F_2$ be the free group on two generators and let $B_n$ ($n \\geq 2$) denote the kernel of the homomorphism $$F_2 \\times \\cdots (n) \\cdots \\times F_2 \\rightarrow {\\mathbb Z}$$ sending all generators to the generator $1$ of $\\mathbb Z$. The groups $B_k$ are called the {\\it Bieri-Stallings} groups and $B_k$ is type $\\mathcal F_{k-1}$ but not $\\mathcal F_k$. For $n\\geq 3$ there are short exact sequences of the form $$1 \\rightarrow B_{n-1} \\rightarrow B_n \\rightarrow F_2 \\rightarrow 1.$$ This exact sequence can be used to show that $B_n$ is $(n-3)$-connected at infinity for $n\\geq 3$. Stallings' proved that $B_2$ is fi",
+"open_exact_title_prs": [
+[
+224555,
+"open",
+"shubhamphal",
+"2026-12-07"
+]
+]
+},
+"arxiv-2507.08970": {
+"title": "The modularity of an abelian variety",
+"excerpt": "We conjecture that a simple abelian variety over the rational number field is modular.\n\nWe introduce the concept of the modularity of an abelian variety defined over the rational number field extending the modularity of an elliptic curve. We discuss the modularity of an abelian variety over the rational number field. We conjecture that a simple abelian variety over the rational number field is modular.",
+"open_exact_title_prs": [
+[
+239768,
+"open",
+"Interne52105110",
+"2026-12-09"
+],
+[
+239703,
+"open",
+"bigdegenenergy",
+"2026-12-09"
+]
+]
+},
+"arxiv-2509.12902": {
+"title": "A relative trace formula and counting geodesic arcs in the hyperbolic plane",
+"excerpt": "We conjecture that this is the correct order of growth.\n\nWe study a modification of the hyperbolic circle problem: instead of all elements of a Fuchsian group $\u0393$, we consider the double cosets by two hyperbolic subgroups. This has a geometric interpretation in terms of the number of common perpendiculars between two closed geodesics for $\u0393\\backslash\\mathbb{H}$. We prove an explicit relative trace formula, which is flexible for the counting problem. Using a large sieve inequality developed by the first author and Voskou, we prove a new bound in mean square for the error term of order $O(X^{1/2}\\log X)$. We conjecture that this is the correct order of growth. Along the way we provide a new pr",
+"open_exact_title_prs": []
+},
+"arxiv-2510.11723": {
+"title": "A Normality Conjecture on Rational Base Number Systems",
+"excerpt": "We conjecture that every minimal and maximal word is normal over an appropriate subalphabet.\n\nThe rational base number system, introduced by Akiyama, Frougny, and Sakarovitch in 2008, is a generalization of the classical integer base number system. Within this framework two interesting families of infinite words emerge, called minimal and maximal words. We conjecture that every minimal and maximal word is normal over an appropriate subalphabet. To support this conjecture, we present extensive numerical experiments that examine the richness threshold and the deviation from normality of these words. We also discuss the implications that the validity of our conjecture would have for several lon",
+"open_exact_title_prs": []
+},
+"arxiv-2512.17451": {
+"title": "Equality of the critical inverse temperatures for the one- and two-sided Dyson models",
+"excerpt": "We conjecture that this is true also in the remaining case of $\u03b1=2$.\n\nWe prove that the critical inverse temperatures $\u03b2_c^{\\mathbb N}(\u03b1)$ and $\u03b2_c^{\\mathbb Z}(\u03b1)$ for the one- and two-sided Dyson models are the same when the power of the interaction strength $\u03b1$ satisfies $1<\u03b1<2$. We conjecture that this is true also in the remaining case of $\u03b1=2$.",
+"open_exact_title_prs": []
+},
+"arxiv-2601.17314": {
+"title": "Equivariant inverse $Z$-polynomials of matroids",
+"excerpt": "Motivated by the properties of equivariant $Z$-polynomials, we conjecture that the coefficients of the equivariant inverse $Z$-polynomials are equivariantly unimodal and strongly equivariantly log-concave.\n\nMotivated by the notion of the inverse $Z$-polynomial introduced by Ferroni, Matherne, Stevens, and Vecchi, we study the equivariant inverse $Z$-polynomial of a matroid equipped with a finite group. We prove that the coefficients of the equivariant inverse $Z$-polynomials are honest representations and that these polynomials are palindromic. Explicit formulas are obtained for uniform matroids equipped with the symmetric group. The corresponding formulas for $q$-niform matroids are derived",
+"open_exact_title_prs": []
+},
+"arxiv-2603.08510": {
+"title": "New Ramanujan-type congruences for overpartitions modulo $11$ and $13$",
+"excerpt": "We conjecture potential Ramanujan-type congruences for overpartitions modulo 7, 17, 19 and 23.\n\nIn this paper, we establish two new Ramanujan-type congruences for the overpartition function: $\\overline{p}(11\\times(8n+5))\\equiv 0 \\pmod{11}$ and $\\overline{p}(13\\times 2^6(8n+7))\\equiv 0 \\pmod{13}$. The proofs rely on the theory of modular forms. We conjecture potential Ramanujan-type congruences for overpartitions modulo 7, 17, 19 and 23.",
+"open_exact_title_prs": []
+},
+"arxiv-2604.05938": {
+"title": "Numerical study of probabilistic well-posedness of one dimensional fractional nonlinear wave equations",
+"excerpt": "This leads us to conjecture that probabilistic well-posedness holds under the sole assumption that the Fourier coefficients are centered with finite variance.\n\nThe three dimensional cubic defocusing nonlinear wave equation is known to be ill-posed for general low regularity initial data. Well-posedness can however be recovered globally in time on a probabilistic level, provided the Fourier coefficients of the random initial data follow a sub-Gaussian law, an assumption on which the available proofs rely heavily. In this article we perform numerical simulations of the one dimensional fractional cubic defocusing wave equation in a periodic setting, with low regularity random initial data drawn",
+"open_exact_title_prs": []
+},
+"arxiv-2605.12793": {
+"title": "On groups with D-finite cogrowth series",
+"excerpt": "These examples lend some support to the conjecture that if a group has an algebraic cogrowth series, then it must be virtually-free, and adds to the small collection of known examples of groups having D-finite cogrowth series for at least one finite generating set.\n\nThe cogrowth series of a group with respect to a finite generating set is an important combinatorial quantity that seems very difficult to compute exactly, as evidenced by the scarcity of known examples. In this paper, we give a particular infinite family of presentations for which the cogrowth series can be determined as the constant term of an algebraic function, which shows that it is D-finite and, with more work, not algebrai",
+"open_exact_title_prs": []
+},
+"arxiv-2606.06000": {
+"title": "Another ambitable group",
+"excerpt": "It is an open question whether every topological group is precompact or ambitable.\n\nIt is an open question whether every topological group is precompact or ambitable. This note presents a topological group that is ambitable but does not satisfy previously known sufficient conditions for being so.",
+"open_exact_title_prs": []
+},
+"arxiv-2607.04903": {
+"title": "Pythagorean triples in level sets of completely multiplicative functions",
+"excerpt": "This is a new special case of the conjecture that any finite colouring of $\\mathbb{N}$ has a monochromatic Pythagorean triple.\n\nWe show that given completely multiplicative functions $f_1,\\dots,f_d$ taking values in the unit circle, there exist Pythagorean triples (i.e., integer solutions to $x^2+y^2=z^2$) with $f_i(x),f_i(y),f_i(z)$ all arbitrarily close to $1$ for all $i$. This is a new special case of the conjecture that any finite colouring of $\\mathbb{N}$ has a monochromatic Pythagorean triple. Our proof combines vanishing averages for aperiodic functions with concentration estimates for pretentious functions. A similar proof is applied to obtain the analogous statement for more general",
+"open_exact_title_prs": []
+},
+"arxiv-2608.00387": {
+"title": "Asymptotic independence of class-group 4-ranks in correlated pairs of imaginary quadratic fields",
+"excerpt": "We further conjecture that the corrected $2$-primary groups $2\\operatorname{Cl}_{\\mathbb{Q}(\\sqrt{-d})}[2^\\infty]$ and $2\\operatorname{Cl}_{\\mathbb{Q}(\\sqrt{-d_0d})}[2^\\infty]$ are asymptotically independent, each with the Cohen--Lenstra distribution.\n\nFix a squarefree integer $d_0>1$, and let $d$ range over the positive squarefree integers coprime to $2d_0$. Although $\\mathbb{Q}(\\sqrt{-d})$ and $\\mathbb{Q}(\\sqrt{-d_0d})$ share all variable ramified primes, we prove that their class-group $4$-ranks are asymptotically independent. Over the subfamily $d\\le X$, their joint distribution converges in total variation to the product of two copies of the Cohen--Lenstra--Gerth distribution, with erro",
+"open_exact_title_prs": []
+},
+"arxiv-2608.27058": {
+"title": "Modular periodicity of the Euler up/down numbers at odd prime powers",
+"excerpt": "\\] Finally, we prove that $5^5$ is the smallest odd prime power for which $s(p^r)\\ne r$, and based on our findings we further conjecture \\[ s(p^r)\\ge r-2 \\] for every odd prime $p$ and every $r\\ge2$.\n\nLet $E_n$ denote the number of alternating permutations of $\\{1,\\dots,n\\}$, equivalently characterized by $\\sum_{n\\ge0}E_nz^n/n!=\\sec z+\\tan z$. For every $q\\ge1$, the sequence $(E_n\\bmod q)_{n\\ge0}$ is eventually periodic; let $d(q)$ and $s(q)$ denote its minimal eventual period and preperiod. For every odd prime $p$, Knuth and Buckholtz proved $d(p)=\\operatorname{lcm}(p-1,4)$ together with \\[ d(p^r)\\mid p^{r-1}d(p), \\qquad s(p^r)\\le r, \\] and Ramassamy conjectured that both bounds are attaine",
+"open_exact_title_prs": []
+},
+"arxiv-2609.08012": {
+"title": "Kalai's Conjecture for Tight Trees",
+"excerpt": "A strengthening of the Erd\\H os-S\u00f3s conjecture due to the authors about tight lower bounds on the number of copies of a tree in a graph with average degree $d \\ge t-1\\ge 0$ remains open.\n\nLet $r \\ge 2$ and $t \\ge 1$. It is shown that if $T$ is an $r$-uniform tight tree with $t$ edges and $H$ is a $T$-free $r$-uniform hypergraph, then $|E(H)|\\le (t-1)|\\sh H|/r$, where $\\sh H$ is the $(r-1)$-shadow of $H$. \\iffalse Equality holds only for $(n,t + r - 2,r)$-designs.\\fi The bound is tight infinitely often, and establishes Kalai's Conjecture, whose $r=2$ case is the Erd\\H os-S\u00f3s Conjecture. The proof was found by GPT-6 Astra, extending its method of proof for the Erd\\H os-S\u00f3s conjecture to the hy",
+"open_exact_title_prs": []
+},
+"arxiv-2609.26745": {
+"title": "On the Willmore energy of M\u00f6bius bands",
+"excerpt": "Kusner's 1989 conjecture that $\u03c4_{1,2}$ minimizes the Willmore energy for a Klein bottle immersed in $\\mathbb{S}^3$ to any of several conjectural characterizations of the Lawson M\u00f6bius band.\n\nWe show that among M\u00f6bius bands in $\\mathbb{S}^3$ bounded by a great circle, the minimal Willmore energy is realized by an embedded minimal M\u00f6bius band with Morse index two. To prove this, we introduce a $2$-parameter ``canonical family\" associated to any non-orientable surface in $\\mathbb{S}^3$ with boundary a great circle and apply a min-max argument. The canonical family detects the Euler number of the surface and is inspired by the $5$-parameter family discovered by F.C. Marques and A. Neves detecti",
+"open_exact_title_prs": []
+},
+"arxiv-2610.06141": {
+"title": "Projection Constants and Banach-Mazur Distance in Codimension Two",
+"excerpt": "$$ We conjecture that the codimension assumption can be removed and that the same estimate holds for every subspace $V\\subset\\ell_\\infty^N$ with $\u03bb(V)<4/3$.\n\nWe prove that every subspace $V\\subset\\ell_\\infty^N$ of codimension one or two with absolute projection constant $\u03bb(V)<4/3$ satisfies $$ d(V,\\ell_\\infty^{\\dim V}) \\leq\\frac{\u03bb(V)}{4-3\u03bb(V)}. $$ We conjecture that the codimension assumption can be removed and that the same estimate holds for every subspace $V\\subset\\ell_\\infty^N$ with $\u03bb(V)<4/3$.",
+"open_exact_title_prs": []
+},
+"arxiv-2610.32694": {
+"title": "A genus-two spectral curve of the Riemann $\u039e$-function: Real Structure and Certified Arithmetic Separation of Periods",
+"excerpt": "Fixed-point irrationality and exact Picard rank remain open.\n\nWe associate a compact genus-two real spectral core with a transverse logarithmic-derivative discriminant of the Riemann $\u039e$-function. Directed interval arithmetic certifies its branch geometry, a real $P_{\\mathrm{III}}(D_6)$ scalar-normal-form realization, and associated Kummer and Shioda--Inose models. Zero-action resonance reduces to rationality of two real period ratios. Their certified heat motion yields generic local nonresonance and Diophantine separation, while explicit Farey windows impose denominator barriers of $1{,}036{,}003$ and $140{,}769$ throughout $|\u03ba|\\le3\\times10^{-10}$ in the heat time $\u03ba$. Fixed-point irrationa",
+"open_exact_title_prs": []
+},
+"arxiv-2610.41155": {
+"title": "Changing parameters in Hall-Littlewood functions",
+"excerpt": "We conjecture that $b_{\u03bb,\u03bc}(t+1,t)\\in\\mathbb{Z}_{\\ge0}[t]$ and prove it when $\u03bb$ is a hook shape, when $\u03bb$ has two-columns and some more simple cases.\n\nWe study the transition coefficients $b_{\u03bb,\u03bc}(q,t)$ of the Hall--Littlewood $P$-functions $P_\u03bb(t)$ expanded in the basis $P_\u03bc(q)$. We find a tableaux formula when $\u03bb$ is a hook shape which generalizes term-by-term Lascoux-Schutzenberger's charge formula as well as Macdonald's monomial expansion formula for Hall-Littlewood functions. We conjecture that $b_{\u03bb,\u03bc}(t+1,t)\\in\\mathbb{Z}_{\\ge0}[t]$ and prove it when $\u03bb$ is a hook shape, when $\u03bb$ has two-columns and some more simple cases. We prove that $b_{\u03bb,\u03bc}(t+n,n)\\in\\mathbb{Z}_{\\ge0}[t]$ for ever",
+"open_exact_title_prs": []
+},
+"arxiv-2611.07082": {
+"title": "Seeking the dense half in $K_4$-free graphs",
+"excerpt": "We also formulate a conjecture that the tight bound for this problem is $\\frac{425}{6498}n^2 \\approx 0.0654n^2$, and present a construction showing that it would be best possible.\n\nWe show that every $K_4$-free graph on $n$ vertices has a balanced bipartition such that neither part contains more than $0.0671n^2 + o(n^2)$ edges. This improves the previous best bound of $0.074n^2$ by Xu and Zhang. We also formulate a conjecture that the tight bound for this problem is $\\frac{425}{6498}n^2 \\approx 0.0654n^2$, and present a construction showing that it would be best possible.",
+"open_exact_title_prs": []
+},
+"arxiv-2611.22003": {
+"title": "Finite-Time Blow-up for the Radial Mass-Critical Fractional Nonlinear Schr\u00f6dinger Equation",
+"excerpt": "This resolves the finite-time blow-up versus infinite-time grow-up alternative left open by Boulenger, Himmelsbach and Lenzmann in the mass-critical regime.\n\nWe prove that radial negative-energy strong solutions to the focusing mass-critical fractional nonlinear Schr\u00f6dinger equation \\[ i\\partial_tu=(-\u0394)^su-|u|^{4s/N}u, \\quad N\\ge2,\\quad \\frac12<s<1, \\] blow up in finite time. This resolves the finite-time blow-up versus infinite-time grow-up alternative left open by Boulenger, Himmelsbach and Lenzmann in the mass-critical regime. The argument uses an exponentially localized virial field together with a dyadic resolvent estimate that transfers the resulting weighted Balakrishnan energy to loc",
+"open_exact_title_prs": []
+}
+}

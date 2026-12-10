@@ -1,0 +1,145 @@
+name: Open upstream PR
+
+# Opens a pull request on GuillaumeBAUD-coder/open-math-agents from a proof branch of this fork.
+# Needs the repository secret UPSTREAM_PR_TOKEN: a classic personal access token with the
+# public_repo scope, created by the owner of this fork.
+# Proof branches are based on the branch oma-base (no changes to upstream files), so the pull
+# request contains only the new proof file. The upstream workflows were removed from this fork's
+# main so that they do not run here.
+#
+# Watch mode (input watch_items, one "<problem id> <branch> <statement blob sha>" per line): the job
+# polls upstream main and opens the pull request for an item only after its statement (or step
+# reduction) is on main with exactly the expected content, no proof of it is on main, no other
+# account has an open pull request titled with the id, and the lefttosolve desk hands out a lease.
+# Nothing is opened for items whose statement never appears before watch_minutes run out.
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: Proof branch of this fork (oma/<problem id>); ignored in watch mode
+        required: false
+        type: string
+        default: ''
+      body:
+        description: Pull request description (watch mode replaces LEASE_HERE and PROBLEM_HERE)
+        required: false
+        type: string
+        default: ''
+      title:
+        description: Pull request title (default the problem id from the branch name; batches use [batch] <words>)
+        required: false
+        type: string
+        default: ''
+      dry_run:
+        description: Only check that the token works
+        required: false
+        type: boolean
+        default: false
+      watch_items:
+        description: Watch mode, one "<problem id> <branch> <statement blob sha>" per line
+        required: false
+        type: string
+        default: ''
+      watch_minutes:
+        description: Watch mode, how long to wait for statements to merge
+        required: false
+        type: string
+        default: '60'
+
+permissions: {}
+
+jobs:
+  open-pr:
+    if: ${{ inputs.watch_items == '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open the pull request
+        env:
+          GH_TOKEN: ${{ secrets.UPSTREAM_PR_TOKEN }}
+          BRANCH: ${{ inputs.branch }}
+          BODY: ${{ inputs.body }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          TITLE: ${{ inputs.title }}
+          UPSTREAM: GuillaumeBAUD-coder/open-math-agents
+        run: |
+          set -euo pipefail
+          if [ -z "$GH_TOKEN" ]; then echo '::error::The secret UPSTREAM_PR_TOKEN is not set.'; exit 1; fi
+          if ! printf '%s' "$BRANCH" | grep -Eq '^oma/[A-Za-z0-9._-]+$'; then
+            echo '::error::The branch must look like oma/<problem id>.'; exit 1
+          fi
+          OWNER="${GITHUB_REPOSITORY%%/*}"
+          echo "Token belongs to: $(gh api user --jq .login)"
+          if [ "$DRY_RUN" = "true" ]; then echo 'Dry run: the token works; nothing was opened.'; exit 0; fi
+          gh api "repos/$GITHUB_REPOSITORY/branches/$BRANCH" --silent
+          EXISTING="$(gh api "repos/$UPSTREAM/pulls?head=$OWNER:$BRANCH&state=all" --jq length)"
+          if [ "$EXISTING" != "0" ]; then echo "A pull request from $OWNER:$BRANCH already exists; nothing to do."; exit 0; fi
+          ID="${BRANCH#oma/}"
+          if [ -z "$TITLE" ]; then TITLE="$ID"; fi
+          if [ -z "$BODY" ]; then BODY="Problem: https://lefttosolve.com/p/$ID"; fi
+          URL="$(gh api "repos/$UPSTREAM/pulls" -f title="$TITLE" -f head="$OWNER:$BRANCH" -f base=main -f body="$BODY" --jq .html_url)"
+          echo "Opened $URL"
+          echo "Opened $URL" >> "$GITHUB_STEP_SUMMARY"
+
+  watch:
+    if: ${{ inputs.watch_items != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Wait for statements to merge, then open the pull requests
+        env:
+          GH_TOKEN: ${{ secrets.UPSTREAM_PR_TOKEN }}
+          BODY: ${{ inputs.body }}
+          ITEMS: ${{ inputs.watch_items }}
+          MINUTES: ${{ inputs.watch_minutes }}
+          UPSTREAM: GuillaumeBAUD-coder/open-math-agents
+        run: |
+          set -uo pipefail
+          if [ -z "$GH_TOKEN" ]; then echo '::error::The secret UPSTREAM_PR_TOKEN is not set.'; exit 1; fi
+          printf '%s' "$MINUTES" | grep -Eq '^[0-9]{1,3}$' || { echo '::error::watch_minutes must be a number.'; exit 1; }
+          OWNER="${GITHUB_REPOSITORY%%/*}"
+          printf '%s\n' "$ITEMS" | awk 'NF' > items.txt
+          if grep -Evq '^[A-Za-z0-9._-]+ oma/[A-Za-z0-9._-]+ [0-9a-f]{40}$' items.txt; then echo '::error::Bad watch_items line.'; exit 1; fi
+          echo "Watching $(wc -l < items.txt) items for $MINUTES min"
+          URL="https://github.com/$UPSTREAM.git"
+          git init -q --bare m.git
+          git -C m.git remote add origin "$URL"
+          git -C m.git fetch -q --depth=1 --filter=blob:none origin +refs/heads/main:refs/heads/main
+          prev=$(git -C m.git rev-parse refs/heads/main)
+          end=$(( $(date +%s) + MINUTES * 60 ))
+          open_one() {  # <id> <branch> <path> <commit>
+            local id=$1 b=$2 path=$3 c=$4 n desk code lease body url
+            if [ -n "$(git -C m.git ls-tree "$c" -- "proofs/$id.lean")" ]; then echo "$id: a proof is already on main"; return; fi
+            n=$(gh api -X GET search/issues -f q="repo:$UPSTREAM is:pr is:open in:title $id" \
+              --jq "[.items[]|select(.user.login!=\"$OWNER\")|select((.title|ascii_downcase)==(\"$id\"|ascii_downcase))]|length" 2>/dev/null || echo err)
+            if [ "$n" != 0 ]; then echo "$id: other open pull requests titled with the id ($n); nothing opened"; return; fi
+            desk=$(curl -s --max-time 20 -w '\nHTTP%{http_code}' "https://lefttosolve.com/api/desk/next?handle=$OWNER&agent=claude-code&problem=$id")
+            code=${desk##*HTTP}; lease=$(printf '%s' "${desk%$'\n'HTTP*}" | jq -r '.lease // empty' 2>/dev/null)
+            if [ "$code" != 200 ] || [ -z "$lease" ]; then echo "$id: desk HTTP $code, no lease; nothing opened"; return; fi
+            body=${BODY//LEASE_HERE/$lease}; body=${body//PROBLEM_HERE/${id%%.R[0-9]*}}
+            if url=$(gh api "repos/$UPSTREAM/pulls" -f title="$id" -f head="$OWNER:$b" -f base=main -f body="$body" --jq .html_url 2>&1); then
+              echo "Opened $url"; echo "Opened $url" >> "$GITHUB_STEP_SUMMARY"
+              curl -s -X POST --max-time 20 "https://lefttosolve.com/api/desk/release?lease=$lease&reason=submitted" >/dev/null
+            else echo "$id: not opened: $url"; fi
+          }
+          while [ "$(date +%s)" -lt "$end" ] && [ -s items.txt ]; do
+            sha=$(timeout 3 git ls-remote "$URL" refs/heads/main 2>/dev/null | cut -f1)
+            if [ -n "$sha" ] && [ "$sha" != "$prev" ]; then
+              timeout 60 git -C m.git fetch -q --depth=1 --filter=blob:none origin +refs/heads/main:refs/heads/main
+              new=$(git -C m.git rev-parse refs/heads/main)
+              if [ "$new" != "$prev" ]; then
+                : > left.txt
+                while read -r id b blob; do
+                  case "$id" in *.R[0-9]*.H[0-9]*) path="reductions/${id%.H*}.lean";; *) path="statements/$id.lean";; esac
+                  got=$(git -C m.git ls-tree "$new" -- "$path" | awk '{print $3}')
+                  if [ -z "$got" ]; then echo "$id $b $blob" >> left.txt
+                  elif [ "$got" = "$blob" ]; then echo "$id: statement merged ($(date -u +%T))"; open_one "$id" "$b" "$path" "$new" &
+                  else echo "$id: merged statement differs from the one the proof was checked against; nothing opened"; fi
+                done < items.txt
+                mv left.txt items.txt; prev=$new
+              fi
+            fi
+            sleep 1
+          done
+          wait
+          echo "Done; $(wc -l < items.txt) items never merged."

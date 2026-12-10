@@ -1,0 +1,114 @@
+[
+{
+"id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Positivity conjecture",
+"excerpt": "Positivity conjecture, in the form stated on Wikipedia. Let R be a regular local ring and let P, Q be prime ideals of R such that R/P ⊗_R R/Q has finite length. If dim R/P + dim R/Q = dim R, then χ(R/"
+},
+{
+"id": "SmallCohenMacaulayModules.exists_isSmallCohenMacaulay",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "The small Cohen-Macaulay modules conjecture.",
+"excerpt": "The small Cohen-Macaulay modules conjecture. If R is a complete Noetherian local ring, then there is a finitely generated R-module M ≠ 0 such that some system of parameters of R is a regular sequence "
+},
+{
+"id": "TotalColoringConjecture.total_coloring_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "The total colouring conjecture (Behzad 1965, Vizing 1968).",
+"excerpt": "The total colouring conjecture (Behzad 1965, Vizing 1968). Every finite simple graph G has a total colouring with at most Δ(G) + 2 colours, i.e. χ''(G) ≤ Δ(G) + 2, where Δ(G) is the maximum degree."
+},
+{
+"id": "TuzaConjecture.tuza_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Tuza's conjecture",
+"excerpt": "Tuza's conjecture (1981): every finite graph G satisfies τ(G) ≤ 2ν(G), where τ(G) is its triangle covering number and ν(G) is its triangle packing number. The bound would be sharp, for example for K₄ "
+},
+{
+"id": "UnionClosed.union_closed",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Union-closed sets conjecture",
+"excerpt": "For every finite union-closed family of sets, other than the family containing only the empty set, there exists an element that belongs to at least half of the sets in the family."
+},
+{
+"id": "UntouchableNumber.unique_odd_untouchable_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Unique Odd Untouchable Conjecture",
+"excerpt": "Unique Odd Untouchable Conjecture: Among odd integers, 5 is the unique untouchable value."
+},
+{
+"id": "VaughtConjecture.vaught_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Vaught conjecture",
+"excerpt": "The Vaught conjecture states that for a countable language L and a complete L-Theory T the number of countable models of T (up to isomorphism) is finite, ℵ₀ or 2^(ℵ₀)."
+},
+{
+"id": "VizingConjecture.vizing_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Vizing's conjecture (1968).",
+"excerpt": "Vizing's conjecture (1968). For all finite simple graphs G and H, the domination number of the Cartesian (box) product satisfies γ(G square H) ≥ γ(G) γ(H)."
+},
+{
+"id": "WieferichPrime.infinite_isWieferichPrimeBase",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Wieferich primes — infinite isWieferichPrimeBase",
+"excerpt": "For any given integer a > 0, are there infinitely many primes p such that a^(p-1) ≡ 1 (mod p²)? The case a = 1 is trivial, since every prime qualifies (isWieferichPrimeBase_one_iff). So is the case a "
+},
+{
+"id": "Erdos1108.erdos_1108.parts.i",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 1108 — i",
+"excerpt": "For each k ≥ 2, does the set A = { ∑_(n∈ S)n!: S⊂ ℕ_(≥ 1) finite} of all finite sums of distinct factorials contain only finitely many k-th powers?"
+},
+{
+"id": "Erdos1108.erdos_1108.parts.ii",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 1108 — ii",
+"excerpt": "Does the set A = { ∑_(n∈ S)n!: S⊂ ℕ_(≥ 1) finite} of all finite sums of distinct factorials contain only finitely many powerful numbers (Nat.Powerful)?"
+},
+{
+"id": "Erdos1113.erdos_1113",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 1113.",
+"excerpt": "Erdős Problem 1113. Do there exist Sierpiński numbers that possess no finite covering set of primes? Erdős and Graham [ErGr80] conjectured that the answer is yes. A negative answer would imply that th"
+},
+{
+"id": "Erdos1142.erdos_1142",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 1142",
+"excerpt": "Are there infinitely many n > 2 such that n - 2ᵏ is prime for all k ≥ 1 with 2ᵏ < n? The only known such n are 4, 7, 15, 21, 45, 75, 105 (OEIS [A039669](https://oeis.org/A039669))."
+},
+{
+"id": "Erdos1169.erdos_1169",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 1169",
+"excerpt": "Is it true that ω₁² not → (ω₁², 3)²? A problem of Erdős and Hajnal. Hajnal [Ha71] proved this assuming the continuum hypothesis. The source's displayed relation has blue target 3; its introductory k d"
+}
+]

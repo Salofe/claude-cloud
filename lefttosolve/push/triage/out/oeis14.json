@@ -1,0 +1,101 @@
+{
+ "batch": "oeis14",
+ "results": [
+  {
+   "id": "OeisA234809.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for n>2 some 1<=k<n with p=k+phi(n-k) and 2(n-p)+1 prime (p<=n, no truncation quirk; k=n-1 gives 1, not prime). With m=n-k, c=m-phi(m): need n-c and 2c+1 both prime, a Goldbach/Sophie-Germain type binary problem: open. C search on the exact definition: no failure for 3<=n<=10^6; min count 11 on (1000,20000], 177 near 2*10^4, 796 near 10^5, so no counterexample will appear. Site tree: R1.H1 (n<=4000) solved, tail open; only a 4-pt finite leaf (R1.H2.R1.H1.R1.H1, even n in (4000,10^4]) is computable.",
+   "points": 36
+  },
+  {
+   "id": "OeisA236097.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for n>31 some 1<=k<n-2 with p=phi(k)+phi(n-k)/2+1 prime and prime(p)-p-1, prime(p)-p+1 twin primes (Nat.nth index p-1 = p-th prime; no quirk). Since p grows with n, truth implies infinitely many twin primes of the form prime(p)-p+-1: open. C search: no failure for 32<=n<=10^6; min count 12 on [2000,5000], 127 near 2*10^4, 429 near 10^5. No counterexample plausible; finite part n<=10^4 already merged as R1.H1.",
+   "points": 36
+  },
+  {
+   "id": "OeisA236511.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for n>1075 some 1<=k<n with p=3phi(k)+phi(n-k)-1 and p,p+2,p+6,p+8 all prime. As max(k,n-k)>=n/2 forces p to infinity, the claim implies infinitely many prime quadruplets: open. C search on the exact definition: last zero is n=1075, no failure for 1075<n<=10^6; min count 2 on [2000,5000], 14 near 2*10^4, 21 near 10^5 (growing), so no counterexample. Finite part n<=50000 already merged (R1.H1/R2.H1); tails open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA236566.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for n>2 some prime p<2n with 2n-p prime and prime(p+2)+2 prime (Nat.nth index p+1; no quirk). Strictly stronger than Goldbach for 2n: open. C search: no failure for 3<=n<=10^6 (site step R1.H1 covers n<=2*10^8); min count 7 on [2000,5000], 44 near 2*10^4, 180 near 10^5. No disproof possible in reach, no proof route.",
+   "points": 36
+  },
+  {
+   "id": "OeisA236998.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal: for n>8 some 1<=k<=(n-1)/2 with phi(k)*phi(n-k) a perfect square. Only prime-free item, so I looked for a construction: multiplicative families (n=3m: (m,2m); n=7m: (3m,4m); n=(1+c)m with phi(cm)=s^2*phi(m)) reduce to n prime or n=c*p, where a genuinely additive solution x+y=p is needed; no pattern found, Sun's conjecture is open. C search: no failure for 9<=n<=10^6; min count 4 at n=872 on (500,20000], 49 near 2*10^4, 126 near 10^5. Site tree already has R2.H1 (multiplicative lift) solved and the prime/2p/5p core R2.H2 open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA237413.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for n>1 some 1<=k<n with prime(k)^2-2, prime(n-k)^2-2 and prime(prime(n-k))^2-2 all prime (1-indexed via nth(k-1); no quirk). Implies infinitely many primes of the form q^2-2 with q prime: open. C search with deterministic Miller-Rabin: no failure for 2<=n<=380000; min count 6 on [2000,5000], 38 near 2*10^4, 159 near 10^5. Finite part n<=10^4 merged; tail open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA237578.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for n>2 some 1<=k<n with pi(k*n) prime (Nat.primeCounting; no quirk). No known tool controls primality of pi at multiples of n: open. Exact bitset-sieve check: no failure for 3<=n<=12000 (others: 5400); min count 9 at n=117 for n>100, growing. Finite step R1.H1 (n<=2000) is already solved on the site (stale flag), tail R1.H2 open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA237578.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: a n = 1 iff n in {5,8,13}; a 0=a 1=a 2=0 so no small-n quirk, and a(5)=a(8)=a(13)=1 on the formal definition. The forward direction needs a(n)>=2 or 0 excluded for every other n, i.e. more than conjecture_1: open. Exact check to n=12000: a(n)=1 exactly at 5,8,13, a(n)>0 for n>2, min count 9 for n>100. Listed direction R1.H1 already solved on the site; R1.H2 is the open core.",
+   "points": 36
+  },
+  {
+   "id": "OeisA237720.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal: for n>5 a prime p<=(n+1)/2 with Nat.sqrt(n-p) prime, i.e. primes q,p with n-(q+1)^2 < p <= n-q^2, q in about [sqrt(n/2),sqrt(n)]. Needs a prime q in a ratio-sqrt2 range (Mathlib only has Bertrand, ratio 2) and then a prime in a window of length 2q+1 at height up to about 2q*gap(q): short-interval strength x^0.66, non-explicit (Huxley/BHP), not formalizable. Checked: no failure for 6<=n<=2*10^7, min count 17 for n>1000. Site steps R2.H2/H3 (prime between squares to 7e13, explicit x^0.6 gaps from 1e16) are out of kernel reach.",
+   "points": 36
+  },
+  {
+   "id": "OeisA237720.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal: a n = 1 iff n in {6,23,24} or 111<=n<=120 (a 0..a 5 = 0, no quirk). Exact check of the formal definition to n=2*10^7: a(n)=1 exactly at those 13 values, a(n)>=2 otherwise for n>5 (min 17 for n>1000). The only-if direction for all n needs two primes in the sqrt-windows, same short-interval obstacle as conjecture_1: open. Site tree: R1.H1 solved; finite leaf R1.H2.R1.H1 (n<=123, 14 pts, trivial decide) has a rival proof PR #241743 (derek1403, 9 Dec); R1.H2.R1.H2 (n>123) open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA238224.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for n>1 some 1<=j<n, 1<=q<=(n-1)/j with pi(j*n) dividing pi((j*q+1)*n) (k=jq+1<=n, k=1 mod j; no quirk). Requires pi at multiples of n to hit a multiple of pi(jn): no method. My check: no failure for n<=3000; other agents report none to 150000 (j=1 fails at n=120589, j=2 works). Finite step R1.H1 (n<=2000) already solved on the site; tail open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA238281.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for n>1 some 1<=k<n with pi((k+1)n)-pi(kn) = pi((k+2)n)-pi((k+1)n) (pi monotone, no truncation quirk). Consecutive block counts d_k, d_(k+1) need not coincide by any pigeonhole or intermediate-value argument (differences can jump over 0); equality is only heuristic (expected count about sqrt(n log n)): open. Exact check: no failure for 2<=n<=12000, min count 10 at n=110 for n>100. Finite part n<=5000 merged (R1.H1); tail steps (mod-m counting) are open.",
+   "points": 36
+  }
+ ]
+}

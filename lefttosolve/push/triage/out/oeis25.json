@@ -1,0 +1,101 @@
+{
+ "batch": "oeis25",
+ "results": [
+  {
+   "id": "OeisA160324.conjecture3",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: every k>0 equals a(n) = #{(x,y,z) in N^3 : x^2+pent(y)+hex(z)=n} (ranges sqrt n + 2 suffice; faithful, no junk). Completing squares: 24n+4 = 24x^2+u^2+3v^2 with |u| = 1 or 5 mod 6 and |v| = 1 or 3 mod 4, so a(n) is a sum over x of a congruence-restricted count of Eisenstein norms of 6(n-x^2)+1: divisor-type function summed along a quadratic sequence, no closed form, no multiplicativity. Hitting every k needs exact values at infinitely many n; no finite computation and no disproof possible. Open (Sun 2009).",
+   "points": 36
+  },
+  {
+   "id": "OeisA167604.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal def faithful (next N = minFac of prod over d|N of d+N/d; a 1 = 2). I read Booker arXiv 1605.08929: he proves only that SOME generalized Euclid sequence contains every prime, and states that for Chua's own sequence this is very likely but difficult to prove: one must force a chosen prime to be a quadratic nonresidue mod the least missing prime q, i.e. control gaps between sign changes of a quadratic character (his proof of the weaker result already uses Hasse/Weil bounds, absent from Mathlib). No disproof possible (cannot certify that a prime never appears). Genuinely open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA167918.conjecture_infinite",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for all n>0 there is k>n with S(n) | S(k), S(i)=p_i+p_(i+1) (P 1-indexed, P 0 = 2). Needs, for every modulus m=S(n), consecutive primes p,p' with p+p' = 0 mod m, i.e. prescribed DIFFERENT residue classes for two consecutive primes; Shiu / Maynard-type theorems give only equal classes and are not in Mathlib anyway. A counterexample cannot be certified (quantifies over all k). Open, deep.",
+   "points": 36
+  },
+  {
+   "id": "OeisA167918.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every M some n>=M, n>0 has S(a n) = 2 S(n). Since S is strictly increasing this just says 2(p_n+p_(n+1)) is a sum of two consecutive primes, i.e. p_n+p_(n+1) is the exact midpoint of a prime gap, infinitely often. A prime-constellation statement of twin-prime strength; no elementary or Mathlib route, and the negation is equally out of reach.",
+   "points": 36
+  },
+  {
+   "id": "OeisA167918.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Claim: exists C with S(a n)/S(n) <= C for all n>0 (a n = 0 gives 4/S(n) = 0, harmless). Heuristically FALSE: j*S(n) is a consecutive-prime sum with probability about c/log n, so the ratio grows like log n. But a disproof needs, for every C, an n where no multiple j<=C works (upper-bound sieve, not in Mathlib) AND some larger multiple does (existence, the open conjecture_infinite problem). No finite certificate in either direction. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA17666.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: n>0 and a(n)=n/gcd(n,sigma n) practical (A = 0<n and IsPractical, standard) imply n practical. Via Stewart's criterion I showed a counterexample must be n=A*B with B>1 odd, every prime of B > 1+sigma(A), hence gcd(B,sigma A)=1 and B | sigma(B): an odd multiply perfect number. Conversely an odd perfect number B has a(B)=1 (A 1 holds) while B is not practical (2 is not a sum of distinct odd divisors). So the statement is EQUIVALENT to: no odd multiply perfect number >1, which contains the odd perfect number problem. Brute force n<=2e6: no counterexample. Hopeless both ways.",
+   "points": 36
+  },
+  {
+   "id": "OeisA181391.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: Function.Surjective a for Van Eck's sequence (state-machine definition faithful; tests a_0..a_9 by rfl). This is the well-known open question from Sloane's open problems list; only unboundedness / infinitely many zeros are known. No finite certificate either way, no structural handle.",
+   "points": 44
+  },
+  {
+   "id": "OeisA182510.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: ncard {n | a n = 0} = 8, a over Int with Int.xor (faithful). Zeros 0,6,11,23,36,42,48,54; other agents found no further zero below 3e7 (dead route, not repeated). Structure: a(n)=a(n-1)-a(n-2)+e(n), e(n)=n-2(a(n-1) AND n) in [-n,n], a period-6 rotation with pseudo-random forcing, |a(n)| ~ n^1.5; return to 0 has probability ~1/n^2 (summable) so 8 is surely right, but nothing controls the AND carries for all n. Residues mod 2^b are periodic yet 0 recurs in them, so no congruence proof. No method.",
+   "points": 36
+  },
+  {
+   "id": "OeisA185150.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>0 some odd prime p in (n^2,(n+1)^2) has Jacobi (n/p)=1. Strictly stronger than Legendre's conjecture (a prime between consecutive squares), which is open; no finite computation can replace it and a counterexample would refute Legendre-type heuristics (Sun verified far). Skip.",
+   "points": 51
+  },
+  {
+   "id": "OeisA189409.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: Set.Infinite {n | ((p_n#)^2+1).Prime} with kthPrimorial n = product of the first n primes (faithful). Infinitude of primes in a sparse explicit sequence (like primorial or Fermat-type primes): no known method; finiteness is equally unprovable. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA191004.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: a(n)>0 for n>5: even n = p+q (q<=n/2, p odd prime) with Jacobi(((q+1)/2)/(n+1))=1, odd n = p+2q with Jacobi(q/n)=1. Implies Goldbach for even n and Lemoine for odd n. Another agent checked the Lean definition up to n=300000 with no counterexample (not repeated). Open; skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA196697.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Claim: for n>=1 some 2^n +- 2^k +- 1 (k<n; no truncation issue) is prime. OEIS b-file verifies n<=10000. My b-file statistics: mean a(n) = 14.4, minimum 2 (n=1805, 5385) for n>1000; tail extrapolation gives P(a(n)=0) about 3e-6, so a first zero is expected near n ~ 1e5-1e6 (Greathouse guesses < 1e6). The only route is a disproof by exhibiting a zero: finding it costs thousands of PRP tests on 1e5-bit numbers per n over ~1e5 values of n, and kernel Fermat certificates for 4n candidates are affordable only up to n ~ 1e4-2e4, already excluded. Truth is unprovable (prime existence).",
+   "points": 36
+  }
+ ]
+}

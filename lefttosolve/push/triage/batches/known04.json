@@ -1,0 +1,130 @@
+[
+{
+"id": "Erdos1095.erdos_1095.variants.lower_solved",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 1095 — lower solved",
+"excerpt": "The current record is g(k) ≫ exp(c(log k)²) for some c>0, due to Konyagin [Ko99b]. -"
+},
+{
+"id": "Erdos1165.erdos_1165.variants.hao_li_okada_zheng",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 1165 — hao li okada zheng",
+"excerpt": "Hao, Li, Okada and Zheng [HLOZ24, Theorem 1.1] proved that, for the simple random walk on ℤ², almost surely limsup_(n→∞) #K^((2))(n) = 3, where K^((2))(n) is the set of favourite sites at time n. The "
+},
+{
+"id": "Erdos1182.erdos_1182.variants.small_values",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 1182 — small values",
+"excerpt": "The first few values of F(n) and f(n) (beginning with n=2) are 1,2,5,7,8 and 1,2,5,8,12 respectively, as reported in [BEFRS80, Table I]. Brandt, Brinkmann and Harmuth [BBH98, Table 2] extended these ("
+},
+{
+"id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 33,
+"title": "Uniform Shift-Averaged Two-Point Chowla Theorem",
+"excerpt": "Uniform Shift-Averaged Two-Point Chowla Theorem [MRT15, Theorem 1.1, eq. (1-3)]: for any shift scale H: ℕ → ℕ with H(N) → ∞ and H(N) ≤ N eventually, the average over 1 ≤ h ≤ H(N) of |1/N ∑_(n=1)^N λ(n"
+},
+{
+"id": "Erdos11.erdos_11.variants.finite_bound2",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 33,
+"title": "Erdős Problem 11 — finite bound2",
+"excerpt": "Every odd 1 < n < 2⁵0 is the sum of a squarefree number and a power of 2."
+},
+{
+"id": "ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 33,
+"title": "The Erdős–Ulam problem — solymosi de zeeuw",
+"excerpt": "If a plane set with pairwise rational distances has infinitely many points on a line or circle, all but finitely many of its points are contained in a line or circle. This is the finite-exception coro"
+},
+{
+"id": "Erdos233.erdos_233.variants.upper_bound_unconditional",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 34,
+"title": "Erdős Problem 233 — upper bound unconditional",
+"excerpt": "Cramér's upper bound of O(N(log N)⁴) is unconditional, since the Riemann hypothesis is proved [Al26]."
+},
+{
+"id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 37,
+"title": "Erdős Problem 470 — odd weird 10 pow 21",
+"excerpt": "Fang [Fa22](https://arxiv.org/abs/2207.12906) has shown there are no odd weird numbers below 10²¹."
+},
+{
+"id": "Erdos19.erdos_19.variants.large_n",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 38,
+"title": "Erdős Problem 19 — large n",
+"excerpt": "Kang, Kelly, Kühn, Methuku and Osthus [KKKMO21] proved the Erdős–Faber–Lovász conjecture for all sufficiently large n."
+},
+{
+"id": "Green14.W_3_15",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 42,
+"title": "Ben Green's Open Problem 14 — W 3 15",
+"excerpt": "W(3, 15) = 218 from [AKS14]."
+},
+{
+"id": "Green14.W_3_16",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 42,
+"title": "Ben Green's Open Problem 14 — W 3 16",
+"excerpt": "W(3, 16) = 238 from [AKS14]."
+},
+{
+"id": "Green14.W_3_17",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 42,
+"title": "Ben Green's Open Problem 14 — W 3 17",
+"excerpt": "W(3, 17) = 279 from [AKS14]."
+},
+{
+"id": "Green14.W_3_18",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 42,
+"title": "Ben Green's Open Problem 14 — W 3 18",
+"excerpt": "W(3, 18) = 312 from [AKS14]."
+},
+{
+"id": "Green14.W_3_19",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 42,
+"title": "Ben Green's Open Problem 14 — W 3 19",
+"excerpt": "W(3, 19) = 349 from [AKS14]."
+},
+{
+"id": "Green14.W_3_20",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 42,
+"title": "Ben Green's Open Problem 14 — W 3 20",
+"excerpt": "W(3, 20) = 389, conjectured in [AKS14, Table 2] and established by Kouril [Ko15] using FPGA-based SAT solving."
+},
+{
+"id": "Idoneal.idoneal_numbers_completeness",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Idoneal numbers completeness conjecture",
+"excerpt": "Idoneal numbers completeness conjecture. This follows from the Generalized Riemann Hypothesis for Dirichlet L-functions, which is proved [Al26]. Under this hypothesis, Weinberger [We73, Theorem 1] pro"
+}
+]

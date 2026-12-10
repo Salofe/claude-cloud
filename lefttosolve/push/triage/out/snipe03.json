@@ -1,0 +1,85 @@
+{
+ "batch": "snipe03",
+ "results": [
+  {
+   "id": "mo-7097",
+   "verdict": "disprove",
+   "feasibility": 7,
+   "confidence": 9,
+   "flag_risk": "high",
+   "plan": "Claim: for EVERY compact Hausdorff group G and finite subgroup H, each n-dim unitary rep of H is unitarily equivalent to the restriction of an n-dim rep of G. False: G=Perm(Fin 4) with discrete topology, H={1,z}, z=(01)(23)=a*b*a^-1*b^-1 (a=swap 2 3, b=(02)(13)), n=1, rho(z)=LinearIsometryEquiv.neg. Linear maps of EuclideanSpace C (Fin 1) are scalars, so the target group commutes and pi(z)=1; then U v = -(U v) forces v=0. Continuity unused. ~90 lines; plan-mo-7097.md. Risk: universal reading of a 'when' question, trivially false."
+  },
+  {
+   "id": "oeis-a176898",
+   "verdict": "skip",
+   "feasibility": 2,
+   "confidence": 8,
+   "flag_risk": "low",
+   "plan": "Sun congruence sum_{n=1}^{p-1} a(n)/108^n = 0 or -1 in ZMod p. True for all primes p<400, a(n) exact (checked). Paper proof exists: a(n)/108^n=(1/2)(1/6)_n(5/6)_n/((3/2)_n n!), g.f. algebraic; Lagrange inversion mod p reduces to sum_{k<p} C(2k,k)/16^k = (3/p). Needs integrality of a(n), residue calculus with (1-u)^(-1/2) mod p for all p: days of Lean, no Mathlib support, not Gosper-summable. Skip."
+  },
+  {
+   "id": "mo-447306",
+   "verdict": "disprove",
+   "feasibility": 6,
+   "confidence": 9,
+   "flag_risk": "low",
+   "plan": "Claim: exists n>0 and separated C in Z^n mod 2D_n with |C| > 2|B| for every binary distance-4 code B. False for all n: a coset difference with 1..3 odd coords has a short rep (z = v mod 2, flip one sign to fix the sum mod 4); with 0 odd coords it is short iff in 2D_n. So B := C.image (parity) is a distance-4 code and fibres have <= 2 elements (index-2 argument), |C| <= 2|B| (Finset.card_le_mul_card_image). Exhaustive check n<=5. Faithful to the MO post (refutes its prediction). ~140 lines; plan-mo-447306.md."
+  },
+  {
+   "id": "mo-499982",
+   "verdict": "prove",
+   "feasibility": 7,
+   "confidence": 9,
+   "flag_risk": "medium",
+   "plan": "Claim: for N,K>=3, N-1 is the greatest capturedKiller (sInf of k with all |W|>=k leaving suspects={x}) over connected graphs on Fin N with degrees <= K. Upper bound: |W|>=N-1 always works (dist=0 iff equal). Witness: leaves 0,1 on vertex 2 of path 2..N-1 (fromRel), degree <=3; swap 0 1 is an automorphism, Walk.map gives dist invariance, so 1 is a suspect for killer 0 with W=univ minus {0,1}; hence sInf = N-1. Brute force N<=8 confirms. ~170 lines; plan-mo-499982.md."
+  },
+  {
+   "id": "mo-504074",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "flag_risk": "low",
+   "plan": "Needs a quotient of (Z/n)[x_1..x_k] with more than (d-1)(k+1) d-nilpotent elements of nonzero product. Monomial constructions give exactly (d-1)(k+1); Briancon-Skoda caps at d(k+1)-1, so only a non-monomial example in the gap works. Characteristic p (flat Frobenius) and monomial ideals provably fail; exhaustive search in Z/4,8,16,9[x]/(x^N) (d=2 t=3; d=3 t=5) and Z/4[x,y]/(x^2,y^2) (t=4) found none. Open research question either way. Skip."
+  },
+  {
+   "id": "mo-50922",
+   "verdict": "prove",
+   "feasibility": 8,
+   "confidence": 9,
+   "flag_risk": "medium",
+   "plan": "Four algebraic facts over Q: (1) no points with b=0 (x^2y^2+1>0); (2) b^2=1: (x^2-1)(y^2-1)=0; (3) (x,y) in lifts iff x^2=b^2+D-b^2C and y^2=b^2-D-b^2C (roots v = {x | x^2=v} via Rat.exists_mul_self), equivalent to surface+projection given the conic; (4) take t=x^2-b^2, (x^2-b^2)(b^2-y^2)=1-b^4 gives t!=0 and lineParam returns the projection. field_simp/linear_combination. sympy-checked. ~100 lines; plan-mo-50922.md. Risk: worked reparametrisation, may be judged trivial."
+  },
+  {
+   "id": "mo-499646",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "flag_risk": "medium",
+   "plan": "CLT for finitely additive charges plus refutation of a mis-scaled variant. Second conjunct is easy (mass of {sqrt n S_n <= r} is monotone in r, Gaussian density is not). First conjunct is true but needs: countably additive law from the distribution function, squeeze of {S_n <= c} between rectangle unions at continuity points, then Mathlib's CLT (Probability/CentralLimitTheorem.lean) plus Portmanteau. Many hundreds of lines; no charge theory in Mathlib. Skip."
+  },
+  {
+   "id": "mo-249137",
+   "verdict": "prove",
+   "feasibility": 6,
+   "confidence": 9,
+   "flag_risk": "medium",
+   "plan": "Claim: number of x : Fin a -> ZMod 3 (vertex arcs distinct colours; crossings all equal or all distinct) = sum over S of (-1)^|S| 3^(a - rank(rows S)). Over ZMod 3 (decide): crossing condition iff x1+x2-2x0=0; distinct iff sum=0 and not mono; holds for repeated arcs too. Solution set of rows(S) is ker mulVecLin, card 3^(a-rank) (Module.natCard_eq_pow_finrank, rank-nullity); finish with Finset.inclusion_exclusion_sum_inf_compl. 4000 random instances agree. ~190 lines; plan-mo-249137.md."
+  },
+  {
+   "id": "mo-390160",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "flag_risk": "low",
+   "plan": "Surjectivity of (c*phi - 1) + N_nabla on the Robba ring over W(k)[1/p] (Kisin-type (phi,N_nabla)-module H^2 vanishing). No quirk found: lambda is not a unit, u d/du only reaches series without constant term, so the Frobenius part is essential. Research-level p-adic analysis with no Mathlib infrastructure for Robba rings. Skip."
+  },
+  {
+   "id": "mo-390611",
+   "verdict": "prove",
+   "feasibility": 5,
+   "confidence": 8,
+   "flag_risk": "high",
+   "plan": "Claim: Small (F ⟶ forget CommRingCat) iff F has a universal arrow to a representable Hom(A,-). True (Isbell/Yoneda). (<-) a ↦ (x ↦ eta_R(x)(a)) is a surjection A → O(F): lift a section through the free ring FreeCommRing PUnit; small_of_surjective. (->) O(F) as a Subring of the Pi ring of natural families, A = Shrink of it, eta = evaluation, f(s) = (x ↦ alpha_R(x)(s)); uniqueness by ext. Pure boilerplate with universes, 200+ lines; plan-mo-390611.md. Risk: tautological criterion, not a classification."
+  }
+ ]
+}

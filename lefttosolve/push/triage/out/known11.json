@@ -1,0 +1,133 @@
+{
+ "batch": "known11",
+ "results": [
+  {
+   "id": "Hilbert5.hilbert_smith_conjecture.variants.riemannian",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: locally compact G acting faithfully, continuously by isometries on a connected smooth Riemannian n-manifold (distance = Riemannian distance) is continuously isomorphic to a real-analytic Lie group. No quirk found (hypotheses are consistent, e.g. R^n; n=0 is trivial but all n is needed; conclusion is the honest one). True, but the only route is Myers-Steenrod (isometry group is Lie) plus Gleason-Yamabe (locally compact NSS group is Lie); neither is in Mathlib and each is a months-long formalization. Not attackable in hours.",
+   "points": 45
+  },
+  {
+   "id": "Erdos633.erdos_633",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: placeholder Erdos633.erdos_633.answer : Set (Triangle R R^2) is sorry; one must supply the set of triangles cuttable only into a square number of congruent triangles. The tautological answer {T | forall n, IsCuttable n T -> IsSquare n} is rejected by lint (OMA.answer may not use the problem's own definitions) and by the human answer review. A real answer needs the full Beeson-Laczkovich-Zhang classification (arXiv 2604.03609) encoded and proved, including IsCuttable.sq and all impossibility results: research-size formalization.",
+   "points": 29
+  },
+  {
+   "id": "OeisA212496.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "a(n) = sum_{k<=n} (-1)^(k+Omega k) = -L(n) - 2L(n/2), L = Liouville sum; claim a(n) > 0 for n > 4. FALSE (Mossinghoff-Trudgian 2021: a(n) < -0.0193 sqrt n infinitely often) but the disproof is non-explicit (Ingham method: Landau's theorem plus certified zeta zeros), far outside Mathlib. No explicit n is known; Sun checked to 1e10; my sieve to 3e8 finds no violation (min a/sqrt n = 1.046 at 123579784). Bias is +1.653 sqrt n, so a first sign change is expected astronomically far. No formal quirk (a 4 = 0, a 5 = 1). Not certifiable.",
+   "points": 23
+  },
+  {
+   "id": "OeisA212496.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim sqrt n < a(n) for n > 324. FALSE: least counterexample n = 702469704523413 (Mossinghoff-Trudgian Thm 1.2(a)); my sieve confirms none up to 3e8. A Lean disproof must evaluate a(n) = -L(n) - 2L(n/2) exactly at n = 7.0e14. Best exact methods cost about n^(2/3) = 8e9 array operations (the plain recursion sum_k L(n/k) = floor sqrt n costs n^(3/4) = 1.4e11); the kernel does about 3e7 loop steps in 30 min and has no arrays, so we are short by a factor of at least 300, and a block-sieve reduction tree would need 7e14 work. Infeasible.",
+   "points": 23
+  },
+  {
+   "id": "OeisA212496.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "b(n) = sum_{k<=n} (-1)^(k+Omega k)/k in Q; claim b(n) < 0 for all n > 0. b(n) = -T(n) - T(n/2) with T = sum lambda(k)/k (Turan-type). FALSE by Mossinghoff-Trudgian Thm 1.3 (b(n) sqrt n > 0.0193 infinitely often) but only non-explicitly, via Ingham's method with certified zeta zeros and Landau's theorem; no explicit n is known (Sun: none below 2e9; my sieve: none below 3e8, max b sqrt n = -1.024). Bias is -1.653/sqrt n. Neither an analytic disproof nor a witness is within reach of Lean/Mathlib.",
+   "points": 23
+  },
+  {
+   "id": "OeisA212496.conjecture_5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim (b n : R) < -1/sqrt n for n > 1. FALSE (Mossinghoff-Trudgian; Gallego 2026 certifies a violation with log n in [386.93, 387.06], i.e. n about 1e168, by analytic means). No explicit n is known. My sieve to 3e8: no violation, closest b sqrt n = -1.0237 at n = 17593752. Heuristically it fails where a(n) > about 2.3 sqrt n, which had not occurred in the published exhaustive range (about 7e14). A witness would need certified interval evaluation of the weighted Liouville sum at n > 1e14: kernel-infeasible; the analytic proof is not formalizable in hours.",
+   "points": 24
+  },
+  {
+   "id": "Erdos3.erdos_3.variants.gowers",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every k >= 3 there is c > 0 with r_k(N) = O(N (log log N)^(-c)) at atTop, r_k = sSup of card of k-AP-free subsets of Icc 1 N (non-degenerate APs, the standard r_k; no junk value for k >= 3). This is Gowers' quantitative Szemeredi theorem for all k (higher-order Fourier analysis). Mathlib only has qualitative Roth via triangle removal (tower-type bound), which gives neither the rate nor k >= 4. No formalization quirk. Hopeless in hours.",
+   "points": 48
+  },
+  {
+   "id": "Erdos3.erdos_3.variants.green_tao",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists c > 0 with r_4(N) = O(N (log N)^(-c)). Exactly the Green-Tao polylogarithmic bound for 4-term progressions (quadratic Fourier analysis, U^3 inverse theorem with good bounds, about 100 pages). Definitions are the honest ones (see gowers entry), no quirk, nothing usable in Mathlib. Hopeless.",
+   "points": 48
+  },
+  {
+   "id": "Erdos3.erdos_3.variants.leng_sah_sawhney",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every k >= 5 there is c > 0 with r_k(N) = O(N exp(-(log log N)^c)). Parsing is -( (log log N)^c ), so for any c > 0 this is strictly stronger than Gowers' bound and needs the Leng-Sah-Sawhney theorem (quasipolynomial U^(k) inverse theorem). No quirk in r or in the asymptotic notation (IsBigO atTop). Hopeless.",
+   "points": 48
+  },
+  {
+   "id": "Constant14.c14_upper_bound_improved",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "C14 = sInf {n | exists a 2-symbol n-state machine M with ZFC neither proving halts M nor its negation}, in an embedded first-order ZFC (1700 lines); claim C14 < 230. Needs either a machine with at most 229 states plus a Lean proof of independence (Goedel II for this exact encoding, soundness of ZFC, machine correctness; known only as a Metamath Zero development for 215 states), or an empty set (sInf of empty = 0), which holds only if the encoded ZFC is inconsistent. I found no evidence of such a bug in the time available. Months of work.",
+   "points": 31
+  },
+  {
+   "id": "Erdos408.erdos_408.parts.i",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "f(n) = least k >= 1 with phi^[k] n = 1 (f 0 = 0); claim: a distribution function F with density of {n | f n / log n <= c} = F c at continuity points. Classically known only under Elliott-Halberstam (EGPS 1990); the site lists it as known because a third-party Lean proof is registered, which we must not read. Part i follows from part ii in about 40 lines (F = indicator of [alpha, inf)), but part ii needs the average of the additive function over shifted primes p-1, a research-level unconditional argument I cannot reconstruct. No quirk (F monotone has continuity points everywhere dense).",
+   "points": 35
+  },
+  {
+   "id": "Erdos408.erdos_408.parts.ii",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: exists alpha with {n : |f n / log n - alpha| < eps} of natural density 1 for every eps > 0 (normal order alpha log n for the phi-iteration length). Pillai gives only log n/log 3 <~ f(n) <= log n/log 2 + 1; existence of alpha was known only conditionally on Elliott-Halberstam (Erdos-Granville-Pomerance-Spiro). An unconditional proof exists only as a third-party Lean development (not to be read). Requires level-of-distribution input for primes in progressions beyond Mathlib. No junk-value shortcut: alpha must be the true constant.",
+   "points": 35
+  },
+  {
+   "id": "Erdos67.erdos_67",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Erdos discrepancy problem, exactly as Tao 2016: f : N -> {-1, 1}, C > 0, then exist d, m >= 1 with |sum_{k=1..m} f(k d)| > C. No quirk (f is a genuine sign sequence, sum over Icc 1 m, k*d with d >= 1). The proof needs the logarithmically averaged two-point Elliott conjecture (entropy decrement plus Matomaki-Radziwill) and the Fourier-analytic reduction; rival reductions on the site are already five levels deep into Matomaki-Radziwill estimates. Finite computation cannot help (holds for every C). Hopeless in hours.",
+   "points": 59
+  },
+  {
+   "id": "Erdos910.erdos_910.parts.i",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: every connected X in R^n with 2 or more points has a connected Y, 2 or more points, not homeomorphic to X. Provable part: if X contains a nondegenerate compact connected C, take Y = C when X is noncompact, else a component of X minus a point (noncompact by boundary bumping, about 150 lines via clopen intersections in compact T2). The punctiform case (no nondegenerate subcontinuum) is the open core: Erdos reports Rudin's CH example as a counterexample, so a ZFC proof is unlikely and a ZFC disproof is unknown. Rival reductions already isolate this core.",
+   "points": 35
+  },
+  {
+   "id": "SquarePacking.least_twenty_one_circle_packing_in_square",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: IsLeast {x | 21 open unit discs pack isometrically, pairwise disjoint, in the open square (0,x)^2} answer, answer : R is a sorry placeholder to be given explicitly (no sInf). True value 2 + 2/m_21, m_21 about 0.27181, an algebraic number from the Nurmela-Ostergard configuration; optimality is known only by their 1999 computer-aided interval branch-and-bound over configurations of 21 points. Reproducing that elimination inside the Lean kernel plus exact algebra for the optimum is far beyond a 30-minute file. No quirk.",
+   "points": 34
+  },
+  {
+   "id": "Erdos623.erdos_623",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every X with #X = aleph_omega and f : Finset X -> X with f A not in A, there is an infinite Y with f B not in Y for all finite B in Y (free-subset property at aleph_omega). Recorded as independent of ZFC: it fails in L (Devlin-Paris) and holds in models built from large cardinals of measurable strength (Koepke). Lean's axioms are consistent with V = L, so the statement is not provable; refuting it would refute those large cardinals. The formalization is the faithful one (Finset domain, single function), no quirk. Neither proof nor disproof exists.",
+   "points": 36
+  }
+ ]
+}

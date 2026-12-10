@@ -1,0 +1,13 @@
+{
+ "batch": "snipe08",
+ "results": [
+  {
+   "id": "mo-386276",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "flag_risk": "medium",
+   "plan": "Skip. main = P1 and P2. P1: for n>=3 no finite-index subgroup of OrbifoldMod p (genuine equivariant mapping class group of the disk, = A(B_n); no formal slip found) is isomorphic to A(D_n). True but needs Birman-Hilden/MCG computation (absent from Mathlib) plus Cumplido-Paris non-commensurability (n>=4) and Bell-Margalit injections of B_4 (n=3). P2 alone is provable (t^2 != 1 by degree map; A(B_n)/<<t^2>> = A(D_n) semidirect Z/2 via t -> swap, d_0 -> t b_1 t; about 400 lines) but worthless without P1."
+  }
+ ]
+}

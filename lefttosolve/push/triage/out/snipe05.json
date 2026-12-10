@@ -1,0 +1,85 @@
+{
+ "batch": "snipe05",
+ "results": [
+  {
+   "id": "oeis-a399147",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "flag_risk": "low",
+   "plan": "Claim: for all n>=3 no point lies in open sides of three regular a<b<c-gons inscribed in the unit circle (vertices at (2j-1)pi/n), and #crossing points = 2*sum_{3<=m<k<=n}(m-[v2 m=v2 k]gcd(m,k)). The count follows from the no-triple part (a pair has exactly 2(m-[..]gcd) crossings by chord interleaving). No-triple is a sin-product identity in rational angles (Poonen-Rubinstein classification), not in Mathlib. Numerics: a<b<c<=250 no triple point (best miss 9e-14, refuted at 50 digits), counts match. True, out of reach."
+  },
+  {
+   "id": "oeis-a399821",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "flag_risk": "low",
+   "plan": "Claim: for every n the greatest length k of an admissible tuple with consecutive gaps <=2n exists, and infinitely many maximal prime clusters with gaps <=2n have exactly k primes. n=0 is trivial (k=1), but n=1 gives k=2 and the cluster clause is exactly: infinitely many isolated twin prime pairs. So main implies the twin prime conjecture; it follows from Hardy-Littlewood, so no disproof either. Open."
+  },
+  {
+   "id": "oeis-a104772",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "flag_risk": "medium",
+   "plan": "Claim: A104774(A104772 n)=n for all n>=1. Unfolding the definitions (checked n<=8 by hand): it holds at n iff the even number 2*ceil(n/2)>=4 has a Goldbach decomposition (then lo*hi is an odd semiprime and semiprimeSum returns lo+hi; odd n adds one halving step); without a decomposition goldbachLo=0, the value is 0 and differs from n. So main is exactly equivalent to the binary Goldbach conjecture. Open."
+  },
+  {
+   "id": "oeis-a099119",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "flag_risk": "low",
+   "plan": "Claim: for n=1..22 the listed a(n) is the greatest k>n with S(k)=S(k-n) (Kempner function), and no k exists when a(n)=0. n=1 is Tutescu's conjecture S(k)!=S(k+1), open; every n needs a finiteness proof (p^a*u - q^b*w = n with u,w dividing m!). Disproof hunt: enumerated all k | m! with S(k)=m for m<=30 (complete to m=23, far beyond the entry's 1e8): the maxima equal the 22 listed values exactly, no counterexample. Open."
+  },
+  {
+   "id": "oeis-a227281",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "flag_risk": "low",
+   "plan": "Claim: for every k>7, primorial k is the least common difference of k-term arithmetic progressions of primes. Needs for EVERY k a k-term prime AP with difference exactly k# (longest known prime AP has 27 terms; stronger than Green-Tao), plus for prime k no AP starting at k with difference j*(k-1)#, j<k. Checked prime k<200: no such short-difference AP (no counterexample); k=8,9,10 hold via 199+210i. Open."
+  },
+  {
+   "id": "oeis-a235453",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "flag_risk": "low",
+   "plan": "Claim: there is N such that for all n>=N every subset of the n x n grid with no three collinear points has fewer than 2n points. This is the Guy-Kelly no-three-in-line conjecture (2n is attained for all n<=46); definitions are faithful (integer cross product, pairwise distinct triples), no edge-case slip. No proof or disproof route. Open."
+  },
+  {
+   "id": "oeis-a261918",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "flag_risk": "medium",
+   "plan": "Claim is equivalent to: every natural number is a sum of three base-5 palindromes (0 allowed as a summand). True by Cilleruelo-Luca-Baxter 2018 (all bases g>=5), but that proof is a roughly 40-page digit-by-digit algorithm with dozens of cases (types A1-A6, B1-B7, algorithms I-V, separate treatment of short numbers); no short argument is known and there is no finite reduction. Not a 2-hour Lean job."
+  },
+  {
+   "id": "oeis-a360917",
+   "verdict": "skip",
+   "feasibility": 2,
+   "confidence": 7,
+   "flag_risk": "medium",
+   "plan": "Claim: the longest induced path in P4 x Pn has floor((8n+4)/3)-[n=4] vertices for all n>=1. True per OEIS data n<=12 and Blondin Masse-Goupil 2026. Route found: for a snake with k cells, 3k = 9n+3-beta exactly, beta = #boundary sides of empty cells + #adjacent empty pairs; need beta>=n-1 by column discharging (the 4x3 ring shows acyclicity must be used; lemma not worked out), plus explicit period-3 embeddings for all n and the n=4 case. Hundreds of Lean lines; too long."
+  },
+  {
+   "id": "oeis-a363059",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "flag_risk": "low",
+   "plan": "Claim: {k>0 : d(k^2)=d(phi(k))} is infinite. Known only under Dickson's conjecture (Amroune et al. 2023). Checked: over any fixed finite set of primes the equation prod(e_p+c_p)=prod(2e_p+1) has finitely many solutions (parity: a limit 2^t cannot equal odd/odd), so infinitude needs infinitely many primes with prescribed shape of p-1. No formalization slip (k=0 excluded). Open."
+  },
+  {
+   "id": "oeis-a387201",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "flag_risk": "medium",
+   "plan": "Claim: 32*3^k-1 and 32*3^k+1 are both prime iff k=4. k=4 holds (2591, 2593), but the only-if part needs that no k = 4 mod 60 gives a twin prime pair, which is open (covering congruences only remove the other classes). Checked with sympy: all k<300 and k = 4 mod 60 up to 3000 give only k=4, so no cheap disproof. Open."
+  }
+ ]
+}

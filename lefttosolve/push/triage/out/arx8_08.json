@@ -1,0 +1,21 @@
+{
+  "batch": "arx8_08",
+  "results": [
+    {
+      "id": "arxiv-2506.19195",
+      "verdict": "skip",
+      "feasibility": 0,
+      "confidence": 8,
+      "nature": "real-open-conjecture",
+      "plan": "Faithful formalization of Mihalik Conj 1.2 for ALL n>=2: a K(B_n,1) CW complex with finite (n-1)-skeleton whose universal cover's (n-1)-skeleton is (n-2)-connected at infinity. Paper proves only n=2,3; n>=4 open (known: (n-3)-connected). No slip found: definition of connectivity at infinity is standard, the property is independent of the choice of X, quantifier is forall n. Even n=2 needs pi_1 computations/K(G,1) constructions absent from Mathlib (no van Kampen). One open PR (#224555 shubhamphal, 7 Dec)."
+    },
+    {
+      "id": "arxiv-2507.08970",
+      "verdict": "prove",
+      "feasibility": 9,
+      "confidence": 10,
+      "nature": "known-theorem",
+      "plan": "Claim: M in M_2(Z), det M = l > 0 => exists U, det U = 1, U*M = [[a,b],[0,d]], a>0, a*d=l (2x2 Hermite form; far weaker than paper's conjecture). Proof: p=M00,r=M10, g=Int.gcd p r, Bezout g=p*x+r*y (Int.gcd_eq_gcd_ab), p=g*p', r=g*r'; g>0 since det!=0; U=[[x,y],[-r',p']], a=g, b=x*q+y*s, d=p'*s-r'*q; all goals by linear_combination. ~30 Lean lines; verified on 99k random matrices. WARNING: two open PRs titled with the id (#239703, #239768, 9 Dec) are probably rival proofs: check before building. Plan file written."
+    }
+  ]
+}

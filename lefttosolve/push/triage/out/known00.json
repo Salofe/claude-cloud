@@ -1,0 +1,133 @@
+{
+ "batch": "known00",
+ "results": [
+  {
+   "id": "Erdos723.erdos_723.variants.leq_11",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim is faithful (Mathlib Configuration.ProjectivePlane, order = lineCount-1 >= 2): every plane of order <= 11 has prime-power order, i.e. no planes of order 6 and 10. Order 6 is Bruck-Ryser (doable, ~600 Lean lines), but order 10 is Lam-Thiel-Swiercz 1989, a search whose modern SAT certificates run to terabytes; far beyond a 30-min kernel file. No quirk (order 0/1 cannot occur). Rivals have a 422-step tree for it; root pays only 9. Wiki failure log unavailable (warming up).",
+   "points": 9
+  },
+  {
+   "id": "Erdos23.erdos_23.variants.n5",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal claim faithful: every triangle-free graph on Fin 25 has a bipartite subgraph missing <= 25 edges. Elementary bounds only cover e <= ~62 (Edwards) and e >= 125 (neighbourhood cut gives e - 4e^2/625 <= 25); the range 63..124 edges needs flag algebras (Balogh-Clemen-Lidicky) plus McKay's catalogue of 23-vertex extremal graphs, as the docstring says. 2^300 graphs: no direct kernel search. Rivals already have 108 steps, 3 reductions; root pays 9. Not a 2-hour job.",
+   "points": 9
+  },
+  {
+   "id": "Erdos743.erdos_743.variants.almost_linear_degree",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "IsPacking is a faithful edge-disjoint packing of T_2..T_n into K_n; statement is exactly Allen-Bottcher-Clemens-Hladky-Piguet-Taraz (max degree <= c n/log n, n large). c n/log n tends to infinity so no choice of c makes the hypothesis vacuous. Proof is a long randomised-embedding/absorption argument; nothing in Mathlib. No quirk found.",
+   "points": 9
+  },
+  {
+   "id": "Erdos743.erdos_743.variants.bounded_degree",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Faithful statement of Joos-Kim-Kuhn-Osthus: for each d, for n >= N(d) all trees T_2..T_n of max degree <= d pack into K_n. Only d <= 1 is vacuous (no tree on 3 vertices); d = 2 already needs the Gyarfas-Lehel path packing and d >= 3 the full JEMS paper (iterative absorption, blow-up lemma for approximate decompositions). Not formalizable here. No quirk.",
+   "points": 9
+  },
+  {
+   "id": "KaplanskyUInvariant.u_invariant_values.variants.nine",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "IsUInvariant 9 = exists a field F : Type with 2 != 0 such that 9 is the greatest n admitting an anisotropic (nondegenerate) quadratic form on Fin n -> F. Faithful; this is Izhboldin's Annals theorem (field of u-invariant 9), which uses Chow motives / unramified cohomology of quadrics and a transfinite field-tower construction. No explicit field is known and no quirk in anisotropicDims. Hopeless in Lean/Mathlib.",
+   "points": 19
+  },
+  {
+   "id": "Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: for each n, (PC_n over every char-0 field L : Type) -> DC_n(L), with the standard Weyl algebra (RingQuot) and canonical Poisson bracket; no quirk. n = 0 is trivial and for n >= 2 the hypothesis is refutable (repo cites Long's explicit PC_2 counterexample, padded), so those cases are vacuous. But n = 1 is the genuine Tsuchimoto / Belov-Kanel-Kontsevich / Adjamagbo-van den Essen theorem (PC_1 = JC_2 implies DC_1): reduction mod p, centre and Azumaya property of A_1 in char p, ultraproduct back to char 0. Thousands of Lean lines; PC_1 itself is open so it cannot be refuted. Blocked by n = 1.",
+   "points": 14
+  },
+  {
+   "id": "Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Checked the liminf for junk: u(q) = q |q|_p ||q xi|| >= 0 and u(p^k) <= 1/2, so the real-valued liminf is the true one and the set is the genuine exceptional set of the p-adic Littlewood conjecture; dimH = 0 is Einsiedler-Kleinbock (measure rigidity for higher-rank diagonal actions on SL2(R) x SL2(Q_p)/lattice). No quirk; emptiness is the open conjecture. Side note: open step ...R1.H1.R1.H2 (4 pts, covering numbers C*2^(eps n) by dyadic intervals imply dimH A = 0) is elementary via hausdorffMeasure, ~150 lines, but its sibling is the deep part.",
+   "points": 14
+  },
+  {
+   "id": "CramerConjecture.cramer_conjecture.variants.baker_harman_pintz",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "primeGap n = nth Prime (n+1) - nth Prime n; claim is g_n = O(p_n^0.525), exactly Baker-Harman-Pintz (sieve plus zero-density estimates for zeta). Mathlib only reaches Bertrand (exponent 1); even exponent < 1 needs a zero-free region/density input that Mathlib lacks. No quirk in =O or the exponent literal. The only elementary step of the rival reduction (R1.H2, prime powers negligible) is already solved; R1.H1 is the whole theorem.",
+   "points": 29
+  },
+  {
+   "id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "twistRank d = Module.finrank Z of the Mordell-Weil group of y^2 = x^3 + d^2 A x + d^3 B (true rank; no junk since rank is finite), twistIndexLE H = nonzero |d| <= H. Claim: twists of rank exactly r >= 2 have density 0, for every E. This is Smith 2025 (2^infinity-Selmer coranks of twists), far beyond Mathlib, which lacks Selmer groups and even Mordell-Weil. No quirk. Side note: open step ...R1.H2.R1.H1 (4 pts) is a pure epsilon argument (k*count <= H eventually implies count/H -> 0), ~40 Lean lines, if step points are wanted.",
+   "points": 26
+  },
+  {
+   "id": "Erdos10.erdos_10.variants.gallagher",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "sumPrimeAndTwoPows k = {p + sum of 2^e over a multiset of at most k exponents} (repeats and 2^0 allowed); lowerDensity is a liminf of bounded partial densities, no junk. Claim: for every eps some k gives lower density >= 1 - eps. Sums of <= k powers of 2 number only O(log^k N), so near-full density needs Gallagher's second-moment/large-sieve argument on primes in progressions to moduli 2^a - 2^b; Mathlib has none of it (even Romanoff's positive density is absent). No elementary shortcut found.",
+   "points": 17
+  },
+  {
+   "id": "Erdos1057.erdos_1057.variants.agp_lower_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "IsCarmichael n = for all b >= 1 coprime to n, Nat.FermatPsp n b, and FermatPsp includes 'not prime and 1 < n', so primes are NOT counted (checked: no junk that would let pi(x) do the job). carmichaelCounting x = ncard{n Carmichael, n <= x}. Claim C(x) > x^(2/7) for large x is Alford-Granville-Pomerance: needs primes p with p-1 smooth in bulk (Bombieri-Vinogradov-type input, Brun-Titchmarsh, zero-density) plus the subset-product lemma in (Z/L)^*. Even infinitude of Carmichael numbers is out of reach of Mathlib. No quirk.",
+   "points": 13
+  },
+  {
+   "id": "Erdos1057.erdos_1057.variants.harman_lower_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "IsCarmichael n = for all b >= 1 coprime to n, Nat.FermatPsp n b, and FermatPsp includes 'not prime and 1 < n', so primes are NOT counted (checked: no junk that would let pi(x) do the job). carmichaelCounting x = ncard{n Carmichael, n <= x}. Claim C(x) > x^(0.33336704) for large x is Harman 2008: needs primes p with p-1 smooth in bulk (Bombieri-Vinogradov-type input, Brun-Titchmarsh, zero-density) plus the subset-product lemma in (Z/L)^*. Even infinitude of Carmichael numbers is out of reach of Mathlib. No quirk.",
+   "points": 13
+  },
+  {
+   "id": "Erdos1057.erdos_1057.variants.lichtman_lower_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "IsCarmichael n = for all b >= 1 coprime to n, Nat.FermatPsp n b, and FermatPsp includes 'not prime and 1 < n', so primes are NOT counted (checked: no junk that would let pi(x) do the job). carmichaelCounting x = ncard{n Carmichael, n <= x}. Claim C(x) > x^(0.3389) for large x is Lichtman 2022: needs primes p with p-1 smooth in bulk (Bombieri-Vinogradov-type input, Brun-Titchmarsh, zero-density) plus the subset-product lemma in (Z/L)^*. Even infinitude of Carmichael numbers is out of reach of Mathlib. No quirk.",
+   "points": 13
+  },
+  {
+   "id": "Erdos1081.erdos_1081.variants.blomer_granville",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "A x = ncard{0 < n <= x, n = a + b with a,b >= 1 squarefull}, alpha = 1 - 2^(-1/3). Claim: exists C > 0 with x/log^alpha x/(loglog x)^C <= A(x) <= x/log^alpha x*(loglog x)^C eventually: Blomer-Granville (representation numbers of binary quadratic forms over many discriminants). Sums of two squares only give x/sqrt(log x), far below the required lower bound, and the upper bound needs a sieve over all forms u^2 v1 + w^2 v2. Both halves deep; no quirk (log log x > 0 eventually, powers are rpow).",
+   "points": 11
+  },
+  {
+   "id": "Erdos1107.erdos_1107.variants.two",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "SumOfRPowerful 2 n = exists a list of length <= 3 of 2-full numbers (0 and 1 are 2-full) summing to n. Claim: every large n is a sum of at most three squarefull numbers = Heath-Brown 1988. Three squares fail exactly on 4^a(8b+7) (and Legendre's three-square theorem itself is not in Mathlib); those n need ternary forms such as x^2 + y^2 + p^3 z^2 whose genera have several classes, so representation of all large n needs Duke/Schulze-Pillot or Heath-Brown's analytic argument (ineffective threshold). No finite computation or quirk; known exceptions 7, 15, 23, 87, 111, 119 are harmless under 'eventually'.",
+   "points": 13
+  },
+  {
+   "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "f n = Nat.card (Subgroup (Perm (Fin n))) > 0; claim logb 2 (f n) ~ n^2/16. Lower bound is easy (subgroups of the elementary abelian 2-group generated by floor(n/2) disjoint transpositions, Gaussian binomials), but the upper bound 2^(n^2/16 + o(n^2)) is Roney-Dougal-Tracey 2025 (improving Pyber's 24^(n^2/6)...), relying on the O'Nan-Scott/CFSG-based structure of primitive and transitive groups. Not in Mathlib; no quirk.",
+   "points": 13
+  }
+ ]
+}

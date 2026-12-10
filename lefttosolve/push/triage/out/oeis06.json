@@ -1,0 +1,101 @@
+{
+ "batch": "oeis06",
+ "results": [
+  {
+   "id": "OeisA232194.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for n>1, n!=8 some 1<=x<n has n*x^2+(n-x) prime. No junk values. Brute force (C, deterministic Miller-Rabin, exact formal reading, scratch sun.c) for all n <= 4e6: no counterexample, the stated exceptions are exactly right, witness always tiny (largest first witness x=389 at n=763988), so no disproof. A proof needs a prime in a thin polynomial set for EVERY n (sieve with z = set size; open). Site tree: R1.H1 (n<=1000) solved; remaining steps (R1.H2 tail, R2.H1 rough-value existence, R2.H2) are the open core. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA232194.conjecture_5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for n>1, n!=8 some 1<=x<n has x^4+n*(n-x) prime. No junk values; n=8 is a true exception. Brute force (C, deterministic Miller-Rabin, exact formal reading, scratch sun.c) for all n <= 4e6: no counterexample, the stated exceptions are exactly right, witness always tiny (largest first witness x=509 at n=3380886). Goldbach-type existence for every n, no known method; finite part n<=1000 already solved as R1.H1, the tail is the open core. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA232194.conjecture_6",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for n>5 some 0<q<n has n-q prime and n*q^2+1 prime. No junk. Brute force (C, deterministic Miller-Rabin, exact formal reading, scratch sun.c) for all n <= 4e6: no counterexample, the stated exceptions are exactly right, witness always tiny (largest first witness q=6165 at n=3792296). Two simultaneous primality conditions for every n (q=1 is the twin-prime case); open, no proof route. Finite part n<=1000 already solved (R1.H1). Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA2326.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "a(n)=orderOf 2 in ZMod(2n+1), so claim is ord_{p^3}(2) = p*ord_{p^2}(2) for odd primes p. With e=ord_p(2), v=v_p(2^e-1): it holds iff v<=2, i.e. iff NOT p^3 | 2^(p-1)-1. True for all non-Wieferich p and for 1093, 3511 (checked: v=2). So the statement is equivalent to nonexistence of a prime with 2^(p-1)=1 mod p^3: open; a disproof needs such a prime and Wieferich searches (to about 2^64) found only 1093 and 3511. No quirk (p odd so 2*((p^3-1)/2)+1=p^3). Site step R1.H1 (p<1e6) solved; R1.H2 is the open core.",
+   "points": 38
+  },
+  {
+   "id": "OeisA2326.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Claim: for k>=2, odd prime p: ord_{p^(k+1)}(2) = p*ord_{p^k}(2). With v=v_p(2^ord_p(2)-1), ord_{p^k}(2)=e for k<=v and e*p^(k-v) after, so the claim fails for some k>=2 iff v>=3. Hence exactly equivalent to conjecture1 = no prime with p^3 | 2^(p-1)-1 (open; none below about 2^64). Checked p=3,5,7,1093,3511 numerically. No quirk. Site tree leaves (R1.H2.*, R2.H2, R3.H2 harmonic sum nonzero mod p^2) are all restatements of the same open fact. Skip.",
+   "points": 42
+  },
+  {
+   "id": "OeisA232616.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim (nat subtraction harmless since x^n>n): x^n-n=y^m with x,y,n,m>1 iff (2,5,3,3) or (2,7,11,2). The case n=2 is x^2-2=y^m, a well-known unsolved Lebesgue-Nagell type equation (modular method blocked by the trivial solution), so no proof. Counterexample search with exact integer roots: n=2 x<=3e6, n=3 x<=1e6, n<=5 x<=1e5, n<=8 x<=1e4, n<=16 x<=2000, n<=40 x<=300, n<=100 x<=80, n<520 x<=24: only the two known solutions. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA232616.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: x^n+n=y^m with x,y,n,m>1 iff (5,2,3,3) or (5,3,2,7). Even n with m=2 is elementary and n=2 is Lebesgue-Nagell, but odd n with m=2 (y^2=x^n+n, hyperelliptic family) and general (n,m) are open Pillai-type equations; main already carries a 47-step reduction tree whose leaves are these open cases. Same box search as conjecture_2 (exact roots): only the two known solutions, so no disproof. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA233544.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for n>1 some 0<k<n has sigma(k)^2+phi(n-k) prime. No junk. Parity forces k = r^2 or 2r^2 (m>=3). Brute force (C, deterministic Miller-Rabin, exact formal reading, scratch sun.c) for all n <= 4e6: no counterexample, the stated exceptions are exactly right, witness always tiny (first witness within the first 170 such k, worst n=2393168). Existence for every n is a Goldbach-type open problem; finite part n<=401 solved (R1.H1), tail R1.H2 is the open core. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA233544.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for n>1 some 0<k<n has sigma(k)+phi(n-k)^2 prime. No junk. Parity forces k = r^2 or 2r^2. Brute force (C, deterministic Miller-Rabin, exact formal reading, scratch sun.c) for all n <= 4e6: no counterexample, the stated exceptions are exactly right, witness always tiny (first witness within the first 293 such k, worst n=3630845). Goldbach-type, open; finite part n<=401 solved, tail steps (R1.H2.R1.H1/H2 parity split) are the same open core. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA233549.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Exact claim: for n>2, n!=26 some prime p<n has ((p-1)*phi(n-p))^2+1 prime. No junk (n-p>=1). Brute force (C, deterministic Miller-Rabin, exact formal reading, scratch sun.c) for all n <= 4e6: no counterexample, the stated exceptions are exactly right, witness always tiny (at most 156 primes tried, worst n=442278); others report 1e8. The statement for all n implies infinitely many primes of the form m^2+1 (Landau), so no proof is possible with known mathematics. Finite part n<=10000 solved (R1.H1). Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA233549.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Exact claim: for n>3, n!=9,16 some prime p<n has ((p+1)*phi(n-p))^2+1 prime. No junk. Brute force (C, deterministic Miller-Rabin, exact formal reading, scratch sun.c) for all n <= 4e6: no counterexample, the stated exceptions are exactly right, witness always tiny (at most 134 primes tried, worst n=1814974). Truth for all n implies infinitely many primes m^2+1 (Landau problem): unprovable now. Finite part n<=403 solved (R1.H1). Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA233566.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for n>2 some prime p<n has p^2*phi(n-p)-1 prime (no truncation: value >= 3). Brute force (C, deterministic Miller-Rabin, exact formal reading, scratch sun.c) for all n <= 4e6: no counterexample, the stated exceptions are exactly right, witness always tiny (at most 126 primes tried, worst n=2459367). Goldbach-type existence for every n, no known method; finite part n<=10000 solved (R1.H1), tail is the open core. Skip.",
+   "points": 38
+  }
+ ]
+}
