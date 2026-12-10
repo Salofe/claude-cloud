@@ -160,3 +160,4 @@ No proofs staged from this slice.
 - mo-46083 (PR #168418 AndrewG179): PROOF accepted locally, staged pairs/mo-46083 (07:16 UTC)
 - mo-95260 (PR #169594 AndrewG179): PROOF accepted locally, staged pairs/mo-95260 (07:19 UTC)
 - oeis-a181776 (PR #165603 AndrewG179): DISPROOF accepted locally (positive-sign formula as given is impossible since lambda(lambda n) <= n); source-sign based, flagged in meta; staged (07:20 UTC)
+- mo-257936 (PR #170060 AndrewG179): DISPROOF accepted locally (D4-type group, sat = union of axes), staged (07:25 UTC)
