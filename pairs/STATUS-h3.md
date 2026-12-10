@@ -337,3 +337,16 @@ Triaged every statement text locally on main (no lease taken, to spare the share
   is invariant, so constant sequences are fixed points, but no elementary bad sequence was found)
   and mo-369515 (M_n = C^{(x)n} + (C^T)^{(x)n} has n+1 distinct irreducible charpoly factors; needs
   the spectral decomposition). Both are over 30 min.
+
+## Prebuild list 05:24 (rival statement-only PRs): nothing staged, no leases
+- oeis-a345255 (#184122): optimality of the Carter-Reyes hat strategy over all measurable
+  strategies, open. Feasibility 0.
+- oeis-a171889 (#187139): van Eck mean-gap ~ log10 n asymptotic, open. Feasibility 0.
+- mo-262957 (#187985): part 1 (Small c.E) is provable (target open in the quadrant contains an
+  E-ball, so #E <= #X), but part 2 (a unique maximal atlas) needs transitivity of the
+  nonstandard corner compatibility. Several hours, and it may fail for this definition.
+  Feasibility 2.
+- oeis-a273756 (#188777): prime-producing quadratics of every length, Dickson-type, open.
+  Feasibility 0.
+- mo-396712 (#193589): a ZK / P-vs-NP style statement over a custom machine model. Research.
+  Feasibility 0.
