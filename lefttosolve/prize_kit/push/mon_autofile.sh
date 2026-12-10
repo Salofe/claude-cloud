@@ -14,6 +14,9 @@ while true; do
     grep -qx "$id" $PUSH/autotried.txt 2>/dev/null && continue
     ok=$(python3 -I -c "import json,sys;m=json.load(open(sys.argv[1]));t=json.dumps(m).upper();print(1 if m.get('statement_on_main') is True and 'BACKUP' not in t and 'FORMALIZATION-GAP' not in t else 0)" $m 2>/dev/null)
     [ "$ok" = 1 ] || continue
+    # disproofs of on-main statements need a skeptical review before filing (genuine vs formalization gap)
+    dis=$(python3 -I -c "import json,sys;m=json.load(open(sys.argv[1]));t=json.dumps(m).upper();print(1 if ('DISPROOF' in t) and 'REVIEWED-OK' not in t else 0)" $m 2>/dev/null)
+    if [ "$dis" = 1 ]; then grep -qx "$id" $PUSH/reviewreq.txt 2>/dev/null || { echo "$id" >> $PUSH/reviewreq.txt; echo "REVIEW $id (disproof staged; needs skeptical review, then add REVIEWED-OK to meta notes)"; }; continue; fi
     echo "$id" >> $PUSH/autotried.txt
     echo "AUTOFILE $id $(date -u +%H:%M:%S)"
     timeout 600 bash $PUSH/file_fast.sh "$id" 2>&1 | grep -E 'FILED|SKIP|FAIL|fail|409|rival' | head -4 | sed 's/^/  /'

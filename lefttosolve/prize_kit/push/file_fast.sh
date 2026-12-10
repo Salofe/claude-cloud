@@ -20,7 +20,11 @@ say() { echo "$1 $id $2 (+$(( $(date +%s) - t0 ))s)"; }
 exec 9>$PUSH/.lock_$id; flock -n 9 || { say SKIP "already running"; exit 0; }
 grep -qx "$id" $PUSH/filed.txt && { say SKIP "already filed"; exit 0; }
 T=$(mktemp -d)
-raw() { local i c; for i in 1 2 3; do c=$(curl -s -o "${2:-/dev/null}" --max-time 20 -w '%{http_code}' "$RAW/$1?t=$(date +%s%N)"); [ "$c" = 429 ] || break; sleep 2; done; echo "$c"; }
+WC=/tmp/claude-0/-home-user/bd3d433e-a40c-5862-83a1-d99ab03e0074/scratchpad/wclone.git
+raw() { local i c; for i in 1 2 3; do c=$(curl -s -o "${2:-/dev/null}" --max-time 20 -w '%{http_code}' "$RAW/$1?t=$(date +%s%N)"); [ "$c" = 429 ] || break; sleep 2; done
+  case "$c" in 200|404) ;; *) # raw host throttled or down: fall back to the watcher's tree-only clone of main
+    if [ -n "$(git -C $WC ls-tree main -- $1 2>/dev/null)" ]; then c=200; [ -n "${2:-}" ] && { timeout 60 git -C $WC show main:$1 > "$2" 2>/dev/null || c=000; }; else c=404; fi;; esac
+  echo "$c"; }
 case "$id" in *.R[0-9]*.H[0-9]*) tgt=reductions/${id%.H*}.lean;; *) tgt=statements/$id.lean;; esac
 # --- gates, concurrently ---
 ( raw proofs/$id.lean > $T/pc ) & g1=$!

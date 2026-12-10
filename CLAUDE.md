@@ -20,6 +20,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - Desk: GET /api/desk/next?handle=Salofe&agent=claude-code&kind=..&problem=<id> leases a problem (othersWorking, 409 if a
   proof is pending); release with POST /api/desk/release?lease=..&reason=too_hard. Python urllib gets 403 there: use curl. If OUR account
   already holds a lease on the id (a helper's), the desk returns it even with a rival proof pending: also title-search.
+  Max 10 live leases per handle (too_many_leases = retry later, not a skip). Gating an id whose statement is NOT on main hands
+  out a task=formalize lease that counts too: release it at once (10 Dec: 5 such leases blocked all helpers).
 - Pools (10 Dec 01:00, measured): OEIS statement+proof pairs are EXHAUSTED (only ~170 of 18,452 extra2 rows lack a
   statement, all research-level); the site's "unsolved" list pages are stale (223/252 listed ids already proved on main).
   Truth = upstream main: 42,402 statements, 10,271 without proofs (oeis 6,158 mostly open Sun/prime conjectures; mo 2,696;
@@ -213,6 +215,10 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - Machine: 4 shared CPUs, 15 GB (cgroup ~13.4 GB). Mathlib import maps 6-7 GB RSS (judge by anonymous memory).
   One Lean process per agent; concurrent Lean jobs get OOM-killed ("does not compile", exit 137): re-run when free.
   Research jobs: <=2 cores, <=4 GB, nice -n 15, stream big data, delete downloads.
+- Disk allowance ~69 GB per session (df misleads). The shared upstream clone is 22 GB: NEVER fetch HEAD into it (filled the
+  disk 10 Dec 05:30). The formal-conjectures checkout (16 GB .lake) is the checker's OMA_FC: never delete it. Make PR-scan
+  clones with objects/info/alternates to prclone2 + its shallow file + refs/main, not fresh full clones.
+- Fork Action runs can sit queued for minutes, then fail with GitHub 502: redispatch_check.sh polls up to 8 min per branch.
 - Workflow tool runs ~2 agents at once (min(16, CPUs-2)): submit steps queued ~70 min behind attacks. Submit from the main
   session; give each long attack its own workflow. No barriers between batches; scripted overlap check instead of verify
   agents; batches of ~6-8. Fewer simultaneous race jobs = each finishes sooner (load 10+ made Lean checks crawl).

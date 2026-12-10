@@ -50,3 +50,4 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 - #244593 OeisA197630.conjecture.R1.H1 (auto-filed 05:15 UTC, helper prebuild)
 - 05:33 UTC oeis-a062518.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244688 (auto-file at 05:30 hit GitHub HTTP 502 while the run sat queued ~1 min; redispatch_check.sh slept a fixed 35 s and missed it; re-dispatched by hand. Fixed: redispatch_check.sh now polls up to 8 min.)
 - 05:30 UTC disk full (session quota ~69 GB): a fetch of HEAD into the 22 GB shared upstream clone filled it. Freed prclone/prclone3/prclone4 and the fair-traversal census data. Never fetch HEAD into the shared clone; use the small bare clones.
+- 05:43 desk caps live leases at 10 per handle (too_many_leases); desk-gating an id whose statement is NOT on main hands out a task=formalize lease that also counts: release it at once.
