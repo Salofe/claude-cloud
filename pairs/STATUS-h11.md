@@ -155,3 +155,18 @@ representation conjectures whose counts grow (no thin margin), so they were not 
   (5,3) satisfies it.
 - oe41-50 extra: a370394 (5x+1 / x/3 map) has no cycle and no divergence for starts below 1e11; a355144 is real-rooted
   for n <= 250.
+
+## Pack 6 (main, 06:00 UTC): statement-only files inside old SirMacke batch PRs
+Statements fetched via git (raw refs/pull URLs gave 404). No rival proof PR exists for any of them, and no batch carries
+a proof of its own id. All six were skipped as research-level for a 15-min timebox:
+- mo-286173 (PR #236458): charFn of densities with |f'| <= eps f decays like 1/|x| and no better. Fourier-analysis
+  research with an existential counterexample part.
+- mo-289250 (PR #235697): comparison of two curvature-defined ODE curves at pi/2 for all mu > 1, w, Delta. Needs
+  quantitative ODE estimates.
+- mo-155201 (PR #229053): classification of foliations of compact orientable surfaces with boundary by circles (annulus
+  or torus). Manifold theory far beyond Mathlib.
+- mo-147229 (PR #228274): dimension of the Fano scheme of lines of smooth Fano complete intersections. Algebraic geometry.
+- mo-130013 (PR #227793): number of embedded primes of a 4-generated ideal <= product of degrees. Research commutative
+  algebra.
+- oeis-a194696 (PR #227427): eventual equality A194441(2^k+n) = 2 A194693(n). An infinite-stage self-similarity of
+  toothpick structures with no finite witness either way.
