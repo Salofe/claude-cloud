@@ -35,3 +35,17 @@
 - Desk: 64 free, 1 othersWorking (a108069), 1 proof_pending, 1 already_solved, 3 reported_solved_elsewhere.
 - No id provable as written within ~2 h: all are open conjectures over infinite ranges (digit-of-3^k / 2^k families a131613-a131629, a102483, a117971, a120275; greedy-sequence permutation claims a109890, a110434, a110772, a118201, a118202, a119018, a121861, a123483, a128280, a131389, a131393, a131394; Goldbach/semiprime/twin-prime type a100593, a107926, a116997, a126193; finiteness claims a114887, a114888, a116086, a117896, a121716, a124648; deep results a110312, a120221, a121510, a124003, a127081, a128378-a128380, a105887, a122535, a109089, a111181).
 - No formalization-gap falsities spotted. Note: a100593 uses sSup of {m | ways m = 0}; if that set were infinite sSup = 0, so the statement is equivalent to the open claim that every m > 33 is a sum of two semiprimes.
+
+## OEIS oe12 + oe13 (140 ids) - stopped at 04:10 for the step pool
+- No provable-as-written id found. oeis-a298674 (identity, true; count of n with t|n, s|n+h depends only on gcd(t,s)|h) was provable but already has 3 rival proof PRs (#243114/5/7, 02:23).
+- Numerically true, open: a290281 (k<2e5), a280693 (n<2e4). a261986 is a designed disproof target (Clift's m=30958077) but needs exact addition-chain lower bounds: infeasible.
+
+## Reduction steps slice3 (i%4==2, 42 steps)
+- Desk: 34 free, 3 proof_pending, 3 reported_solved_elsewhere, 1 not_found_or_solved.
+- None feasible within 90 min:
+  - oeis-a113890.R1.H1: needs primes 8...8p with k up to 977 digits; n=36 (p=151) and n=96 (p=503) have no k < 3000.
+  - oeis-a238506.R1.H1, oeis-a372648.R1.H1, oeis-a283450.R1.H1, oeis-a257926.R1.H1: need primality certificates of 100+ digit numbers.
+  - OeisA120424.conjecture2.R1.H1: FALSE as written (M = 14 needs 14 < n <= 14).
+  - oeis-a217157.R1.H4: HasRepeatedDigit means ADJACENT equal digits, so no pigeonhole shortcut; open.
+  - Green14.W_3_18.R2.H3: the W(3,18) upper bound itself (SAT-scale).
+  - The rest: open tails, huge ranges (Goldbach to 4e18, n <= 250000 lcm-free sets, 2.2e12), or research-level.
