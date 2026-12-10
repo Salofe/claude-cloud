@@ -1,0 +1,8 @@
+{
+ "id": "mo-390611",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "225914",
+ "polarity": "proof",
+ "check": "official lint ok + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 15-20 s; overlap_check OK",
+ "points_hint": 47
+}
