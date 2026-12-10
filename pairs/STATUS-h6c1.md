@@ -51,3 +51,13 @@ Sobolev traces, stochastic calculus. Also checked by reading:
 - mo-177045 (vanishing minors), mo-206792 (Ord + Mon -> Cat), mo-269569 (pi_1 of open sets in R^3, R^4):
   imprecise questions, or the answer says open.
 No id in the slice fits the 1-hour statement+proof budget; no desk leases taken.
+
+## Task 3 (from parent h6): prebuild proofs for rival statement-only PRs
+- Watcher: scratchpad watch/loop.sh polls open PRs titled statement*/[batch] every 4 min (from 02:20Z).
+- STAGED pairs/mo-62068/disproof.lean for #241210 (YevhenDiachenko0): accepted 30 s, genuine 'no'.
+- Older open statement-only PRs (37 ids with no proof PR), triaged:
+  * mo-136671, mo-137395, mo-139401, mo-162695 (meat-daemon): ids not in data/extra3 MO index: lint fails upstream (dead).
+  * mo-316562 (metrics on [0,1] vs a Lipschitz homeomorphism): answer looks like NO (hairpin metrics), but
+    constructing that metric in Lean is hours of work: skipped.
+  * mo-255229 (beta-integral guess): probably false; a disproof needs explicit rpow integral bounds (~2 h): skipped for now.
+  * the rest (mo-71643, mo-90076, mo-384591, mo-473058, mo-248225, Delange, Schubert, ...): research-level.
