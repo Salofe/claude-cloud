@@ -1,0 +1,9 @@
+{
+ "id": "mo-365958",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "168383",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Existential counterexample as the docstring intends: p = Gaussian density with its value at y = 1 redefined (1 at t = 1, 0 otherwise), still a density a.e.; the time integral is then identically 0, so it cannot tend to p 1 1 = 1. check.sh accepted against the #168383 statement."
+}
