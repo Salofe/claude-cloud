@@ -1,0 +1,8 @@
+{
+ "id": "mo-223803",
+ "lease": "statement_under_review",
+ "statement_on_main": true,
+ "verdict_proof": "accepted",
+ "minutes": 12,
+ "notes": "official check.sh accepted; finite polynomial identity per prime"
+}
