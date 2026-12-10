@@ -1,0 +1,1 @@
+{"id":"mo-105489","kind":"open","statement_pr":167735,"lease":"none (statement not on main yet)","statement_on_main":false,"polarity":"proof","verdict_proof":"accepted (local check.sh, axioms propext/Classical.choice/Quot.sound)","notes":"Chain rule on w.symm o w = id gives inverse derivative; Complex.inv_cpow with arg != pi."}
