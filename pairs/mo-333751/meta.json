@@ -1,0 +1,4 @@
+{"id": "mo-333751", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "169337",
+ "lease": "none (statement not on main yet)", "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (check.sh 12 s)",
+ "notes": "AndrewG179 statement-only PR #169337 (1 Dec). Lie module maps V -> G correspond to Lifts via d(x,m) = f m; Jacobi part is Mathlib leibniz_lie."}
