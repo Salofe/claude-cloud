@@ -132,3 +132,13 @@ proof. No pairs from this slice.
 - mo-282821 (#235109): weighted Korn/Poincaré inequality (Corvino-Schoen); feasibility 0.
 - mo-124209 (#227793): regular closed subscheme of a projective limit of excellent schemes; feasibility 0.
 No proofs staged from this slice.
+
+## Task 10 (main 06:28): prebuild window 2026-12-05..06
+- Listed 5,867 open PRs in 96 half-hour windows; 2,260 single-id titles not excluded; only 17 have the
+  statement NOT yet on main (all others' statements already merged) and none of these carry a proof:
+  mo-431528, mo-283297, mo-324651, mo-307342, mo-88908, mo-132327, mo-275198, mo-446100, mo-245760,
+  mo-356252, mo-261651, mo-358386, mo-391455, mo-465987, mo-336116 (all kent234535), mo-207997 (lwcfr),
+  arxiv-2202.06455 (TeranUpchurch).
+- Ratings: all <= 3 (multi-part 50-750 line formalizations: ribbon Hopf axioms over comm rings,
+  Hecke characters, cone-monad algebras, microlocal defect measures, Sigma^0_3 ideals, minimal log
+  discrepancies, ...). None rated 7+; nothing staged.
