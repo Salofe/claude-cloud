@@ -4,7 +4,10 @@
   "statement_pr": "243919",
   "lease": "none (statement not on main yet)",
   "verdict_proof": "accepted (local tools/check.sh with the rival statement from #243919; theorem OMA.solution; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: OK",
-  "early_rivals": ["#243932 bigdegenenergy 2026-12-10T03:45Z", "#116223 DanielZagaynov 2026-11-29T20:02Z"],
-  "file_when": "ONLY after statements/mo-339085.lean merges. Single-file PR titled mo-339085. Re-check if the merged statement differs.",
-  "notes": "Elementary: T divides M^2-4rt (odd M) or 2(m^2-rt) (M=2m) plus a parity argument; maxima attained at x=(T-M)/2, x=-m, x=a-m. The size hypotheses are only used to get r >= 2, hence m^2 != rt by coprimality."
+  "early_rivals": [
+    "#243932 bigdegenenergy 2026-12-10T03:45Z",
+    "#116223 DanielZagaynov 2026-11-29T20:02Z"
+  ],
+  "file_when": "Only if the pending rival proof (see notes) is rejected; the statement is already on main.",
+  "notes": "MOOT (04:15 UTC): the statement is ALREADY on upstream main (raw 200; it merged through an older PR), and the desk says proof_pending for the rival proof filed after that merge. Do not file unless that rival proof is rejected. Elementary: T divides M^2-4rt (odd M) or 2(m^2-rt) (M=2m) plus a parity argument; maxima attained at x=(T-M)/2, x=-m, x=a-m. The size hypotheses are only used to get r >= 2, hence m^2 != rt by coprimality."
 }
