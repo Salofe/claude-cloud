@@ -112,3 +112,4 @@ Skipped after reading (no lease held; all released at once):
 - mo-14751 (#228274): SKIP, an open rival PR titled mo-14751 exists (#225997 shubhamphal); also deep algebraic geometry (normal compactifications).
 - mo-132497 (#227793): SKIP, existence of a nontrivial similarity solution of a Hilbert-transform ODE (research analysis).
 - oeis-a291620 (#227427): SKIP, the inverse-tree conjecture for all i >= 3 (open; infinite).
+- mo-475478 follow-up: the d = 6 check did not finish within its 25 min limit (log empty); positivity verified only for d <= 5.
