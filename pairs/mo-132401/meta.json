@@ -1,0 +1,1 @@
+{"id": "mo-132401", "kind": "proof", "statement_pr": 169112, "statement_author": "AndrewG179", "check": "accepted (check.sh)", "overlap": "OK", "notes": "All 5 conjuncts true: adjugate argument gives Q-independence of omega coordinates; phase set inside countable range of -B(x,v)/B(x,u)."}
