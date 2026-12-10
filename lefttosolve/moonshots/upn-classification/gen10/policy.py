@@ -34,7 +34,9 @@ CFG = {
     'LPMIN': 4,     # look for a pivot only if the loop-length proxy Lp exceeds LPMIN
     'PVW': 3,       # pivot iff PVW * (estimated number of pivot children) < Lp
     'DPVW': 1,      # same inside DEF states
-    'D1K': 8,       # DEF j = 1 with x odd: use the x-loop iff it has at most D1K + 1 candidates, else the y-loop
+    'D1K': 8,       # DEF j = 1: use the x-loop iff it has at most D1K + 1 candidates, else the y-loop
+    'D1E': 1,       # DEF j = 1: x runs over multiples of the r-free part of E only
+    'YT': 0,        # DEF j = 1 y-loop bound: 1 = D (1 + c), 0 = W(2, D)
     'TWJ': 1,       # start the power-of-two loops of TW / D1 at 2^log2(lower bound) instead of 2
 }
 
@@ -143,7 +145,7 @@ class Search:
     def plain(s, j, P, m, D, ch):
         N = 2 * P; x = m if m % 2 == 1 else m + 1; n = 0
         while True:                                                 # smallest part odd
-            s.tick('lp%d' % j); n += 1
+            s.tick('lp%d%s' % (j, 'o' if P % 2 else 'e')); n += 1
             if (x + 1)**j * D < N * x**j: break
             s.child(j, P, D, x, x + 1, ch); x += 2
         s.loopmax('lp', n)
@@ -224,7 +226,7 @@ class Search:
         N = 2 * P; Ny = N * y0; Dy = D * (y0 + 1)
         x = m if m % 2 == 1 else m + 1; n = 0
         while True:                                                 # smallest other part odd
-            s.tick('dlp%d' % j); n += 1
+            s.tick('dlp%d%s' % (j, 'o' if P % 2 else 'e')); n += 1
             if (x + 1)**j * Dy < Ny * x**j: break
             s.dchild(j, P, D, r, y0, x, x + 1, ch); x += 2
         s.loopmax('dlp', n)
@@ -245,17 +247,13 @@ class Search:
             x *= q
         s.loopmax('dpv', n)
     def d1(s, P, m, D, r, y0, ch):
-        """one other part x >= m and the deferred y = r^e >= y0:  D (1+x) (1+y) = N x y"""
+        """one other part x >= m and the deferred y = y0 * r^i:  D (1+x) (1+y) = N x y"""
         N = 2 * P; cfg = s.cfg
         c = D // (N - D) + 1; lo = max(m, c)                        # x >= c since (N-D) x > D
-        xloop = False
         if y0 * (N - D) > D:
             X = D * (1 + y0) // (y0 * (N - D) - D)                  # y >= y0 forces x <= X
             if X < lo: return
-            two = (P % 2 == 1 and r != 2)                           # then x is the power of two
-            xloop = two or X <= lo + 2 * cfg['D1K']
-        if xloop:                                                   # rule D1X
-            if two:
+            if P % 2 == 1 and r != 2:                               # rule D1T: x is the power of two
                 T = 2; n = 0
                 if cfg['TWJ'] and lo > 2: T = 2**(lo.bit_length() - 1)
                 while True:
@@ -263,25 +261,30 @@ class Search:
                     if T > X: break
                     if T >= lo: s.d1test(P, D, r, y0, T, ch)
                     T *= 2
-                s.loopmax('d1T', n)
-            else:
-                x = lo if lo % 2 == 1 else lo + 1; n = 0
+                s.loopmax('d1T', n); return
+            Eo = D // gcd(D, N)                                     # rule D1X: x is a multiple of Eo
+            if cfg['D1E']:
+                while Eo % r == 0: s.tick('strip'); Eo //= r
+            else: Eo = 1
+            t = (lo + Eo - 1) // Eo
+            if X // Eo <= t + cfg['D1K']:
+                n = 0
                 while True:
                     s.tick('d1x'); n += 1
-                    if x > X: break
-                    s.d1test(P, D, r, y0, x, ch); x += 2
-                s.loopmax('d1x', n)
-        else:                                                       # rule D1Y: enumerate y = r^e <= W(2, D)
-            Yb = W(2, D); y = y0; n = 0
-            while True:
-                s.tick('d1y'); n += 1
-                if y > Yb: break
-                den = (N - D) * y - D
-                if den > 0 and (D * (1 + y)) % den == 0:
-                    x = D * (1 + y) // den
-                    if x >= m and gcd(x, P) == 1 and gcd(x, y) == 1: s.survive('D1Y', sorted(ch + (x, y)))
-                y *= r
-            s.loopmax('d1y', n)
+                    if Eo * t > X: break
+                    s.d1test(P, D, r, y0, Eo * t, ch); t += 1
+                s.loopmax('d1x', n); return
+        Yb = D * (1 + c) if cfg['YT'] else W(2, D)                  # rule D1Y: enumerate y = y0 * r^i <= Yb
+        y = y0; n = 0
+        while True:
+            s.tick('d1y'); n += 1
+            if y > Yb: break
+            den = (N - D) * y - D
+            if den > 0 and (D * (1 + y)) % den == 0:
+                x = D * (1 + y) // den
+                if x >= m and gcd(x, P) == 1 and gcd(x, y) == 1: s.survive('D1Y', sorted(ch + (x, y)))
+            y *= r
+        s.loopmax('d1y', n)
     def d1test(s, P, D, r, y0, x, ch):
         N = 2 * P
         den = (N - D) * x - D
