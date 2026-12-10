@@ -131,3 +131,5 @@ Skipped after reading (no lease held; all released at once):
 - mo-455424 (#160052): STAGED proof (rated 7). Competitor search rate-limited at staging: re-check before filing.
 - mo-352597 (#161947): STAGED proof (rated 7). Competitor search rate-limited at staging: re-check before filing.
 - mo-482888: competitor re-check 07:30: only #164135 (statement). Clear.
+- mo-292113 (#160013): STAGED proof (rated 7). Competitor search rate-limited at staging: re-check before filing.
+- mo-455424: competitor re-check 07:33: only #160052 (statement). Clear.

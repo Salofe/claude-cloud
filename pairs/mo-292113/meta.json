@@ -1,0 +1,9 @@
+{
+  "id": "mo-292113",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "160013",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Dirac mass in dimension 0; Fubini slicing via piFinSuccAbove and Measure.prod_apply. Overlap OK. Re-run the competitor title search before filing (rate-limited at staging)."
+}
