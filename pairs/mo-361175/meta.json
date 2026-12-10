@@ -1,0 +1,3 @@
+{"id": "mo-361175", "statement_pr": 170478, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (kernel; axioms propext, Classical.choice, Quot.sound); overlap OK",
+ "notes": "Built against statement PR #170478 (AndrewG179). Induction on the site list; the step map is lift smulRight composed with map id (map id (lift D.flip)) and two associators. Proof PR must wait for the statement to merge."}
