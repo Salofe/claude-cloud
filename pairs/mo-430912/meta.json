@@ -1,0 +1,8 @@
+{
+ "id": "mo-430912",
+ "statement_pr": 167750,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "f = 0 works: V 0 is empty so V 0 in V 1 in V omega (statement looks weak but provable as written)"
+}

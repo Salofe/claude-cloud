@@ -339,3 +339,4 @@ Nothing staged.
 - mo-261512 (AG #169239): DISPROOF accepted, staged. a=1,b=4: integral forced to 5/4. FLAG: docstring is neutral ('necessary instance of the proposed construction'), but the falsity is mathematical (harmonic vs geometric mean), not a formalization gap; main decides. Rival #181348 (Jingbei-Bai) is a statement
 - mo-243065 (AG #170026): proof accepted, staged. index-sum parity 2-colours the graph; each class has stationary mass 1/2
 - mo-138698 (AG #169687): proof accepted, staged. saturation: inf 0 gives finitely approximate zero cycle
+- mo-430912 (AG #167750): proof accepted, staged. f = 0 works: V 0 is empty so V 0 in V 1 in V omega (statement looks weak but provable as written)
