@@ -1,0 +1,3 @@
+{"id": "mo-380203", "statement_pr": 170540, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (kernel; axioms propext, Classical.choice, Quot.sound); overlap OK",
+ "notes": "Built against statement PR #170540 (AndrewG179). h_i acts on f-words by wt; step lemma: for any linear Lambda agreeing with k on one-i deletions, Lambda(e_i W_q) = contract i k q . v (induction on q); main by induction on p.reverse with multiset bookkeeping. Proof PR must wait for the statement to merge."}
