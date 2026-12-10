@@ -236,3 +236,15 @@ Desk: mo-100261, mo-130128, mo-151399, mo-245482, mo-250798, mo-28098, mo-352357
 - arxiv-2603.05100 (no minimally tough non-complete chordal graph with t > 1): all connected chordal graphs (perfect elimination generation) n <= 9: none (n=9: 29.0M generated, 681,738 with toughness > 1, none minimally tough).
 - arxiv-2503.01665 (generic volume rigidity rank via sSup/fderiv), arxiv-2610.37207 (quiver counting polynomial vs Lie algebra), mo-112527 (computability), mo-242067 (RSK uniqueness over all bijections): not testable in time, skipped.
 Nothing staged.
+
+## Old unmerged statement PRs (05:35 UTC; all 20 desk-free, leases released at once; none on main)
+All skipped, nothing staged. Feasibility 0-1 each:
+- mo-286086 (#235109) derived-category 3x3 lemma with homology exactness: 1 (needs octahedral/9-lemma machinery).
+- oeis-a393840 (#188914) Fermat-factor conjecture: part 2 quantifies over all n (open), 0.
+- mo-284091 (#188416) class-group fourth-power asymptotics: 0.
+- mo-238324 (#186567) Banach-space bidual approximation iff: 0-1.
+- mo-400861 (#186567) expected support of optimal strategies, random matrices: 0.
+- mo-280351, mo-313007, mo-468966 (#185416) representation theory of algebras (Ext, Nakayama, UT_n counting): 0.
+- arxiv-2110.01055, mo-120452, mo-217529, mo-289073, mo-326169, mo-346563, mo-379199, mo-412200, mo-476554, mo-496290, mo-511383, oeis-a345267 (#184541):
+  research-level (partition kernels, quantum groups, Artin-group reduced words needing word-problem proofs, invariant theory, free skew fields,
+  convex kissing, group homology of SO(2,1), existence of a Lenz-Barlotti I.6 plane (open), Hopf integrals, Vandiver-type class numbers): 0-1.
