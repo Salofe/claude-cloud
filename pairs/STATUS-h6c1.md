@@ -41,3 +41,13 @@ Better use of helper time: pending rival statements (snipes) or OEIS pairs, not 
 F(p^e) = e*p, so power families (c = q^e, b = c - 1) lose a factor e*q that cancels the p-adic gain of b.
 For a = 1, the only c <= 2e7 with F(c-1)F(c) < c is c = 57122 (239^2 + 1). An infinite family needs
 c > rad(abc) * (product of exponents), beyond known elementary abc constructions: looks open.
+
+## Task 2 (from parent h6): mo_unformalized_answered.json indices 1200..1266 (67 ids)
+All have easy_tags 0. Topics: PDE regularity, topos/higher category theory, Hodge theory, algebraic geometry
+(Hilbert schemes, flag varieties, stacks), symplectic/Floer, Lie theory, representation theory, operads,
+Sobolev traces, stochastic calculus. Also checked by reading:
+- mo-430649 (Busy Beaver variant): the answer is a sketch (universal TM composition); formalizing needs a TM
+  framework with state/write counts: many hours, not 1 h.
+- mo-177045 (vanishing minors), mo-206792 (Ord + Mon -> Cat), mo-269569 (pi_1 of open sets in R^3, R^4):
+  imprecise questions, or the answer says open.
+No id in the slice fits the 1-hour statement+proof budget; no desk leases taken.
