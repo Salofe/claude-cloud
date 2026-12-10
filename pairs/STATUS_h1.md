@@ -140,3 +140,23 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - If someone resumes: the free list is /tmp probe output (not durable); regenerate with a desk probe
   of arXiv statements on main lacking proofs/<id>.lean. Look for "Lemma"/"Theorem" (not
   "Conjecture") in the statement docstrings: those are the paper-proved ones.
+
+## arXiv batch0 (67 ids, 03:20-04:10 UTC): nothing staged
+- Desk: 56 free, 4 proof_pending, 4 reported_solved_elsewhere, 3 already_solved (leases released at once).
+- arxiv-1905.00721: PROVABLE AS WRITTEN (statement formalizes only elementary facts: limit of
+  v -> (d+1)^2 v/(d+1+v), via w = 1/v linear recurrence; factorial identity; harmonic-degree bound),
+  but desk says proof_pending (rival PRs 240569 bigdegenenergy, 113072 ceejcake). Skipped.
+  Note for the user: this statement is TRIVIAL-AS-FORMALIZED relative to the paper's open claim
+  (no mosaics outside (d, 2^{d-1}]); review may flag it.
+- arxiv-1801.04770: open; no solution of (a^n-2)(b^n-2)=x^2 with 7 <= n <= 15, 2 < a < b < 300.
+- arxiv-2609.28128: open (the excerpt says sufficiency of EC remains open).
+- arxiv-2611.24563: open as stated (log-concavity of Newton rows; paper proves only refinements).
+- All other free ids: research-level (analysis, probability, AG, group theory, graph conjectures:
+  1804.02776, 1807.06436, 1809.10759, 1812.04133, 1902.01849, 1906.04971, 1909.09275, 1911.12345,
+  2002.06221, 2004.00516, 2006.05362, 2007.06066, 2009.05000, 2102.02606, 2104.12281, 2106.12953,
+  2107.11106, 2110.09029, 2112.12676, 2204.06615, 2207.02509, 2301.13440, 2303.09504, 2305.08580,
+  2307.04741, 2310.15909, 2312.08911, 2403.18075, 2405.10888, 2407.05827, 2408.10728, 2410.16660,
+  2412.06557, 2501.17383, 2503.01665, 2504.08327, 2504.19201, 2506.00360, 2506.22564, 2507.12737,
+  2509.18788, 2510.24490, 2512.23204, 2602.07563, 2603.16658, 2604.15042, 2605.13567, 2606.12271,
+  2607.10971, 2610.12078, 2610.33990, 2610.41977, 2611.12152).
+- No formalization-gap falsities found in this batch.
