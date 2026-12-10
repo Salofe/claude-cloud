@@ -11,9 +11,11 @@ steps (reduction on main, desk reports no pending proof, desk lease held):
   oeis-a392479.R1.H1, OeisA197630.conjecture.R1.H1, oeis-a062518.R1.H1, oeis-a394258.R1.H2,
   oeis-a241658.R1.H1, oeis-a268913.R1.H1
 - with a kernel-verified table `Nat.nth Nat.Prime i = PL[i]` (walk with trial division / divisors):
-  oeis-a236541.R1.H1, oeis-a237253.R1.H1, oeis-a236138.R1.H1 (and oeis-a242277.R1.H1 if pushed)
+  oeis-a236541.R1.H1, oeis-a237253.R1.H1, oeis-a236138.R1.H1, oeis-a242277.R1.H1 (primitive-root
+  certificates g^((p-1)/q) mod p for the first 3000 primes)
 - real lemmas: OeisA197630.conjecture.R2.H1 (Lerch's formula), OeisA197630.conjecture.R2.H2,
-  oeis-a108897.R1.H2 (Gauss lemma + discriminants), Erdos396...R1.H2.R3.H1 (1 pt, p-adic peeling)
+  oeis-a108897.R1.H2 (Gauss lemma + discriminants), oeis-a342065.R1.H2 (cyclotomic Phi_9(2X+1) etc.,
+  no fixed prime divisor), Erdos396...R1.H2.R3.H1 (1 pt, p-adic peeling)
 - probably worthless (root already proved on main): oeis-a303120.R1.H1, oeis-a303120.R1.H2
 - raced: oeis-a227456.R1.H1 (rival PR #244795 by sashaMSU appeared minutes before ours)
 Several have OLD open rival PRs with the same title (LordMike, julianibarz, adammcarter, AlexZander-666,
@@ -63,3 +65,10 @@ mo-448408, mo-460494, mo-469786, mo-63626, mo-74632.
   mo-196609 (Prop 3 open; c>3ab case).
 - Remaining mse/mo ids in range: open conjectures or need theory Mathlib lacks (see triage).
 
+
+## Screened and skipped (research / too heavy), 06:00-06:50 UTC
+- partition-number statements (a236419, a234569): need computable p(n) bridges (Mathlib only has tprod GF).
+- a024451 bands (numerators of prime reciprocal sums), a010048.R2.H2 (degree <= 20 irreducibility mod p),
+  mo-510979.R1.H1.R1.H3 (perfect 351-trade schedule for n = 27), BeaverMathOlympiad problem 1 R1.H2
+  (no halt within 1e7+ steps), mo-181683.R1.H2.R1.H3 (research core), a300005.R1.H1 (gaps 24+ absent < 2e6).
+- band steps of fresh prime-gap reductions are pre-filed by derek1403 within minutes (not worth racing).
