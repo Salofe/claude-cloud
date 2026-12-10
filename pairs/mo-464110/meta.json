@@ -1,0 +1,10 @@
+{
+  "id": "mo-464110",
+  "kind": "onmain",
+  "statement_on_main": true,
+  "polarity": "proof",
+  "lease": "6b218f93-7996-48c5-8e91-be0c83db374d",
+  "verdict_proof": "accepted (official tools/check.sh against statements/mo-464110.lean from raw main, byte-identical; kernel accepted; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 35,
+  "notes": "trace(A S B S) = sum_{i,j in s} A i j * B j i = score s; (x+y+|x-y|)/2 = max x y; value is a foldl max over all m-subset scores starting from an m-subset score, so it is attained and is an upper bound. Rival PR #124951 (marcusbuffett) was filed 29 Nov 23:21 UTC, before the statement merged (filed early, so it cannot be credited). Statement answers the question only as an exhaustive-search maximum, so review might flag it."
+}
