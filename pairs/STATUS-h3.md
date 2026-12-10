@@ -389,3 +389,29 @@ Each proof PR must wait for its statement PR to merge, since one filed before th
 - mo-375377 (#170527): PROOF staged. Note: an early rival #230182 (Volkopat) exists; main to check.
 - mo-364575 (#170488): PROOF staged. f = 0 witness: the lax Lan exists, no strong one.
 - mo-361175 (#170478): PROOF staged. Tensor-train contraction by induction.
+
+## ag_slice_h7.txt, h3 share (even lines from 4, worked bottom-up; main 06:40/06:45 UTC)
+All staged files passed lint, check.sh (accepted) and overlap_check (OK). At staging, each title search
+showed only the AndrewG179 statement PR (no rival proofs). Proof PRs must wait for the statements to merge.
+- mo-86419 (#165436): PROOF. Evaluation map from Sym(V*) (x) W via SymmetricAlgebra.lift.
+- mo-36576 (#165782): PROOF. Simplexwise covering iff the vertex test.
+- mo-448365 (#165979): DISPROOF (refutation signalled by the docstring). J = top, U = empty, f = const 0 on N.
+- mo-471372 (#167647): PROOF. The alternating square as cokernel of (1+beta)/2 is functorial.
+- mo-447876 (#167713): PROOF. All 7 theta symmetries as Z^4 reindexings (Equiv.tsum_eq).
+- mo-247897 (#167819): PROOF. Bounds, plus an explicit 5-point ultrametric where greedy misses the max-MST set.
+- mo-60979 (#167914): PROOF. Invariants are functions on the orbit quotient; j is invariant.
+- mo-289470 (#167984): NOT DONE. The graded Leibniz rule for the recursive Koszul formula is a heavy
+  general proof (the p=q=0 case was checked by hand).
+- mo-22335 (#168026): NOT DONE. Probably false (Frobenius on A^1 in char p is flat, surjective and
+  injective on points, yet id does not factor through it), but the scheme-theoretic Lean proof is heavy.
+- mo-169010 (#168134): PROOF. No universally optimal randomized policy.
+- mo-198314 (#168235): PROOF. Stationary density of the two-component kernel.
+- mo-313840 (#168410): DISPROOF. Corner compatibility: at x=1, t=0 the PDE forces U(0)=0; U = 1 refutes.
+- mo-372870 (#168442): NOT DONE. Unique continuation for minimal graphs needs real-analytic theory.
+- mo-59245 (#169092): PROOF. Slash invariance via the coset decomposition.
+- mo-263496 (#169248): NOT DONE. Levy-process exit points (research-level probability).
+- mo-363030 (#169376): PROOF. Triangle-inequality bound for associated Legendre functions.
+- mo-51393 (#169520): NOT DONE. Part 2 needs a CoH comultiplication on F2 with no inverse; unclear
+  whether it is even true.
+- mo-141866 (#169702): PROOF. Picard/Banach fixed point, with causality via stopped paths.
+- mo-221551 (#169962): PROOF. K3 with the Z x S3 action (all clauses).
