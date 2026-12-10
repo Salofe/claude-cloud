@@ -184,3 +184,9 @@ Nothing provable-as-written and non-trivial; no leases taken, no pairs staged.
   - oeis-a382121: `a` is a hard-coded list; main checks the first 8 values against that list (decide/rfl).
   - oeis-a006415: `a n` is DEFINED as the binomial formula and main restates it verbatim (`fun n => rfl`);
     the real content (it counts the OEIS objects) is not formalized.
+
+## Deep-formalization arXiv batch (03:3x UTC)
+Desk: 1801.08071, 1901.03787, 1902.01291, 2003.03889, 2106.11568 = proof_pending; 1812.06586, 2006.10209,
+2101.01100 = reported_solved_elsewhere. Only arxiv-2006.10183 was free: it asks for finite limits of
+(log n!/2 - log maxdim)/sqrt n for Young AND strict (Schur) diagrams. Ordinary half = Aggarwal-Elboim 2026
+(deep), strict half open. Not feasible; lease released (too_hard). Nothing built.
