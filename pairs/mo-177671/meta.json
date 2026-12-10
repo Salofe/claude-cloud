@@ -1,0 +1,1 @@
+{"id": "mo-177671", "statement_pr": 168143, "statement_on_main": false, "verdict": "accepted (check.sh) against AndrewG179's exact statement", "polarity": "proof", "notes": "Elementary: clause has 2 inequalities; Models <-> CT by unfolding; abelian -> CT; CT(G x H) <-> both abelian via x = (1,h0), (g0,1). Overlap OK."}
