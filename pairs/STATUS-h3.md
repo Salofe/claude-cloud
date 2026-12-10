@@ -243,3 +243,17 @@ No proofs; no leases held.
   certificate), mo-462360.R1.H2 (real-rootedness for all n, j) and oeis-a253647.R1 (finiteness
   of digit sets): open or research. Infeasible.
 No steps built; no leases taken.
+
+## Counterexample hunt, margin data (05:20 UTC): no hits, no leases
+- oeis-a306227 (n = w + x^4 + T(y) + T(z), w <= 1, w <= x, y < z): exhaustive C count up to 10^8.
+  Minimum representation count per decade: (0,10] 1, (10,100] 1, (100,1e3] 2, (1e3,1e4] 1 at
+  n=3774, (1e4,1e5] 2, (1e5,1e6] 5, (1e6,1e7] 9 at 1072359, (1e7,1e8] 13 at 12864600.
+  The margin grows like n^(1/4), so a counterexample is very unlikely.
+- oeis-a306240, with the formalized count (x <= 2 only, x^9; also checked x^6 for part 3):
+  minimum count per decade (1e3,1e4] 3, (1e4,1e5] 7, (1e5,1e6] 18, (1e6,1e7] 47,
+  (1e7,1e8] 106 at 10117159. No n > 359 with count 1, and no zero up to 10^8 (x^9) or 10^7 (x^6).
+  The margin grows like n^(1/3). Note: the formalized representationCount restricts x to {0,1,2},
+  so it matches the OEIS count only for n < 3^9. That is a strengthening, still true numerically.
+- Skipped: oeis-a227156 (needs exact A008407 values for all k, not computable at scale);
+  a160325/a160326/a267861/a210531 (counts grow polynomially, no thin margin); the iteration
+  conjectures in oe24/oe26/oe27 (a counterexample needs non-termination, not a finite witness).
