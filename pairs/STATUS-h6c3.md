@@ -181,3 +181,4 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
   oeis-a337065 is the open "never gets stuck" greedy conjecture (statement-only also in older #186686, #190148). Skipped.
 - 06:15 #244875 mo-119066 (meat-daemon-404; equal 2x2 minors implies A = +-B): site API not_found for the id. Skipped.
 - 06:30 #244935 mo-358175 (Cauchy-type det != 0), #244945 mo-43298 (common eigenvector of commuting complex matrices): both ids not_found on the site, like meat-daemon-404's earlier ones. Skipped (mo-43298 would be easy if the id ever becomes valid).
+- 06:45 #245063 mo-301844, #245067 mo-18084, #245069 mo-65424, #245075 mo-403414 (meat-daemon-404): all ids not_found on the site. Skipped.
