@@ -1,0 +1,6 @@
+{"id": "oeis-a327035", "lease": "none (prebuilt; problem is a vacuous statement on main)",
+ "kind": "PREBUILT PROOF FOR A RIVAL'S PENDING STATEMENT FIX - do not file a statement",
+ "file_when": "Only after PR #126016 (rodrigomirco, 'oeis-a327035: statement fix (merged statement is vacuous)', open since 29 Nov) merges into upstream main. Then file proofs/oeis-a327035.lean as a single-file PR titled oeis-a327035, after re-running lint + check.sh against the merged statement (must be byte-identical to statement_PENDING_FIX_126016_not_ours.lean, which is the fixer's file, kept here only for checking).",
+ "verdict_proof": "accepted locally against the fixed statement (check.sh 15 s, axioms propext/Classical.choice/Quot.sound); against the CURRENT vacuous main statement it does not typecheck (different main).",
+ "minutes": 35,
+ "notes": "Proof: a(3k)=F(k+1), a(3k+1)=F(k+1), a(3k+2)=F(k) by two-step induction; Fibonacci-valued, unbounded via F(k+2) >= k+1, and four consecutive terms sort (List.Perm.eq_of_pairwise') to F(k),F(k+1),F(k+1 or k+2),F(k+2) with max = sum of two smallest. Our own work. The fixer may file their own proof at merge; race."}
