@@ -152,3 +152,22 @@ No formalization gaps noticed. No leases taken.
   feasibility 1. Blocker: no known proof; Weiss-Zygmund is not in Mathlib.
 - arxiv-2108.09089: research (Dini condition necessary for uniqueness of large solutions; open in the paper);
   feasibility 0. Blocker: elliptic PDE theory.
+
+## Priority + prebuild list (main-session message 04:40 UTC)
+Priority (statements on main):
+- mo-271260: desk proof_pending, skipped.  mo-222829: desk proof_pending, skipped.
+- mo-471764: Goldie theory (semiprime + nonsingular + finite uniform dimension gives an element with I ∩ ann = 0);
+  feasibility 2; lease released.
+Prebuild (rival statement PRs, not on main):
+- mo-209824 #125553: PREBUILT, accepted (commit 936d8bd). Lower bound alpha >= 2 via the unit lattice triangle.
+  Open #125576 by the same author (an early proof?) noted.
+- mo-265370 #120480: PREBUILT, accepted (commit 2c0bfb6). Coin-turning Grundy decomposition. Open #131325 (xor2k,
+  30 Nov) noted.
+- mo-316933 #131408: PREBUILT, accepted (commit 729c2fe). Codimension-2 maximal subalgebras of R[X].
+- mo-290208 #160131: formula agrees with brute force for all permutations, n <= 6; feasibility 2 (all-n optimality
+  proof for rotate/swap word costs). Not built.
+- arxiv-2511.23074 #109538: entropy monotonicity for a geometric flow; feasibility 0.
+- mo-209042 #154663: Brownian-motion probability bounds; feasibility 1 (Mathlib Brownian API thin).
+- mo-245482 #158137: three-part statement incl. a Hoeffding-type bound for a fitted mean; feasibility 1.
+- arxiv-2611.10081 #110915, mo-409028 #112782, mo-451877 #147158: no statements/<id>.lean in the PR head
+  (batch or other files); skipped.
