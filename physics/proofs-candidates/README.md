@@ -12,7 +12,7 @@ for-statement-PR-<N>.lean (renamed to physics/proofs/<id>.lean) at once.
 | 225762 | udk13 (earliest) | geometric, stated as a negation | for-statement-PR-225762.lean, theorem main_proved | compiles 759 s, 0 errors, axioms propext, Classical.choice, Quot.sound |
 | 238900 | thread3d | geometric, existence | for-statement-PR-238900.lean, theorem disproof | compiles 758 s, 0 errors, same axioms |
 | 235781 | theopavlove | geometric, existence | for-statement-PR-235781.lean, theorem disproof | compiles 737 s, 0 errors, same axioms |
-| 227407 | gabriellignelli | geometric, existence | being verified | |
+| 227407 | gabriellignelli | geometric, existence | for-statement-PR-227407.lean, theorem disproof (namespace OMA.S_monostable_homogeneous_simplex_dimension_nine) | compiles 749 s, 0 errors, same axioms |
 | 226041 | jsk1004ha | Gram form | DO NOT FILE: jsk1004ha's own disproof #231499 is valid for it | |
 
 Each file is self-contained: the rival's definitions copied verbatim (without their theorem main), our development
