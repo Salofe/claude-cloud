@@ -188,3 +188,17 @@ mo-278179 (odd perfect number bound), mo-466230 (Goldbach-type twin primes), mo-
 mo-235589 (closed balls on geodesic surfaces), mo-343425 (irrational derivative values), mo-44865 (fully composite iff
 largely composite: the easy direction holds since p(n) = n^(d(n)/2); the converse matches up to 2e7 but has no proof),
 mo-74932 (w^4+5x^4+25y^4+125z^4 universality), mo-333509 (Luzin N map with uncountable fibers on a positive-measure set).
+
+## Counterexample hunt, 8 ids (main-session message 05:23 UTC): 0 staged, all leases released
+- mo-515117: Goldbach-type sums of prime-quadruplet members; growing margin, no finite counterexample shape.
+- mo-97194: with mu = id this is exactly Kelly's conjecture (regular tournament on 2k+1 vertices splits into k Ham cycles);
+  known true for large n and checked for small n, so no counterexample is in reach.
+- arxiv-2003.09162: edge bound 3|V|-8 for 3-flow-critical graphs (open conjecture); the search space is large and needs a
+  flow-criticality test per edge contraction. Not attempted.
+- mo-239974: dual Euler totient of boolean intervals is nonzero; needs subgroup lattices of finite groups (no GAP here).
+- mo-209953: class-size characterization of A_n; group theory, no small search.
+- mo-105865: desk reported_solved_elsewhere.
+- mse-4632595: F(m+n)-F(n) prime for some n; every m < 400 coprime to 6 has a witness with n <= 640 (worst m=191,
+  n=640). No counterexample; the general statement is open.
+- mo-386233: k non-isomorphic products of two simple groups of equal order; needs simplicity of PSL(2,q) families
+  (not in Mathlib). Not feasible.
