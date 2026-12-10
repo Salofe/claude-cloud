@@ -55,6 +55,10 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - On-main free pool is dry: 0 of ~320 random unproved mo/arxiv ids feasible (10 Dec, 9 agents); FRESHFREE merges too.
 - Rival proofs hide inside "[batch]" PRs (merged as "[site] N files (claim c<timestamp>)" commits): title search and the
   desk miss them (mo-358571, 10 Dec: desk leased it, rival batch proof merged 05:57 while ours was 30 s from filing).
+- Hard leftovers of today's merges are winnable: mo-510784 (Penrose-inverse bound) sat unproved 1h45 after its statement
+  merged; own proof filed #245104 (10 Dec). Triage "merged today, no proof on main" (405 ids at 06:30) with workflows.
+- Blob-less/shallow clones: `git log -- path` dates at a shallow boundary are fake (check the shallow file); `git show
+  --stat` fetches blobs and hangs. Use search merged_at for merge times.
 - "Filed early" claims need merged_at of EVERY PR titled with the id (is:pr in:title <id>): statements often land via an
   older PR minutes before rival proofs (10 Dec: 7/7 rival proofs I called early were valid). Our watcher times are not merge times.
 - Step points are HELD until the whole tree closes (join.txt): only build steps when ALL open steps of the reduction (and
