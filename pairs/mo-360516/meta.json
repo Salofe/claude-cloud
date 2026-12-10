@@ -1,0 +1,10 @@
+{
+  "id": "mo-360516",
+  "kind": "onmain",
+  "statement_on_main": true,
+  "lease": "c1cdbe19-1787-46b8-a9d8-c8b368a5c82f",
+  "polarity": "proof",
+  "verdict_proof": "accepted (official tools/check.sh; theorem OMA.solution; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: OK",
+  "minutes": 12,
+  "notes": "Columns of C lie in the 1-eigenspace E of AB; C <-> (Fin n -> E), card = (|F|^dim E)^n. Older rival PRs #226611, #227813, #227992 are open but the desk gave us a lease (no pending proof)."
+}

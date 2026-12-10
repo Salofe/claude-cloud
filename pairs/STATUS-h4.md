@@ -82,3 +82,4 @@ No leases held.
 - oeis-a252838 (#128097): SKIP, feas 1. Even assuming the A252837 conjecture, it needs the theorem that primes appear in increasing order in the Yellowstone permutation.
 - mo-432716 (#159018): SKIP, feas 2. Existence of a maximum for a sup/inf rod-placement game value (compactness and continuity of measures).
 - mo-452736 (#110624), mo-267920 (#156912): PR head ref not found (closed or deleted). mo-463096 (#114473), mo-246819 (#147097), arxiv-2505.21477 (#149668): no statements/<id>.lean in the PR (only data/statements.json edits).
+- mo-360516: STAGED proof (onmain), accepted; lease c1cdbe19 held for the filer.
