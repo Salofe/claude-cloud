@@ -1,0 +1,8 @@
+{
+ "id": "mo-234889",
+ "statement_pr": 151131,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "2x2 identity; rival #240693 is statement-only"
+}

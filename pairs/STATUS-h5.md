@@ -318,3 +318,6 @@ Candidates: 2104 open PRs listed in that window; 603 are single-id titles outsid
   mo-193415, mo-204232, mo-431661: research-level (homological algebra, analysis, set theory, dynamics, manifolds,
   representation theory, Banach lattices). Rated 0-2.
 Nothing staged.
+
+## AndrewG179 slice (06:40 task)
+- mo-234889 (AG #151131): proof accepted, staged. 2x2 identity; rival #240693 is statement-only
