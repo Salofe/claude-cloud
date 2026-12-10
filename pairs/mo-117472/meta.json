@@ -1,0 +1,1 @@
+{"id": "mo-117472", "kind": "proof", "statement_pr": 164219, "statement_author": "marcusbuffett", "check": "accepted (check.sh)", "overlap": "OK", "notes": "Exactness at each degree from an identity in/out differential; degree-0 homology via isoHomologyPi and iCyclesIso, naturality from homologyPi_naturality and cyclesMap_i."}
