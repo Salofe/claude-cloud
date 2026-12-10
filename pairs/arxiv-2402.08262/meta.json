@@ -1,1 +1,10 @@
-{"id": "arxiv-2402.08262", "lease": "0f099906-642a-4518-82e2-e6479c5aa4cd", "statement_on_main": true, "verdict_proof": "accepted", "minutes": 40, "notes": "Termwise differentiation (hasDerivAt_tsum_of_isPreconnected) on a ball of radius (|z|+1)/2; bound summable via radius >= 1 of the (a+1,b+1,c+1) series; coefficient identity (n+1) T(n+1) = (ab/c) T'(n)."}
+{
+ "id": "arxiv-2402.08262",
+ "lease": "0f099906-642a-4518-82e2-e6479c5aa4cd",
+ "statement_on_main": true,
+ "verdict_proof": "accepted",
+ "minutes": 40,
+ "notes": "Termwise differentiation (hasDerivAt_tsum_of_isPreconnected) on a ball of radius (|z|+1)/2; bound summable via radius >= 1 of the (a+1,b+1,c+1) series; coefficient identity (n+1) T(n+1) = (ab/c) T'(n). WARNING: earlier rival proof PR #242940 (bigdegenenergy, filed minutes after the statement merged) passes our checker: ours likely scores 0; skip filing unless the rival is rejected.",
+ "rival_pr": 242940,
+ "rival_valid": true
+}

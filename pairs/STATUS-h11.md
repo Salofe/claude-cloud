@@ -33,3 +33,16 @@ Work list: mse_free idx 110..163, then mo_free idx 899 down to 750.
   mo-366052, mo-41345 (formula verified numerically for n <= 5, k <= 2; general proof = big
   inclusion-exclusion formalization), mo-514297 (no solution up to 3000 here; others searched to 1e7),
   mo-212985, mo-347464 (no even solution with a,b,c,d <= 16000), mo-508919 (open, searched to 1e15).
+
+## Proofs pushed (02:00-03:10 UTC), all accepted by the local checker
+| id | rival | note |
+|---|---|---|
+| arxiv-2606.15086 | #242800 (bigdegenenergy, 01:53) valid | ours #242890 filed later |
+| mo-217459 | #242813 (bigdegenenergy, 01:55) valid | |
+| mo-260694 | #242806 (bigdegenenergy, 01:54) valid | |
+| arxiv-2004.11704 | #242807 (bigdegenenergy, 01:54) valid | |
+| arxiv-1905.11390 | #242944 (bigdegenenergy, 02:09) valid | also #127297 (ignaciobernardo, open since 30 Nov) |
+| arxiv-2402.08262 | #242940 (bigdegenenergy, 02:09) valid | |
+Lesson: the desk lease (200, othersWorking 0) does NOT reveal rival proof PRs opened minutes earlier;
+bigdegenenergy files proofs of new statements within 1-2 min of the merge and sweeps arxiv ids. Run the
+GitHub title search right before starting (and before pushing).

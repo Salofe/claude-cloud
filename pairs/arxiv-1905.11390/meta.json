@@ -1,1 +1,10 @@
-{"id": "arxiv-1905.11390", "lease": "f2b9c158-c4fb-43b4-b0d9-ede04e5cb0b3", "statement_on_main": true, "verdict_proof": "accepted", "minutes": 20, "notes": "A = q^t >= 4, B = A^gamma >= A^3; LHS <= A^2/4 + (A^2+A)B/4 < 2B^2/9 <= RHS. Statement on main (arxiv pool, not in assigned lists)."}
+{
+ "id": "arxiv-1905.11390",
+ "lease": "f2b9c158-c4fb-43b4-b0d9-ede04e5cb0b3",
+ "statement_on_main": true,
+ "verdict_proof": "accepted",
+ "minutes": 20,
+ "notes": "A = q^t >= 4, B = A^gamma >= A^3; LHS <= A^2/4 + (A^2+A)B/4 < 2B^2/9 <= RHS. Statement on main (arxiv pool, not in assigned lists). WARNING: earlier rival proof PR #242944 (bigdegenenergy, filed minutes after the statement merged) passes our checker: ours likely scores 0; skip filing unless the rival is rejected.",
+ "rival_pr": 242944,
+ "rival_valid": true
+}

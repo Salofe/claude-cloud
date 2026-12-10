@@ -1,1 +1,10 @@
-{"id": "mo-217459", "lease": "5292e421-b5ef-43b5-84e1-11559e03fe04", "statement_on_main": true, "verdict_proof": "accepted", "minutes": 15, "notes": "Algebra: 2*sum_{i<=j} d_i d_j = s^2 + q gives c1sq - 2 c2 = (n+1-q) D; then q < n+1 iff all d_i = 1. Statement merged 10 Dec 01:52 UTC (found by watching new statements)."}
+{
+ "id": "mo-217459",
+ "lease": "5292e421-b5ef-43b5-84e1-11559e03fe04",
+ "statement_on_main": true,
+ "verdict_proof": "accepted",
+ "minutes": 15,
+ "notes": "Algebra: 2*sum_{i<=j} d_i d_j = s^2 + q gives c1sq - 2 c2 = (n+1-q) D; then q < n+1 iff all d_i = 1. Statement merged 10 Dec 01:52 UTC (found by watching new statements). WARNING: earlier rival proof PR #242813 (bigdegenenergy, filed minutes after the statement merged) passes our checker: ours likely scores 0; skip filing unless the rival is rejected.",
+ "rival_pr": 242813,
+ "rival_valid": true
+}

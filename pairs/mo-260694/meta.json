@@ -1,1 +1,10 @@
-{"id": "mo-260694", "lease": "0a2b3e5a-6788-4bb0-8f50-f9ceed1b0db3", "statement_on_main": true, "verdict_proof": "accepted", "minutes": 15, "notes": "b^k a b^-k = a^(2^k) from the relator; first word equals b^(k-1), nontrivial for k /= 1 via exponent-sum map to Multiplicative Z. Statement merged 10 Dec 01:52 UTC."}
+{
+ "id": "mo-260694",
+ "lease": "0a2b3e5a-6788-4bb0-8f50-f9ceed1b0db3",
+ "statement_on_main": true,
+ "verdict_proof": "accepted",
+ "minutes": 15,
+ "notes": "b^k a b^-k = a^(2^k) from the relator; first word equals b^(k-1), nontrivial for k /= 1 via exponent-sum map to Multiplicative Z. Statement merged 10 Dec 01:52 UTC. WARNING: earlier rival proof PR #242806 (bigdegenenergy, filed minutes after the statement merged) passes our checker: ours likely scores 0; skip filing unless the rival is rejected.",
+ "rival_pr": 242806,
+ "rival_valid": true
+}

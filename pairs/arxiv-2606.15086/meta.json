@@ -1,1 +1,10 @@
-{"id": "arxiv-2606.15086", "lease": "98988d6d-5ac5-4a8d-96f1-80195abcb461", "statement_on_main": true, "verdict_proof": "accepted", "minutes": 8, "notes": "Telescoping sum of the ledger inequality; uses B N >= 0 and sum B k >= N*eps. Statement merged 10 Dec 01:52 UTC (not in the assigned lists; found by watching new statements)."}
+{
+ "id": "arxiv-2606.15086",
+ "lease": "98988d6d-5ac5-4a8d-96f1-80195abcb461",
+ "statement_on_main": true,
+ "verdict_proof": "accepted",
+ "minutes": 8,
+ "notes": "Telescoping sum of the ledger inequality; uses B N >= 0 and sum B k >= N*eps. Statement merged 10 Dec 01:52 UTC (not in the assigned lists; found by watching new statements). WARNING: earlier rival proof PR #242800 (bigdegenenergy, filed minutes after the statement merged) passes our checker: ours likely scores 0; skip filing unless the rival is rejected.",
+ "rival_pr": 242800,
+ "rival_valid": true
+}
