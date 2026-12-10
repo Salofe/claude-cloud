@@ -332,3 +332,4 @@ Nothing staged.
 - mo-415175 (AG #167979): proof accepted, staged. x = sqrt s - s gives fixed gap Phi 2 - Phi 1 > 0
 - mo-362481 (AG #165775): DISPROOF accepted, staged. P_t = jump to |x| for t>0; sin|x| not differentiable at 0; docstring: it already fails on the real line
 - mo-220498 (AG #169956): proof accepted, staged. FTC on the Steklov average + integrated equation + CLM/integral commute
+- mo-209414 (AG #169091): proof accepted, staged. integrand = (f' g)'; x^n has L2 norm (2n+1)^(-1/2)

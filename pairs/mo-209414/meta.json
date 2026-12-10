@@ -1,0 +1,8 @@
+{
+ "id": "mo-209414",
+ "statement_pr": 169091,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "integrand = (f' g)'; x^n has L2 norm (2n+1)^(-1/2)"
+}
