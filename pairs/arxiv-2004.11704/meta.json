@@ -1,0 +1,1 @@
+{"id": "arxiv-2004.11704", "lease": "73b24f0d-cb4a-4f94-a69e-1842bcf9bcea", "statement_on_main": true, "verdict_proof": "accepted", "minutes": 20, "notes": "Explicit derivative computation (HasDerivAt combinators + congr_deriv, field_simp, ring, sin_two_mul). Statement merged 10 Dec 01:52 UTC."}
