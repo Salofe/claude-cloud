@@ -938,3 +938,22 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   geometric statement is the one accepted. Candidates are on claude/oma-fable under physics/proofs-candidates/.
 - Tooling: lefttosolve/prize_kit/leanrun.sh (Lean runner that kills Lean above an anonymous-memory limit; one decide
   +kernel over ~17k list cases took >13 GB and the OOM killer hit an unrelated job).
+
+### 05:10 UTC 10 Dec: mo-440876 is FALSE: kernel-checked disproof (a real negative answer to MathOverflow 440876)
+
+- Target handed over by the main session at 04:10 UTC (statement merged 03:42 UTC, 48 points, helpers had dropped it).
+  Question: is every element of a free product of copies of C2 a product of involutions that are pairwise
+  non-conjugate in the subgroup they generate? The asker expected yes.
+- Answer: NO. In C2*C2*C2*C2 = <a, b, c, d> the element w = a b a b c d b a d c d c has no such list.
+  Proof (lefttosolve/moonshots/mo-440876/plan.md): involutions are conjugates of generators; fold the Cayley graph
+  along the walls lying in H = <list>; a finite check over the 4,096 fold patterns of w forces a, b, c, d in H, so
+  H = G and the list has at most 4 members; a homomorphism onto S4 killing w shows at most four transpositions with
+  product 1 cannot generate a transitive group. Exhaustive search: for n = 3 every word up to length 17 has a
+  valid list; for n = 4 (length <= 13) and n = 5 (length <= 12) w is the only exception up to symmetry.
+- Lean: lefttosolve/moonshots/mo-440876/Disproof.lean = lefttosolve/push/built/mo-440876/proof.lean (1,151 lines),
+  theorem OMA.disproof. Official lint ok, check.sh accepted in 24 s (axioms propext, Classical.choice, Quot.sound),
+  overlap OK, statement byte-identical to upstream main; re-run by me. Staged on claude/oma-fable
+  (pairs/mo-440876/, blob 2764cda3). Claim check 05:04 UTC clean; desk lease 37dac5b7-bcf0-4834-83f3-973d9a7c21c2.
+- Timeline: handed over 04:10, analysis and notes 04:15-04:35 (billiard reformulation, certificate lemma), attack
+  launched 04:36, counterexample found by the mathematician agent about 04:51, Lean disproof accepted about 05:00.
+- Two skeptical reviews (independent mathematics; Lean audit) running before the main session files.
