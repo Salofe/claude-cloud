@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a236138.R1.H1",
+ "lease": "27c4073c-525d-4a09-8614-a0e7eedea3a1",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 30 s)",
+ "minutes": 15,
+ "notes": "STEP proof: file as proofs/oeis-a236138.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main; desk lease held (no pending proof). Old rival PRs #238368 (AaronChapman) and #226704 (adammcarter) are open but desk reports no pending proof."
+}
