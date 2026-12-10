@@ -62,3 +62,16 @@ Slice mo_free idx 2100..2399 (299 ids without proofs on main). Desk probe of eve
   S4-S7 samples this triple always works when the coincidence is of the "same middle" type (acb = bca),
   never uniformly for the "cyclic" type (abc = bca); class-2 groups need another argument. Released.
 - Desk returned too_many_leases at ~01:25 UTC (the lease cap seems to be shared by all Salofe sessions).
+
+## Whole mo_free list, unflagged elementary-looking ids (leased, searched, released)
+Existence questions, searched and released (no witness found):
+- mo-406938 a^b+b^c+c^a=d^e (distinct, >1): none with a, b, c < 40.
+- mo-415350 x^3+1=(x-k)y^3: none for x < 200000 with x-k < 3000.
+- mo-269278 area(x)+area(y)=area(z), x, y, z > 1 rational: exact search over all pairs of primitive
+  Pythagorean triples with hypotenuse <= 120000: none (float search gave only false positives).
+- mo-514297 x^4+3y^4=z^4+t^4: none with all variables <= 6000 (MO answer: none <= 2500).
+- mo-515053 w^5+x^5+y^5+z^5=1 with |wxyz|>1: none with |w|, |x|, |y|, |z| <= 3000.
+- mo-508919 (no integer points): no congruence obstruction mod m < 400.
+Open conjectures leased and released at once: mo-123918, mo-476578, mo-316208, mo-507809, mo-336352,
+mo-337954, mo-151173. Desk said proof_pending for mo-438697, mo-94992, mo-28358, mo-33359, mo-233553,
+mo-202933, and statement_under_review for mo-369735.
