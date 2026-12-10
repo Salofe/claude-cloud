@@ -18,3 +18,16 @@ Wed Dec 9 23:52 UTC):
 Note for the desk: /api/problems/<id> has no `solved` key; a solved problem shows a non-null
 `solution` object, and a formalized one a non-empty `lean` field. desk/next with kind=formalize
 returns 404 not_found_or_already_formalized for formalized ids.
+
+## MO slice idx 1200..1499 (mo_free.json), 10 Dec 01:05-02:30 UTC
+- 27 accepted proofs staged under pairs/mo-*/ are all of FLAGGED statements (desk 409
+  statement_under_review) or have a rival proof pending (mo-215359, PR #239576): none can score.
+  Also proved locally (not staged, flagged): mo-236203 (Pos^3 = Pos).
+- 264 unflagged ids remain; all are research-level (open conjectures, analysis, topology).
+- Counterexample searches, all negative (no disproof found):
+  mo-450427 (n <= 14 exhaustive), mo-515132 (n < 400: only 18, 19), mo-337981 (m < 20000),
+  mo-347464 (even a,b < 400), mo-239499 (odd n < 200001), mo-301581 (n < 100000),
+  mo-437635 (q < 200000), mo-332147 (n < 100000), mo-495190 (n < 30000), mo-188826 (n < 20000),
+  mo-207565 (k < 1490), mo-243771 part 1 (p < 3000).
+- Pending/solved elsewhere per desk: mo-233553, mo-509005, mo-128433, mo-19486 (proof_pending),
+  mo-112626 (reported_solved_elsewhere).
