@@ -46,3 +46,12 @@ Work list: mse_free idx 110..163, then mo_free idx 899 down to 750.
 Lesson: the desk lease (200, othersWorking 0) does NOT reveal rival proof PRs opened minutes earlier;
 bigdegenenergy files proofs of new statements within 1-2 min of the merge and sweeps arxiv ids. Run the
 GitHub title search right before starting (and before pushing).
+
+## mo_unformalized_answered.json idx 2000..2189 (02:40 UTC)
+- Slice is research-level by title (schemes, K-theory, PDE estimates, Kahler geometry, operads...).
+  Read question+top answer for the elementary-looking ones: mo-61999 (only a pointer to Hartman-Grobman),
+  mo-418244 (answer is a sketch of an inductive plane construction), mo-344874 (no answer, just equations),
+  mo-137841 (answer cites Q^tr(i) being PAC: needs PAC theory absent from Mathlib), mo-81223 (numerics),
+  mo-50421 (cardinality remark, question vague). None formalizable as statement+proof in ~1 h. No desk calls made.
+- Rival check of proof_pending ids (validity only): mo-215359 #239576/#127322 and mo-51819 #241123/#113377
+  all accepted by our checker (no opening).
