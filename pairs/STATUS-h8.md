@@ -171,3 +171,20 @@ Prebuild (rival statement PRs, not on main):
 - mo-245482 #158137: three-part statement incl. a Hoeffding-type bound for a fitted mean; feasibility 1.
 - arxiv-2611.10081 #110915, mo-409028 #112782, mo-451877 #147158: no statements/<id>.lean in the PR head
   (batch or other files); skipped.
+
+## On-main pool, 45 ids (main-session message 04:55 UTC): 0 staged. All leases released.
+Desk 409: mo-296211, mo-373917, mo-287933, mo-504364, mo-320844, mo-275557, mo-322045, mo-51085, mo-14435 (proof_pending);
+mo-325520, mo-507680, mo-78026, mo-308142, mo-413633 (reported_solved_elsewhere).
+Leased, read and released (not feasible in about 30 min):
+mo-495487 (G_delta topology Lindelof number), mo-362145 (polynomial gcd densities), mo-106551 (decidability over Q_p),
+arxiv-2507.03676 (extension threshold), mo-507228 (lcm/product partitions for all k, open), mo-515540 (log remainder infinitely often),
+mo-456603 (pcf scales), mse-4877902 (infinitely many primes next to highly composite numbers), mo-515744 (every odd prime starts a
+3-AP of primes, open), mo-144220 (free group factorization bound), mo-509986 (smooth/squarefree neighbours infinitely often),
+mo-134596 (formal smoothness descent for schemes), arxiv-2103.04040 (p-bases of size 2), mo-220406 (ind-objects of manifolds),
+mse-4173323 (ellipse perimeter algebraic times pi power), mo-391112 (Banach property V1 not V), mo-217638 (C_{3/2} not C_1 field),
+arxiv-2609.17879 (entropy of arcs on surfaces), mo-392690 (computable envelope ranks), mo-417099 (stable periodic 3-body orbit),
+mo-515272 (semialgebraic zero limits), mo-467751 (every count attained, open), mo-444412 (tensor rank direct sum),
+mo-278179 (odd perfect number bound), mo-466230 (Goldbach-type twin primes), mo-236296 (random walk first moment bound),
+mo-235589 (closed balls on geodesic surfaces), mo-343425 (irrational derivative values), mo-44865 (fully composite iff
+largely composite: the easy direction holds since p(n) = n^(d(n)/2); the converse matches up to 2e7 but has no proof),
+mo-74932 (w^4+5x^4+25y^4+125z^4 universality), mo-333509 (Luzin N map with uncountable fibers on a positive-measure set).
