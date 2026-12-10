@@ -308,3 +308,14 @@ No steps built; no leases taken.
 - mo-265169: research (characterizing the genus-2 surface group by subgroup ranks). Feasibility 0.
   The trivial group, free groups and Z^4 all violate the rank hypothesis, so there is no
   small-case disproof; blocker: geometric group theory.
+
+## Prebuild list, old statement PRs (04:40-05:30 UTC)
+- arxiv-2610.19585 (#127947): PROVED, staged (numeric sqrt bounds; check.sh accepted). Feasibility 10.
+- arxiv-1812.02032 (#124640): PROVED, staged (base-q Lucas reduction; check.sh accepted). Feasibility 8.
+- arxiv-2611.33540 (#100938), arxiv-2608.28782 (#110496), mo-374643 (#114245), mo-264018 (#147095):
+  those PR numbers are PROOF PRs (files proofs/<id>.lean only), not statement PRs. Not read, skipped.
+- arxiv-2406.14032 (#111927): the PR has no file changes. Skipped.
+- mo-172315 (#148795): Gaussian small-ball box/ball optimization. Research, feasibility 1.
+- mo-428504 (#155615): matching-polynomial trade existence. Research, feasibility 1.
+- mo-344747 (#158998): classification of primary ideals in monogenic orders. Research, feasibility 1.
+- mo-124326 (#161815): representation-theory statement about 2-transitive suborbits. Research, feasibility 2.

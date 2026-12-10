@@ -1,0 +1,10 @@
+{
+  "id": "arxiv-1812.02032",
+  "statement_pr": 124640,
+  "statement_on_main": false,
+  "polarity": "proof",
+  "verdict_proof": "accepted (local tools/check.sh against the statement file of PR #124640; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 35,
+  "early_rivals": "#125296 (SulkBash) and #125308 (ignaciobernardo), both opened 29 Nov before the statement merged; filed early if they are proofs",
+  "notes": "Base-q Lucas theorem (q = p^r) derived from Mathlib's digit-wise Lucas theorem. Each binomial entry reduces mod p to the indicator [k = m], which gives (-1)^j on the antidiagonal and 0 elsewhere."
+}
