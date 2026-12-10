@@ -1,0 +1,8 @@
+{
+ "id": "mo-437816",
+ "statement_pr": 168188,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "Ana has a non-iso arrow; discrete categories are groupoids; equivalences reflect isos"
+}

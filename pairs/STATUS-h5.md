@@ -346,3 +346,4 @@ Nothing staged.
 - mo-338595 (AG #169344): proof accepted, staged. path-based trivialization; loops carry matching holonomy. Title search hit GitHub rate limit at staging (earlier search showed only #169344); recheck before filing
 - mo-76857 (AG #168419): proof accepted, staged. Chebyshev + variance_sum_pi + Popoviciu. Title search rate-limited at staging; recheck before filing
 - mo-270682 (AG #170113): proof accepted, staged. ultrametric sum bound: |b|^n <= M|b|^2n impossible. Title search rate-limited at staging; recheck before filing
+- mo-437816 (AG #168188): proof accepted, staged. Ana has a non-iso arrow; discrete categories are groupoids; equivalences reflect isos
