@@ -1,0 +1,10 @@
+{
+  "id": "mo-375377",
+  "statement_pr": 170527,
+  "statement_on_main": false,
+  "polarity": "proof",
+  "verdict_proof": "accepted (local tools/check.sh against the statement file of PR #170527; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 10,
+  "early_rivals": "#230182 (Volkopat, 8 Dec, open). Opened before the statement merged, so filed early if it is a proof; check its verdict before filing.",
+  "notes": "Finite-dimensional means reflexive (Mathlib), so eval is surjective. For N ->0 C, eval is injective (basis); surjective would make it reflexive, hence finite-dimensional, contradicting the infinite basis basisSingleOne."
+}
