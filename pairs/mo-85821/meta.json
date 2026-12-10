@@ -1,0 +1,1 @@
+{"id": "mo-85821", "statement_pr": 165394, "statement_on_main": false, "verdict": "accepted (local check.sh)", "notes": "Proof: lift each coordinate of p to X2 (Sigma.desc), j composed with the lift is a section of S.g, Splitting.ofExactOfSection gives retraction r; q composed with r is epi (r split epi)."}
