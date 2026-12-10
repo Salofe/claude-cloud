@@ -1,0 +1,1 @@
+{"id": "mo-219929", "statement_pr": 168416, "statement_on_main": false, "verdict": "accepted (check.sh) against AndrewG179's exact statement", "polarity": "proof", "notes": "Deduction theorem by induction on Derives (gen case via allImp, freshness in insert p G gives x not in fv p), then classicalCases and exImp axioms. Overlap OK."}
