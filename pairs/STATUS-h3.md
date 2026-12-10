@@ -47,3 +47,17 @@ No proofs produced.
   hypothesis on g. With g = 1 every input g^n % p^D is the same, while n % p^(D-1) varies when
   D >= 2, so no dlog exists.
 - The remaining non-flagged ids are research-level (topology, operator theory, open number theory).
+
+## mo_unformalized_answered.json idx 400..599 (02:00 UTC)
+- None of the 200 ids has a statement upstream. All have question score 3-4 and 1-4 answers.
+  Screened every title and read the question and answers for the 13 most promising ids
+  (mo-168885, 117370, 230328, 55995, 185382, 435255, 151756, 60793, 484641, 46930, 77005,
+  249888, 267112).
+- None has a complete, formalizable answer:
+  - Most answers are references, numerics, or "no answer, just numerics" (mo-484641, mo-77005).
+  - Others are open-ended or soft (mo-230328, mo-168885, mo-435255, mo-55995), or the answer
+    only asks for clarification (mo-117370).
+- The rest of the slice is research-level probability, set theory, algebraic geometry,
+  representation theory, or soft "reference request" or "why study X" questions.
+- No desk leases were taken (none were needed).
+No pairs produced.
