@@ -31,3 +31,12 @@ returns 404 not_found_or_already_formalized for formalized ids.
   mo-207565 (k < 1490), mo-243771 part 1 (p < 3000).
 - Pending/solved elsewhere per desk: mo-233553, mo-509005, mo-128433, mo-19486 (proof_pending),
   mo-112626 (reported_solved_elsewhere).
+
+## mo_unformalized_answered.json idx 800..999 (10 Dec ~02:50 UTC)
+- All 200 titles screened; none has an elementary, complete answer formalizable in about an hour.
+  The slice is graduate-level: algebraic geometry, homotopy theory, K-theory, symplectic and
+  Riemannian geometry, representation theory, plus soft or reference questions (easy_tags = 0 for all).
+- Read in full (question and answers): mo-265431, mo-179660, mo-19605, mo-353486, mo-360590,
+  mo-411941. All answers are partial, heuristic, or rely on theory Mathlib lacks
+  (Vasconcelos regular sequences, Brownian exit times, elliptic-curve dynamics, lattices over orders).
+- No statements were filed and no leases are held.
