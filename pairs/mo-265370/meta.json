@@ -1,0 +1,12 @@
+{
+  "id": "mo-265370",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": 120480,
+  "statement_on_main": false,
+  "polarity": "proof",
+  "lease": "none (statement not on main yet)",
+  "verdict_proof": "accepted (official tools/check.sh with the rival statement from pull/120480/head, byte-identical copy in rival_statement.lean; kernel accepted; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 75,
+  "file_when": "ONLY after statements/mo-265370.lean merges (earlier = filed-early rejection). Single-file PR titled mo-265370. Re-check if the merged statement differs from rival_statement.lean.",
+  "notes": "Coin-turning decomposition: XOR-linearity of xorValue, single-coin labels, mex properties, rank <-> image-card test (2^rank vectors over ZMod 2). Statement author saphitv. Brute force agreed for (n,r) in {(1,1),(2,1),(2,2),(3,1),(3,2)}."
+}
