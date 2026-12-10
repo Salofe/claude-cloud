@@ -1,0 +1,11 @@
+{
+  "id": "oeis-a324249",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "lefttosolve2/open-math-agents#241160 (bigdegenenergy, statement-only, open, not merged as of 01:53 UTC 10 Dec)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 10,
+  "file_when": "ONLY after statements/oeis-a324249.lean merges (earlier = filed-early rejection). Single-file PR titled oeis-a324249. Re-check if the merged statement differs.",
+  "notes": "Pure kernel computation (decide +kernel) of the reduced Collatz map; witness 27 vs 283. Site lists oeis-a324249. The statement only checks published data and a finite witness, so review may flag it as trivial."
+}
