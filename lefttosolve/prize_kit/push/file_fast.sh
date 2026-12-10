@@ -36,6 +36,7 @@ if [ -n "${FF_ST:-}" ] && [ -s "$FF_ST" ]; then cp "$FF_ST" $T/st; echo 200 > $T
 b=oma/$id-f$(date +%s)
 W=$PUSH/wt-$(echo $id | tr '.' '_')
 (
+ (
   flock 7
   M=$PUSH/.oma_base_fetched
   if [ ! -f $M ] || [ $(( $(date +%s) - $(stat -c %Y $M) )) -gt 1800 ]; then git -C $F fetch -q origin oma-base 2>/dev/null && touch $M; fi
@@ -45,7 +46,11 @@ W=$PUSH/wt-$(echo $id | tr '.' '_')
   git -C $W commit -q -m "$id" -m "Checked locally with tools/check.sh." -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ" || exit 3
   touch $T/prepped
-) 7>$PUSH/.lock_git & gitpid=$!
+ ) 7>$PUSH/.lock_git
+ [ -f $T/prepped ] || exit 2
+ # push to OUR fork while the gates run (no PR is opened until the dispatch below)
+ for i in 1 2 3; do git -C $W push -q -u origin $b 2>/dev/null && { touch $T/pushed; break; }; sleep $i; done
+) & gitpid=$!
 wait $g1 ${g2:-} $g3 $g4 $g5
 bail() { wait $gitpid 2>/dev/null; git -C $F worktree remove --force $W 2>/dev/null; git -C $F branch -D -q $b 2>/dev/null; rm -rf $T; exit 0; }
 pc=$(cat $T/pc); sc=$(cat $T/sc)
@@ -77,7 +82,8 @@ if [ $same = 0 ]; then
   ) 8>$PUSH/.lock_lean || { say SKIP "re-check vs merged target failed"; curl -s -X POST "https://lefttosolve.com/api/desk/release?lease=$dlease&reason=does_not_elaborate" >/dev/null; bail; }
 fi
 wait $gitpid; [ -f $T/prepped ] || { say FAIL "worktree/commit failed"; bail; }
-ok=0; for i in 1 2 3 4; do git -C $W push -q -u origin $b 2>/dev/null && ok=1 && break; sleep $i; done
+ok=0; [ -f $T/pushed ] && ok=1
+[ $ok = 1 ] || for i in 1 2 3 4; do git -C $W push -q -u origin $b 2>/dev/null && ok=1 && break; sleep $i; done
 git -C $F worktree remove --force $W 2>/dev/null
 [ $ok = 1 ] || { say FAIL "push failed ($b)"; rm -rf $T; exit 0; }
 say INFO "pushed $b"
