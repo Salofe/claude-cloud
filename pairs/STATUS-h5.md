@@ -114,3 +114,14 @@ theory, representation theory). Most carry several earlier DEAD END desk notes. 
   center, n = 13) has 21 edges, below the bound of 22. Truncated subtraction for n <= 9 gives bound 16, and no
   δ >= 3 graph with pc > 2 fits there. No counterexample; the general claim is open. SKIP.
 No formalization-gap or trivially-true items were found that are not already claimed. Nothing unfinished; no leases held.
+
+## Deep-formalization list (10 Dec ~04:10 UTC)
+- arxiv-2401.00066, arxiv-2410.14962, arxiv-2412.16340, arxiv-2505.21159: desk proof_pending. SKIP.
+- arxiv-2501.12623: reported_solved_elsewhere. SKIP.
+- arxiv-2310.04609: the statement is the abstract's open conjecture (Kawasaki mixing up to the reconstruction threshold
+  for all d >= 3); the paper proves only large d. SKIP.
+- arxiv-2404.00745: Quadrelli's Conjecture 7.3 (Massey vanishing), open. SKIP.
+- arxiv-2504.01181: Conjecture 7.2 (a global certificate); older rival PRs #187364 and #187673 are open. SKIP.
+- arxiv-2505.13639: embedding Z^2 * Z into SL_3(Z); the paper states this is open (known only for
+  nonarchimedean lattices). Needs a ping-pong construction with no known answer. SKIP.
+No leases held; nothing staged.
