@@ -61,3 +61,9 @@ No id in the slice fits the 1-hour statement+proof budget; no desk leases taken.
     constructing that metric in Lean is hours of work: skipped.
   * mo-255229 (beta-integral guess): probably false; a disproof needs explicit rpow integral bounds (~2 h): skipped for now.
   * the rest (mo-71643, mo-90076, mo-384591, mo-473058, mo-248225, Delange, Schubert, ...): research-level.
+
+## oeis-a052281 (assigned by main via h6, 03:10): given up after 15 min
+Brute force in C (n <= 30) reproduces the OEIS data and the claimed g.f. exactly (a*den - num = 0 through degree 30),
+so no disproof. A proof needs a structural lattice-point count of a semilinear set (symmetric AND lex-least under
+576 permutation pairs) in a 6-dim cone: an Ehrhart-type quasi-polynomial with period 36. Far beyond 2 h.
+Desk lease taken at 03:13 and released at once.
