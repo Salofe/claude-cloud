@@ -1,0 +1,9 @@
+{
+ "id": "mo-368287",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "150733",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Part 1 by finrank equality of nested subspaces; part 2: a min-cost spanning subset is linearly independent (else drop a redundant vector of positive cost), so its size is at most n; check.sh accepted against the rival statement."
+}
