@@ -1,0 +1,8 @@
+{
+ "id": "mo-408947",
+ "statement_pr": 168023,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "DISPROOF",
+ "notes": "counterexample on Bool (H independent of V); docstring: a counterexample here suffices"
+}

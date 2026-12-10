@@ -327,3 +327,4 @@ Nothing staged.
 - mo-307035 (AG #169308): proof accepted, staged. orbits disjoint; c p = w at a point of p
 - mo-381130 (AG #168299): proof accepted, staged. Mathlib open quotient map + proper-action T2 instance
 - mo-359145 (AG #168042): proof accepted, staged. unit vector orthogonal to span C; Pythagoras
+- mo-408947 (AG #168023): DISPROOF accepted, staged. counterexample on Bool (H independent of V); docstring: a counterexample here suffices
