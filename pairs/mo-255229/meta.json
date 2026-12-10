@@ -1,0 +1,4 @@
+{"id": "mo-255229", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "241172",
+ "statement_author": "YevhenDiachenko0", "polarity": "disproof (OMA.disproof)",
+ "verdict_proof": "accepted (check.sh 13 s)", "minutes": 25,
+ "notes": "Genuine 'no': the asker's guess is false in both conventions. At t = 999/1000, p = 1/2, phi = 2: |lhs| <= 30(1-t) = 0.03 (B(1+2s, 1+2(1-s)) >= 1/30), but incBeta >= 1/12 and B(2t, 1+2(1-t)) is in (0, 1], so the regularized side is also >= 1/12. Numerically at t = 0.99, phi = 1: lhs 0.010 vs 0.507. File as proofs/mo-255229.lean once #241172 merges."}
