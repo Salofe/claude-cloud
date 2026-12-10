@@ -1,3 +1,4 @@
+CHOSEN (harder targets, batch0): arxiv-1905.00721
 # Helper h1 status (slice 288..747 of candidates_all.json)
 
 10 Dec 00:40 UTC: the whole slice is already done upstream. A fresh clone of
