@@ -202,3 +202,7 @@ mo-74932 (w^4+5x^4+25y^4+125z^4 universality), mo-333509 (Luzin N map with uncou
   n=640). No counterexample; the general statement is open.
 - mo-386233: k non-isomorphic products of two simple groups of equal order; needs simplicity of PSL(2,q) families
   (not in Mathlib). Not feasible.
+
+## HELD (formalization gaps; user approval required; not staged, not filable)
+- oeis-a271673: statement `∀ n, 0 ≤ a n` over ℕ is trivially true. HELD.
+- oeis-a350417: `a` is the literal data list, so main holds by decide. HELD.
