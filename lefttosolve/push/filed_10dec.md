@@ -12,3 +12,4 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 | - | arxiv-2004.11704 | NOT filed (h11 proof) | lost: bigdegenenergy #242807 filed 01:54, 2 min after the statement merged |
 | #243081 | mo-441037 | disproof (h6c2), filed 02:30 UTC | desk lease after releasing 4 stale leases; caa1982 #120947 (29 Nov) dead per desk |
 | - | arxiv-2402.08262 | NOT filed (h11 proof, 40 min) | lost: bigdegenenergy #242940 |
+| #243288 | mo-301340 | proof (h6c2), statement on main; filed 02:31 UTC | https://github.com/lefttosolve2/open-math-agents/pull/243288 |

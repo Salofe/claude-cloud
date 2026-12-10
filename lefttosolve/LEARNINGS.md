@@ -1458,3 +1458,10 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - collect.sh auto-enroll filter: matching "FORMALIZATION GAP" excluded mo-255229 whose notes say "not a formalization
   gap"; only the hyphenated marker FORMALIZATION-GAP is now excluded.
 - /api/pending states: "checking" (Lean running) then "verdict" (checked, waiting for the merger, oldest PR first).
+
+## 10 Dec 2026, 02:45 UTC: solved-main-problem Erdős variants are a dead pool; rival-statement lint (main session; confidence high)
+- Idea tested: catalog Erdős variants (kind open) whose MAIN problem teorth marks proved/disproved/solved. 33 desk-gated, 27 free leases. Helpers h2-h5 triaged 22 of them: ALL genuinely open (FormalConjectures tags each variant `@[category research open]`; the teorth state covers only the main problem, e.g. Erdos694.carmichael = Carmichael's totient conjecture, Erdos418.odd_noncototient is Goldbach-strength). Before assigning a catalog variant, grep its FC file for the category tag: a free desk lease does not mean the problem is resolved.
+- Kind `known` catalog entries (Erdős 71, others 140): the desk answers 409 reported_solved_elsewhere for all but 3 (all open research). Closed pool.
+- Rival statement PRs can never merge if they fail upstream lint: ids absent from the MO index (data/extra3.json.gz; meat-daemon's mo-136671/137395/139401/162695), or a missing namespace / `theorem main` (mo-124552, mo-424795, mo-55995, PetrouilFan's mo-55423 #237698). Lint the rival statement (copy it to statements/<id>.lean in the checker and run tools/lint.py) BEFORE prebuilding a proof. 97/97 statements in the three 02:30 batches (#243093, #243206, #243207) lint OK.
+- Helper prebuilds must be named pairs/<id>/proof.lean (also for disproofs); collect.sh ignores disproof.lean.
+- Fable's plan-then-build pipeline: an opus builder with a written proof plan finished mo-390611 in under 3 minutes (plan estimate 2-3 h). Route plan-rated >=5 ids to Fable rather than haiku helpers.

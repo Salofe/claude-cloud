@@ -47,6 +47,10 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   proofs against the rival statement (pull/N/head), stage pairs/<id>/meta.json with statement_pr; collect.sh enrolls them
   in stmt_waits.txt and stmt_watch.sh files at the merge (~40 s). Pool list: lefttosolve/push/snipe_assign.json. Yield
   ~1 in 8 ids (10 of 77); bigdegenenergy harvests fresh merges in ~2 min, so never race a merge without a prebuilt proof.
+- Catalog variants: a free desk lease or a solved MAIN problem (teorth) does not mean the variant is solved; grep its FC file for
+  `@[category research open]` first (27 Erdős variants checked 10 Dec: all open). Kind `known` entries: desk says solved elsewhere.
+- Lint the rival statement (tools/lint.py on statements/<id>.lean) before prebuilding: ids absent from the MO index or files
+  without `theorem main` never merge. Helper files must be pairs/<id>/proof.lean (disproofs too).
 - Claim check before ANY research target (10 Dec, three Fable targets were already done by rivals): title-search upstream PRs
   for the id AND grep upstream main for the CLAIM (def H lines in reductions/, proofs/ names; e.g. 1052 `card ≠ 10` and
   `card = 12` were already merged). An API field saying unsolved or `results: []` is not evidence that nobody filed.
