@@ -265,3 +265,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - STAGED mo-452736 (rival PR #110571): divided-difference/braid identities, check accepted. PR #110624 (same author) has no file and a missing head ref.
 - mo-375620: disproof built and accepted (the coefficientwise inner sums diverge), but xor2k has an open proof PR #130326. In pairs-skipped/ (do_not_file).
 - STAGED mo-431022 (rival PR #108811): projections in a *-semigroup of matrices, check accepted. Competing C*-algebra statement PR #226626 is not covered.
+- STAGED mo-155179 (rival PR #101281): potential ring identities via commuting endomorphisms, check accepted. Competing statement PR #228822 (different formulation) is not covered.
