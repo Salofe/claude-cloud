@@ -1,0 +1,8 @@
+{
+ "id": "OeisA197630.conjecture.R1.H1",
+ "lease": "92759ff2-4116-40f0-8ed0-e504183583ac",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 7 s)",
+ "minutes": 10,
+ "notes": "STEP proof: file as proofs/OeisA197630.conjecture.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main; no rival PRs; desk lease held."
+}
