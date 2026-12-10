@@ -1510,3 +1510,9 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   a Fable screen of the remaining batches would be wasted.
 - Lean memory: one decide +kernel over a list retains roughly 13 MB per pattern-sized case; chunk into theorems of
   150-200 cases. Always run through lefttosolve/prize_kit/leanrun.sh (kills Lean above an anonymous-memory limit).
+- (10 Dec 04:00, high) bigdegenenergy opens proof-only PRs for rival statement ids BEFORE the statement is on main (03:09-03:37;
+  some before the statement PR existed, e.g. #243654 < #243656 for oeis-a388851). join.txt 236: such PRs are "REJECTED FOR
+  GOOD" (label filed-early; harryxo #109709 for mo-143909 carries it). The desk still answers proof_pending for them until
+  the merger closes them, and the other harvesters also stand back, so the first post-merge proof should win. The auto-mode
+  classifier DENIED filing while the early PR is still open (forced file_force.sh); the user must approve that, else
+  rej_watch.sh files via the normal gate once the early PR closes. Helpers prebuild these ids with meta early_rivals.
