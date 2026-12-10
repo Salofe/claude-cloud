@@ -20,3 +20,13 @@
 
 ## Rival statement-only PR watch (created 3-7 Dec)
 - First 15 statement-only ids (PRs 185813/185888 etc.): all research-level, no proofs.
+
+## oeis-a333886 (assignment 03:10, dropped at 03:15 for the arXiv pool)
+- Formalized count (equivalence closure of independent row/col perms on symmetric matrices) matches g.f. for n<=6: a = 1,1,5,12,33,74,163. No disproof in sight; a proof needs an all-n orbit count (infeasible in 2 h).
+
+## arXiv batch5 lines 35..67 (33 ids)
+- PROVABLE AS WRITTEN but already taken: arxiv-2410.22037 (identities; bigdegenenergy proof PR #242810 pending), arxiv-2606.01764 (elementary lemmas; desk says reported_solved_elsewhere, bigdegenenergy #241818).
+- Checked numerically, true but open: arxiv-2606.27606 (C <= 2AE3; ratio -> 1 from below along n^-1.5, max 0.989 at N=2000), arxiv-2506.03620 (bounds hold for 3<=a<60, b<400).
+- arxiv-2611.31067: holds at L=2 trivially; general L open.
+- All others: open conjectures / deep theorems (2401.00270, 2402.17255, 2404.04085, 2406.19715, 2407.20217, 2409.16778, 2501.02639, 2502.10147, 2503.20550, 2504.12293, 2505.13639, 2507.05243, 2509.02841, 2510.00020, 2511.05603, 2601.10584, 2603.00007, 2604.00822, 2605.04792, 2607.26687, 2608.17378, 2609.06822, 2609.17879, 2609.36377, 2610.22875, 2610.37334, 2611.04690, 2611.17706).
+- No formalization-gap falsities or trivially-true-as-formalized ids found.
