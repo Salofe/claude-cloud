@@ -1,0 +1,8 @@
+{
+ "id": "mo-106381",
+ "statement_pr": 169619,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "annihilator inclusions; atoms meeting x lie below x"
+}
