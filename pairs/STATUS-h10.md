@@ -2,8 +2,22 @@
 
 Work list: mse_free idx 55..109, then mo_free idx 599 down to 450.
 
-## Proofs pushed
-(none yet)
+## Proofs pushed (all accepted by the official check.sh locally; overlap check OK; see pairs/<id>/meta.json)
+Pivot: the statement pool in my range was research-level or already sniped, so I proved free finite-range
+reduction steps (R*.H1) whose reduction is on main and the desk reports no pending proof:
+mo-181683.R2.H1, oeis-a002091.R1.H1, oeis-a196934.R1.H1, oeis-a159803.R1.H1, oeis-a273302.R1.H1,
+oeis-a261308.R1.H1, oeis-a335225.R1.H1, oeis-a279027.R1.H1, oeis-a117054.R1.H1, oeis-a219157.R1.H1,
+oeis-a286971.R1.H1, oeis-a261598.R1.H1, mo-332255.R1.H1, oeis-a224908.R1.H1, oeis-a392479.R1.H1,
+OeisA197630.conjecture.R1.H1, oeis-a062518.R1.H1.
+Several have OLD open rival PRs with the same title (e.g. LordMike #106991/#103827/#111565/#114287/#121345,
+julianibarz #140963, adammcarter #228349, AlexZander-666 #185436, muhuuh #128794) that the desk does not count as
+pending (rejected or stale); the desk granted us a lease for each.
+
+## Unprovable steps (false as stated) -- NOT submitted
+- oeis-a084562.R1.H1: false at n = 0 (0 is even, numPartitions 0 = 0 <= 2, but 0 is not in the listed set).
+- OeisA120424.conjecture2.R1.H1: false at M = 14 (it needs some n with 14 < n <= 14).
+- oeis-a389368.R1.H1 (and the root as formalized): the map a(n) = (5*A007310(n)+1) stripped of 2s and 3s seems to
+  diverge for n = 6, 17, 18, ... (no return to 1 within 10000 steps); likely a formalization/definition mismatch.
 
 ## Needs user approval (false/trivial only through a formalization quirk) -- NOT submitted
 - mo-444233: false only in degenerate small cases (a or q in {1,2}, e.g. a=q=1 or q=2 with a odd: no u with |2u|<q
@@ -40,3 +54,7 @@ mo-448408, mo-460494, mo-469786, mo-63626, mo-74632.
   mo-338748 (p<6000), mo-181683 (r<3000), mo-331984 (m<2000), mo-406938 (a,b,c<60), mo-165093 (small states),
   mo-196609 (Prop 3 open; c>3ab case).
 - Remaining mse/mo ids in range: open conjectures or need theory Mathlib lacks (see triage).
+
+## Started but not finished
+- oeis-a227456.R1.H1 (19 pts, free): witnesses exist (exact DP for n <= 17) but my Hamiltonian-path heuristic fails
+  from n = 17 on; needs a better search (C DP works to n ~ 25) before the Lean certificate (Equiv.ofBijective).
