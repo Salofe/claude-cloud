@@ -94,3 +94,16 @@ No open proof PR for any of the six (search: only bigdegenenergy statement PRs).
 - mo-308218 #239767: #(group structures on X / convergent automorphism towers) = 2^#X. Needs 2^κ pairwise
   non-convergent transfinite automorphism towers (Just-Shelah-Thomas style). Far beyond 45 min.
 - mo-90076 #239636: H_2 of free nilpotent p-groups via Witt ranks. Needs group homology computations Mathlib lacks.
+
+## arXiv batch7 (66 merged statements; main-session message 03:15 UTC)
+Read all 66 statements; nearly all are open research conjectures (Morley rank, Stokes waves, RH moments,
+Turán densities, irrationality of pi's measure and the Gompertz constant, ...).
+- arxiv-2008.13423 (#15): PROVABLE AS WRITTEN. It is a semidirect-product normalizer lemma with a 10-line proof
+  (B normalizes X = N(H∩A)∩A since B ≤ H; X∩B ⊆ A∩B; N(H) = X ⊔ B via H = (H∩A)B and g = ab).
+  Brute force over S3, S4 (two splittings), A4, D4, AGL(1,5) and AGL(1,7) found no counterexample. SKIPPED: the desk says
+  proof_pending, and rival proof PRs #240407 (rtflynn) and #112271 (ceejcake) exist.
+- No genuine counterexamples found. Checked as possible disproofs and found consistent: #56 arxiv-2606.30287
+  (m = 1 case), #14 arxiv-2007.00967 (p not dividing |G|).
+- No formalization-gap or trivially-true statements spotted in this batch.
+- Not provable in hours (open): #2, #8, #11 (Novák), #13, #14, #20, #22 (Thm 1.1 of a hard paper), #23, #25, #26, #28
+  (iterated harmonic numbers: only numeric evidence), #36, #43 (tightness conjecture), #45, #52, #56, #57, #60, and the rest.
