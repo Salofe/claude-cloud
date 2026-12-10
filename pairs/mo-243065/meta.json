@@ -1,0 +1,8 @@
+{
+ "id": "mo-243065",
+ "statement_pr": 170026,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "index-sum parity 2-colours the graph; each class has stationary mass 1/2"
+}
