@@ -7,5 +7,6 @@
   "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
   "minutes": 6,
   "file_when": "ONLY after statements/mo-369751.lean merges (earlier = filed-early rejection). Single-file PR titled mo-369751. Re-check if the merged statement differs.",
-  "notes": "split U = (U minus V) + (U inter V); coprime disjoint prime products; gcd via Nat.gcd_mul_right"
+  "notes": "split U = (U minus V) + (U inter V); coprime disjoint prime products; gcd via Nat.gcd_mul_right",
+  "status": "FILED by main session as #244072 (04:16:36 UTC); rival bigdegenenergy #244071 filed 1 s earlier (lower number wins). Statement merged unchanged."
 }
