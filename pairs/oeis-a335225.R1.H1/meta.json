@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a335225.R1.H1",
+ "lease": "fefb620d-4a9b-4e42-9819-4877ad8dd369",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 166 s)",
+ "minutes": 25,
+ "notes": "STEP proof: file as proofs/oeis-a335225.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main; desk lease granted 04:25 UTC (no pending proof)."
+}
