@@ -1,0 +1,4 @@
+{"id": "arxiv-2501.12055", "statement_pr": 109942, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted by official check.sh against the PR #109942 statement file (17 s); axioms propext, Classical.choice, Quot.sound; overlap 0%",
+ "minutes": 25,
+ "notes": "WARNING: the statement author max-otc also has an open PR #109985 titled arxiv-2501.12055 (likely their own proof), which is not in their open-rejections list. If it is re-run at the merge, it predates ours."}

@@ -212,3 +212,4 @@ No tree closable by us; nothing staged.
 - mo-352236: skip, feas 0. Uniform measure maximises the expected triangle area on S^2, research-level, no Mathlib sphere-integral toolkit.
 - mo-184814: skip, feas 1. True via Yang/Bourgin Borsuk-Ulam for free involutions; Mathlib has no Borsuk-Ulam at all (only n=1 is IVT-level).
 No leases taken. Nothing staged.
+- arxiv-2501.12055 (#109942, max-otc): PROVED, staged pairs/arxiv-2501.12055 (check accepted 17 s), feas 7. Risk: author's own open PR #109985 under the same title.
