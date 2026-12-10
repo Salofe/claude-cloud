@@ -1,0 +1,1 @@
+{"id": "mo-246829", "kind": "proof", "statement_pr": 165595, "statement_author": "AndrewG179", "check": "accepted (check.sh)", "overlap": "OK", "notes": "Part 1: positive angles, strict subset sum < total. Part 2: p i = i + 2g, generator 2g+1 squares to 1 in ZMod 4g, single vertex class."}
