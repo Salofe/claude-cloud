@@ -1488,3 +1488,10 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   elementary or paper-proved arXiv id (T-group of 36 paper theorems: all proof_pending, solved elsewhere, or open).
 - (10 Dec 03:36) Rival statement batches (thread3d, survexman) merged about 20 min after filing; bigdegenenergy's
   proofs for the same ids were opened BEFORE the batch PRs, yet sit in verdict state (not filed-early); unexplained.
+- (10 Dec 03:45, high) Closable-reduction pool (241) triaged by h3/h5/h6 (+subhelpers) on about 100 entries: 0 closable. The
+  "bounded-looking" filter mostly catches open tails ("every element <= N" for unbounded N), SAT-scale checks (Green14
+  W(3,17)/W(3,19), Erdos835 ~6e8 colorings), lower bounds over all labelings of 23x23 grids, and the open conjecture
+  itself as H2. A truly closable tree needs a real proof of every leaf; computation-shaped leaves are almost never small.
+- (10 Dec 03:40, high) The snipe pool is monopolized: bigdegenenergy filed proof PRs for 11 of 16 new rival statement-only
+  ids (thread3d/survexman batches) at 03:06-03:18, minutes after the statements were filed and before they merged.
+  Desk answers proof_pending for all of them. Prebuilding against rival statements only pays for ids the bots cannot prove.
