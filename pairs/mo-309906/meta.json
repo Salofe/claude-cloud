@@ -1,0 +1,4 @@
+{"id": "mo-309906", "statement_pr": 111576, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted by official check.sh against the PR #111576 statement file (Trlstanc), lean 8.8 s; axioms propext, Classical.choice, Quot.sound; overlap OK",
+ "minutes": 40,
+ "notes": "Rival proof PR #131441 (julianibarz) exists but is currently REJECTED (open-rejections, likely no statement yet); if it is re-pushed after the merge it predates ours. Proof: explicit Rodrigues entries with linear_combination certificates; commuting at pi/2 forces a x b = 0; common eigenvector forces a, b parallel to v; n >= 4 via plane rotations in (0,1) and (0,2) with eigenvector e3."}
