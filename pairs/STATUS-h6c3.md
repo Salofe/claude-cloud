@@ -99,3 +99,13 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
   13381,37279,4800307 and then nothing below 1e7, but residues of 10 terms cannot cover any modulus p >= 11, and
   mod 2, 3, 7 each leave >= 1 class, so CRT leaves candidates). No proof possible this way; open.
 - Formalization-gap / trivially-true: none spotted.
+
+## Reduction steps slice3 (my share i%4==3, 42 steps; from 03:35 UTC machine clock)
+- STAGED oeis-a259940.R1.H1 (14 pts, accepted 36 s) and oeis-a254617.R1.H1 (14 pts, accepted 265 s).
+- In progress: OeisA229969.conjecture_5b.R3.H1 (19 pts; 20000 witnesses, 40 kernel chunks, ~11 min check).
+- Desk-blocked: oeis-a240232.R2.H1 proof_pending; oeis-a247893.R1.H1 reported solved elsewhere.
+- Skipped as infeasible or open: mse-1426354.R1.H2 (abundant n > 5040 is RH/Robin-strength), oeis-a236419/a236138 R1.H1
+  (primality of p(s)+q(s) ~ 1e24 for 470 values), OeisA55487 R2.H1 (phi(m) = n! for n <= 100), oeis-a261176.R2.H1 (the
+  reduction itself says the archived grid scores 429647 > 429467, so the witness may not exist), oeis-a085495.R1.H1
+  (Nebe-Plesken classification), ranges up to 1e7..1e27 (a233549, a046040, a352305, ternary Goldbach, a288244),
+  mo-29233 (n up to 7000 polynomial products), Erdos/Green colorings, density hypothesis, Mirimanoff.
