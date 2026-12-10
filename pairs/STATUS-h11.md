@@ -67,3 +67,4 @@ GitHub title search right before starting (and before pushing).
 - arxiv-2101.08249 (#243656): proof staged (accepted).
 - oeis-a347529 (#243556): proof staged (accepted).
 - mo-476796 (#243595): proof staged (accepted).
+- Pack 2 skipped: mo-204356 (part 1's truth unclear: with p=g, q=3g the Bohr set at alpha=1/g, tiny eps, N=4g has exactly 9 elements, so the stated gcd construction fails); mo-260524, mo-126478, arxiv-2502.19998, arxiv-2603.08378, arxiv-2606.03176, mo-390702, mo-419631, mo-159473, mo-384591, mo-509304, arxiv-2606.26440 (research-level or missing Mathlib theory).
