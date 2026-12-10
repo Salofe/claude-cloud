@@ -2,3 +2,5 @@ lefttosolve/event142/creative/run/*.ckpt
 lefttosolve/event142/creative/run/*.err
 lefttosolve/event142/creative/run/*.out
 lefttosolve/event142/creative/measbig*
+# triage outputs are written continuously by agents; committed in batches with git add -f
+lefttosolve/push/triage/out/

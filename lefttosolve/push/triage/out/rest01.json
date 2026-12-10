@@ -1,0 +1,117 @@
+{
+ "batch": "rest01",
+ "results": [
+  {
+   "id": "Erdos712.erdos_712",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: answer k r must be the limit of ex_r(n,K_k^r)/C(n,r) for ALL k>r>2 (Hypergraph.cliqueExtremalNumber is a faithful sup over r-uniform families on Fin n with no k-set whose r-subsets are all edges). This is Turan's hypergraph density problem; no single case r>=3 is known. Only non-honest route: answer written as a limsup of the quantity itself (lint bans sInf/limUnder/choose tokens, a person reviews that the answer is explicit), i.e. a restatement needing owner approval and likely rejection. No junk value or empty range found. (Wiki failures API was warming up for the whole batch: not consulted for any id.)",
+   "points": 101
+  },
+  {
+   "id": "burdzy-twin-peaks-grid",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Formal claim: for every eps>0, (number of two-peak labelings of the n x n grid with peaks at graph distance > eps*n) / (number of two-peak labelings) -> 0. Faithful (0/0=0 only for n<=1; eps>=2 trivial but eps is universally quantified). Two-peak labelings = growth orders of two clusters under the uniform (not Eden) measure; deciding the limit needs asymptotic enumeration of such orders, which is the open research problem. Heuristically main is false (second peak planted early, roughly uniformly), but I found no injection or symmetry argument that proves it. No finite computation settles a Tendsto.",
+   "points": 72
+  },
+  {
+   "id": "Erdos77.erdos_77",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Value problem: erdos_77.answer must equal lim R(k)^(1/k) with R(k)=SimpleGraph.diagonalRamsey k (sInf over n such that every graph on Fin n or its complement contains K_k; faithful). Existence of the limit is itself open (known only sqrt2 <= liminf, limsup <= 4-c). No quirk.",
+   "points": 92
+  },
+  {
+   "id": "opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: exist positive naturals with a^6+b^6+c^6+d^6+e^6=f^6 (repeats allowed). No (6,1,5) or even (6,1,6) solution is known; smallest known sixth-power identity has 7 terms (1141^6). Distributed searches reach f of several hundred thousand without a hit, far beyond what we can search or certify; the negation is an open Diophantine problem. No quirk (all six variables must be positive).",
+   "points": 74
+  },
+  {
+   "id": "opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Solved on site: disproof by PetrouilFan, PR 26859 (28 Nov).",
+   "points": 69
+  },
+  {
+   "id": "opg-signing-a-graph-to-have-small-magnitude-eigenvalues",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Solved on site: disproof by Mapika, PR 35715 (28 Nov).",
+   "points": 78
+  },
+  {
+   "id": "opg-turan-number-of-a-finite-family",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Solved on site: disproof by 3e3dev, PR 38093 (28 Nov).",
+   "points": 83
+  },
+  {
+   "id": "Erdos78.erdos_78",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: exist c>0 and adj : List Bool x N x N -> Bool with IsPolyTime adj (Mathlib TM2ComputableInPolyTime over a real bitstring encoding, n given in unary) such that for all large n the graph on Fin n has no clique or independent set of size ceil(c log n). The definitions are serious (no trivially-poly-time loophole), so this is the open explicit Ramsey graph problem; best known constructions give (log n)^C. Derandomizing Erdos's argument costs n^(O(log n)) time, not polynomial. A Lean proof would also need Turing-machine complexity bounds. Hopeless.",
+   "points": 89
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.isTheta",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Value problem r_k(N) =Theta answer k for every k (including k>=3, where the order of magnitude is open). The site linter hard-rejects any proof file for this id (tools/lint.py FORMULA_BY_PERSON_ONLY: answers go to a person via a GitHub issue because a restatement of r_k would pass). An honest closed form is unknown; a restatement answer is exactly what was banned. Not submittable.",
+   "points": 93
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.three",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Value problem r_3(N) ~ answer (asymptotic formula for Roth sets): open (Behrend lower vs Kelley-Meka upper bounds are far apart). Also on the linter's FORMULA_BY_PERSON_ONLY list (tools/lint.py), so no proof file is accepted automatically. Not submittable.",
+   "points": 93
+  },
+  {
+   "id": "Erdos64.erdos_64",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: every finite simple graph (any universe) with minDegree >= 3 has a cycle of length 2^k, k>=2. Faithful statement of the Erdos-Gyarfas conjecture (empty V has minDegree 0, no loophole). Open: a disproof needs a counterexample graph and none is known (exhaustive searches of small cubic graphs found none; smallest would need many vertices); a proof is known only for special classes or huge average degree.",
+   "points": 96
+  },
+  {
+   "id": "Erdos126.erdos_126.variants.isLittleO",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal claim: f(n) = min over n-subsets A of N (0 allowed) of the number of primes dividing prod_{a!=b}(a+b) is o(n/log n). Faithful; f exists for every n. Needs n-sets whose pairwise sums use o(n/log n) primes. I tried intervals, progressions with huge modulus (give ~2n primes), residue classes, GAPs, squares: scale invariance always returns pi(2n)-type counts, and dense sets provably have >> n/log n large prime divisors (Sarkozy-Stewart type). Whether the claim is true is itself unclear; open since Erdos-Turan 1934. No quirk.",
+   "points": 74
+  },
+  {
+   "id": "Erdos312.erdos_312",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "a i = 0 is allowed (inverse 0) and tiny padding elements also work, so n >= N0 is vacuous: the claim is equivalent to: exists c, every finite multiset A of positive integers with harmonic sum S>1 has a subset sum in [1-exp(-cS),1]. Disproof needs multisets with S/log(1/gap) unbounded. Bounded search (denominators <= 12, gap >= 1/6..1/60) gives max S/log(1/gap) = 0.65, 0.63, 0.62, 0.60: flat, extremals like 1/2,2x1/3,4x1/5; coprime families give ratio -> 0. So no counterexample pattern, and proving it is the open Erdos-Graham problem (only c/K^2 known). Existing site reductions reach the same core.",
+   "points": 65
+  },
+  {
+   "id": "Erdos357.erdos_357.parts.ii.bigO_version_symm",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Solved on site: proof by grp06, PR 9741 (27 Nov).",
+   "points": 59
+  }
+ ]
+}
