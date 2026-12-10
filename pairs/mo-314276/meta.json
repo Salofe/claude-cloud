@@ -1,0 +1,1 @@
+{"id": "mo-314276", "kind": "proof", "statement_pr": 167657, "statement_author": "AndrewG179", "check": "accepted (check.sh, axioms propext/Classical.choice/Quot.sound, 15.7 s)", "overlap": "OK", "notes": "Part 1: null line t*(1,1) in V 1 with constant J=(1,0) has metric(J,gamma')=-1, no parallel+normal split. Part 2: mapQ / Quotient.eq / HasDerivAt.deriv."}
