@@ -321,3 +321,4 @@ Nothing staged.
 
 ## AndrewG179 slice (06:40 task)
 - mo-234889 (AG #151131): proof accepted, staged. 2x2 identity; rival #240693 is statement-only
+- mo-476959 (AG #165866): proof accepted, staged. Rayleigh quotient identity; rival #166098 (Kay0k1) is statement-only
