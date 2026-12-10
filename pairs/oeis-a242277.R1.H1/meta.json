@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a242277.R1.H1",
+ "lease": "bf97b127-1268-4cae-858c-c09db1d2c2a4",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 75 s; peak RSS ~9.5 GB, run alone)",
+ "minutes": 40,
+ "notes": "STEP proof: file as proofs/oeis-a242277.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main; desk lease held (no pending proof). Old rival batch PR #228315 (Cameron-Lyons) is open but desk reports no pending proof."
+}
