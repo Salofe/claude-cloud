@@ -34,3 +34,17 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
   definitions ("what is ..."). None is elementary (the only borderline tags: trigonometric-sums mo-201144,
   spherical-geometry mo-70103, computational-geometry mo-317195, which are analysis/topology questions with no finite
   or short proof). No desk probes were spent; no statements written.
+
+## Witness/identity hunts on MO statements on main (03:40 UTC; leases probed then released at once)
+- mo-409340: desk 409 reported_solved_elsewhere (gist by Gh0stBlock). Skipped.
+- mo-269278: MO comments: searched all Pythagorean triples with c <= 3,000,000 and heights <= 213281, no solution;
+  mathpages calls it open. Not worth more search.
+- mo-480766: integer solutions of w^3 = x^4 + z^2 + 1 (w = -y), w < 20000: (0,1,0) (1,3,5) (6,13,30) (11,27,71)
+  (31,147,1501) (51,203,1265) (29,5507,408669) (1386,15661,388458) (288,16957,2206566). No visible family; low-degree
+  ansatz x = t^3, w = t^4 + c fails (needs 27e^6 = 4). By Siegel, all variables must grow in any family.
+- mo-336352: odd n is trivial (a = b = 1, c = (n^2+1)/2); the open case is n = 6k (b = 1 needs a prime factor
+  = 2 mod 3 of n^2+1, which fails at n = 6, 24). Erdos-Straus-like; skipped.
+- mo-299705: odd m gives an even f(m); for even m there is no fixed factor (m=6: 281 | f; comment: 5 | f iff m = 8 mod 20).
+  The MO heuristic says primes should exist (~log log x). Likely false or open; skipped.
+- mo-366273 (Sun: even n = sum of three w^2(w-1)): no linear family can work, because cubic terms only cancel
+  when alpha+beta = 2/3. Open. mo-415268 (4-3-2 conjecture): open, no answers. Skipped.
