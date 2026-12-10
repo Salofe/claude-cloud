@@ -1,0 +1,8 @@
+{
+ "id": "mo-362481",
+ "statement_pr": 165775,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "DISPROOF",
+ "notes": "P_t = jump to |x| for t>0; sin|x| not differentiable at 0; docstring: it already fails on the real line"
+}
