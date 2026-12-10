@@ -52,3 +52,8 @@ Research notes (not proofs) for two no-PR statements, in case a long attack is w
 
 Result: no pairs pushed by h1. candidates_all.json needs regenerating from a fresh upstream clone
 (statements/ and proofs/ on main) before helpers are given slices again.
+
+## 10 Dec 01:35 UTC: MO pivot (mo_free.json idx 0..299)
+296 of the 300 ids have no proof on main, but every elementary or finite one already has 5-14
+open rival proof PRs (e.g. mo-119611 13, mo-332885 14, mo-400612 12, mo-330509 12, mo-36738 8,
+mo-208147 8, mo-333764 10). The rest are research-level. Nothing staged; main session told.
