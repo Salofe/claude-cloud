@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA945.every_prime_occurs",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Euclid-Mullin sequence",
+"excerpt": "\"Does the sequence... contain every prime?... [It] was considered by Guy and Nowakowski and later by Shanks, [Wagstaff93] computed the sequence through the 43rd term. The computational problem inheren"
+},
+{
+"id": "OeisA96535.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Recurrence a(n) = (a(n-1) + a(n-2)) pmod n",
+"excerpt": "All numbers appear infinitely often, i.e., for every number k ≥ 0 and every frequency f > 0 there is an index i such that a(i) = k is the f-th occurrence of k in the sequence. - _Klaus Brockhaus_, Aug"
+},
+{
+"id": "OeisA100474.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A100474",
+"excerpt": "After a(2) = 5, is there another prime?"
+},
+{
+"id": "OeisA101779.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A101779",
+"excerpt": "It is conjectured k always exists."
+},
+{
+"id": "OeisA102847.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "a(0) = 1, a(n) = a(n-1)a(n-1) + 2",
+"excerpt": "Prime for a(1) = 3, a(2) = 11, a(4) = 15131; semiprime for a(3) = 123 = 3 41, a(5) = 228947163 = 3 76315721. a(6), added by Jonathan Vos Post, has 4 prime factors. a(7) = 41 811² 106693969 31717118868"
+},
+{
+"id": "OeisA103151.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of decompositions of 2n+1 into 2p+q, where p and q are both odd primes",
+"excerpt": "Conjecture: all items for n ≥ 4 are greater than or equal to 1. This is a stronger conjecture than the Goldbach conjecture."
+},
+{
+"id": "OeisA104320.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of zeros in ternary representation of 2ⁿ",
+"excerpt": "Conjecture from N. J. A. Sloane: a(n) > 0 for n > 15."
+},
+{
+"id": "OeisA107247.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sum of squares of nonacci numbers — conjecture",
+"excerpt": "Primes in this sequence include: a(8) = 2, which is next?"
+},
+{
+"id": "OeisA108129.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Riesel Problem",
+"excerpt": "It is conjectured that the integer k = 509203 is the smallest Riesel number, that is, the first n such that a(n) = -1 is 254602."
+},
+{
+"id": "OeisA108301.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Digital sum of the Fermat number 2^(2ⁿ) + 1",
+"excerpt": "a(0), a(1), a(5), a(6), a(7) and a(11) are primes. Are there any more?"
+},
+{
+"id": "OeisA109227.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A109227",
+"excerpt": "Conjecture: a(2) and a(121) are primes. Are there any more?"
+},
+{
+"id": "OeisA109671.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A109671",
+"excerpt": "Does the sequence contain every positive integer (cf. A169741)?"
+}
+]

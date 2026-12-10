@@ -1,0 +1,130 @@
+[
+{
+"id": "Erdos723.erdos_723.variants.leq_11",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 21,
+"title": "Erdős Problem 723: The prime power conjecture. — leq 11",
+"excerpt": "This conjecture has been proved for n ≤ 11."
+},
+{
+"id": "Erdos23.erdos_23.variants.n5",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 22,
+"title": "Erdős Problem 23 — n5",
+"excerpt": "Every triangle-free graph on 25 vertices can be made bipartite by removing at most 25 edges. This is the n = 5 case of Erdős Problem 23. It follows from the high-density range of Balogh-Clemen-Lidicky"
+},
+{
+"id": "Erdos743.erdos_743.variants.almost_linear_degree",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 22,
+"title": "Erdős Problem 743 — almost linear degree",
+"excerpt": "Allen, Böttcher, Clemens, Hladký, Piguet, and Taraz [ABCHPT21] proved that this conjecture holds when all the trees have maximum degree ≤ c(n)/(log n) for some constant c>0. That is, there is c > 0 su"
+},
+{
+"id": "Erdos743.erdos_743.variants.bounded_degree",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 22,
+"title": "Erdős Problem 743 — bounded degree",
+"excerpt": "Joos, Kim, Kühn, and Osthus [JKKO19] proved that this conjecture holds when the trees have bounded maximum degree. That is, for every d there is N such that for all n ≥ N the following holds. If Tₖ is"
+},
+{
+"id": "KaplanskyUInvariant.u_invariant_values.variants.nine",
+"kind": "known",
+"source": "Papers",
+"difficulty": 30,
+"title": "Izhboldin's theorem",
+"excerpt": "Izhboldin's theorem [Izhboldin2001]: there is a field of u-invariant 9, the first example of an odd u-invariant greater than 1."
+},
+{
+"id": "Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication",
+"kind": "known",
+"source": "arXiv papers",
+"difficulty": 31,
+"title": "The Dixmier Conjecture — poisson implication",
+"excerpt": "If the Poisson conjecture in dimension n holds over every field of characteristic zero, then so does the Dixmier conjecture in dimension n. This is CPC(n, 0) Longrightarrow CDC(n, 0) in [AvdE07], Theo"
+},
+{
+"id": "Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero",
+"kind": "known",
+"source": "Books",
+"difficulty": 31,
+"title": "Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture — exceptional set dimH zero",
+"excerpt": "The exceptional set for Problem 10.8 has Hausdorff dimension zero (Einsiedler and Kleinbock [EK07]."
+},
+{
+"id": "CramerConjecture.cramer_conjecture.variants.baker_harman_pintz",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 31,
+"title": "Baker–Harman–Pintz Bound",
+"excerpt": "Baker–Harman–Pintz Bound [BHP01]: pₙ₊₁ - pₙ = O(pₙ^(0.525)) as n → ∞."
+},
+{
+"id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 31,
+"title": "Goldfeld's conjecture — two le",
+"excerpt": "Goldfeld's conjecture ([Goldfeld1979], Conjecture B), in the form stated in the introduction of [Smith2025], in the case 2 ≤ r: a density 0 of the quadratic twists E^d of an elliptic curve E over ℚ ha"
+},
+{
+"id": "Erdos10.erdos_10.variants.gallagher",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 10 — gallagher",
+"excerpt": "Gallagher [Ga75] has shown that for any ϵ > 0 there exists k(ϵ) such that the set of integers which are the sum of a prime and at most k(ϵ) many powers of 2 has lower density at least 1 - ϵ. Ref: Gall"
+},
+{
+"id": "Erdos1057.erdos_1057.variants.agp_lower_bound",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 1057 — agp lower bound",
+"excerpt": "Alford, Granville, and Pomerance [AGP94] proved that C(x)>x^(2/7) for large x."
+},
+{
+"id": "Erdos1057.erdos_1057.variants.harman_lower_bound",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 1057 — harman lower bound",
+"excerpt": "The lower bound C(x)> x^(0.33336704) was proved by Harman [Ha08]."
+},
+{
+"id": "Erdos1057.erdos_1057.variants.lichtman_lower_bound",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 1057 — lichtman lower bound",
+"excerpt": "This exponent was improved to 0.3389 by Lichtman [Li22]."
+},
+{
+"id": "Erdos1081.erdos_1081.variants.blomer_granville",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 1081 — blomer granville",
+"excerpt": "Blomer and Granville [BlGr06] proved A(x)= (loglog x)^(O(1))(x)/((log x)^(α)) where α=1-2^(-1/3)≈ 0.206299: for some C and all large x, A(x) lies between (loglog x)^(-C) and (loglog x)^C times x/(log "
+},
+{
+"id": "Erdos1107.erdos_1107.variants.two",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 1107 — two",
+"excerpt": "Heath-Brown [He88] proved every large integer the sum of at most three 2-powerful numbers."
+},
+{
+"id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 1162 — roney dougal tracey",
+"excerpt": "Roney-Dougal and Tracey [RoTr25] have proved that log f(n)=(1/16+o(1))n². Here log is the logarithm to base 2, as in [RoTr25]."
+}
+]

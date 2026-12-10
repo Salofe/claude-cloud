@@ -1,0 +1,101 @@
+{
+ "batch": "oeis21",
+ "results": [
+  {
+   "id": "OeisA80101.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: for n>=1 at most 2 prime powers strictly between p_n and p_(n+1) (only proper powers can occur; n=0 gives 0; no quirk). A counterexample needs 3 proper prime powers in one prime gap; above 2.5e5 at most one is a prime square (prime squares differ by >4 sqrt x), so two have exponent>=3. Python: all 683k such powers up to 1e21; above 1e6 the closest pairs are 9882 (at 7.9e6) and 6276 (at 6.3e7) apart, far beyond any prime gap there: no counterexample below 1e21. A proof needs primes in intervals shorter than sqrt x (beyond Legendre). Open. Wiki failures API was warming up (not read)."
+  },
+  {
+   "id": "OeisA80326.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: den(sum_{k<=n} k^mu(k)) = Mathlib primorial n (product of primes <=n) for infinitely many n; no quirk. Equivalent: for every prime p<=n, T_p(n)=sum_{m<=n/p, mu(m)=1, p not dividing m} 1/m is nonzero mod p. Automatic only for p>n/6; otherwise a pseudo-random walk mod p (p=2: parity of a count), for p>sqrt n it asks p not dividing a fixed numerator. Python to 3e6: good n persist (169 up to 1e3, 7734 up to 1e5, 147288 up to 3e6; first failure n=30 as in OEIS), density decays slowly. Heuristically true, but needs simultaneous control of all primes <=n for infinitely many n; no disproof either. Open."
+  },
+  {
+   "id": "OeisA81091.conjectureA81091",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 36,
+   "plan": "Claim: infinitely many primes whose binary expansion has exactly three 1 bits (Nat.bits count true = 3), i.e. primes 2^n+2^i+1. No quirk: the set is exactly those primes. This is Wagstaff's open conjecture; infinitude of primes in a sparse exponential family (same type as Fermat or Mersenne questions), no known method, nothing in Mathlib. A disproof (finiteness) is equally out of reach. Open."
+  },
+  {
+   "id": "OeisA87207.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "points": 33,
+   "plan": "Claim: for every n some iterate of a(n)=sum_{p|n} 2^(pi(p)-1) is 0 (a(0)=a(1)=0; no quirk). Collatz-like: 0 is reached iff an iterate is a prime power. a(n)>=2^(pi(P(n))-1) explodes (38, 129, 8194, 2^52+65, ...), so orbits cannot be followed (next terms have about 1e13 digits); heuristically many orbits never hit a prime power, but divergence is unprovable. A disproof needs a cycle: no fixed point (parity flips), all members p_k-smooth and <2^k, so the expected number beyond the small checked range is negligible (Karttunen found no 2-cycle, A286611). No route either way."
+  },
+  {
+   "id": "OeisA87455.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: for every t in [1,10) the density of n with significand(a n)<=t tends to log10 t; a(n)=Re((1+i sqrt2)^n) is always odd, so the junk value significand(0)=0 never occurs: no quirk. |a(n)|=3^(n/2)|cos(n theta)|, theta=arctan sqrt2; Benford holds iff 1, log10(3)/2, theta/pi are Q-linearly independent. That is a vanishing 2x2 determinant of logarithms of algebraic numbers (ln 3, ln 10, i pi, i theta), an instance of the open four exponentials conjecture; Baker's theorem does not reach it. Open (Berger-Hill); the equidistribution part alone would be heavy in Lean."
+  },
+  {
+   "id": "OeisA87571.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: for every M some composite n>M has a prime among the concatenations n,n-1,...,n-k, k<n (find? over k=0..n-1; n-k>=1, no junk). For k=1 the number is n(10^d+1)-1 with 10^(d-1)<n<=10^d: a prime = -1 mod q=10^d+1 below q^2, i.e. least prime in a progression with exponent 2 for specific moduli, unknown even under GRH. Larger k has the same shape (linear in n inside a size window; k=2 always divisible by 3). Mathlib's Dirichlet theorem gives no size bound, and no single-parameter family gives provable primes. Open."
+  },
+  {
+   "id": "OeisA91591.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 36,
+   "plan": "Claim: for all n>122 there is p with n^2<p, p+2<(n+1)^2, p and p+2 prime. No quirk. It implies Legendre's conjecture and the twin prime conjecture (both open). A disproof would need an explicit n>122 whose interval of length 2n (about n/log^2 n expected twin pairs) has none; none exists in any computed range and the margin grows. Open."
+  },
+  {
+   "id": "OeisA92243.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 35,
+   "plan": "Claim: a is bounded below. a(n)=sum_{k=2..n} sign(g_k-g_(k-1)), g_k=nth Prime k - nth Prime (k-1) (g_1=1), a(0)=a(1)=0; no quirk. Known: Banks-Freiberg-Turnage-Butterbaugh (via Maynard-Tao) give arbitrarily long monotone runs of prime gaps, so a is not bounded on both sides: at least one of conjecture2/3 is false and at least one of conjecture4/5 is true, but which one is unknown, and the tool is far from Mathlib. Heuristically (Hardy-Littlewood symmetry) a behaves like an unbiased random walk. OEIS: a(n)<0 for most n in 41253..250000. Open."
+  },
+  {
+   "id": "OeisA92243.conjecture3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: a is bounded above. a(n)=sum_{k=2..n} sign(g_k-g_(k-1)), g_k=nth Prime k - nth Prime (k-1) (g_1=1), a(0)=a(1)=0; no quirk. Known: Banks-Freiberg-Turnage-Butterbaugh (via Maynard-Tao) give arbitrarily long monotone runs of prime gaps, so a is not bounded on both sides: at least one of conjecture2/3 is false and at least one of conjecture4/5 is true, but which one is unknown, and the tool is far from Mathlib. Heuristically (Hardy-Littlewood symmetry) a behaves like an unbiased random walk. OEIS: a(n)<0 for most n in 41253..250000. Open."
+  },
+  {
+   "id": "OeisA92243.conjecture4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: a(n)>0 for infinitely many n. a(n)=sum_{k=2..n} sign(g_k-g_(k-1)), g_k=nth Prime k - nth Prime (k-1) (g_1=1), a(0)=a(1)=0; no quirk. Known: Banks-Freiberg-Turnage-Butterbaugh (via Maynard-Tao) give arbitrarily long monotone runs of prime gaps, so a is not bounded on both sides: at least one of conjecture2/3 is false and at least one of conjecture4/5 is true, but which one is unknown, and the tool is far from Mathlib. Heuristically (Hardy-Littlewood symmetry) a behaves like an unbiased random walk. OEIS: a(n)<0 for most n in 41253..250000. Open."
+  },
+  {
+   "id": "OeisA92243.conjecture5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: a(n)<0 for infinitely many n. a(n)=sum_{k=2..n} sign(g_k-g_(k-1)), g_k=nth Prime k - nth Prime (k-1) (g_1=1), a(0)=a(1)=0; no quirk. Known: Banks-Freiberg-Turnage-Butterbaugh (via Maynard-Tao) give arbitrarily long monotone runs of prime gaps, so a is not bounded on both sides: at least one of conjecture2/3 is false and at least one of conjecture4/5 is true, but which one is unknown, and the tool is far from Mathlib. Heuristically (Hardy-Littlewood symmetry) a behaves like an unbiased random walk. OEIS: a(n)<0 for most n in 41253..250000. Open."
+  },
+  {
+   "id": "OeisA93818.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: every odd prime p equals gcd(|num H_n|, n!) for some n>0; no quirk. Witness n=p(p-1), p>=5: H_n = -(p/3)B_(p-3) mod p^2, so v_p=1 unless p is a Wolstenholme prime (16843, 2124679; those need n=p^2(p-1), uncheckable). Python: a(p(p-1))=a(p^2-1)=p for all 5<=p<=113 (OEIS: all p<=173); p=3: n=7. A proof must exclude every other prime q<=n from num H_n; for q>sqrt n this means q | num H_a, a=floor(n/q) (q=761, a=8 meets p=79, 83), ruled out only by a non-structural residue check. No general argument; a disproof needs finiteness of J(p) for a failing p, none found. Open."
+  }
+ ]
+}

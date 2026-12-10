@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA232194.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y with nx + y and ny - x both prime — conjecture 4",
+"excerpt": "Conjecture (iii): Each integer n > 1 not equal to 8 can be expressed as x + y (x, y > 0) with nx² + y prime."
+},
+{
+"id": "OeisA232194.conjecture_5",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y with nx + y and ny - x both prime — conjecture 5",
+"excerpt": "Conjecture (iii), variant: Each integer n > 1 not equal to 8 can be expressed as x + y (x, y > 0) with x⁴ + ny prime."
+},
+{
+"id": "OeisA232194.conjecture_6",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y with nx + y and ny - x both prime — conjecture 6",
+"excerpt": "Conjecture (iv): Any integer n > 5 can be written as p + q (q > 0) with p and nq² + 1 both prime."
+},
+{
+"id": "OeisA2326.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Multiplicative order of 2 mod 2n+1 — conjecture1",
+"excerpt": "If p is an odd prime then a((p³-1)/2) = p · a((p²-1)/2). Because otherwise a((p³-1)/2) < p · a((p²-1)/2) iff a((p³-1)/2) = a((p-1)/2) for a prime p. Equivalently p³ divides 2^(p-1)-1, but no such prim"
+},
+{
+"id": "OeisA2326.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Multiplicative order of 2 mod 2n+1 — conjecture2",
+"excerpt": "A generalization of the previous conjecture: For each k ≥ 2, if p is an odd prime then a((pᵏ⁺¹-1)/2) = p · a((pᵏ-1)/2). Computer testing of this generalized conjecture shows that there is no counterex"
+},
+{
+"id": "OeisA232616.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Least m > 0 such that {2ᵏ - k: k = 1, …, m} covers all residues modulo n — conjecture 2",
+"excerpt": "Conjecture (ii), first equation: The Diophantine equation xⁿ - n = y^m with m, n, x, y > 1 only has two integral solutions: 2⁵ - 5 = 3³ and 2⁷ - 7 = 11²."
+},
+{
+"id": "OeisA232616.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Least m > 0 such that {2ᵏ - k: k = 1, …, m} covers all residues modulo n — conjecture 3",
+"excerpt": "Conjecture (ii), second equation: The Diophantine equation xⁿ + n = y^m with m, n, x, y > 1 only has two integral solutions: 5² + 2 = 3³ and 5³ + 3 = 2⁷."
+},
+{
+"id": "OeisA233544.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations n = k² + m (0 < k² ≤ m) with σ(k²) + φ(m) prime — conjecture 2",
+"excerpt": "Conjecture (ii): Any integer n > 1 can be written as k + m with k > 0 and m > 0 such that σ(k)² + φ(m) is prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA233544.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations n = k² + m (0 < k² ≤ m) with σ(k²) + φ(m) prime — conjecture 3",
+"excerpt": "Conjecture (ii): Any integer n > 1 can be written as k + m with k > 0 and m > 0 such that σ(k) + φ(m)² is prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA233549.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of ways to write n = p + q (q > 0) with p and (φ(p)φ(q))⁴ + 1 prime — conjecture 2",
+"excerpt": "Conjecture (ii): If n > 2 is not equal to 26, then there is a prime p < n with (φ(p)φ(n-p))² + 1 prime."
+},
+{
+"id": "OeisA233549.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of ways to write n = p + q (q > 0) with p and (φ(p)φ(q))⁴ + 1 prime — conjecture 3",
+"excerpt": "Conjecture (iii): If n > 3 is different from 9 and 16, then there is a prime p < n with ((p+1)φ(n-p))² + 1 prime."
+},
+{
+"id": "OeisA233566.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of primes p < n such that p φ(n - p) - 1 is also prime — conjecture 2",
+"excerpt": "Conjecture: For any n > 2 there is a prime p < n with p² φ(n - p) - 1 prime."
+}
+]

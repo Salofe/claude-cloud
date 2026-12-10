@@ -1,0 +1,130 @@
+[
+{
+"id": "Erdos597.erdos_597.variants.baumgartner",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 597 — baumgartner",
+"excerpt": "Erdős originally asked Problem 597 with just the assumption that G is K₄-free, but Baumgartner proved that ω₁² not → (ω₁ ω, K_(ℵ₀,ℵ₀))²."
+},
+{
+"id": "Erdos60.erdos_60.variants.two_copies",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 60 — two copies",
+"excerpt": "Erdős and Simonovits conjectured that at least 2 copies of C₄ are guaranteed."
+},
+{
+"id": "FermatCatalanConjecture.fermat_catalan.variants.darmon_granville",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 32,
+"title": "Fermat-Catalan conjecture — darmon granville",
+"excerpt": "By the Darmon-Granville theorem, for any fixed choice of positive integers m, n and k satisfying 1/m + 1/n + 1/k < 1, only finitely many coprime triples (a, b, c) solving a^m + bⁿ = cᵏ exist."
+},
+{
+"id": "LovaszConjecture.lovasz_conjecture.variants.dense",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 32,
+"title": "Christofides–Hladký–Máthé (2014): Hamiltonian-path corollary of the dense case.",
+"excerpt": "Christofides–Hladký–Máthé (2014): Hamiltonian-path corollary of the dense case. For every ε > 0 there is n₀ such that every connected vertex-transitive graph on n ≥ n₀ vertices with minimum degree at "
+},
+{
+"id": "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 32,
+"title": "Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n.",
+"excerpt": "Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n. Reference: [KMO11]."
+},
+{
+"id": "Erdos402.erdos_402.variants.equality",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 402 — equality",
+"excerpt": "A conjecture of Graham [Gr70], who also conjectured that (assuming A itself has no common divisor) the only cases where equality is achieved are when A = {1, …, n} or A = {L/1, …, L/n} (where L = lcm("
+},
+{
+"id": "Erdos416.erdos_416.variants.Ford",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 416 — Ford",
+"excerpt": "Let V(x) count the number of n≤x such that ϕ(m)=n is solvable. V(x) ≍ x/log xe^(C₁(log log log x − log log log log x)²+C₂ log log log x − C₃ log log log log x) Ref: Ford, Kevin, _The distribution of t"
+},
+{
+"id": "Erdos416.erdos_416.variants.Maier_Pomerance",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 416 — Maier Pomerance",
+"excerpt": "Let V(x) count the number of n≤x such that ϕ(m)=n is solvable. V(x)=x/logx e^((C+o(1))(log log log x)²), for some explicit constant C>0. Ref:Maier, Helmut and Pomerance, Carl, _On the number of distin"
+},
+{
+"id": "Erdos559.erdos_559.variants.draganic_petrova",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 559 — draganic petrova",
+"excerpt": "The best known upper bound for graphs of maximum degree 3 is hat R(G)≤ n^(3/2+o(1)), due to Draganić and Petrova [DrPe22]."
+},
+{
+"id": "Erdos940.erdos_940.variants.three_powerful",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 940 — three powerful",
+"excerpt": "Heath-Brown [He88] has proved that all large numbers are the sum of at most three 2-powerful numbers. This is the case r = 2 of Erdos1107.erdos₁107, which asks the same question with r + 1 summands, a"
+},
+{
+"id": "Erdos950.erdos_950.variants.debruijn_erdos_turan",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 950 — debruijn erdos turan",
+"excerpt": "This function was considered by de Bruijn, Erdős, and Turán, who showed that ∑_(n<x)f(n)∼ ∑_(n<x)f(n)²∼ x. They gave no proofs, but a proof of the (harder) second claim is given by Gorodetsky here [ma"
+},
+{
+"id": "Erdos985.erdos_985.variants.two_three_five_primitive_root",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 32,
+"title": "Erdős Problem 985 — two three five primitive root",
+"excerpt": "Heath-Brown proved that at least one of 2, 3, or 5 is a primitive root for infinitely many primes p."
+},
+{
+"id": "AlspachConjecture.alspach_conjecture.variants.even",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 32,
+"title": "The even case (Bryant–Horsley–Pettersson 2014).",
+"excerpt": "The even case (Bryant–Horsley–Pettersson 2014). For even n, the complete graph minus a perfect matching, Kₙ - I, decomposes into cycles of lengths m₁, …, mₜ whenever 3 ≤ mᵢ ≤ n and ∑ mᵢ = C(n, 2) - n/"
+},
+{
+"id": "BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n",
+"kind": "known",
+"source": "Papers",
+"difficulty": 32,
+"title": "Maximum degree three, for large n (Csaba–Shokoufandeh–Szemerédi 2003).",
+"excerpt": "Maximum degree three, for large n (Csaba–Shokoufandeh–Szemerédi 2003). There is an n₀ such that the conjecture holds for all graphs on n ≥ n₀ vertices when one of them has maximum degree at most 3. Re"
+},
+{
+"id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 32,
+"title": "Shift-Averaged Two-Point Chowla Theorem",
+"excerpt": "Shift-Averaged Two-Point Chowla Theorem [MRT15, Theorem 1.1, eq. (1-3)]: the average over shifts 1 ≤ h ≤ H of |1/N ∑_(n=1)^N λ(n)λ(n + h)| becomes arbitrarily small for sufficiently large H and N. Bec"
+},
+{
+"id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 32,
+"title": "Logarithmically Averaged Two-Point Chowla Theorem",
+"excerpt": "Logarithmically Averaged Two-Point Chowla Theorem [Ta16]: for every shift a ≥ 1, (1)/(log N) ∑_(n=1)^N (λ(n)λ(n + a))/(n) → 0 as N → ∞."
+}
+]

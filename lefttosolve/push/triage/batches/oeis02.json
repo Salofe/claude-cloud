@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA160324.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of ways to express n as sum of square, pentagonal, and hexagonal numbers — conjecture2",
+"excerpt": "For each integer m > 2, any natural number n can be written in the form pₘ₊₁(x₁) + … + p₂ₘ(xₘ) with x₁, …, xₘ nonnegative integers, where pₖ(x) = (k-2)x(x-1)/2 + x (x=0,1,2,…) are k-gonal numbers. - _"
+},
+{
+"id": "OeisA160324.conjecture4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of ways to express n as sum of square, pentagonal, and hexagonal numbers — conjecture4",
+"excerpt": "Conjecture (Zhi-Wei Sun, Aug 21 2009): For any integer m > 2, each natural number n can be expressed as pₘ₊₁(x₁) + pₘ₊₂(x₂) + pₘ₊₃(x₃) + r with x₁, x₂, x₃ ∈ ℕ and r ∈ {0, …, m-3}."
+},
+{
+"id": "OeisA166944.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Rowland-style prime-generating recurrence",
+"excerpt": "Conjecture: Every record of differences a(n)-a(n-1) more than 5 is the greater of twin primes (A006512)."
+},
+{
+"id": "OeisA182126.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Product of two consecutive primes modulo the next prime — conjecture1",
+"excerpt": "Conjecture: For x > 10⁹, the most frequent value in a(n), n=1… x, has form 120k."
+},
+{
+"id": "OeisA182126.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Product of two consecutive primes modulo the next prime — conjecture2",
+"excerpt": "Let b = prime(n+2) - prime(n) and c = prime(n+2) - prime(n+1). Conjecture: for n > 61, a(n) = b · c. - _Charles R Greathouse IV_, May 11 2012"
+},
+{
+"id": "OeisA182126.conjecture3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Product of two consecutive primes modulo the next prime — conjecture3",
+"excerpt": "Are 2, 7, 11, 13, 29 the only primes in this sequence? - _Hugo Pfoertner_, Sep 22 2025"
+},
+{
+"id": "OeisA182510.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Recurrence with bitwise XOR — conjecture2",
+"excerpt": "Conjecture: more positive terms than negative. As n → ∞, the count of positive terms is greater than the count of negative terms. The requirement that n is large enough is needed, since the claim fail"
+},
+{
+"id": "OeisA187759.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of ways to write n = x + y (0 < x < y < n) with 6x ± 1 and 6y ± 1 prime",
+"excerpt": "Conjecture: If n > 200 is not among 211, 226, 541, 701, then a(n) > 0. - _Zhi-Wei Sun_, Jan 03 2013"
+},
+{
+"id": "OeisA191004.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations of n = p + q + (n mod 2)q with Jacobi symbol constraints — conjecture 2",
+"excerpt": "Refinement conjecture (odd case): Any odd number 2n+1 > 64 not among 105, 247, 255, 1105 can be written as p + 2q, where p and q are primes, and ((q)/(p')) = 1 for any prime divisor p' of 2n+1. - _Zhi"
+},
+{
+"id": "OeisA191004.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations of n = p + q + (n mod 2)q with Jacobi symbol constraints — conjecture 3",
+"excerpt": "Refinement conjecture (even case): Any even number m = 2n > 8 not among 32 and 152 can be written as p + q, where p and q ≤ m/2 are primes, and (((q+1)/2)/(p')) = 1 for any prime divisor p' of m+1. (T"
+},
+{
+"id": "OeisA195441.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Denominator of Bₙ₊₁(x) - Bₙ₊₁",
+"excerpt": "The equation a(n-1) = rad(n+1) has only finitely many solutions, where rad(n) is the radical of n. It is conjectured that S = {3, 5, 8, 9, 11, 27, 29, 35, 59} is the full set of all such solutions. - "
+},
+{
+"id": "OeisA212496.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 3",
+"excerpt": "\"He also guessed that a(n) < √nlog(log(n)) for n > 5892.\" - _Zhi-Wei Sun_, May 19 2012"
+}
+]

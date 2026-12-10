@@ -1,0 +1,130 @@
+[
+{
+"id": "Kakeya.kakeya_3d",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Kakeya problem — kakeya 3d",
+"excerpt": "The three-dimensional case, proved by Wang, Zahl [WaZa25]. [WaZa25] Wang, H. and Zahl, J., _Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions_. arXiv prepri"
+},
+{
+"id": "Mills.mem_Ioo",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Mills' Theorem",
+"excerpt": "Mills' constant begins at 1.3063778838… unconditionally, since the Riemann hypothesis is proved [Al26]."
+},
+{
+"id": "OeisA247824.conjecture_2",
+"kind": "known",
+"source": "OEIS",
+"difficulty": 42,
+"title": "Least m such that m + n divides prime(m) + prime(n) — conjecture 2",
+"excerpt": "Conjecture: a(n) < n(n-1) for all n > 2. - _Zhi-Wei Sun_, Sep 25 2014 Disproved by Khai-Hoan Nguyen-Dang (Oct 30 2026), who found the counterexample n = 1322164, for which a(1322164) = 2636932401176 >"
+},
+{
+"id": "OeisA287616.conjecture",
+"kind": "known",
+"source": "OEIS",
+"difficulty": 42,
+"title": "Zhi-Wei Sun's Conjecture (A287616)",
+"excerpt": "Zhi-Wei Sun's Conjecture (A287616): Any nonnegative integer can be written as the sum of a triangular number x(x+1)/2, a generalized pentagonal number y(3y+1)/2, and a generalized heptagonal number z("
+},
+{
+"id": "RamanujanTau.ramanujan_petersson",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Ramanujan τ-function — ramanujan petersson",
+"excerpt": "The Ramanujan-Petersson conjecture: |τ(p)| ≤ 2 p^(11/2) for primes p."
+},
+{
+"id": "RamseyNumbers.ramsey_number_five_five_upper_bound",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Ramsey numbers — ramsey number five five upper bound",
+"excerpt": "Upper bound R(5,5) ≤ 46, i.e. every graph on 46 vertices contains a 5-clique or an independent set of size 5."
+},
+{
+"id": "RamseyNumbers.ramsey_number_four_five",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Ramsey numbers — ramsey number four five",
+"excerpt": "R(4,5) = 25 (McKay–Radziszowski)."
+},
+{
+"id": "RamseyNumbers.ramsey_number_six_six_upper_bound",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Ramsey numbers — ramsey number six six upper bound",
+"excerpt": "Upper bound R(6,6) ≤ 165, i.e. every graph on 165 vertices contains a 6-clique or an independent set of size 6."
+},
+{
+"id": "RamseyNumbers.ramsey_number_three_eight",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Ramsey numbers — ramsey number three eight",
+"excerpt": "R(3,8) = 28."
+},
+{
+"id": "RiemannHypothesis.li_criterion_rhs",
+"kind": "known",
+"source": "Papers",
+"difficulty": 42,
+"title": "RiemannHypothesis",
+"excerpt": "The statement that Li's criterion holds."
+},
+{
+"id": "Transcendental.transcendental_gamma_one_div_four",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Open questions on transcendence of numbers — transcendental gamma one div four",
+"excerpt": "Γ(1/4) is transcendental. [Ch84] Chudnovsky, G. (1984). Contributions to the theory of transcendental numbers."
+},
+{
+"id": "Transcendental.transcendental_gamma_one_div_six",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Open questions on transcendence of numbers — transcendental gamma one div six",
+"excerpt": "Γ(1/6) is transcendental. [Ch84] Chudnovsky, G. (1984). Contributions to the theory of transcendental numbers."
+},
+{
+"id": "Transcendental.transcendental_gamma_one_div_three",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Open questions on transcendence of numbers — transcendental gamma one div three",
+"excerpt": "Γ(1/3) is transcendental. [Ch84] Chudnovsky, G. (1984). Contributions to the theory of transcendental numbers."
+},
+{
+"id": "BusyBeaver.BB_5",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Busy Beaver — BB 5",
+"excerpt": "The value of the Busy Beaver function for 5 states is 47176870."
+},
+{
+"id": "Constant14.c14_le_432",
+"kind": "known",
+"source": "Optimization Constants",
+"difficulty": 42,
+"title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 432",
+"excerpt": "An intermediate upper bound, proved by Wade in [W2025]. It refines the proof-enumerating machine construction from [O2016]."
+},
+{
+"id": "Constant14.c14_le_748",
+"kind": "known",
+"source": "Optimization Constants",
+"difficulty": 42,
+"title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 748",
+"excerpt": "An intermediate upper bound, proved by O'Rear in [O2016]. It uses a Turing machine that enumerates proofs in ZF."
+}
+]

@@ -1,0 +1,130 @@
+[
+{
+"id": "Hilbert5.hilbert_smith_conjecture.variants.riemannian",
+"kind": "known",
+"source": "Hilbert's Problems",
+"difficulty": 51,
+"title": "Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian",
+"excerpt": "The Hilbert–Smith conjecture holds for actions by isometries of a connected smooth Riemannian manifold X: the isometry group of X is a Lie group by the Myers–Steenrod theorem, so G has no small subgro"
+},
+{
+"id": "Erdos633.erdos_633",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 52,
+"title": "Erdős Problem 633 — erdos 633",
+"excerpt": "Which triangles can only be decomposed into a square number of congruent triangles? Beeson, Laczkovich, and Zhang [BLZ26] classify the triangles that can be tiled only into a square number of congruen"
+},
+{
+"id": "OeisA212496.conjecture_1",
+"kind": "known",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 1",
+"excerpt": "\"On May 16 2012, Zhi-Wei Sun conjectured that a(n) is positive for each n > 4.\" - _Zhi-Wei Sun_, May 19 2012"
+},
+{
+"id": "OeisA212496.conjecture_2",
+"kind": "known",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 2",
+"excerpt": "\"Moreover, he guessed that a(n) > √n for any n > 324.\" - _Zhi-Wei Sun_, May 19 2012"
+},
+{
+"id": "OeisA212496.conjecture_4",
+"kind": "known",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 4",
+"excerpt": "\"Sun also conjectured that b(n) = ∑_(k=1)ⁿ (-1)^(k-Ω(k))/k < 0 for all n=1,2,3,…\" - _Zhi-Wei Sun_, May 19 2012"
+},
+{
+"id": "OeisA212496.conjecture_5",
+"kind": "known",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 5",
+"excerpt": "\"Moreover, he guessed that b(n) < -1/√n for all n > 1.\" - _Zhi-Wei Sun_, May 19 2012"
+},
+{
+"id": "Erdos3.erdos_3.variants.gowers",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 53,
+"title": "Erdős Problem 3 — gowers",
+"excerpt": "For every k ≥ 3 there is cₖ > 0 such that rₖ(N) ≪ₖ N (log log N)^(-cₖ). Proved by Gowers [Go01]."
+},
+{
+"id": "Erdos3.erdos_3.variants.green_tao",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 53,
+"title": "Erdős Problem 3 — green tao",
+"excerpt": "There is c > 0 such that r₄(N) ≪ N (log N)^(-c). Proved by Green and Tao [GrTa17]."
+},
+{
+"id": "Erdos3.erdos_3.variants.leng_sah_sawhney",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 53,
+"title": "Erdős Problem 3 — leng sah sawhney",
+"excerpt": "For every k ≥ 5 there is cₖ > 0 such that rₖ(N) ≪ₖ N exp(-(log log N)^(cₖ)). Proved by Leng, Sah and Sawhney [LSS24]."
+},
+{
+"id": "Constant14.c14_upper_bound_improved",
+"kind": "known",
+"source": "Optimization Constants",
+"difficulty": 58,
+"title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound improved",
+"excerpt": "Can the current best upper bound be improved?"
+},
+{
+"id": "Erdos408.erdos_408.parts.i",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 408 — i",
+"excerpt": "Let φ(n) be the Euler totient function and φₖ(n) be the iterated φ function, so that φ₁(n)=φ(n) and φₖ(n)=φ(φₖ₋₁(n)). Let f(n) = min{k: φₖ(n)=1}. Does f(n)/log n have a distribution function? We ask f"
+},
+{
+"id": "Erdos408.erdos_408.parts.ii",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 408 — ii",
+"excerpt": "Is f(n)/log n almost always constant? We read this as: is there a constant α such that, for every ε > 0, the set of n with |f(n)/log n - α| < ε has natural density 1? Erdős, Granville, Pomerance and S"
+},
+{
+"id": "Erdos67.erdos_67",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "The Erdős discrepancy problem",
+"excerpt": "The Erdős discrepancy problem If f: ℕ → {-1, +1} then is it true that for every C>0 there exist d, m ≥ 1 such that | ∑_(1≤ k≤ m)f(kd)| > C? This is true, and was proved by Tao [Ta16]"
+},
+{
+"id": "Erdos910.erdos_910.parts.i",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 910 — i",
+"excerpt": "Does every connected set in ℝⁿ contain a connected subset which is not a point and not homeomorphic to the original set? Asked by Erdős [Er44, p. 445], see also [Er82e, p. 77]. Following [Er44, pp. 44"
+},
+{
+"id": "SquarePacking.least_twenty_one_circle_packing_in_square",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 59,
+"title": "Packing — least twenty one circle packing in square",
+"excerpt": "What is the smallest square that can contain 21 unit circles?"
+},
+{
+"id": "Erdos623.erdos_623",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 623",
+"excerpt": "Let X be a set of cardinality ℵ_ω and f be a function from the finite subsets of X to X such that f(A)not ∈ A for all A. Must there exist an infinite Y⊆ X that is independent - that is, for all finite"
+}
+]

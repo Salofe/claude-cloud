@@ -1,0 +1,114 @@
+[
+{
+"id": "Constant1a.c1a_eq",
+"kind": "open",
+"source": "Optimization Constants",
+"difficulty": 58,
+"title": "Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets — c1a eq",
+"excerpt": "What is the exact value of the constant?"
+},
+{
+"id": "Constant6a.c6a_upper_bound_improved",
+"kind": "open",
+"source": "Optimization Constants",
+"difficulty": 58,
+"title": "Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture — c6a upper bound improved",
+"excerpt": "Can the best known upper bound 1/2 be improved?"
+},
+{
+"id": "DeGiorgi.DeGiorgi_le_eight",
+"kind": "open",
+"source": "Papers",
+"difficulty": 58,
+"title": "De Giorgi's conjecture — DeGiorgi le eight",
+"excerpt": "De Giorgi's conjecture holds in dimension n ≤ 8."
+},
+{
+"id": "Erdos1162.erdos_1162",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 58,
+"title": "Erdős Problem 1162",
+"excerpt": "Give an asymptotic formula for the number of subgroups of Sₙ. Is there a statistical theorem on their order? A problem of Erdős and Turán [Va99, 5.73]. We state the first question: erdos₁162.answer is"
+},
+{
+"id": "Erdos893.erdos_893",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 58,
+"title": "Erdős Problem 893",
+"excerpt": "Does the limit lim_(n→∞) (f(2n))/(f(n)) tend to infinity? (Other finite limits have been ruled out by [KoLu25], see below)"
+},
+{
+"id": "Green25.green_25",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 58,
+"title": "Green's Open Problem 25",
+"excerpt": "For which values of k is the following true: whenever we partition [N] = A₁ ∪ … ∪ Aₖ, |⋃ᵏ_(i=1) (Aᵢ hat + Aᵢ)| ≥ 1/10 N?"
+},
+{
+"id": "Green72.green_72",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 58,
+"title": "Green's Open Problem 72 / No-three-in-line problem",
+"excerpt": "Green's Open Problem 72 / No-three-in-line problem: For N sufficiently large, is it impossible to have 2N points in [N]² with no three in a line? Green suspects the answer is yes, and that (3/2 + o(1)"
+},
+{
+"id": "Green82.green_82",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 58,
+"title": "Ben Green's Open Problem 82 — green 82",
+"excerpt": "Let A ⊂ ℤ be a set of size n. For how many θ ∈ ℝ/ℤ must we have ∑_(a ∈ A) cos(2π aθ) = 0? The answer is the function minZeros."
+},
+{
+"id": "Green97.green_97",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 58,
+"title": "Ben Green's Open Problem 97",
+"excerpt": "In how many ways (asymptotically) Q(n) may n non-attacking queens be placed on an n × n chessboard? This is the n-queens problem, see [Gr24, Problem 97]. We read \"asymptotically\" as: find an explicit "
+},
+{
+"id": "HopfAlgebraCohomology.cohomologyRing_finiteType",
+"kind": "open",
+"source": "arXiv papers",
+"difficulty": 58,
+"title": "Finite generation conjecture — cohomologyRing finiteType",
+"excerpt": "Finite generation conjecture (Etingof–Ostrik, Conjecture 2.18, algebra part). For every finite-dimensional Hopf algebra A over a field k, the cohomology ring H^(A, k) = Ext^_A(k, k) is a finitely gene"
+},
+{
+"id": "LatinSquare.latinSquareOrder11Transversal",
+"kind": "open",
+"source": "Papers",
+"difficulty": 58,
+"title": "Conjectures about Latin Squares — latinSquareOrder11Transversal",
+"excerpt": "The smallest odd number for which this conjecture is not known is 11."
+},
+{
+"id": "AmicableNumbers.infinitely_many_amicable",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Infinitely many amicable numbers conjecture.",
+"excerpt": "Infinitely many amicable numbers conjecture. Are there infinitely many pairs of amicable numbers? While many amicable pairs are known, it remains open whether there are infinitely many. Reference: [Wi"
+},
+{
+"id": "AmicableNumbers.opposite_parity_amicable",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Amicable numbers with opposite parity conjecture.",
+"excerpt": "Amicable numbers with opposite parity conjecture. Do there exist amicable numbers (a, b) where one is even and the other is odd? All known amicable pairs are either both even or both odd. It is widely"
+},
+{
+"id": "AmicableNumbers.relatively_prime_amicable",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Relatively prime amicable numbers conjecture.",
+"excerpt": "Relatively prime amicable numbers conjecture. Do there exist amicable numbers (a, b) with gcd(a, b) = 1? All known amicable pairs share a common factor. It is an open question whether a pair of relati"
+}
+]

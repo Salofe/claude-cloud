@@ -1,0 +1,130 @@
+[
+{
+"id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 1162 — roney dougal tracey bounds",
+"excerpt": "Roney-Dougal and Tracey [RoTr25, Theorem 1] proved that there are absolute constants α>0 and β such that for all integers n>1 2^(n²/16+α nlog n)≤ f(n)≤ 2^(n²/16+β n^(3/2)), where log is the logarithm "
+},
+{
+"id": "Erdos697.erdos_697.variants.delta_lt",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 697 — delta lt",
+"excerpt": "δ < (m ^ α + 1)/(m). This shows that lim_(m→∞) δ (m, α) = 0 for α < 1. At m = 0, both sides are 0, so the strict bound requires m > 0. #TODO: prove this theorem."
+},
+{
+"id": "Erdos813.erdos_813.variants.erdos_hajnal",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 813 — erdos hajnal",
+"excerpt": "Erdős and Hajnal proved (see [Er91]) that n^(1/3) ≪ h(n) ≪ n^(1/2)."
+},
+{
+"id": "Erdos821.erdos_821.variants.lichtman",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 821 — lichtman",
+"excerpt": "The best known bound is that there are infinitely many n such that g(n) > n^(0.71568…), obtained by Lichtman [Li22] as a consequence of proving that there are ≥ (x)/((log x)^(O(1))) many primes p≤ x s"
+},
+{
+"id": "Erdos827.erdos_827.variants.n_five_le",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 827 — n five le",
+"excerpt": "Martínez and Roldán-Pensado [MaRo15, Theorem 1.2] show that n₅ ≤ 37."
+},
+{
+"id": "Erdos961.erdos_961.variants.erdos_upper_bound",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 961 — erdos upper bound",
+"excerpt": "Erdos [Er55d] proved f(k) < 3 (k)/(log k) for sufficiently large k."
+},
+{
+"id": "Erdos961.erdos_961.variants.jutila_ramachandra_shorey_upper_bound",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 961 — jutila ramachandra shorey upper bound",
+"excerpt": "Jutila [Ju74], and Ramachandra--Shorey [RaSh73] proved a stronger upper bound f(k) ≪ (log log log k)/(log log k) (k)/(log k)."
+},
+{
+"id": "Erdos977.erdos_977.variants.stewart",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 31,
+"title": "Erdős Problem 977 — stewart",
+"excerpt": "Stewart [St13] proved that P(2ⁿ-1)≫ n^(1+(1)/(104loglog n)) for all large n."
+},
+{
+"id": "Green5.green_5.variants.kedlaya",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 31,
+"title": "Ben Green's Open Problem 5 — kedlaya",
+"excerpt": "Kedlaya [Ke97] observed, refining some work of Babai and Sós [BaSo85], that it follows from the classification of finite simple groups that every finite group G of order n has a product-free subset of"
+},
+{
+"id": "Green59.green_59.variants.balog",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 31,
+"title": "Balog's theorem.",
+"excerpt": "Balog's theorem. For every ε > 0, every sufficiently large integer N is n₁ + n₂ with positive integers n₁, n₂ whose prime factors are all at most N^(4/(9√e) + ε), where 4/(9√e) ≈ 0.2695. This is due t"
+},
+{
+"id": "Green91.green_91.variants.all_friendly",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 31,
+"title": "Ben Green's Open Problem 91 — all friendly",
+"excerpt": "Is there almost surely a bipartition of G(n, 1/2) into two sets of n/2 vertices with the property that all vertices have more neighbours on their own side than on the other? [Gr24] reports that the au"
+},
+{
+"id": "Green93.green_93.variants.bskk_large",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 31,
+"title": "Ben Green's Open Problem 93 — bskk large",
+"excerpt": "Bary-Soroker, Koukoulopoulos and Kozma [BSKK23, Theorem 1(a)] proved that a random monic polynomial of degree n whose coefficients are uniform on N ≥ 35 consecutive integers in [-H, H], with nonzero c"
+},
+{
+"id": "Green93.green_93.variants.bskk_small",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 31,
+"title": "Ben Green's Open Problem 93 — bskk small",
+"excerpt": "Bary-Soroker, Koukoulopoulos and Kozma [BSKK23, Theorem 1(b)] proved that a random monic polynomial of degree n whose coefficients are uniform on N consecutive integers in [-H, H] with 2 ≤ N ≤ 34, and"
+},
+{
+"id": "Green97.green_97.variants.bowtell_keevash",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 31,
+"title": "Bowtell and Keevash.",
+"excerpt": "Bowtell and Keevash. For n ≡ 1, 5 pmod 6 the number of toroidal n-queens configurations satisfies T(n) = ((1+o(1)) n e⁻³)ⁿ [BoKe21, Theorem 1.2]. The filter toroidalDegrees restricts to these n, becau"
+},
+{
+"id": "Green97.green_97.variants.simkin",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 31,
+"title": "Simkin's theorem.",
+"excerpt": "Simkin's theorem. There is a constant 1.94 < α < 1.9449 such that lim_(n → ∞) (Q(n)^(1/n))/(n) = e^(-α), that is, Q(n) = ((1+o(1)) n e^(-α))ⁿ [Si23, Theorem 1.1]. The constant α is defined in [Si23] a"
+},
+{
+"id": "KaplanskyUInvariant.u_invariant_values.variants.karpenko",
+"kind": "known",
+"source": "Papers",
+"difficulty": 31,
+"title": "Karpenko's theorem",
+"excerpt": "Karpenko's theorem [Karpenko2026, Theorem 1.1]: if neither n + 1 nor n + 3 is a power of 2, then there is a field of u-invariant n. This covers every positive integer except 1, 3, 5, 7 and the integer"
+}
+]

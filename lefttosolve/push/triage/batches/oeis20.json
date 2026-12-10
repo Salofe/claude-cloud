@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA69923.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of primes p such that 2ⁿ ≤ p ≤ 2ⁿ + prime(n)",
+"excerpt": "For any n > 0, is there always at least one prime p such that 2ⁿ ≤ p ≤ 2ⁿ + prime(n)? (checked up to n = 250). In this case, that would be stronger than the Schinzel conjecture: \"for m > 1 there's at "
+},
+{
+"id": "OeisA7013.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Catalan-Mersenne numbers",
+"excerpt": "Catalan-Mersenne conjecture: All terms of the Catalan-Mersenne sequence are prime."
+},
+{
+"id": "OeisA71524.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinant of matrix with entries indicating primality of i² + j² — conjecture1",
+"excerpt": "Conjecture: a(n) = 0 for no n > 28. - _Zhi-Wei Sun_, Aug 26 2013"
+},
+{
+"id": "OeisA71524.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinant of matrix with entries indicating primality of i² + j² — conjecture2",
+"excerpt": "Conjecture (Generalization): For every m ∈ ℕ, the determinant generalDet m n is nonzero for all sufficiently large n. - _Zhi-Wei Sun_, Aug 26-27 2013"
+},
+{
+"id": "OeisA71532.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Alternating sum of signs of powers of 3/2 — conjecture2",
+"excerpt": "For n large enough, does a(n) > √n always hold?"
+},
+{
+"id": "OeisA72200.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest factorial containing exactly n 6's",
+"excerpt": "It is conjectured that a(24) = 0 since no factorial less than 10000 contained just 24 sixes."
+},
+{
+"id": "OeisA7406.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Wolstenholme numbers",
+"excerpt": "Conjecture: for n > 3, gcd(n, a(n-1)) = A089026(n). - Amiram Eldar and Thomas Ordowski, Jul 28 2019"
+},
+{
+"id": "OeisA7468.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sum of next n primes",
+"excerpt": "The only positive integer n such that a(n) is a perfect square is n=38. - Carlos Eduardo Olivieri, Mar 09 2015"
+},
+{
+"id": "OeisA76495.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest x such that σ(x) mod x = n",
+"excerpt": "At present, the 0 entry for n = 5 is only a conjecture. That is, it is conjectured that there is no positive integer x such that σ₁(x) mod x = 5."
+},
+{
+"id": "OeisA77408.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Trajectory of 103 under the Reverse and Add! operation in base 3",
+"excerpt": "103 is conjectured to be the smallest number such that the Reverse and Add! algorithm in base 3 does not lead to a palindrome. Its trajectory is conjectured to never reach a palindrome."
+},
+{
+"id": "OeisA78680.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest m > 0 such that n · 2^m + 1 is prime",
+"excerpt": "There is a conjecture that the first zero is n = 65536 = 2¹⁶ (which is equivalent to the statement that 2^(2ᵏ) + 1 is composite for k > 4). - _T. D. Noe_, Feb 25 2011"
+},
+{
+"id": "OeisA78729.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Least k > 0 such that (k+1)(k+2)…(k+n) + 1 is prime",
+"excerpt": "(k+1)(k+2)(k+3)(k+4) + 1 = (k² + 5k + 5)², which is never prime. Hence a(4) = 0. Conjecture: a(n) = 0 if and only if n = 4."
+}
+]

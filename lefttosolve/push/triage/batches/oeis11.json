@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA5153.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Practical numbers",
+"excerpt": "Conjecture: every odd number, beginning with 3, is the sum of a prime number and a practical number. - Hal M. Switkay, Jan 28 2023"
+},
+{
+"id": "OeisA53067.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Concatenation of the next n numbers",
+"excerpt": "\"The second term is a prime. When is the next prime, if there is another? - _N. J. A. Sloane_, Dec 16 2016\""
+},
+{
+"id": "OeisA55487.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Least m such that φ(m) = n!",
+"excerpt": "Conjecture: unless n! + 1 is prime (i.e., n ∈ A002981), a(n) = p q where p is the least prime > √(n!) such that (p - 1) | n! and q = (n!)/(p - 1) + 1 is prime. - M. F. Hasler, Oct 04 2009 The conclusi"
+},
+{
+"id": "OeisA64313.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Integer part of area of a regular polygon with n sides each of length 1",
+"excerpt": "\"Usually (perhaps always?) ⌊ n² / (4π) - π / 12 ⌋ for a polygon of circumference n. Note that the area of a circle with circumference C is C² / (4π).\""
+},
+{
+"id": "OeisA69191.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Determinant of prime sum indicator matrix — conjecture 2",
+"excerpt": "Conjecture: Let M(n) be the n × n matrix with (i,j)-entry equal to 1 or 0 according as i + j is prime or not. For each n = 24, 25, …, the n eigenvalues of M(n) can be listed as λ(1), …, λ(n) such that"
+},
+{
+"id": "OeisA70518.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Value of n-th cyclotomic polynomial at n",
+"excerpt": "a(28341) is divisible by 283411². What is the next n such that a(n) is not squarefree?"
+},
+{
+"id": "OeisA71532.conjecture3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Alternating sum of signs of powers of 3/2 — conjecture3",
+"excerpt": "Conjecture: asymptotically, a(n) ∼ C log(n)² for some constant C > 0."
+},
+{
+"id": "OeisA71532.conjecture3_value",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Alternating sum of signs of powers of 3/2 — conjecture3 value",
+"excerpt": "Conjecture: the constant C in a(n) ∼ C log(n)² is approximately 1.4."
+},
+{
+"id": "OeisA7918.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Least prime ≥ n — conjecture1",
+"excerpt": "According to the \"k-tuple\" conjecture, a(n) is the initial term of the lexicographically earliest increasing arithmetic progression of n primes; the corresponding common differences are given by A0615"
+},
+{
+"id": "OeisA7918.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Least prime ≥ n — conjecture2",
+"excerpt": "If n > 1, then a(n) < n^(n^(1/n)). - Thomas Ordowski, Feb 23 2023"
+},
+{
+"id": "OeisA83753.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest palindrome with exactly n divisors",
+"excerpt": "There are no palindromic numbers greater than 1 which are the fifth or higher power of a natural number."
+},
+{
+"id": "OeisA86766.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest r such that (concatenation of n, r times) · 10 + 1 is prime — conjecture1",
+"excerpt": "What is the smallest integer m > 1 such that a(10^m) is nonzero? - _Farideh Firoozbakht_, Jan 07 2015"
+}
+]

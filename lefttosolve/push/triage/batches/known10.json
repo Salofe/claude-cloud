@@ -1,0 +1,130 @@
+[
+{
+"id": "TernaryGoldbachConjecture.ternaryGoldbach",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Goldbach's conjecture — ternaryGoldbach",
+"excerpt": "Can every odd integer greater than 5 be written as the sum of three primes? (A prime may be used more than once.) NB. While Harald Helfgott's solution is not published in a peer-reviewed journal yet, "
+},
+{
+"id": "ZagierMZV.zagier_upper_bound",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Upper bound",
+"excerpt": "Upper bound [Te02, DG05] The dimension of the ℚ-vector space of MZVs of weight n is at most dₙ."
+},
+{
+"id": "AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 44,
+"title": "Resolution of singularities",
+"excerpt": "Resolution of singularities holds in dimension at most three over any perfect field. In characteristic zero this is [Hir1964]. In positive characteristic, dimension at most two is [Lip1978] and dimens"
+},
+{
+"id": "Arxiv.2001.02665.kotzig_conjecture_large",
+"kind": "known",
+"source": "arXiv papers",
+"difficulty": 44,
+"title": "Ringel's Conjecture and Kotzig's Conjecture for large n — kotzig conjecture large",
+"excerpt": "For all sufficiently large n, the complete graph K₂ₙ₊₁ decomposes into 2n+1 edge-disjoint copies of any tree T with n edges via cyclic shifts of a single embedding. The 2n+1 copies are f₀, f₁, …, f₂ₙ "
+},
+{
+"id": "Arxiv.2001.02665.ringel_conjecture_large",
+"kind": "known",
+"source": "arXiv papers",
+"difficulty": 44,
+"title": "Ringel's Conjecture and Kotzig's Conjecture for large n — ringel conjecture large",
+"excerpt": "For all sufficiently large n, the complete graph K₂ₙ₊₁ decomposes into 2n+1 edge-disjoint copies of any tree T with n edges. A \"copy\" of T is the image T.map(fᵢ) of T under a vertex embedding fᵢ: V ho"
+},
+{
+"id": "Erdos1165.erdos_1165",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 44,
+"title": "Erdős Problem 1165",
+"excerpt": "Given a random walk s₀,s₁,… in ℤ², starting at the origin, let fₙ(x) count the number of 0≤ k≤ n such that sₖ=x. Let F(n)={ x: fₙ(x) = max_y fₙ(y)} be the set of 'favourite values'. Find ℙ(| F(n)|=r i"
+},
+{
+"id": "Erdos78.erdos_78.variants.cohen",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 44,
+"title": "Erdős Problem 78 — cohen",
+"excerpt": "Cohen [Co15] constructed explicit graphs on n vertices with no clique and no independent set of size 2^((log log n)^C), for some constant C > 0."
+},
+{
+"id": "Erdos78.erdos_78.variants.li",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 44,
+"title": "Erdős Problem 78 — li",
+"excerpt": "Li [Li23b] improved this to explicit graphs on n vertices with no clique and no independent set of size (log n)^C, for some constant C > 0."
+},
+{
+"id": "Erdos78.erdos_78.variants.li_strongly_explicit",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 44,
+"title": "Erdős Problem 78 — li strongly explicit",
+"excerpt": "The construction of Li [Li23b] is strongly explicit: there are graphs on n vertices with no clique and no independent set of size (log n)^C, for some constant C > 0, whose adjacency queries are answer"
+},
+{
+"id": "Green23.green_23",
+"kind": "known",
+"source": "Green's 100 Open Problems",
+"difficulty": 44,
+"title": "Green's Open Problem 23",
+"excerpt": "Suppose that ℕ is finitely coloured. Are there x,y of the same colour such that x² + y² is a square? Solved in [FrKlMo25]."
+},
+{
+"id": "LocalUniformization.local_uniformization_after_finite_extension",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 44,
+"title": "Local uniformization after a finite extension.",
+"excerpt": "Local uniformization after a finite extension. Every valuation ring of a finitely generated field extension F | k that contains k admits local uniformization over k after a finite extension E of F, in"
+},
+{
+"id": "PartitionParity.ono_swaminathan.odd_bound",
+"kind": "known",
+"source": "Papers",
+"difficulty": 44,
+"title": "Parities of partition numbers — odd bound",
+"excerpt": "The odd half of Theorem 1 of Ono–Swaminathan, with its effective bound: for square-free D > 1 with D ≡ 23 (mod 24) there is an m coprime to 6 with m ≤ 12 h(-D) + 2 such that p((D m² + 1) / 24) is odd,"
+},
+{
+"id": "SatoTateConjecture.satoTate_conjecture",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 44,
+"title": "The Sato–Tate conjecture",
+"excerpt": "The Sato–Tate conjecture: for a non-CM elliptic curve E over ℚ and -1 ≤ a ≤ b ≤ 1, the proportion of primes p < N whose normalized coefficient belongs to [a,b] tends to (2)/(π)∫_a^b √(1-x²) dx as N → "
+},
+{
+"id": "Erdos67.erdos_67.variants.complex",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "The Erdős discrepancy problem (complex variant)",
+"excerpt": "The Erdős discrepancy problem (complex variant) If f: ℕ → S¹ ⊆ ℂ then is it true that for every C>0 there exist d, m ≥ 1 such that | ∑_(1≤ k≤ m)f(kd)| > C? This is true, and was proved by Tao [Ta16]"
+},
+{
+"id": "Erdos138.erdos_138.variants.upper",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 48,
+"title": "Erdős Problem 138 — upper",
+"excerpt": "Gowers [Go01] has proved W(k) ≤ 2^2^(2^(2^(2ᵏ⁺⁹)))."
+},
+{
+"id": "Hilbert5.hilbert_smith_conjecture.variants.dimension_three",
+"kind": "known",
+"source": "Hilbert's Problems",
+"difficulty": 50,
+"title": "Pardon's theorem",
+"excerpt": "Pardon's theorem (2013): the Hilbert–Smith conjecture holds for connected 3-manifolds, see [Pardon 2013]."
+}
+]

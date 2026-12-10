@@ -1,0 +1,101 @@
+{
+ "batch": "oeis10",
+ "results": [
+  {
+   "id": "OeisA262824.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: every n:Nat is w^2+x^3+2y^3+6z^4 (faithful, no quirk). Sun's open universality conjecture; a proof needs circle-method theory for mixed powers, not elementary. Disproof search: C bitset sieve found NO exception for n <= 3*10^9 (worst n needs the 606th square), and the representation count grows like n^(5/12), so no counterexample is expected. Wiki failures API was warming up (unread).",
+   "points": 38
+  },
+  {
+   "id": "OeisA262824.conjecture_5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: every n:Nat is 2w^2+x^3+4y^3+z^4 (faithful, no quirk). Open Sun conjecture; no elementary route. C bitset sieve: no exception for n <= 3*10^9 (at most 348 squares needed per n); representation count grows like n^(5/12), so a counterexample is not expected. Dead end for both proof and disproof.",
+   "points": 39
+  },
+  {
+   "id": "OeisA262880.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for each of 18 pairs (b,c) and every n>0: n = T(w)+x^3+b*y^3+c*z^3 with w>0 (Nat.triangular w = w(w+1)/2; faithful). One failing pair would disprove it, so I sieved all 18 pairs to n <= 2*10^8: zero exceptions (only n=0, excluded by hn). Counts grow like n^(1/2); proof needs deep additive theory. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA262880.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for (b,c) in {(3,4),(3,6),(4,8)} every n>=0 is T(w)+2x^3+b*y^3+c*z^3, w>=0 (faithful). Sieve to n <= 2*10^8 for all three pairs: zero exceptions. Proof would need circle-method level theory absent from Mathlib; counterexample not expected (counts grow like n^(1/2)). Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA34693.a_isBigO",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: least k with kn+1 prime is O(log n loglog n) on atTop (no junk issue: a 0 = 0 irrelevant). Far beyond Linnik's theorem (best known a(n) << n^4). Its negation equals a_unbounded, which needs Jacobsthal-type covering K > C*y*log y, beyond Rankin/FGKMT bounds. Neither direction reachable.",
+   "points": 38
+  },
+  {
+   "id": "OeisA34693.a_unbounded",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: a(n)/(log n * loglog n) not bounded above over n:Nat. Junk values checked: n=0,1 give 0 (division by 0), n=2 negative, so no quirk. Heuristically true (sum of (log n)^(-C) diverges) but a proof needs [1,K] covered by one nonzero class mod each prime p<=y with K > C*y*log y; best known (Rankin, Ford-Green-Konyagin-Maynard-Tao) is y*log y*log3 y/log2 y = o(y log y). CRT alone gives only a(n) >> log n/loglog n. Open.",
+   "points": 45
+  },
+  {
+   "id": "OeisA34693.exists_k_stronger",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for all n>0 exists k < 1+n^(3/4) (Real.nthRoot 4 n = n^(1/4), no quirk; k=0 useless) with nk+1 prime. A proof needs Linnik constant <= 1.75 for class 1 mod n: open. Counterexample search n <= 2*10^5: none; tightest case n=19, k=10 with (k-1)/n^0.75 = 0.989; a(n) grows like log^2 n so no large-n failure. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA38098.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for k>2, n>=2: pi((n+1)^k)/(n+1)^k < pi(n^k)/n^k in Q (faithful). Equivalent to primes in (n^k,(n+1)^k] being below h*pi(x)/x, i.e. short-interval PNT at length x^(1-1/k) with relative precision 1/log x: needs zero-density estimates (not in Mathlib) and is ineffective for a finite check. Tested k=3..27 with (n+1)^k <= 2*10^8: no violation (max ratio 0.99973 at k=3, n=569). Open.",
+   "points": 42
+  },
+  {
+   "id": "OeisA38107.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Claim: a(i)=#primes<i^2; equal fractional parts of sum_{i=j..k} 1/a(i) (1<j<=k) force equal (j,k). No junk (a(i)>0 for i>=2). Series converges (total about 1.88), so it says interval sums never differ by 0 or 1; that needs arithmetic of pi(i^2) nobody controls. Exact modular search over all 244,650 intervals with k <= 700: no collision and no integer sum. No proof route, no counterexample.",
+   "points": 38
+  },
+  {
+   "id": "OeisA38552.isA038552_eq_largestNegFundDisc",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for all n,k: k maximal squarefree with h(Q(sqrt(-k)))=n implies k is the greatest |d| over negative fundamental discriminants of class number n. No quirk found (n=0 vacuous; classNumberOfDiscriminant junk 0 harmless). Needs the solved class number problem for every n (Watkins only to 100) and class-number computation in Lean; even n=1 needs Stark-Heegner, absent from Mathlib. Hopeless.",
+   "points": 38
+  },
+  {
+   "id": "OeisA38771.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Claim: liminf a(n)/p_(n+1)^2 = 1 and limsup = 2 in R (Nat.nth Prime n = p_(n+1); limsup junk 0 if unbounded). Only a(n) >= p_(n+1)^2 is provable (c coprime to the primorial). Both parts need primality of primorial+c for c near p^2 infinitely often: open. Heuristic count of semiprimes c in [p^2,(1+eps)p^2] suggests limsup is 1, so likely false, but no proof or disproof is reachable.",
+   "points": 39
+  },
+  {
+   "id": "OeisA40.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: loglog p_(n+1) - loglog p_n < 1/n for n>0 (a(n)=p_n, faithful; n=1 uses log(log 2)<0, still true). Equivalent to gap g < about log p*(log p - 1): a Cramer-type bound, unprovable. Checked all p < 2*10^8: max n*diff = 0.835 (n=4). At known maximal gaps below 2^64 the max is 0.9485 (gap 1132 at 1693182318746371), so no counterexample exists there; Granville's heuristic suggests eventual failure but nothing computable.",
+   "points": 39
+  }
+ ]
+}

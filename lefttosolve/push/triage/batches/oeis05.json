@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA228425.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions of n into x + y with x(x+1)/2 + y² prime — conjecture 4",
+"excerpt": "For k = 5, the pair (5, m) works (with m > 5) if m is congruent to 0 or 4 modulo 6, in the sense that all sufficiently large integers n can be written as x + y (x, y > 0) with p₅(x) + pₘ(y) prime. - _"
+},
+{
+"id": "OeisA228425.conjecture_5",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions of n into x + y with x(x+1)/2 + y² prime — conjecture 5",
+"excerpt": "The only pairs (k, m) with 2 < k ≤ 10 and k < m ≤ 100 such that any integer n > 1 can be written as x + y (x, y > 0) with pₖ(x) + pₘ(y) prime, are the 31 pairs in sunPolygonalPairs. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA229232.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Undirected circular permutations with adjacent products minus one all prime — conjecture 2",
+"excerpt": "Conjecture: For any integer n > 1, there is a permutation π(1), …, π(n) of 1, …, n such that the n numbers 2π(1)π(2)-1, …, 2π(n-1)π(n)-1, 2π(n)π(1)-1 are all prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA229232.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Undirected circular permutations with adjacent products minus one all prime — conjecture 3",
+"excerpt": "Conjecture: For any positive integer n not equal to 4, there is a permutation π(1), …, π(n) of 1, …, n such that the n numbers 2π(1)π(2)+1, …, 2π(n-1)π(n)+1, 2π(n)π(1)+1 are all prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA229969.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y + z with six linear and quadratic forms prime — conjecture 2",
+"excerpt": "Moreover, any integer n > 6 can be written as x + y + z with x among 3, 4, 6, 10, 15 such that 2y-1, 2z-1, 2xy-1, 2xz-1, 2yz-1 are prime."
+},
+{
+"id": "OeisA229969.conjecture_3a",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y + z with six linear and quadratic forms prime — conjecture 3a",
+"excerpt": "Conjecture (i), part 1: Any integer n > 6 can be written as x + y + z (x, y, z > 0) with 2x-1, 2y-1, 2z-1 and 2xyz-1 all prime and x among 2, 3, 4. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA229969.conjecture_3b",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y + z with six linear and quadratic forms prime — conjecture 3b",
+"excerpt": "Conjecture (i), part 2: Each integer n > 2 can be written as x + y + z (x, y, z > 0) with 2x+1, 2y+1, 2z+1 and 2xyz+1 all prime and x among 1, 2, 3. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA229969.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y + z with six linear and quadratic forms prime — conjecture 4",
+"excerpt": "Conjecture (ii): Each integer n > 4 can be written as x + y + z with x = 3 or 6 such that 2y+1, 2xyz-1 and 2xyz+1 are prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA229969.conjecture_5a",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y + z with six linear and quadratic forms prime — conjecture 5a",
+"excerpt": "Conjecture (iii), part 1: Every integer n > 5 can be written as x + y + z (x, y, z > 0) with xy-1, xz-1, yz-1 all prime and x among 2, 6, 10. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA229969.conjecture_5b",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y + z with six linear and quadratic forms prime — conjecture 5b",
+"excerpt": "Conjecture (iii), part 2: Any integer n > 2 not equal to 16 can be written as x + y + z (x, y, z > 0) with xy+1, xz+1, yz+1 all prime and x among 1, 2, 6. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA230507.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Triples summing to n with 2m+1 and 2m³+1 prime — conjecture 2",
+"excerpt": "Conjecture (ii): Any integer n > 8 can be written as x + y + z (x, y, z > 0) with 2x + 1, 2y + 1, 2z - 1, 2x⁴ - 1, 2y⁴ - 1, 2z⁴ - 1 all prime."
+},
+{
+"id": "OeisA232194.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n = x + y with nx + y and ny - x both prime — conjecture 3",
+"excerpt": "Conjecture (ii): Any positive integer n not among 1, 30, 54 can be written as x + y (x, y > 0) with nx + y and ny + x both prime."
+}
+]

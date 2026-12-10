@@ -1,0 +1,114 @@
+[
+{
+"id": "aist-real-grothendieck-constant",
+"kind": "open",
+"source": "AI Science Tracker (Marcello Pichini)",
+"difficulty": 92,
+"title": "Value of the real Grothendieck constant",
+"excerpt": "Let K_G be the real Grothendieck constant: the least K such that for all m, n, every real m×n matrix (a_ij) and all unit vectors xᵢ, yⱼ in a real Hilbert space, |Σ a_ij ⟨xᵢ, yⱼ⟩| ≤ K · max_sᵢ, tⱼ ∈ −1"
+},
+{
+"id": "PoincareConjecture.poincare_conjecture.variants.smooth_other_cases",
+"kind": "open",
+"source": "Related to the Millennium Prize problems",
+"difficulty": 89,
+"title": "PoincareConjecture — smooth other cases",
+"excerpt": "It is conjectured that the only values of n > 4 for which the smooth version of the conjecture holds are n = 5, 6, 12, 56, 61. See Conjecture 1.17 in [Wang2017]."
+},
+{
+"id": "aist-complex-grothendieck-constant",
+"kind": "open",
+"source": "AI Science Tracker (Marcello Pichini)",
+"difficulty": 88,
+"title": "Value of the complex Grothendieck constant",
+"excerpt": "Let K_G^ℂ be the least constant K such that for all m, n, every complex m×n matrix (a_ij) and all unit vectors xᵢ, yⱼ in a complex Hilbert space, |Σ a_ij ⟨xᵢ, yⱼ⟩| ≤ K · max |Σ a_ij sᵢ tⱼ|, the maximu"
+},
+{
+"id": "aist-loebl-komlos-sos-conjecture",
+"kind": "open",
+"source": "AI Science Tracker (Marcello Pichini)",
+"difficulty": 88,
+"title": "Loebl–Komlós–Sós conjecture",
+"excerpt": "If at least half of the vertices of an n-vertex graph G have degree at least k, then G contains every tree with k edges as a subgraph. Known: the case k = n/2 (Loebl's conjecture) for all large n (Zha"
+},
+{
+"id": "Erdos142.erdos_142",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 83,
+"title": "Erdős Problem 142",
+"excerpt": "Prove an asymptotic formula for rₖ(N), the largest possible size of a subset of {1, …, N} that does not contain any non-trivial k-term arithmetic progression. That is, find fₖ with rₖ(N) / fₖ(N) → 1 a"
+},
+{
+"id": "burdzy-brownian-trace-arcs-finite-intersection",
+"kind": "open",
+"source": "Open problems of Krzysztof Burdzy",
+"difficulty": 82,
+"title": "Jordan arcs meeting the planar Brownian trace in finitely many points",
+"excerpt": "Let X be planar Brownian motion and X[0,1] = Xₜ: 0 ≤ t ≤ 1 its trace. A Jordan arc is a subset of the plane homeomorphic to [0,1]. Question (Burdzy): is it true that, almost surely, for every two poin"
+},
+{
+"id": "gillibert-fair-traversal",
+"kind": "open",
+"source": "Conjectures of Luc Gillibert",
+"difficulty": 82,
+"title": "Fair traversal conjecture (Hamiltonian paths in vertex-transitive graphs)",
+"excerpt": "Conjecture: every finite connected vertex-transitive graph with at least two vertices has a nonempty finite multiset of Hamiltonian paths in which every edge occurs the same number of times (equivalen"
+},
+{
+"id": "aist-transcendence-sum-n-over-lucas-2n",
+"kind": "open",
+"source": "AI Science Tracker (Marcello Pichini)",
+"difficulty": 80,
+"title": "Is Σ n/L₂ₙ transcendental?",
+"excerpt": "Let Lₘ be the Lucas numbers (L₀ = 2, L₁ = 1, Lₘ₊₁ = Lₘ + L_(m−1)), so that L₂ₙ = φ²ⁿ + φ^(−2n) with φ = (1+√5)/2. Is S = Σ_(n≥1) n/L₂ₙ transcendental? The sums Σ 1/L₂ₙ and Σ n²/L₂ₙ are known to be tra"
+},
+{
+"id": "Hilbert5.hilbert_smith_conjecture",
+"kind": "open",
+"source": "Hilbert's Problems",
+"difficulty": 78,
+"title": "Hilbert–Smith conjecture",
+"excerpt": "Hilbert–Smith conjecture: every locally compact topological group acting continuously and faithfully on a connected finite-dimensional topological manifold is a Lie group."
+},
+{
+"id": "opg-small-universal-point-sets-for-planar-graphs",
+"kind": "open",
+"source": "Open Problem Garden",
+"difficulty": 78,
+"title": "Universal point sets for planar graphs",
+"excerpt": ""
+},
+{
+"id": "Erdos52.erdos_52",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 77,
+"title": "Erdős Problem 52",
+"excerpt": "Let A be a finite set of integers. Is it true that for every ε>0 max(| A+A|,| AA|)≫_ε | A|^(2-ε)?"
+},
+{
+"id": "Hilbert5.hilbert_smith_padic_formulation",
+"kind": "open",
+"source": "Hilbert's Problems",
+"difficulty": 77,
+"title": "p-adic formulation",
+"excerpt": "p-adic formulation: the p-adic integers ℤ_[p] cannot act continuously and faithfully on a connected finite-dimensional topological manifold. This is equivalent to hilbert_smith_conjecture by the Gleas"
+},
+{
+"id": "aist-difference-bases-constant",
+"kind": "open",
+"source": "AI Science Tracker (Marcello Pichini)",
+"difficulty": 75,
+"title": "Asymptotic constant for difference bases of an interval",
+"excerpt": "For n ≥ 1 let Δ(n) be the least size of a set B ⊂ ℤ with 1, …, n ⊆ B − B. The limit C = lim_(n→∞) Δ(n)²/n exists and equals infₙ Δ(n)²/n (Rédei–Rényi). Determine C. Known: C ≥ 2 + max_(0<φ<π) 2 sin φ/"
+},
+{
+"id": "Erdos41.erdos_41",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 75,
+"title": "Erdős Problem 41",
+"excerpt": "Let A ⊂ ℕ be an infinite set such that the triple sums a+b+c are all distinct for a,b,c ∈ A (aside from the trivial coincidences). Is it true that liminf_(N → ∞) (| A ∩ {1,…,N}|)/(N^(1/3))=0?"
+}
+]
