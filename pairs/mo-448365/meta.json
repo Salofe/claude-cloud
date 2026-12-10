@@ -1,0 +1,8 @@
+{
+ "id": "mo-448365",
+ "statement_pr": 165979,
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict": "DISPROOF accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound; overlap OK",
+ "notes": "Built against statement PR #165979 (AndrewG179). DISPROOF. The docstring signals refutation (a single covering arrow suffices for the counterexample). J = top (every sieve covers), U = Empty with j = Empty.elim (both bundles trivially trivial: the fiber products are empty), G = units of N (trivial group) acting on P = Q = N, f = const 0: equivariant over X = Unit but not injective. Title search at staging: 165979 AndrewG179 mo-448365. Proof PR must wait for the statement to merge."
+}
