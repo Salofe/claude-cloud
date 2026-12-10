@@ -67,3 +67,11 @@ mo-208147 8, mo-333764 10). The rest are research-level. Nothing staged; main se
   equations, Latin cubes, monster group...). mo-514297 (x^4+3y^4=z^4+t^4) is open, searched
   to 1e7 by others; lease released.
 No proofs staged.
+
+## 10 Dec ~02:30 UTC: mo_unformalized_answered.json idx 0..199
+Tags: ~70% set theory/logic, analytic NT, automorphic forms, algebraic geometry; the rest
+are soft/reference questions or have only partial answers. Read question + top answers for the
+combinatorial/NT ones: mo-510933, mo-433156, mo-176061, mo-155179, mo-346450 (answer gives
+bounds 13..18 only), mo-322075, mo-352931, mo-381990 (partial), mo-469142, mo-340273,
+mo-229219, mo-447394, mo-71364, mo-159342. None has a complete answer that Mathlib can
+formalize in about an hour. No desk leases taken (no id passed triage). No pairs staged.
