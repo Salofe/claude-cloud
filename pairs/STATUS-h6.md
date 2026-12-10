@@ -18,3 +18,12 @@
 - Triage notes: nearly every easy unproved statement is pending, flagged (content/open_review.json) or reported
   solved elsewhere; desk/next?problem=<id> is the reliable filter (proof_pending / statement_under_review).
 - MO 314229 (oblong tilings) attempt recorded in lefttosolve/moonshots/mo-314229-oblongs/.
+
+## Update ~03:00 UTC 10 Dec
+- New prebuilt proofs for rivals' PENDING statements (file only after they merge):
+  pairs/oeis-a324249 (bigdegenenergy #241160, finite Collatz check, accepted 16 s);
+  pairs/oeis-a147638 (bigdegenenergy #241191) = formalization-gap DISPROOF (typo b=1701), needs user OK (U4).
+- Pool facts: https://lefttosolve.com/api/solved (22 MB) lists every pending/credited proof; minus
+  content/open_review.json flags leaves ~1,600 MO statements on main with no proof PR at all
+  (bigdegenenergy/faddat are sweeping mo-* statements on main right now, ~47 pts each).
+- Flagged statements (desk: statement_under_review) look free but are not: always desk-check first.
