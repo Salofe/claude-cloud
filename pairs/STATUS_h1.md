@@ -282,3 +282,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - STAGED mo-452134 (rival PR #168013, proof): Two compatible families (labelled boolean true or false over vertex 1) give two cones from PUnit. Their lifts into the limit differ, so the limit point is not PUnit. Check accepted.
 - mo-414384: added proof_alt_227323.lean for the competing statement #227323 (accepted).
 - STAGED mo-85821 (rival PR #165394, proof): Lift the sections through the coproduct (Sigma.desc) to get a section of g, split the short exact sequence (Splitting.ofExactOfSection), and compose the generating epi with the retraction r. Check accepted.
+- STAGED mo-139522 (rival PR #167684, proof): Orbit decomposition of Perm V under (Aut B x Aut A) via an explicit MulAction: orbit classes as I, orbit-stabilizer for n_i, the sigma-fiber equivalence for the factorial sum, and fiberwise sums for invariant f. Check accepted.
