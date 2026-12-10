@@ -155,3 +155,17 @@ No leases taken.
   - The other 59 are research-level analysis, topology, PDE, probability, algebraic geometry or asymptotic
     statements, and no finite or kernel-checkable range was found.
 * Formalization gaps / trivially true as formalized: none spotted in this batch.
+
+## Update 04:40 UTC: OEIS batches oe15, oe16, oe17 (210 ids, all skimmed)
+* No genuine provable-as-written target and no counterexample found; nothing built.
+* Trivially true as formalized (NOT built; for the user's decision, likely to be flagged trivial):
+  - oeis-a350417: `a` is a hard-coded list of the OEIS data and main checks a 1..a 5 against it (decide).
+  - oeis-a346071: main is just the three scaled cube identities 54^3 = 45^3+36^3+27^3 = 48^3+36^3+6^3 =
+    53^3+19^3+12^3 (times t^3) plus inequalities, provable by ring/omega; it states none of the sequence's
+    minimality content.
+* Formalization gaps spotted: none.
+* Dropped after reading the definitions: oeis-a333886 (Burnside count of 4x4 symmetric matrices up to row/column
+  permutation: needs a full orbit-counting proof), oeis-a343784 (transcendence of sum lambda-parity/2^k: open),
+  oeis-a354775 and oeis-a355896 (long-range structure of greedy Two-Up type sequences). The rest are
+  permutation/surjectivity claims about lexicographically-earliest sequences, finiteness claims about
+  representation exceptions, or Sun-type conjectures: open or research-level.
