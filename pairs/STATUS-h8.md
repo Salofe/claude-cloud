@@ -206,3 +206,14 @@ mo-74932 (w^4+5x^4+25y^4+125z^4 universality), mo-333509 (Luzin N map with uncou
 ## HELD (formalization gaps; user approval required; not staged, not filable)
 - oeis-a271673: statement `∀ n, 0 ≤ a n` over ℕ is trivially true. HELD.
 - oeis-a350417: `a` is the literal data list, so main holds by decide. HELD.
+
+## Old rival statement-only PRs (main-session message 06:00 UTC): 0 built. No desk calls, no leases.
+- mo-270375 (#235697 SirMacke): H^2(SO(N); Z/2) and H^2(SO(N) x C2) via H2IsoTo; algebraic topology of Lie groups,
+  not in Mathlib. Feasibility 0.
+- mo-259014 (#235109): BMO-Sobolev inequality ||grad u||_{2p} <= c ||u||_BMO ||D^2 u||_p; harmonic analysis. Feasibility 0.
+- mo-156569 (#228490; also in deepqntm #185813): coherence (finitely generated kernels) for path algebras of non-Dynkin
+  quivers; representation theory. Feasibility 0.
+- oeis-a399821 (#228274; also minimumnz #226803): infinitely many maximal prime clusters (Hardy-Littlewood k-tuples). Open.
+- mo-110710 (#227427): H^1_0 weak Laplacian vanishes a.e. where the gradient vanishes; Sobolev theory. Feasibility 1.
+- mo-284408 (#222021 zggf-zggf): rational extremal rotation numbers of words (Calegari-Walker). Feasibility 0.
+No rival proof PRs found for any of the six.
