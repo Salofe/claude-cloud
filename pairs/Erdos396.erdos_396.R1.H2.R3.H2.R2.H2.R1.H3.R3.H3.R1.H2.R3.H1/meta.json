@@ -1,0 +1,8 @@
+{
+ "id": "Erdos396.erdos_396.R1.H2.R3.H2.R2.H2.R1.H3.R3.H3.R1.H2.R3.H1",
+ "lease": "f2afafd7-5f6d-4ed6-be8f-b785a52a74c8",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh)",
+ "minutes": 5,
+ "notes": "STEP proof (site value 1 pt): file as proofs/Erdos396.erdos_396.R1.H2.R3.H2.R2.H2.R1.H3.R3.H3.R1.H2.R3.H1.lean. Reduction merged ~06:00 UTC (weed1231, who usually pre-files); desk lease granted, no pending proof at 06:10 UTC."
+}
