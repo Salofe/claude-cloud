@@ -211,3 +211,26 @@ mo-179340 is a kernel certificate (360 states) whose check takes ~2-3 min (well 
 | mo-194176 | #169901 (bry789123-star) | spectral theorem for g*g, U = gW Sigma^-1 |
 | mo-437069 | #154347 (marcusbuffett) | sphere growth |S_{i+1}| <= (d-1)|S_i| via predecessors; geometric sum arithmetic |
 | mo-161940 | #151263 (marcusbuffett) | walks in induced graph <-> staying words |
+
+## Update 06:20-06:40 UTC: 15 more (same rules)
+
+Statement merges reached marcusbuffett's 155k-159k range at ~06:21 (mo-299073, mo-62719 merged; bigdegenenergy
+filed proofs for both ~9 s after the merge, so both are LOST). The main session's own watcher must fire within seconds.
+
+| id | rival statement PR | notes |
+|---|---|---|
+| mo-180689 | #167998 (AndrewG179) | DISPROOF, formalization gap (needs user OK, U4): with m = 0 the feasible set is all of R^1 (no extreme points) while c = 0 attains its minimum; the MO setting assumes a pointed polyhedron |
+| mo-219360 | #151597 (marcusbuffett) | conductor membership unfolds; support = zeroLocus(annihilator) (Mathlib) |
+| mo-293640 | #158285 (marcusbuffett) | bilinear induction on singles; swaps (01),(12) do not commute |
+| mo-153929 | #165267 (AndrewG179) | incompatible singletons at a fresh index restrict to the same condition |
+| mo-445103 | #161382 (marcusbuffett) | coordinatewise eventually 1; discrete target forces h = 1 |
+| mo-196264 | #161068 (marcusbuffett) | uniqueness of torsor coordinates + commutativity |
+| mo-53534 | #169524 (AndrewG179) | x = s, y = 1: Tmul(1,0) = (0,1) gives KL; E12 shows Stein fails (N must vanish) |
+| mo-412501 | #158148 (marcusbuffett) | fixed point (0,1) of fiberAction 1 0 forces X*f2 = 0, contradicting f2(0) = 1 |
+| mo-497559 | #160078 (marcusbuffett) | squeeze by (1/sin^2)/k; at t = 0 the kernel is k |
+| mo-126017 | #165491 (AndrewG179) | substitute acc: v^2 terms cancel; integral of acc = 0 fixes c |
+| mo-129069 | #150311 (marcusbuffett) | condDistrib Y id with target sigma-algebra m (Mathlib regular conditional distribution) |
+| mo-381633 | #150781 (marcusbuffett) | indep_iSup_of_disjoint; converse by Finset induction (each vs rest implies mutual) |
+| mo-304453 | #153796 (marcusbuffett) | withDensity_rnDeriv; rnDeriv_le_one_of_le after rescaling; dominance transitive and preserved by map |
+| mo-283673 | #168172 (AndrewG179) | V = ball measure at a support point, K = 1/eps; converse eps = 1/(2K^2) |
+| mo-376916 | #158086 (marcusbuffett) | segment measure is atomless; Riesz lemma packs infinitely many disjoint balls into one ball |
