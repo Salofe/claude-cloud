@@ -184,3 +184,4 @@ Nothing staged.
   Research functional analysis. Feasibility 0. SKIP.
 - mo-486158: Mordell-Weil rank stabilization in the cyclotomic Z_p tower (Iwasawa theory), far beyond Mathlib.
   Feasibility 0. SKIP.
+- mo-168851 (#147114): PROVED and staged (feasibility 8). Early rival #147127 predates the merge.

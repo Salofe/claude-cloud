@@ -1,0 +1,12 @@
+{
+ "id": "mo-168851",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": 147114,
+ "statement_on_main": false,
+ "polarity": "proof",
+ "verdict_proof": "accepted (local tools/check.sh against harryxo's exact statement file; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check VERDICT: OK",
+ "minutes": 40,
+ "file_when": "ONLY after statements/mo-168851.lean merges",
+ "early_rivals": "#147127 (harryxo, 30 Nov 09:21, opened before the statement merged)",
+ "notes": "Determinant multilinearity turns the RHS into det[p_j(x_i)], with p_j = (X - y) y^j + y (y - t)^j = (X - j t) y^j + lower terms; that matrix equals the Vandermonde matrix times an upper triangular coefficient matrix."
+}
