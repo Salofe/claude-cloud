@@ -1,0 +1,1529 @@
+{
+"arxiv-1803.11168": {
+"exact": [
+[
+240108,
+"open",
+"cdev9",
+"2026-12-09"
+],
+[
+134875,
+"closed",
+"romechenko",
+"2026-11-30"
+]
+],
+"other": [
+[
+184578,
+"open",
+"[batch] 3 files: arxiv-1803.11168, arxiv-2510.24490, arxiv-2"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-1805.05736": {
+"exact": [
+[
+14094,
+"closed",
+"ZenimXD",
+"2026-11-27"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-1807.04826": {
+"exact": [
+[
+61532,
+"closed",
+"max-otc",
+"2026-11-29"
+]
+],
+"other": [
+[
+184540,
+"open",
+"arxiv-1807.04826.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-1809.08324": {
+"exact": [
+[
+13467,
+"closed",
+"pyaf",
+"2026-11-27"
+]
+],
+"other": [
+[
+100503,
+"open",
+"arxiv-1809.08324.R2.H1"
+],
+[
+211416,
+"closed",
+"arxiv-1809.08324.R2.H1"
+],
+[
+100437,
+"closed",
+"arxiv-1809.08324.R2"
+],
+[
+27598,
+"closed",
+"arxiv-1809.08324.R1"
+],
+[
+134106,
+"closed",
+"arxiv-1809.08324.R1.H1.R1"
+],
+[
+81260,
+"closed",
+"arxiv-1809.08324.R1.H2.R1"
+],
+[
+81262,
+"closed",
+"arxiv-1809.08324.R1.H2.R1.H1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-1811.12857": {
+"exact": [
+[
+135548,
+"closed",
+"romechenko",
+"2026-11-30"
+]
+],
+"other": [
+[
+192452,
+"open",
+"[batch] 3 files: arxiv-2212.03571 (full disproof), arxiv-181"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-1901.05915": {
+"exact": [
+[
+134272,
+"closed",
+"romechenko",
+"2026-11-30"
+]
+],
+"other": [
+[
+204473,
+"open",
+"[batch] 2 files: arxiv-1901.05915 (R1 + R1.H1)"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-1904.09392": {
+"exact": [
+[
+83139,
+"closed",
+"faddat",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-1905.08683": {
+"exact": [
+[
+85052,
+"closed",
+"faddat",
+"2026-11-29"
+]
+],
+"other": [
+[
+185992,
+"open",
+"[batch] 2 files: arxiv-1905.08683.R1.H1, arxiv-2608.27718.R1"
+],
+[
+174925,
+"closed",
+"[batch] 5 files: arxiv-2010.10326.R1, arxiv-2010.10326.R1.H1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-1907.05379": {
+"exact": [
+[
+114994,
+"closed",
+"SudharsanAnimations",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-1909.07141": {
+"exact": [
+[
+8758,
+"closed",
+"tatashbar",
+"2026-11-27"
+]
+],
+"other": [
+[
+33964,
+"closed",
+"arxiv-1909.07141.R1"
+],
+[
+41903,
+"closed",
+"arxiv-1909.07141.R1.H2"
+],
+[
+50898,
+"closed",
+"arxiv-1909.07141.R1.H1.R1"
+],
+[
+139821,
+"closed",
+"arxiv-1909.07141.R1.H1.R1.H1.R1"
+],
+[
+186433,
+"closed",
+"[batch] 6 files: arxiv-1909.07141.R1.H1.R1.H1.R1.H2, Erdos10"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-1911.10590": {
+"exact": [
+[
+85719,
+"closed",
+"faddat",
+"2026-11-29"
+]
+],
+"other": [
+[
+193340,
+"open",
+"[batch] 20 files: arxiv-1807.02955, arxiv-1911.10590, arxiv-"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2001.08705": {
+"exact": [
+[
+94362,
+"closed",
+"romechenko",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2003.11441": {
+"exact": [
+[
+84734,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2005.09989": {
+"exact": [
+[
+140918,
+"open",
+"marcusbuffett",
+"2026-11-30"
+],
+[
+140908,
+"closed",
+"marcusbuffett",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2007.01490": {
+"exact": [
+[
+135313,
+"closed",
+"romechenko",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2009.03418": {
+"exact": [],
+"other": [
+[
+133221,
+"closed",
+"arxiv-2009.03418.R1.H1"
+],
+[
+142072,
+"closed",
+"arxiv-2009.03418.R1.H2.R2.H1.R1.H1"
+],
+[
+37854,
+"closed",
+"arxiv-2009.03418.R1.H2.R2.H1.R1.H1"
+],
+[
+21050,
+"closed",
+"Reduction: arxiv-2009.03418.R1 (attainment and lower bound)"
+],
+[
+12349,
+"closed",
+"Statement: arxiv-2009.03418 (Hill crossing number of complet"
+],
+[
+65206,
+"closed",
+"shorter proof: arxiv-2009.03418.R1.H2.R2.H1.R1.H1"
+],
+[
+32343,
+"closed",
+"Proof: arxiv-2009.03418.R1.H2.R2.H2 (vertex deletion inequal"
+],
+[
+27342,
+"closed",
+"Proof: arxiv-2009.03418.R1.H1 (Hill drawing attains the boun"
+],
+[
+42248,
+"closed",
+"Proof: arxiv-2009.03418.R1.H2.R2.H1.R1.H2.R1.H2"
+],
+[
+42241,
+"closed",
+"Proof: arxiv-2009.03418.R1.H2.R2.H1.R1.H2.R1.H1"
+],
+[
+32348,
+"closed",
+"Reduction: arxiv-2009.03418.R1.H2.R2.H1.R1 (signed crossing "
+],
+[
+27343,
+"closed",
+"Reduction: arxiv-2009.03418.R1.H2.R2 (odd bound and vertex d"
+],
+[
+195366,
+"open",
+"[batch] 7 files: arxiv-2009.03418.R1.H2.R2.H1.R1.H2.R1.H2, E"
+],
+[
+37980,
+"closed",
+"Reduction: arxiv-2009.03418.R1.H2.R2.H1.R1.H2.R1 (polygonal "
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2010.15941": {
+"exact": [
+[
+100699,
+"closed",
+"romechenko",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2101.09718": {
+"exact": [
+[
+68321,
+"closed",
+"jarrettbranch",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2103.13542": {
+"exact": [
+[
+62633,
+"closed",
+"deepqntm",
+"2026-11-29"
+]
+],
+"other": [
+[
+235455,
+"open",
+"arxiv-2103.13542.R1.H3.R1.H2.R1"
+],
+[
+75079,
+"closed",
+"arxiv-2103.13542.R1"
+],
+[
+141209,
+"closed",
+"arxiv-2103.13542.R1.H2"
+],
+[
+94495,
+"closed",
+"arxiv-2103.13542.R1.H2"
+],
+[
+94487,
+"closed",
+"arxiv-2103.13542.R1.H1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2106.11416": {
+"exact": [
+[
+116946,
+"closed",
+"SudharsanAnimations",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2107.09272": {
+"exact": [
+[
+241819,
+"open",
+"bigdegenenergy",
+"2026-12-09"
+],
+[
+150766,
+"closed",
+"unbowedgod",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2109.14488": {
+"exact": [
+[
+186015,
+"closed",
+"apullin",
+"2026-12-03"
+],
+[
+71335,
+"closed",
+"max-otc",
+"2026-11-29"
+],
+[
+71710,
+"closed",
+"SudharsanAnimations",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2112.02445": {
+"exact": [
+[
+157072,
+"open",
+"oddscope11",
+"2026-11-30"
+],
+[
+77405,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2203.16658": {
+"exact": [
+[
+69064,
+"closed",
+"max-otc",
+"2026-11-29"
+]
+],
+"other": [
+[
+189801,
+"open",
+"arxiv-2203.16658.R1.H2"
+],
+[
+167424,
+"open",
+"arxiv-2203.16658.R1.H1"
+],
+[
+160965,
+"open",
+"arxiv-2203.16658.R1.H1"
+],
+[
+163347,
+"open",
+"proof: arxiv-2203.16658.R1.H2"
+],
+[
+116115,
+"closed",
+"arxiv-2203.16658.R1"
+],
+[
+160875,
+"closed",
+"arxiv-2203.16658.R1.H1"
+],
+[
+160813,
+"closed",
+"arxiv-2203.16658.R1.H1"
+],
+[
+116446,
+"closed",
+"arxiv-2203.16658.R1.H1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2206.06167": {
+"exact": [
+[
+135623,
+"closed",
+"marcusbuffett",
+"2026-11-30"
+],
+[
+135607,
+"closed",
+"marcusbuffett",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2208.09939": {
+"exact": [],
+"other": [
+[
+218124,
+"open",
+"[batch] 2 files: arxiv-2208.09939 (R1 + R1.H1)"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2210.10159": {
+"exact": [
+[
+226999,
+"open",
+"LiJiaHua1024",
+"2026-12-08"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2301.09804": {
+"exact": [
+[
+137354,
+"closed",
+"max-otc",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2303.05723": {
+"exact": [
+[
+229002,
+"open",
+"dynamicwebpaige",
+"2026-12-08"
+],
+[
+205296,
+"open",
+"faddat",
+"2026-12-06"
+],
+[
+209502,
+"open",
+"faddat",
+"2026-12-06"
+],
+[
+215298,
+"open",
+"kent234535",
+"2026-12-06"
+],
+[
+169841,
+"open",
+"AndrewG179",
+"2026-12-01"
+],
+[
+99442,
+"open",
+"JeremyDevs",
+"2026-11-29"
+],
+[
+99379,
+"closed",
+"JeremyDevs",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2304.14167": {
+"exact": [
+[
+18889,
+"closed",
+"jagraj28",
+"2026-11-28"
+]
+],
+"other": [
+[
+101173,
+"open",
+"arxiv-2304.14167.R1"
+],
+[
+216442,
+"open",
+"[batch] 1 files: arxiv-2304.14167.R2.H1"
+],
+[
+185868,
+"open",
+"[batch] 3 files: mo-481790, arxiv-2304.14167.R3.H1, Erdos103"
+],
+[
+217881,
+"closed",
+"arxiv-2304.14167.R3.H1"
+],
+[
+138844,
+"closed",
+"arxiv-2304.14167.R3"
+],
+[
+123317,
+"closed",
+"arxiv-2304.14167.R2"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2307.00440": {
+"exact": [
+[
+239561,
+"open",
+"bigdegenenergy",
+"2026-12-09"
+],
+[
+97715,
+"open",
+"ceejcake",
+"2026-11-29"
+],
+[
+97533,
+"closed",
+"ceejcake",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2309.13370": {
+"exact": [
+[
+241306,
+"open",
+"Interne52105110",
+"2026-12-09"
+],
+[
+146704,
+"open",
+"DanielZagaynov",
+"2026-11-30"
+],
+[
+146431,
+"closed",
+"unbowedgod",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2310.10000": {
+"exact": [
+[
+97053,
+"closed",
+"romechenko",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2312.01319": {
+"exact": [
+[
+123623,
+"closed",
+"0jz",
+"2026-11-29"
+]
+],
+"other": [
+[
+191154,
+"open",
+"[batch] 18 files: arxiv-1908.05879, arxiv-2405.01166 (R2), a"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2401.11015": {
+"exact": [
+[
+240546,
+"open",
+"bigdegenenergy",
+"2026-12-09"
+],
+[
+112939,
+"open",
+"marcusbuffett",
+"2026-11-29"
+],
+[
+112905,
+"closed",
+"marcusbuffett",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2403.14378": {
+"exact": [
+[
+114769,
+"closed",
+"SudharsanAnimations",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2405.05677": {
+"exact": [],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2407.01198": {
+"exact": [
+[
+68117,
+"closed",
+"max-otc",
+"2026-11-29"
+]
+],
+"other": [
+[
+188331,
+"open",
+"[batch] 10 files: arxiv-2412.03863, arxiv-2407.18800, arxiv-"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2408.08178": {
+"exact": [
+[
+56299,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [
+[
+115501,
+"closed",
+"arxiv-2408.08178.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2410.10147": {
+"exact": [
+[
+25632,
+"closed",
+"tox5tox5",
+"2026-11-28"
+]
+],
+"other": [
+[
+225616,
+"closed",
+"arxiv-2410.10147.R1.H1"
+],
+[
+225605,
+"closed",
+"arxiv-2410.10147.R1.H1"
+],
+[
+40155,
+"closed",
+"arxiv-2410.10147.R1"
+],
+[
+167491,
+"closed",
+"reduction: arxiv-2410.10147.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2412.03863": {
+"exact": [
+[
+82804,
+"closed",
+"faddat",
+"2026-11-29"
+]
+],
+"other": [
+[
+188331,
+"open",
+"[batch] 10 files: arxiv-2412.03863, arxiv-2407.18800, arxiv-"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2501.09455": {
+"exact": [
+[
+95964,
+"closed",
+"romechenko",
+"2026-11-29"
+]
+],
+"other": [
+[
+199240,
+"open",
+"[batch] 6 files: arxiv-2501.09455, arxiv-2309.00190, arxiv-2"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2502.16202": {
+"exact": [
+[
+164969,
+"open",
+"MattGaiser",
+"2026-12-01"
+],
+[
+69493,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2504.04897": {
+"exact": [
+[
+113963,
+"closed",
+"ryouiki",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2504.17184": {
+"exact": [
+[
+65854,
+"closed",
+"max-otc",
+"2026-11-29"
+]
+],
+"other": [
+[
+159591,
+"open",
+"arxiv-2504.17184.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2505.22556": {
+"exact": [
+[
+241781,
+"open",
+"xor2k",
+"2026-12-09"
+],
+[
+115001,
+"open",
+"ceejcake",
+"2026-11-29"
+],
+[
+114383,
+"closed",
+"ceejcake",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2506.19195": {
+"exact": [
+[
+224555,
+"open",
+"shubhamphal",
+"2026-12-07"
+],
+[
+131664,
+"closed",
+"romechenko",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2507.08970": {
+"exact": [
+[
+239768,
+"open",
+"Interne52105110",
+"2026-12-09"
+],
+[
+239703,
+"open",
+"bigdegenenergy",
+"2026-12-09"
+],
+[
+149990,
+"closed",
+"unbowedgod",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2509.12902": {
+"exact": [
+[
+127161,
+"closed",
+"romechenko",
+"2026-11-30"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2510.11723": {
+"exact": [
+[
+50232,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2512.17451": {
+"exact": [
+[
+75003,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [
+[
+222398,
+"open",
+"[batch] 2 files: arxiv-2512.17451 (R1 + R1.H1)"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2601.17314": {
+"exact": [
+[
+54022,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [
+[
+218738,
+"open",
+"[batch] 2 files: arxiv-2601.17314 (R1 + R1.H1)"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2603.08510": {
+"exact": [
+[
+13631,
+"closed",
+"pyaf",
+"2026-11-27"
+]
+],
+"other": [
+[
+214072,
+"open",
+"arxiv-2603.08510.R1.H1"
+],
+[
+242768,
+"open",
+"[batch] 1 files: arxiv-2603.08510.R1.H2"
+],
+[
+242232,
+"open",
+"[batch] 1 files: arxiv-2603.08510.R1.H4"
+],
+[
+204131,
+"open",
+"[batch] 1 files: arxiv-2603.08510.R1.H3"
+],
+[
+113903,
+"closed",
+"arxiv-2603.08510.R1"
+],
+[
+39084,
+"closed",
+"arxiv-2603.08510.R1"
+],
+[
+175558,
+"closed",
+"arxiv-2603.08510.R1.H1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2604.05938": {
+"exact": [],
+"other": [
+[
+234392,
+"closed",
+"arxiv-2604.05938.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2605.12793": {
+"exact": [
+[
+58615,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [
+[
+185070,
+"open",
+"arxiv-2605.12793.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2606.06000": {
+"exact": [
+[
+124732,
+"closed",
+"romechenko",
+"2026-11-29"
+]
+],
+"other": [
+[
+219285,
+"open",
+"[batch] 2 files: arxiv-2606.06000 (R1 + R1.H1)"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2607.04903": {
+"exact": [
+[
+39635,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-28"
+]
+],
+"other": [
+[
+176158,
+"closed",
+"arxiv-2607.04903.R1.H1"
+],
+[
+176167,
+"closed",
+"[batch] 1 proof: arxiv-2607.04903.R1.H1"
+],
+[
+170782,
+"closed",
+"[batch] 3 R1 reductions: arxiv-2607.04903, arxiv-2609.04980,"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2608.00387": {
+"exact": [
+[
+68478,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2608.27058": {
+"exact": [
+[
+13546,
+"closed",
+"pyaf",
+"2026-11-27"
+]
+],
+"other": [
+[
+157753,
+"open",
+"arxiv-2608.27058.R1.H1"
+],
+[
+157240,
+"open",
+"arxiv-2608.27058.R1.H2"
+],
+[
+192995,
+"open",
+"[batch] 1 files: arxiv-2608.27058.R1.H3.R1.H2.R1.H1"
+],
+[
+35960,
+"closed",
+"arxiv-2608.27058.R1"
+],
+[
+49674,
+"closed",
+"arxiv-2608.27058.R1.H2"
+],
+[
+43772,
+"closed",
+"arxiv-2608.27058.R1.H1"
+],
+[
+144162,
+"closed",
+"arxiv-2608.27058.R1.H3.R1"
+],
+[
+229596,
+"closed",
+"arxiv-2608.27058.R1.H3.R1.H2.R1.H1"
+],
+[
+227650,
+"closed",
+"arxiv-2608.27058.R1.H3.R1.H2.R1.H1"
+],
+[
+193590,
+"closed",
+"[batch] 4 files: arxiv-2608.27058.R1.H3.R1.H1.R1.H1, mo-2122"
+],
+[
+193148,
+"open",
+"[batch] 10 files: arxiv-2608.27058.R1.H3.R1.H2.R1.H1, Erdos9"
+],
+[
+195352,
+"open",
+"[batch] 12 files: wp-hilbert-arnold-problem.R1.H1.R1.H3, oei"
+],
+[
+226503,
+"closed",
+"[batch] 15 files: Arxiv.0805.3777.isGenericRank_of_le_critic"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2609.08012": {
+"exact": [
+[
+49640,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [
+[
+227960,
+"open",
+"[batch] 1 files: arxiv-2609.08012.R1.H2.R1.H1"
+],
+[
+114393,
+"closed",
+"arxiv-2609.08012.R1"
+],
+[
+236399,
+"closed",
+"arxiv-2609.08012.R1.H2.R1.H1"
+],
+[
+171828,
+"closed",
+"arxiv-2609.08012.R1.H2.R1"
+],
+[
+221752,
+"closed",
+"arxiv-2609.08012.R1.H1.R1.H1"
+],
+[
+170131,
+"closed",
+"arxiv-2609.08012.R1.H1.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2609.26745": {
+"exact": [
+[
+140652,
+"closed",
+"xdaybreakerx",
+"2026-11-30"
+]
+],
+"other": [
+[
+215652,
+"open",
+"[batch] 2 files: arxiv-2609.26745 (R1 + R1.H1)"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2610.06141": {
+"exact": [
+[
+58807,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2610.32694": {
+"exact": [
+[
+113460,
+"closed",
+"kumagi",
+"2026-11-29"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+},
+"arxiv-2610.41155": {
+"exact": [
+[
+95648,
+"closed",
+"romechenko",
+"2026-11-29"
+]
+],
+"other": [
+[
+195440,
+"open",
+"[batch] 2 files: arxiv-2610.41155.R1.H1, arxiv-2610.41155.R1"
+],
+[
+222849,
+"open",
+"[batch] 1 files: arxiv-2610.41155.R1.H2"
+],
+[
+222752,
+"open",
+"[batch] 3 files: arxiv-2610.41155.R1.H1, oeis-a320044.R1.H1,"
+],
+[
+149824,
+"closed",
+"arxiv-2610.41155.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2611.07082": {
+"exact": [
+[
+34289,
+"closed",
+"jagraj28",
+"2026-11-28"
+]
+],
+"other": [
+[
+114315,
+"open",
+"arxiv-2611.07082.R1"
+]
+],
+"onmain": true,
+"same": true
+},
+"arxiv-2611.22003": {
+"exact": [
+[
+46631,
+"closed",
+"AkiRA-COM-FP",
+"2026-11-28"
+]
+],
+"other": [],
+"onmain": true,
+"same": true
+}
+}
