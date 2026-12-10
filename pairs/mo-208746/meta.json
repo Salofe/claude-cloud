@@ -1,0 +1,9 @@
+{
+ "id": "mo-208746",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "151939",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "0-dim reps are never nontrivial, so d >= 1 and k >= 1; for d > 1 take E = G x S3 with the sign of the second factor (kernel S3 is not central); check.sh accepted against the rival statement."
+}
