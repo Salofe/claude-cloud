@@ -1,0 +1,133 @@
+{
+ "batch": "known09",
+ "results": [
+  {
+   "id": "PowerfulNumbersDensity.error_term_improvement",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists delta>0 with Q(x) - A x^(1/2) - B x^(1/3) = O(x^(1/6-delta)); Q counts 2-full n>=1 (Nat.Full 2, faithful), A,B zeta quotients. No quirk. Genuinely open: the Dirichlet series zeta(2s)zeta(3s)/zeta(6s) has poles at rho/6, so any exponent below 1/6 forces a zero-free strip Re s > 1-6delta (quasi-RH). The file's 'solved' tag rests on a claimed RH proof [Al26] that we cannot use. Not disprovable either (would need zeros near Re s = 1).",
+   "points": 24
+  },
+  {
+   "id": "RiemannHypothesis.beurling_nyman_criterion_rhs",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: the set of sums c_v*frac(theta_v/x), theta_v in (0,1], sum c_v theta_v = 0, is dense in L2(0,1]. Checked against Nyman-Beurling: formalization is faithful (the sum-zero condition and theta range match), so the statement is exactly equivalent to the Riemann Hypothesis. No junk value or empty range. Open in both directions.",
+   "points": 24
+  },
+  {
+   "id": "RiemannHypothesis.lagarias_criterion",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: RH iff for all n>1, sigma(n) < H_n + exp(H_n) log(H_n) (harmonic n : Q cast to R). Faithful to Lagarias 2002. True theorem but deep: rests on Robin's theorem (Nicolas oscillation results for the converse, explicit Schoenfeld-type bounds on theta/psi under RH and colossally abundant numbers for the forward direction). Mathlib has no explicit formula or zero-density input; thousands of lines. Neither side is decidable separately. Numeric check n<=3e5: no violation, min margin/n 0.027 at n=12.",
+   "points": 39
+  },
+  {
+   "id": "RiemannHypothesis.lagarias_criterion_rhs",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every n>1, sigma(n) < H_n + exp(H_n) log(H_n). By Lagarias this is equivalent to RH; no quirk (n=2: 3 < 3.317; checked n<=3e5 in floats, no violation). Open in both directions.",
+   "points": 44
+  },
+  {
+   "id": "RiemannHypothesis.robin_criterion",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: RH iff for all n>5040, sigma(n) < e^gamma n log log n. Faithful to Robin 1984. True but deep analytic number theory: forward needs explicit RH-conditional prime estimates plus the colossally-abundant reduction; converse needs Nicolas/Landau oscillation via zeros off the line. None of this is in Mathlib; far beyond a 2 hour Lean job. No formalization gap found.",
+   "points": 51
+  },
+  {
+   "id": "RiemannHypothesis.robin_criterion_rhs",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every natural n>5040, sigma(n) < e^gamma n log log n. Equivalent to RH by Robin; no quirk in types or ranges (checked 5040<n<=3e5 numerically, min margin/n 0.056 at 10080). Open in both directions.",
+   "points": 33
+  },
+  {
+   "id": "RiemannHypothesis.weil_positivity_criterion_rhs",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for smooth compactly supported real g with int g e^(x/2) = int g e^(-x/2) = 0, W_inf(g*g~) + sum_p W_p(g*g~) <= 0. I rederived the terms from Bombieri's explicit formula under F(x)=x^(1/2)f(x), x=e^u: archimedean kernel, p^(-m/2) weights, sign and test condition all match, and the integrals/sums converge (no junk values). So the statement is Weil positivity, equivalent to RH. Open; a disproof would refute RH.",
+   "points": 44
+  },
+  {
+   "id": "SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: R regular local, M,N finite, M tensor N finite length, dim M + dim N < dim R implies chi(M,N)=0, chi = finsum of (-1)^i length(Tor_i).toNat. Definition is faithful under the hypotheses (finite sum, finite lengths); M=0 gives chi=0, no gap. This is the Roberts / Gillet-Soule theorem (local Chern characters or Adams operations on K-theory with supports) in mixed characteristic; nothing of the kind is in Mathlib.",
+   "points": 48
+  },
+  {
+   "id": "SerreMultiplicityConjectures.intersectionMultiplicity_nonneg",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: R regular local, M,N finite, M tensor N finite length implies chi(M,N) >= 0. Faithful definition, no junk-value escape (toNat only truncates infinite length, excluded by hypotheses). This is Gabber's theorem (de Jong alterations plus intersection theory on blow-ups); hopeless in Lean now.",
+   "points": 43
+  },
+  {
+   "id": "SkewesNumber.skewes_crossover_known_bounds",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: pi(n) < li(n) for all 2<=n<=10^19 AND some n < e^727.95134 has li(n) < pi(n). logIntegral = li(2) + int_2^x dt/log t with li(2) the symmetric principal value (1.04516, verified numerically), so n=2 (1 < 1.045) is fine and there is no quirk. Both halves are Buthe 2015 / Saouter-Trudgian-Demichel results needing millions of verified zeta zeros and explicit-formula estimates; not a kernel computation (10^19 range, 10^316 witness).",
+   "points": 28
+  },
+  {
+   "id": "SmallCohenMacaulayModules.exists_isBalancedBigCohenMacaulay",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every Noetherian local ring R has a module W with mW != W on which every system of parameters (list of length dim R with radical = m) is a regular sequence. Faithful. Easy only for dim 0 (W = residue field) and dim 1 (W = R/p, p minimal of maximal dimension); the general case is the Hochster (equal characteristic, Frobenius/Artin approximation) and Andre (mixed characteristic, perfectoid) theorem. No uniform cheap W exists; no definitional gap.",
+   "points": 48
+  },
+  {
+   "id": "SnakeInBox.coil_small_dimensions",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: longest induced cycle in Q_n for n=0..8 is 0,0,4,6,8,14,26,48,96 (sSup over lengths of chordless cycles, Hypercube via symmDiff card 1). Definitions match the standard coil-in-the-box values, so no cheap disproof at small n. Upper bounds 48 (Q7) and 96 (Q8) are exhaustive searches of CPU-months to CPU-years (Kochut; Ostergard-Pettersson 2014), about 1e11+ nodes versus a kernel budget near 1e9 steps per file, plus a heavy Walk/Subgraph bridge.",
+   "points": 22
+  },
+  {
+   "id": "SnakeInBox.snake_small_dimensions",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: longest induced path (edge count) in Q_n for n=0..8 is 0,1,2,4,7,13,26,50,98. Definitions are faithful to the standard snake values (checked n<=3 by hand), so no small-n disproof. Upper bounds 50 (Q7) and 98 (Q8, Ostergard-Pettersson 2014) need exhaustive searches orders of magnitude beyond kernel reach (about 1e9 steps per file), even with symmetry breaking and chunking.",
+   "points": 28
+  },
+  {
+   "id": "SteinerSystems.infinitely_many_steiner_t4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: the set of triples (k, n, S(4,k,n)) with 4<k<n is infinite. For fixed (k,n) there are finitely many systems on Fin n, so infinitely many parameter pairs are needed. No degenerate family passes 4<k<n (n=k+1 is impossible; the trivial k=4 and k=n are excluded). Only finitely many S(4,k,n) are known explicitly (S(4,5,11), S(4,7,23), S(4,5,v) for about ten v, S(4,6,26)); an infinite supply exists only via Keevash 2014 / Glock-Kuhn-Lo-Osthus, nonconstructive and far out of reach.",
+   "points": 39
+  },
+  {
+   "id": "SteinerSystems.infinitely_many_steiner_t5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: the set of triples (k, n, S(5,k,n)) with 5<k<n is infinite. Same analysis as t=4: finitely many systems per (k,n), no degenerate family survives 5<k<n, and only finitely many 5-(v,k,1) designs are known explicitly (S(5,6,12), S(5,8,24), S(5,6,v) for a handful of v). Needs Keevash's existence theorem; hopeless.",
+   "points": 24
+  },
+  {
+   "id": "TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: real Schanuel (n <= trdeg Q(x, exp x) for Q-linearly independent real x) implies a Computable f : N -> Bool deciding Th(R,+,*,-,0,1,<=,exp). IsDecidable is honest recursiveness of the Godel-numbered theory (not a classical Decidable instance), and the hypothesis is the genuine open conjecture (not refutable; n=1 is Lindemann). So this is the full Macintyre-Wilkie theorem (Wilkie model completeness, o-minimality, Khovanskii); even Tarski's RCF decidability is absent from Mathlib.",
+   "points": 48
+  }
+ ]
+}

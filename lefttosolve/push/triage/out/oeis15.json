@@ -1,0 +1,101 @@
+{
+ "batch": "oeis15",
+ "results": [
+  {
+   "id": "OeisA238568.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal: for all n>1 some k in [1,n) has n^2 - pi(k*n) prime (no truncation: pi(kn) < n^2; no junk case). Sun 2014, open: needs a prime among n-1 prescribed values spread over an interval of length ~n^2/ln n; no sieve or short-interval theorem gives that. My check with the formal definition: no zero for 1<n<=2000 (others report 10^6). No counterexample, no quirk, no finite reduction."
+  },
+  {
+   "id": "OeisA238568.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal: a(n)=1 iff n in {2,3,4,8,10,24,41}, all n (a(0)=a(1)=0, consistent). Needs a(n)>=2 for every other n>1, strictly stronger than conjecture_1, which is open. My check: for n<=2000 the set of n with a(n)=1 is exactly the list (others report 10^5), so no disproof in reach. No quirk."
+  },
+  {
+   "id": "OeisA238585.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal (n>0): 0<a(n) iff not n|6, a(n)=#primes p<n with prime(p)^2+(prime(n)-1)^2 prime (nth Prime (p-1), 1-indexed, faithful). n in {1,2,3,6} give 0 (checked). Other direction needs, for every n, a prime value among ~n/ln n values of a binary quadratic form at prime arguments: open (Sun 2014), no method. My check: zeros for n<=3000 are exactly 1,2,3,6. No quirk."
+  },
+  {
+   "id": "OeisA238902.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal: for n>0 some k in [1,n] has pi(pi(k*n)) a perfect square (sqrt^2 = m test, faithful). Equivalent: some multiple of n below n^2 lies in a window [p_{p_{m^2}}, p_{p_{m^2+1}}), whose length is ~ln^2 while n is far larger; heuristic count ~2 ln n but nothing provable about prime-indexed prime gaps hitting multiples of n. Checked n<=2000: always true. Open, no quirk."
+  },
+  {
+   "id": "OeisA239957.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 38,
+   "plan": "Formal: every prime p has k in Z with k^2+1<p and orderOf (k^2+1 : ZMod p) = p-1 (p=2 via k=0). Sun prize conjecture (RMB 2000), open: needs a primitive root among polynomial values at k<sqrt(p), a range below what Weil/Burgess character sum bounds can handle, so not even large p is known. Checked p<60000: always true. No quirk, no disproof."
+  },
+  {
+   "id": "OeisA240088.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal: every n is T_i+j^2+P_k with P_k=(3k^2-k)/2 true pentagonal, indices in range(n+2) (enough). This is Sun universal-triple candidate (p3,p4,p5): only the version with k in Z is proved. Equivalent: 24n+4=3a^2+24y^2+c^2 with c>0, c=5 mod 6 (or c=-1): a sign condition, not a genus condition. I tried the Eisenstein unit trick c->(c+-3a)/2: it repairs the sign except on a 60 degree sector of arg(c+a sqrt(-3)), so no proof; equidistribution results are ineffective. Checked n<=200000: all represented. No quirk."
+  },
+  {
+   "id": "OeisA2407.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 41,
+   "plan": "Formal: infinitely many primes p with p+k^3=(k+1)^3, k>0, i.e. 3k^2+3k+1 prime infinitely often. Bunyakovsky conjecture for a quadratic polynomial: open, no known method. Infinite set, so no computation or disproof. No quirk."
+  },
+  {
+   "id": "OeisA242174.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal: for n>0, a(n) prime, i.e. f_4(n)=sum C(n,k)^4 has a prime factor dividing no f_4(k), 1<=k<n (List.range' 1 (n-1) = [1..n-1]; least such prime, default 1; n=1 gives 2). No Zsigmondy-type theorem exists for Franel numbers; open (Sun). My check: stripping gcds with all earlier terms leaves a part >1 for every n<=300, so no counterexample. No quirk."
+  },
+  {
+   "id": "OeisA2426.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal (n>3): n prime iff T_n = 1 mod n^2, T_n central trinomial. Prime direction is Sun theorem (already proved as step R1.H1 by others). Converse (no composite solution) is open; Sun checked n<=8*10^5, I rechecked n<=6000. Disproof heuristics: T_{mp}=T_m mod p, so n=p^2 needs T_p=1 mod p^4 and n=pq needs T_q=1 mod p^2 and T_p=1 mod q^2: expected number of composite solutions beyond 8*10^5 is ~0. No route."
+  },
+  {
+   "id": "OeisA242775.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal: every prime p>=7 has k>=1 with N_k=(10^k-1)/3*10^d+p prime. Proof impossible (infinitely many p; p=2593 first works at k=23772). Disproof by covering tested: any covering set must use p itself for k=0 mod ord_p(10), so ord_p(10) divides the lcm of the other moduli. For all 1065 primes with ord<=1200 below 2*10^6 (plus 54 large factors of Phi_d(10), d<=60) I sieved k<=6000 with the 1011 small-order primes: at least 428 k survive, no covering. Algebraic factorisation (10^d-3p a square) only gives p=17, where k=1 is prime. b-file: no zero for n=4..2000."
+  },
+  {
+   "id": "OeisA243512.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Formal: every n equals (sigma(i)-i)/gcd(i,sigma(i)) for some i>0 (a n != 0 iff witness set nonempty; no junk). Equivalent: sigma(i)/i=(m+n)/m with gcd(m,n)=1, m|i, s(m)<=n. Every family pins a prime to n (i=pq: n=p+q+1; i=2p: 2n-3 prime; i=qp: q(n-1)-1 prime; i=Mp, M multiperfect), so Goldbach/Dickson type, no Dirichlet freedom: for fixed n and fixed shape only finitely many i. OEIS b-file ends at n=629; with i<=3*10^6 I find no witness for 181 values n<=3000 (first beyond the b-file: 630). Nonexistence is of odd-perfect type, so no disproof either."
+  },
+  {
+   "id": "OeisA24356.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 38,
+   "plan": "Formal: for all n, det of the n x n Hankel matrix (prime(i+j)) is 0 iff n=4 (a(0)=1, a(4)=0 proved upstream). Needs nonvanishing for every n != 4: primes have no structure giving a determinant formula or a positivity argument; reduction R1 is merged and its open core R1.H2 is exactly this. Others checked orders to 30000 modulo primes; no second zero, so no disproof. No route."
+  }
+ ]
+}

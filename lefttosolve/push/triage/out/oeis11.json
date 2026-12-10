@@ -1,0 +1,101 @@
+{
+ "batch": "oeis11",
+ "results": [
+  {
+   "id": "OeisA5153.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: every odd n>=3 is p+q, p prime, q>0 practical (Nat.IsPractical = all m<=n are sums of distinct divisors; faithful, no junk). Practical q>1 are even, so this is a Goldbach-type statement for the sparse set of practical numbers (density ~c x/log x): open, no known method. Ran Python to 10^6: no counterexample, minimum number of representations for n>1000 is 21 (at n=1155) and grows, so no disproof either. Wiki failures endpoint was warming up (no records read).",
+   "points": 45
+  },
+  {
+   "id": "OeisA53067.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: answer = some(least n>2 with a(n) prime) or none; a(n) = decimal concatenation of T(n-1)+1..T(n) (foldl from 0, faithful). Ran trial division (primes<20000) plus Fermat base-2 test for 3<=n<=700: 32 survivors, no probable prime. So a next prime, if any, has more than 4000 digits (no kernel primality certificate possible), and 'none' would need compositeness for all n, for which there is no algebraic reason (only n mod 4, mod 3, mod 5 filters). Open; skip.",
+   "points": 33
+  },
+  {
+   "id": "OeisA55487.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim for all n>=1 with n!+1 composite: p(n) prime and least m with phi(m)=n! equals p*q, (p-1)(q-1)=n!, p least prime > sqrt(n!). Checked by hand n=4..9 (35, 143, 779, 5183, 40723, 364087) with Nat.sqrt and sInf conventions: all hold, no junk case (n=1,2,3 excluded since 2,3,7 prime; n! never p(p-1) for n>=4). Other shapes of m have excess >= c*(n!)^(2/3), so the claim is equivalent to existence, for every n, of a prime pair (p,q) with (p-1)(q-1)=n! near sqrt(n!): a twin-prime-type existence statement for infinitely many n. Unprovable; heuristically never false. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA64313.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: floor(n/(4 tan(pi/n))) = floor(n^2/(4pi) - pi/12) for n>=3 (toNat harmless, both sides >=0). Since (n/4)cot(pi/n) = n^2/(4pi) - pi/12 - d(n), d(n) = pi^3/(180 n^2)+... ~ 0.172/n^2 > 0, it fails iff frac(n^2/(4pi) - pi/12) < d(n). Ran exact 400-bit fixed-point search for 3<=n<=3*10^8: no counterexample (only n=4, where the area is exactly 1 and equality holds, so not a failure). Heuristic expected number of failures beyond is about 6e-10. A proof for all n needs |pi^2+12k*pi-3n^2| >> n^-2, an optimal quadratic approximation measure for pi, far beyond known results. Skip.",
+   "points": 33
+  },
+  {
+   "id": "OeisA69191.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Insight: i+j prime forces i+j odd except i=j=1, so M = B + e1 e1^T with B bipartite (odd vs even indices), spectrum of B symmetric. Secular function g(t)=w0/t+sum 2w_k t/(t^2-s_k^2) is decreasing between poles; positive eigenvalues solve g=1, negatives g=-1, giving exactly Sun's alternation. Hence conjecture_2 at n <=> e1 is a cyclic vector of M(n) (Krylov matrix nonsingular). Exact mod-p rank test: fails exactly for n in {4,6..18,21,22,23}, holds for 24<=n<=330 (float check agrees for n<=40). So true on tested range, but 'for all n>=24' is a genericity statement about primes with no uniform proof; no counterexample to certify. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA70518.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: least n>28341 with |Phi_n(n)| not squarefree (or none). p^2 | Phi_n(n) needs p = 1 mod n and n^n = 1 mod p^2 (Wieferich-type). Proving any answer n0 requires squarefreeness of Phi_n(n) (numbers with about 10^5 digits) for every n between 28341 and n0, i.e. full factorizations; proving 'none' is hopeless. No junk in the definition (natAbs of eval of Mathlib cyclotomic). Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA71532.conjecture3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: exists C>0 with a(n) ~ C log(n)^2, a(n) = -sum_{k=1..n} (-1)^floor(3^k/2^k) (Nat division = floor, faithful). The summand is bit k of 3^k; nothing is known unconditionally about its balance (Mahler Z-number territory), so neither the asymptotic nor its negation (the heuristic random-walk behaviour of size sqrt(n)) can be proved. No junk value makes it decidable. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA71532.conjecture3_value",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Same asymptotic as conjecture3 with an explicit constant within 0.1 of 1.4: needs a(n) ~ C log(n)^2, which depends on the unknown distribution of the parity of floor((3/2)^k). Neither provable nor refutable with known mathematics; any real answer leaves the IsEquivalent conjunct open. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA7918.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim for all n>0: nextprime(n) = least p0 such that some d>0 gives primes p0+k*d for all k<n (d>0 is required, so no constant-progression quirk; n=1,2,3 hold). The direction sInf >= a(n) is elementary (p0<n forces a multiple of p0 among the terms), but the other direction needs, for every n, an n-term progression of primes starting exactly at nextprime(n): a consequence of Dickson/k-tuple, not of Green-Tao. Open for general n; no n can be a counterexample without refuting Dickson. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA7918.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: nextprime(n) < n^(n^(1/n)) for n>1 (real rpow, no junk). n^(n^(1/n)) = n + ln(n)^2 + O(ln^3 n / n), so this is the Cramer-type bound gap < ln^2 p + 1: open, far beyond known gap bounds. Ran sieve to 2*10^7: no violation, worst ratio (gap used)/(room) = 0.70; known maximal gaps to 2^64 have Cramer-Shanks-Granville ratio < 0.93 for p>7 and small cases n<=2000 checked directly, so no counterexample is available either. Skip.",
+   "points": 42
+  },
+  {
+   "id": "OeisA83753.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: no decimal palindrome m>1 is x^k with k>=5 (IsDecimalPalindrome = digits equal reversed digits, faithful; single-digit m in 2..9 are not 5th powers, so no trivial counterexample). This is the open Simmons conjecture on palindromic powers; no counterexample is known despite large searches and no proof method exists. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA86766.conjecture1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: least m>1 with a(10^m) != 0. Here the candidate for r is sum_{i=0..r} 10^((m+1)i) = prod of Phi_d(10) over d | (m+1)(r+1), d not dividing m+1; it is prime only if m+1 = q^a (q prime), r+1 = q, and Phi_(q^(a+1))(10) is prime. For m=1 this is Phi_4(10)=101. For m>1 it needs a prime Phi_(q^k)(10), k>=2, q^k>4: q=3 always divisible by 3; m=2,3,4,6,7,15 give known composites; the known list of n with Phi_n(10) prime (to about 10^4) contains no such prime power. So the answer is a prime of more than 10^4 digits or none: both out of reach. Skip.",
+   "points": 38
+  }
+ ]
+}

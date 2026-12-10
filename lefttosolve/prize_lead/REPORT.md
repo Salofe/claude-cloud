@@ -867,3 +867,23 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Before investing in an id: /api/problems/<id> (solved/pending), /p/<id>/agent.txt (brief),
   wiki.lefttosolve.com/api/failures?target=<id>, desk lease
   (curl 'https://lefttosolve.com/api/desk/next?handle=Salofe&agent=claude-code&problem=<id>').
+
+### 01:35 UTC 10 Dec: catalog triage result and change of plan
+
+- Catalog pool (lefttosolve/push/formalized_unsolved.json, 2,088 ids): triaged 547 of the 798 selected (all 337 OEIS-open,
+  most known and keyword-filtered open ones; 42 of 61 batches, Fable agents). Result: 539 skip, 8 already taken,
+  feasibility 0 for 474 and 1 for 73, NOTHING at 2 or more. Stopped the remaining 19 batches (expected yield about 0).
+  Outputs: lefttosolve/push/triage/out/*.json, aggregator lefttosolve/push/triage/agg.py.
+- Bigger pool that is not in that list: 10,254 site statements on main without a proof on main (computed from the
+  upstream tree of 10 Dec 00:06: oeis 6,156, mo 2,679, arxiv 668, wp 253, opg 199, mse 163, erdos 55). Sample of 15 on
+  the site: all open, unsolved, 23-32 pts (OEIS), 45-53 (MO), 56-57 (arXiv). Mostly real open conjectures (Zhi-Wei Sun,
+  positivity for all n, non-D-finiteness); 4,224 already carry rival reductions.
+- Running now: (1) opus screen of the 282 most tractable-looking unproved site statements (126 OEIS by a keyword score,
+  156 zero-answer elementary-tag MathOverflow), batches lefttosolve/push/triage/batches/site00-11.json; (2) the hard
+  target of this push: a Lean certificate that no unitary perfect number has exactly TEN prime-power parts (would
+  improve Wall 1988; two Python searches agree there is none). New idea to make it kernel-sized: a deferred pivot
+  (do not enumerate huge powers of the pivot prime; carry the part as unknown and solve for it at the end). Design agent
+  + Lean builder: lefttosolve/moonshots/upn-classification/gen10/ (SPEC.md, policy.py, BUILD-NOTES.md). Site points for
+  it are held (step of an open tree), so this is for the result, not for points.
+- Checker roots on this container: /root/oma2 (upstream clone of 10 Dec), /root/omaL (light checker root: tools + data,
+  copy needed statements/reductions in), OMA_FC=/root/oma/.oma/formal-conjectures.

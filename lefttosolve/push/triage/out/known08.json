@@ -1,0 +1,133 @@
+{
+ "batch": "known08",
+ "results": [
+  {
+   "id": "PartitionParity.ono_swaminathan.quadratic",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 28,
+   "plan": "Exact claim: for every squarefree D>1 with D%24=23, both {m coprime to 6 : p((D m^2+1)/24) even} and the odd analogue are infinite (partitionNumber = Fintype.card (Nat.Partition n), no junk; 24 divides D m^2+1 so the division is exact). Faithful to Ono-Swaminathan 2025. Proof needs twisted Borcherds products, Heegner divisors and a Sturm bound for modular forms mod 2; nothing of this is in Mathlib and no finite computation covers all D. Existing reductions leave exactly this core open. Skip."
+  },
+  {
+   "id": "PartitionParity.subbarao.odd",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 28,
+   "plan": "Exact claim: for all r and t>0 the set {n : n = r mod t and p(n) odd} is infinite. Faithful, no junk (r may exceed t, harmless). This is Ono (infinitely many once one exists) plus Radu (one always exists); both use modular forms mod 2 and Radu also a delicate Sturm-bound reduction over all progressions. Kolberg-style pentagonal recurrence arguments only give the full progression t=1, not arbitrary (r,t). No elementary or finite route. Skip."
+  },
+  {
+   "id": "PartitionParity.zheng.odd",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "points": 26,
+   "plan": "Exact claim: sqrt X = O(#{n <= X : p(n) odd}) at infinity (faithful). Tried the elementary route: mod 2, P(q)=T(q)P(q^4) with T the triangular theta series, and the pentagonal relation forces, for each generalized pentagonal a, an odd-p value o = a - a2; counting gives only sqrt X / max divisor function = sqrt X exp(-c log X/loglog X) (Nicolas-Ruzsa-Sarkozy). Removing the divisor loss is exactly what needed modular forms mod 2 (Ahlgren, Bellaiche-Green-Soundararajan) and finally Ono-Swaminathan odd_bound m <= 12h(-D)+2, which Zheng counts over D. That input is far outside Mathlib. Skip."
+  },
+  {
+   "id": "AlgebraicGeometry.resolution_of_singularities_of_charZero",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 58,
+   "plan": "Exact claim: Hironaka for every integral, separated, finite-type scheme X over a characteristic-zero field: there is an integral Y smooth over k with a proper morphism to X that is birational over X (Mathlib Scheme.BirationalOver, faithful; properness forces surjectivity so the smooth locus is not a trick). No quirk: X is arbitrary, so no low-dimensional shortcut. Needs the full resolution algorithm (blow-ups, order invariants, hypersurfaces of maximal contact); Mathlib lacks even blow-ups of schemes. Skip."
+  },
+  {
+   "id": "Andrica.andrica_conjecture.ferreira_large_n",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 22,
+   "plan": "Exact claim: eventually in n, sqrt(p_(n+1)) - sqrt(p_n) < 1 with p_n = Nat.nth Nat.Prime n (no junk). Equivalent to prime gap g_n < 2 sqrt(p_n) + 1 for large n. Mainstream unconditional gap bound is p^0.525 (Baker-Harman-Pintz); even RH gives only sqrt(p) log p. The cited source is a single arXiv preprint (2307.08725) whose claim exceeds RH-strength results; nothing we can formalize, and no finite check proves an eventual statement. Not disprovable either (surely true). Skip."
+  },
+  {
+   "id": "BoundedBurnsideProblem.bounded_burnside_problem",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 46,
+   "plan": "Exact claim: not every finitely generated group (G : Type) of finite exponent n>0 is finite. Faithful, no quirk (Group.FG, exponent hypothesis for all g). A witness must be an infinite f.g. group of bounded exponent: Novikov-Adian (odd n >= 665), Olshanskii, Ivanov, Lysenok; all proofs are hundreds of pages of small-cancellation induction. Golod-Shafarevich gives only unbounded exponent, so it does not help. Nothing finite to compute. Skip."
+  },
+  {
+   "id": "Brocard.brocard_conjecture.ferreira_large_n",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 31,
+   "plan": "Exact claim: eventually in n, at least 4 primes lie strictly between p_n^2 and p_(n+1)^2 (Finset.Ioo, Nat.nth Nat.Prime; no junk). The interval has length about 4 sqrt(x) at x = p_n^2, so this needs primes in intervals of length O(sqrt x): beyond Baker-Harman-Pintz x^0.525 and beyond what RH gives; it would imply a prime between squares of consecutive primes. Source is the same preprint (arXiv 2307.08725) as the Andrica item. An eventual statement has no finite certificate. Skip."
+  },
+  {
+   "id": "Bugeaud32.adamczewski_faverjon",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 33,
+   "plan": "Exact claim: for b_i >= 2 with log b_i linearly independent over Q and irrational xi_i whose base-b_i fractional digit sequence has finite k-kernel for some k >= 2, the xi_i are algebraically independent over Q. Definitions checked (digitSeq via Int.fract, IsAutomatic = finite k-kernel, k >= 2 enforced): faithful, r=0 trivial, no junk that would allow sqrt 2 as counterexample (automatic irrationals are transcendental by Adamczewski-Bugeaud). Already r=1 needs the Subspace Theorem; general r needs the multivariable Mahler method. Skip."
+  },
+  {
+   "id": "CarmichaelTotient.carchimaelTotient_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 28,
+   "plan": "Exact claim: every n with 0 < n < 10^(10^10) has some m != n with phi(m) = phi(n). Faithful (n=0 excluded). Odd n and n = 2 mod 4 are trivial; for 4 | n one needs Ford 1998 (Klee/Schlafly-Wagon chain: a counterexample is divisible by p^2 for a forced set of primes whose product exceeds the bound). Reaching 10^(10^10) needs sum of 2 log10 p >= 10^10, i.e. at least 10^8-10^9 certified primes and arithmetic on 3*10^10-bit numbers: about 10^3-10^4 times the kernel budget (2*10^7 steps per file). Not a feasible certified computation. Skip."
+  },
+  {
+   "id": "CongruentNumber.Tunnell_odd",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 43,
+   "plan": "Exact claim: n odd squarefree and congruent (rational a,b,c with a^2+b^2=c^2, ab/2=n) implies 2*#{(x,y,z) in Z^3 : n=2x^2+y^2+32z^2} = #{n=2x^2+y^2+8z^2}. Sets are finite, so ncard has no junk; faithful to Tunnell. This direction is unconditional but needs Coates-Wiles (L(E_n,1) != 0 implies rank 0), Waldspurger and Shimura correspondence for weight 3/2 forms; none in Mathlib. No finite computation covers all n; many leaf steps of existing reductions are done but the analytic core remains. Skip."
+  },
+  {
+   "id": "DensityHypothesis.guth_maynard_zero_density",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 48,
+   "plan": "Exact claim: for each eps>0 some C>0 has N(sigma,T) <= C T^((30/13)(1-sigma)+eps) for 1/2 <= sigma <= 1, T >= 2, where N is a finsum of analyticOrderNatAt zeta over sigma <= Re <= 1, 0 < Im <= T (finite support, so no finsum junk; pole at 1 excluded). Faithful. Needs Ingham for sigma <= 7/10 plus the Guth-Maynard large value estimate above; even the easiest range sigma = 1/2 (exponent 15/13 > 1) already needs the classical count N(T) = O(T log T), which Mathlib lacks (no Jensen or argument-principle zero counting for zeta). No finite computation. Skip."
+  },
+  {
+   "id": "EllipticCurveRank.RatEllipticCurve._02062_le_density_rank_zero",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 31,
+   "plan": "Exact claim: liminf over H of #{E in heightLE H : rank E = 0} / #heightLE H >= 0.2062, E ranging over reduced integer pairs (A,B) with naive height max(4|A|^3, 27 B^2) <= H; rank = finrank Z of the Mordell-Weil group. heightLE H is finite, so ncard is honest and the 0/0 at H <= 3 does not affect liminf: no quirk. This is Bhargava-Shankar Theorem 5 (average 5-Selmer size 6, root-number equidistribution, Dokchitser parity). Entirely outside Mathlib; a liminf cannot be certified by finite computation. Skip."
+  },
+  {
+   "id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 39,
+   "plan": "Exact claim: liminf over H of the proportion of curves of naive height <= H with rank 0 or 1 is >= 0.8375 (same RatEllipticCurve / heightLE / finrank definitions; finite sets, no ncard junk, small-H 0/0 irrelevant for liminf). Bhargava-Shankar Theorem 4, from the average size of 5-Selmer groups via geometry of numbers on quintuples of 5x5 skew forms. No elementary or finite route; Mathlib has no Selmer groups. Skip."
+  },
+  {
+   "id": "EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 36,
+   "plan": "Exact claim: limsup over H of (sum of ranks over heightLE H) / #heightLE H < 0.885; finsum over a finite subtype, so no junk (an infinite-support default 0 does not occur). Bhargava-Shankar Theorem 3: needs average |Sel_5| = 6 plus parity results. Even boundedness of the average rank (Brumer, Heath-Brown under GRH; Bhargava-Shankar unconditionally) is deep. Outside Mathlib, not a computation. Skip."
+  },
+  {
+   "id": "Erdos1119.erdos_1119",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 25,
+   "plan": "Exact claim: for every cardinal m with aleph0 < m < continuum, every family F of entire functions taking at most m values at each point has #F <= m. Site state: independent. Vacuously true under CH, so no disproof; under not-CH with m+ = c it holds in the Kumar-Shelah model and fails in the Schilhan-Weinert model, so Lean (which decides neither) cannot prove it. Only the case succ m < c is a theorem (the separate easy_case variant, already formally proved elsewhere). The headline sorry cannot be filled either way. Skip."
+  },
+  {
+   "id": "PerfectNumbers.odd_perfect_number.lower_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 31,
+   "plan": "Exact claim: every odd n with Nat.Perfect n satisfies n > 10^1500 and has at least 101 prime factors with multiplicity (primeFactorsList length). Faithful, no junk (Perfect requires n > 0). This is Ochem-Rao 2012: a factor-chain search with millions of branches that depends on hard factorizations of sigma(p^a) (ECM/NFS, cofactors of hundreds of digits). Certifying it in the kernel is orders of magnitude over the 30 min budget, and both conjuncts need the full tree. Proving no odd perfect number exists is open. Skip."
+  }
+ ]
+}

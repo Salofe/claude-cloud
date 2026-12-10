@@ -1,0 +1,117 @@
+{
+ "batch": "rest02",
+ "results": [
+  {
+   "id": "Erdos357.erdos_357.parts.ii.bigTheta_version",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: explicit g with f = Theta(g), f(n) = max length of increasing a_1<...<a_k<=n with distinct consecutive-block sums (equivalently prefix sums form a Sidon set with increasing gaps). Definition is faithful (sSup of a bounded nonempty set, empty block harmless). Only 2*sqrt(n) <= f(n) <= n is known; even f = o(n) is open, so no explicit Theta rate exists. The answer may not be built from f or a supremum, and a person checks it, so no trivial restatement. Open.",
+   "points": 53
+  },
+  {
+   "id": "Erdos357.erdos_357.parts.ii.littleO_version_symm",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Live record has a merged solution (sntntHb, PR 19916, 28 Nov): f = o(answer) with a trivial fast-growing answer (f(n) <= n). Nothing left to score.",
+   "points": 59
+  },
+  {
+   "id": "Erdos856.erdos_856",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: explicit answer k N with f_k(N) = Theta(answer) for every k >= 3, f_k = max harmonic sum of A in [1,N] with no k elements of equal pairwise lcm. Definition faithful (finite sSup). Known bounds are far apart: (log N)^(c_k - o(1)) <= f_k(N) << log N / log log N, and for k = 3 exponents 0.438 vs 0.889 (Tang-Zhang 2025). True order unknown; record notes an unverified GPT claim only. Open.",
+   "points": 59
+  },
+  {
+   "id": "Erdos461.erdos_461",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: exists c>0 with f(n,t) >= c*t for ALL n,t (f = number of distinct t-smooth parts of n+1..n+t). No quirk (t=0,1,2 fine). Reduces to: a positive proportion of m in (n,n+t] have smooth part >= eps*t. I tried: t! divides the product, so mean log s_t(m) >= log t - 1, and Turan-Kubilius for primes < t^0.49 is robust, but an adversarial n (CRT choice of residues of primes in (t^0.49,t)) cannot be excluded: upper-bound sieve loses a factor 2 summed over s < eps*t. Erdos-Graham only get t/log t; n ~ t^2 already needs Friedlander-Lagarias. Rival reductions split by size of n, cores all open. Open.",
+   "points": 59
+  },
+  {
+   "id": "Erdos535.erdos_535",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for all r>=3 exists c>0, eventually f_r(N) <= N^(c/log log N), f_r = largest subset of [1,N] with no r elements of constant pairwise gcd. Definition faithful. Equivalent in strength to an Erdos-Rado sunflower-type bound c_r^k for integers with Omega = k (Abbott: even the sunflower conjecture does not suffice). Best known is N^(1/2+o(1)) (Abbott-Hanson) or sunflower-type bounds with an extra log log log factor. Rival reductions R1-R3 leave exactly that open core. Open.",
+   "points": 59
+  },
+  {
+   "id": "Erdos679.erdos_679.parts.i",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every eps>0 exists K with infinitely many n such that omega(n-k) < (1+eps) log k / log log k for all K<k<n. No junk (k>K>=3). For fixed K this forces arbitrarily long runs below n of integers with a bounded number of prime factors (prime-tuples strength); a Poisson heuristic even suggests only finitely many n, but a disproof needs many prime factors in windows of length exp(poly(log log n)), beyond the forced primorial structure (n = 0 mod primorial meets every forced bound). Part ii was refuted only at the +O(1) level. Rival tree R1 leaves the same core. Open either way.",
+   "points": 59
+  },
+  {
+   "id": "Erdos734.erdos_734",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: exists C, for all large n a pairwise balanced design on Fin n (blocks >= 2 points, every pair in exactly one block, no block = whole set) with at most C*sqrt(n) blocks of each size. No quirk. Needs block sizes spread uniformly over [2, c*sqrt(n)]; subsets of projective planes fail (line-intersection variance <= q/4), integer grids fail (~N^4/t^4 lines of size t), group partitions give few sizes. Rivals reduced it to a Z_p-invariant group-divisible seed with O(1) base blocks of each size (leaf R1.H2.R1.H1.R1.H1, 8 pts), which I could not construct (needs a p-fold PBD on q columns with O(1) blocks per size). Open construction.",
+   "points": 59
+  },
+  {
+   "id": "Erdos875.erdos_875",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: explicit set of c for which an infinite admissible A (r-fold distinct sums disjoint for different r>=1) has gap a_(n+1)-a_n <= n^c eventually. Definitions faithful (gap junk only at n=0). The set is an upper ray: c<1 impossible (Deshouillers-Freiman: a_n >= n^2/4), c > 5+2*sqrt(6) possible (Erdos-Nicolas-Sarkozy); the endpoint in [1, 9.9] and whether it is attained are unknown. Open.",
+   "points": 59
+  },
+  {
+   "id": "Erdos971.erdos_971",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: exist c,C>0 such that for all large d at least C*phi(d) reduced classes a have least prime p(a,d) > (1+c) phi(d) log d. Faithful (sInf nonempty by Dirichlet for coprime a). There are about (1+c) phi(d) primes below the bound, so pigeonhole fails; one needs lower bounds for pairs of primes p = p0 + k*d with k <= log d (twin-prime-type correlations). Erdos proved it only for infinitely many d. Rival tree R1 leaves the same core. Open.",
+   "points": 59
+  },
+  {
+   "id": "Green25.green_25.lower",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Value problem: answer(N) with log log N = o(answer), 1 <= answer <= N, and every k = O(answer) forces: any partition of [1,N] into k parts has union of restricted sumsets >= N/10. This requires beating the Erdos-Sarkozy-Sos log log N threshold, i.e. Green problem 25 itself. Trivial counting gives only k <= 19 (largest part, 2|A|-3; Turan on the sum graph gives the same). Structure route needs Balog-Szemeredi-Gowers/Freiman with good bounds, absent from Mathlib and not obviously sufficient. No quirk (notation << is IsBigO atTop). Open.",
+   "points": 65
+  },
+  {
+   "id": "AgrawalConjecture.agrawal_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: n>1, r>0 coprime and (X-1)^n = X^n - 1 mod (n, X^r - 1) imply n prime or n^2 = 1 mod r. Faithful (r=1,2 trivial); r may be composite, which the published checks (prime r<100, n<10^10) do not cover. My search: all composite n<=1500 with every coprime r<n (binomial residue sums), and r in {9,16,25,27,32,49,64} over all base-p Fermat pseudoprimes n<6*10^6 (norm argument gives p^n = p mod n as a necessary filter): no counterexample. Lenstra-Pomerance heuristics predict only astronomically large counterexamples; a proof is out of reach. Open.",
+   "points": 65
+  },
+  {
+   "id": "BatemanHornConjecture.bateman_horn_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Statement faithful (Bunyakovsky condition = nonconstant, irreducible, positive leading coefficient; Schinzel condition per prime), so polys = {X, X+2} gives the twin prime asymptotic with the Hardy-Littlewood constant. No vacuous hypothesis and no false instance found (sign and non-primitive cases are excluded by the conditions). Rival tree R1 isolates the same core. Open (implies twin primes).",
+   "points": 105
+  },
+  {
+   "id": "CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Statement: for every odd prime p and finite abelian p-group G the proportion of imaginary quadratic fields (squarefree d<0, |disc|<=X) with p-Sylow class group isomorphic to G tends to prod_(k>=1)(1-p^-k)/|Aut G|. Weight and counting sets are faithful (tprod exponents start at 1, product multipliable). Even infinitude of the trivial-3-part case with the right density is unknown; only Davenport-Heilbronn averages exist. Open.",
+   "points": 90
+  },
+  {
+   "id": "CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Same statement for real quadratic fields (squarefree d>=2, disc<=X) with weight prod_(k>=2)(1-p^-k)/(|G| |Aut G|). Faithful; no junk case found. Nothing of this strength is known for any p or G. Open.",
+   "points": 84
+  }
+ ]
+}

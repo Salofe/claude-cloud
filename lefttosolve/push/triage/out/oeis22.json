@@ -1,0 +1,101 @@
+{
+ "batch": "oeis22",
+ "results": [
+  {
+   "id": "OeisA945.every_prime_occurs",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: with b(0)=1, b(n+1)=b(n)*minFac(b(n)+1), a(n+1)=minFac(b(n)+1), every prime p equals a(n) for some n>=1. Faithful formalization of Mullin's 1963 question on the Euclid-Mullin sequence (a 0 = 1 is excluded by n>=1, no junk). Famous open problem; only about 51 terms are known; a disproof would need a prime that provably never appears. Existing reduction R1 (p<=7 solved, p>7 open) and R1.H2.R1 only restate the core. Skip.",
+   "points": 60
+  },
+  {
+   "id": "OeisA96535.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: a(0)=a(1)=1, a(n+2)=(a(n+1)+a(n)) % (n+2); for all k, N there is i>N with a(i)=k (every value, 0 included, infinitely often). Faithful. Pseudo-random Fibonacci with growing modulus: value k is hit with heuristic density 1/n (my run to 3e6: each k<20 occurs 7-21 times, last hits erratic), no periodicity or structure to exploit, and no finite computation yields infinitely many hits. R1.H1 (k<=20, N<=20000) is solved by others; R1.H2 is the open core. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA100474.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Exact claim: a(1)=1, a(n+2) = product of the next n+2 unused primes (indices Ico(T(n+1)-1, T(n+2)-1)) minus a(n+1) (truncated subtraction never bites); show some n>2 has a(n) prime. Only an explicit witness proves it. Ran sympy isprime on a(3..400) (a(400) has 2404 digits; only even n give odd terms): no prime. Expected count grows like 0.5*ln ln N, so a witness may be astronomically far, and it would have thousands of digits with p-1 of no special form: no Pratt/Pocklington certificate the kernel can check. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA101779.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for every n>=1 there is k with i*k+(i-1) = i*(k+1)-1 prime for all 1<=i<=n (the sInf junk lives only in the unused def a). Quantified over all n this is a case of Dickson's prime k-tuples conjecture for the admissible forms i*m-1: open. Each fixed n is a finite witness, but that never closes the root. Steps: R1.H1 (n<=6) solved; R2.H1 (6<=n<=8, one explicit k, 18 pts) already has rival proof PR #228873, so not for us; R1.H2 and R2.H2 are the open core. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA102847.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: answer = sInf{n>4 : a(n) prime}, a(0)=1, a(n+1)=a(n)^2+2 (doubly exponential; empty set gives 0). 3 | a(n) for odd n, 19 | a(n) for 3|n (n>=6), 41 | a(n) for n=3 mod 5. Checked: a(6), a(8), a(12) have small factors; a(10) (268 digits) and a(14) (4281 digits) fail Fermat base 3. No covering system: gcd of a(10), a(14) with the orbit of 0 is 1 for 400 steps. Wiki log: a(5..31) composite with explicit factors, a(32) has ~1e9 digits. Neither a prime witness nor emptiness (answer 0) is provable. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA103151.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for n>=4, the number of odd primes p<=n with 2p<2n+1 and 2n+1-2p prime is >=1, i.e. every odd number >=9 is 2p+q with p, q odd primes. Faithful formalization (range and subtraction are guarded, no quirk) of Lemoine's (Levy's) conjecture: open, of Goldbach type, verified only numerically in the literature. The 25 reduction steps on the site are residue-class restatements of the same open core (only a finite n<=120 slice is solved). Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA104320.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: for n>15, (Nat.digits 3 (2^n)).count 0 > 0, i.e. 2^n has a zero in base 3. Faithful. Open (Sloane's conjecture, sibling of Erdos's ternary conjecture about the digit 2 in 2^n); no method controls all digits of 2^n. Finite slices are out of reach too: R1.H1 (2*3^15<=n<=2*3^45) would need the residue tree of n mod 2*3^(k-1) with about 2^45 surviving branches; R1.H2 is the infinite open core. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA107247.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: answer = a(sInf{n>8 : a(n) prime}), a(n) = sum_{k<n+2} F9(k)^2 (nonacci), a(8)=2; an empty set would give a(0)=0. a(n) is odd only for n=7 mod 10. Ran sympy isprime for all n<=2999 (about 1800 digits): no prime after n=8. No covering obstruction either (12 of 119 odd terms with n<1200 have no factor below 2e5), so emptiness is not provable, and a future witness would be a prime of more than 1800 digits with no certificate the kernel could check. Agrees with the wiki dead-end record. Skip.",
+   "points": 35
+  },
+  {
+   "id": "OeisA108129.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exact claim: a(254602) = -1 (509203*2^m-1 is never prime for m>=1) AND for every 1<=n<254602 some m>=1 makes (2n-1)*2^m-1 prime. The first conjunct is the classical covering-set argument (merged as R1.H1). The second is the Riesel problem: about 41 multipliers k<509203 (23669, 31859, 38473, ...) have no known prime although exponents past 1e7 were searched, and known witnesses for other k have up to millions of digits, uncertifiable in the kernel. A disproof would need a new Riesel number below 509203. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA108301.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Exact claim: some n>11 has (Nat.digits 10 (2^2^n+1)).sum prime; only an explicit witness works. I computed a(12..31) (two independent methods up to n=28, equal to OEIS up to n=27): 5624, 11120, 22166, 44222, 88262, 176180, 353042, 707648, 1419974, 2836751 (=23*29*4253), 5679620, 11365592, 22723865, 45445442, 90899234, 181828850, 363621635, 727264094, 1454462846, 2909138567 (=29*9137*10979): none prime. A witness needs n>=32: the digit sum of a number with >=1.29e9 digits inside the kernel, infeasible in 30 min. Step R1.H2 (a n >= 2, easy via mod 3) already has rival PRs #226077, #240641. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA109227.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Exact claim: some n>0 other than 2 and 121 has a(n) prime, where a(n) is the decimal number whose digits are the prime-indicator bits of 2..p_n (a(3)=1101, a(4)=110101). Faithful, no junk. Checked with sympy: for n<=300 (up to 1986 digits) only n=2 and n=121 (660 digits) are probable primes; 3 | a(n) when 3 | n. A new witness would exceed 1986 digits, and a(n)-1 = 10^gap * a(n-1) has no usable factorization, so no Pratt/Pocklington certificate is checkable by the kernel. Step R1.H1 is the same open existence. Skip.",
+   "points": 36
+  },
+  {
+   "id": "OeisA109671.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Exact claim: every m>0 equals a(n) for some n>0; a(1)=1, a(2n)=a(n), a(2n+1)=a(2n-1)-a(n) if a(2n-1)>a(n) else a(2n-1)+a(n). Faithful; open (Sloane 2010). To 2^24 the smallest missing value is 1904, growing ~1.45x per doubling, first hits erratic: no finite route, no counterexample. Mechanism found: if a(2^s*J-1)=u for all large s, then a(2^s*J+i)=c*a(i) with c=u-a(J) or u+a(J) (J=6 gives c=3; chains seen for c=5 at J=663, c=7 at J=5208, also 11, 13; none for 29, 37 below 2^24, never for even c). Showing every prime is such a multiplier (R2.H1, unsolved) is as hard as the conjecture. Skip.",
+   "points": 36
+  }
+ ]
+}

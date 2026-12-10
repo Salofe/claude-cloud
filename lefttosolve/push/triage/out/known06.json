@@ -1,0 +1,133 @@
+{
+ "batch": "known06",
+ "results": [
+  {
+   "id": "Constant14.c14_le_7910",
+   "points": 25,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: C14 = Nat.sInf {n | exists NeZero n, exists 2-symbol n-state machine M with ZFC not proving halts M and not proving its negation} <= 7910, over a full in-file Tait-calculus model of FOL + ZFC (1,500 lines copied from Foundation). Nat.sInf of the empty set is 0, but the set is nonempty by Goedel, so a proof must exhibit the Yedidia-Aaronson machine and prove ZFC-independence of its bespoke halting sentence: soundness of the calculus, a model of ZFC, and formal ZFC derivations. Calculus and axioms look faithful (no degenerate rule found). Months of work, not hours."
+  },
+  {
+   "id": "Constant14.c14_lower_bound",
+   "points": 21,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: 6 <= C14 with C14 a Nat.sInf. Needs (a) the set nonempty, i.e. Goedel incompleteness plus Con(ZFC) for this in-file proof calculus, else sInf = 0 and the claim is false, and (b) for every machine with at most 5 states a formal ZFC derivation of halts M or its negation in the Tait calculus, which contains the BB(5) = 47176870 determination. The upstream comment itself says this is much harder than the Rocq proof. Hopeless in our time frame."
+  },
+  {
+   "id": "Constant14.c14_upper_bound",
+   "points": 23,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: C14 <= 230 (Nat.sInf, junk 0 only if no independent machine exists, which is false). Needs Glazer's 230-state machine encoded as Machine (Fin 2) (Fin 230) plus a proof inside Lean that ZFC neither proves nor refutes the file's set-theoretic halts sentence: soundness theorem, model of ZFC, and a formal ZFC derivation of halts <-> not Con(ZFC). No shortcut through the sInf junk value, since emptiness of the set would need ZFC derivations for all machines. Not feasible."
+  },
+  {
+   "id": "Constant7b.c7b_upper_bound",
+   "points": 23,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: irrationalityExponent (Real.Gamma (1/4)) <= 10^143 in ENNReal, where the exponent is sSup of {p : NNReal | LiouvilleWith p x}. No junk value helps: one must show LiouvilleWith p fails for every p > 10^143, an effective irrationality measure for Gamma(1/4) (Bruiltet 2002, via Chudnovsky-type simultaneous approximation with elliptic functions). Transcendence machinery absent from Mathlib."
+  },
+  {
+   "id": "Constant7b.irrational_gamma_one_div_four",
+   "points": 21,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: Irrational (Real.Gamma (1/4)), faithful. Schneider's theorem only gives transcendence of Gamma(1/4)^4/pi (lemniscate period), which is consistent with Gamma(1/4) rational; irrationality needs Chudnovsky's algebraic independence of pi and Gamma(1/4) (elliptic functions with complex multiplication, auxiliary-function method). Nothing of this is in Mathlib; no elementary route known."
+  },
+  {
+   "id": "DeGiorgi.DeGiorgi_ge_nine",
+   "points": 39,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for n >= 9 there is a C^2 bounded solution of Laplace u + u - u^3 = 0 on EuclideanSpace R (Fin n) with positive line derivative along e_0 whose level sets are not all affine hyperplanes of rank n-1. Checked for quirks (nat subtraction n-1, junk Laplacian, range of u): none; one-dimensional tanh solutions satisfy the conclusion. The only known counterexample is del Pino-Kowalczyk-Wei (Annals 2011), built on the Bombieri-De Giorgi-Giusti minimal graph with an infinite-dimensional Lyapunov-Schmidt reduction. Not formalizable here."
+  },
+  {
+   "id": "DiophantineTuple.noIntegralDiophantineFiveTuple",
+   "points": 42,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: no Finset of 5 nonzero naturals with x*y+1 a square for all distinct x, y. Faithful, no quirk. This is the He-Togbe-Ziegler theorem (2019): linear forms in logarithms (Baker-Matveev), gap principles and a large computer reduction. Not a finite computation and far outside Mathlib."
+  },
+  {
+   "id": "Erdos207.erdos_207",
+   "points": 26,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for every g >= 2 and all large n = 1 or 3 mod 6 there is a Steiner triple system on Fin n in which any j edges (2 <= j <= g) span at least j+3 vertices. IsBlockDesign is faithful. This is Kwan-Sah-Sawhney-Simkin (high-girth iterative absorption, constrained random greedy process); only g <= 3 is elementary (plain Bose/Skolem systems), as a rival's failure note also records. The eventually-quantifier over all g leaves no finite or elementary route."
+  },
+  {
+   "id": "Erdos402.erdos_402",
+   "points": 25,
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 9,
+   "plan": "Formal claim: every nonempty finite A of positive naturals has a, b in A (a = b allowed, which only settles card 1) with gcd(a,b) <= a/card A in Q. This is Graham's gcd conjecture, proved for all n only by Balasubramanian-Soundararajan (1996) with analytic estimates on smooth numbers and primes in short intervals; Szegedy and Zaharescu handle only large n, elementary proofs only special shapes (prime n, sets containing a large prime). No finite reduction: A is unbounded."
+  },
+  {
+   "id": "Erdos697.erdos_697.parts.i",
+   "points": 25,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Poisoned statement: delta m alpha is defined as (density_exists m alpha).choose and density_exists is an upstream sorry, so any proof term depends on sorryAx and fails the axiom check. Mathematically it is Hall 1992 (divisors in the residue class 1 mod m below exp(m^alpha), threshold 1/log 2), elementary only for alpha < 1. Skip on both counts."
+  },
+  {
+   "id": "Erdos697.erdos_697.parts.ii",
+   "points": 25,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Same poisoned definition as part i: delta is the choose of the sorry theorem density_exists, so the statement itself carries sorryAx. The mathematics (density tends to 1 for alpha > 1/log 2) is Hall's theorem, resting on Erdos-Hall-Tenenbaum divisor distribution results that Mathlib lacks."
+  },
+  {
+   "id": "Erdos722.erdos_722",
+   "points": 26,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for all 1 <= r < k and all large n satisfying the divisibility conditions there is a Steiner system S(r,k,n) on Fin n. Faithful (nat subtractions harmless for large n). This is Keevash's existence of designs (randomized algebraic construction) or Glock-Kuhn-Lo-Osthus iterative absorption; only r = 1 is elementary, r = 2 is already Wilson's theory. No route in Lean."
+  },
+  {
+   "id": "Erdos985.erdos_985",
+   "points": 25,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal claim: every odd prime p has a prime q < p with orderOf (q : ZMod p) = p - 1. Faithful (p = 3 gives q = 2). The file justifies it by GRH (McGown-Trevino-Trudgian: least prime primitive root < sqrt p - 2 for p > 2791) plus a claimed 2026 proof of GRH; unconditionally the best bound on the least prime primitive root is a power p^3.1, so no proof within Mathlib exists. Only Fermat primes are easy (all primes below p cannot be quadratic residues). Not a finite computation."
+  },
+  {
+   "id": "Firoozbakht.firoozbakht_conjecture_consequence",
+   "points": 24,
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 9,
+   "plan": "Formal claim: assuming p_k^(1/k) strictly decreasing (hypothesis P, correctly indexed, not refutable), for the k-th prime p with k >= 5: next gap < log^2 p - log p. P only gives gap < p(p^(1/k)-1), so one needs pi(p) >= log p / log(1 + (log^2 p - log p)/p), about p/(log p - 1) + (log p)/2: a Dusart/Axler-strength explicit prime number theorem. Mathlib has only Chebyshev bounds (constant log 2). Python to 2*10^7: conclusion holds for all k >= 5 (tightest p = 13, margin 0.014) and the P-bound alone suffices only from k = 1412, so the small range also needs about 1,400 real-log checks. No disproof either."
+  },
+  {
+   "id": "HasseWeil.exists_hasAnalyticContinuation_rat",
+   "points": 46,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for every elliptic curve E over Q there is an entire L : C -> C agreeing with Mathlib's WeierstrassCurve.LSeries (Euler product over adic completions with minimal models, LSeries junk 0 only off the region of convergence) on Re s > 3/2. Definitions are faithful, no junk makes the series trivial. Requires the modularity theorem (Wiles, Breuil-Conrad-Diamond-Taylor) plus Hecke's continuation of modular L-functions. Out of reach."
+  },
+  {
+   "id": "HopfAlgebraCohomology.cohomology_finite_of_isCocomm",
+   "points": 38,
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for a finite-dimensional cocommutative Hopf algebra A over any field k and finite-dimensional A-module M, Ext^*_A(k,M) is a finite module over the Ext algebra Ext^*_A(k,k) (genuine graded Ext, with an upstream nontriviality sanity check). This is the Friedlander-Suslin theorem (strict polynomial functors, cohomology of finite group schemes); even the finite-group case (Evens-Venkov) is not in Mathlib."
+  }
+ ]
+}

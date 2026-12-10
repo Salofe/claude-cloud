@@ -1,0 +1,101 @@
+{
+ "batch": "oeis08",
+ "results": [
+  {
+   "id": "OeisA236566.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: all n>30 have primes p,q with (Nat.nth Nat.Prime (p+1))+2 prime (= prime(p+2)+2, 1-indexed) and 2n+1=2p+q. Faithful; no offset quirk. Implies Lemoine conjecture restricted to a thin set of p: open, no elementary route. Python check of the exact formal claim: no counterexample for 31<=n<=20000 (rivals report 1e9). Root already reduced by rivals (R1 on main). Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA236998.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>20 -> exists k, 0<k, 2k<n, IsSquare(phi(k)*phi(n-k)+1). Faithful. Checked exact claim for 21<=n<=30000: no counterexample (rivals: 9e5, counts grow). No identity forces phi(k)phi(n-k)=m^2-1 (k=1,2 need phi(n-1)+1 or phi(n-2)+1 square; phi(k)+2=phi(n-k) not guaranteed). Genuinely open additive problem on totients; rivals hold R1 (finite part / open tail). Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA236998.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 9,
+   "plan": "Formal: n>1, n not in {4,7,60,199,267} -> exists 0<k<n with k*phi(n-k) square, i.e. n=j+s(j)u^2, s(j)=squarefree part of phi(j), u>=1. Faithful; the five exceptions are exactly the failures. C sieve to n<=2e7: no further exception, last n with one representation 2787, min count on [1e7,2e7] is 42, so no disproof. Proof for all n needs a representation theorem n=j+s(j)u^2 for every n: no family (2^a, phi square, etc.) covers all residues; heuristic count grows slowly. Rivals reduced to an odd-n core (R1.H2.R1.H1/H2) that is the open problem itself. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA237348.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Formal: for every d>=1 exists N>0 with every n>N = k+m (k,m>0), p_k+2d and p_{p_m}+2d prime (indices k-1, nth(m-1)-1 are correct 0-indexed forms). Letting n grow forces infinitely many primes p with p+2d prime for EVERY d (d=1: twin primes; Polignac-type). Open; no local obstruction for a disproof either. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA237578.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>=1 -> exists k>0, (k:R) < 3*sqrt(n)+3, primeCounting(k*n) prime. Faithful (n=1: k=2). Exact claim checked for 1<=n<=40000: no counterexample; heuristic failure probability exp(-c sqrt(n)/log n), so no far counterexample expected. Primality of pi(kn) on a set of ~3 sqrt(n) values is out of reach of any known method. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA237720.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal: n>2 -> exists prime p<n with Nat.sqrt(n+p) prime. Faithful. Checked 3<=n<=300000: none fail. Equivalent: some prime q in (sqrt n, sqrt(2n)) has a prime in [q^2-n, q^2+2q-n], an interval of length ~2 sqrt(n) at height up to n. Bertrand only handles q=floor(sqrt n)+1 prime (then q^2-n<=2q and (x,2x] fits). General case needs primes in intervals of length x^(1/2) or Baker-Harman-Pintz for both q and p (ineffective, not in Mathlib; only large n). No elementary route. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA238568.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>6 -> exists 0<k<n, n^2+primeCounting(k*n)-1 prime. Faithful (no truncation issue, n^2>=1). Checked 7<=n<=5000: no counterexample. Needs a prime among n-1 values n^2-1+pi(kn): open Sun conjecture, no method. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA238568.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>2 -> exists 0<k<n, primeCounting(n^2)-primeCounting(k*n) prime (Nat subtraction harmless since kn<n^2). Checked 3<=n<=5000: no counterexample. Number of primes in (kn,n^2] being prime for some k: open, no method. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA238568.conjecture_5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>1 -> exists 0<k<n, primeCounting(n^2)+primeCounting(k*n)-1 prime. n=2: k=1 gives 2+1-1=2. Checked 2<=n<=5000: no counterexample. Open Sun conjecture on primality of pi-sums, no method. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA238585.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>0 -> (a n = 1 iff n in {4,5,7,10,11,12,19,21,22,31,42,44}), a n = #{p prime, 1<=p<n : prime(p)^2+(prime(n)-1)^2 prime} (indices p-1, n-1 correct). Python with the exact def, n<=3000: a(n)=1 exactly on the listed set (zeros at 1,2,3,6), so no finite disproof. The direction a n = 1 -> n in set needs a(n)>=2 for all large n: infinitely many primes of form x^2+y^2 with both entries in thin prescribed sets. Open. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA238585.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>2, n!=9 -> exists prime p<n with prime(n)^2+(prime(p)-1)^2 prime. Faithful. Checked 3<=n<=3000: only n=9 fails. Requires a prime value of x^2+y^2 with x fixed and y in a set of pi(n) prescribed values for every n: open. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA238585.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: n>3 -> exists prime p<n with prime(p)+prime(n)+1 prime. Faithful. Checked 4<=n<=3000: no counterexample. Needs a prime in the shifted set prime(n)+1+{prime(p): p prime, p<n} for every n (binary-additive problem with a thin set): open. Skip.",
+   "points": 38
+  }
+ ]
+}

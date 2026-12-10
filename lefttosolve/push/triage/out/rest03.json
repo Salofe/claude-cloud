@@ -1,0 +1,117 @@
+{
+ "batch": "rest03",
+ "results": [
+  {
+   "id": "Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: every finite non-total poset P has x,y with P(sigma x < sigma y) in [1/3,2/3] over monotone maps P->N with range Icc 1 |P| (these are exactly the linear extensions: surjection between equal finite sets). Rational division, no junk value; empty and one-point P are total, so excluded. Faithful to the open 1/3-2/3 conjecture (known only for width 2, height 2, semiorders etc.). No quirk, no finite computation. Skip.",
+   "points": 84
+  },
+  {
+   "id": "Erdos78.erdos_78.variants.strongly_explicit",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: exists c>0 and adj : N x N x N -> Bool, poly-time on a Turing machine with BINARY encoding of n (Computability.encodeNat, self-delimited pairs), such that eventually the graph on Fin n has no clique or independent set of size ceil(c log n). Faithful: strongly explicit Ramsey graphs with O(log n) homogeneous sets. Best known is Li (log n)^C, C>1; even the weakly explicit version is open. Large c does not help (c log n < n eventually). Also needs TM2ComputableInPolyTime proofs, far outside Mathlib. Skip.",
+   "points": 56
+  },
+  {
+   "id": "MagicSquares.exists_magic_square_squares",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: exists m : Fin 3 -> Fin 3 -> N, injective in both indices (9 distinct entries), all entries positive squares, all rows, columns and both diagonals summing to t. Exactly the open 3x3 magic square of nine distinct positive squares; no junk (0 excluded, distinctness enforced). Neither a witness (searches far beyond any kernel budget found none) nor a nonexistence proof is known. Recorded failure agrees. Skip.",
+   "points": 60
+  },
+  {
+   "id": "SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal claim: every finite tree T has an orientation D (each edge exactly one direction, no extra arcs) with #Hom(D,G)/|W|^|V| <= 2^-e(T) for every loopless tournament G on a nonempty Fintype. Definitions are faithful (IsTournament forbids loops; one-vertex tree gives 1<=1). Stars with balanced in/out arcs are easy (tangent-line bound on (1/4-y^2)^a(1/2+y)), directed paths are Sah-Sawhney-Zhao, but the file itself lists single-even-degree trees and the (2,3,4) spider as the frontier (arXiv 2605.14138). General trees are open; no universal orientation rule with a proof is known. Skip.",
+   "points": 84
+  },
+  {
+   "id": "SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture_tournamenton",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal claim: same as the finite TAS conjecture but for every measurable W : [0,1]^2 -> [0,1] with W(x,y)+W(y,x)=1, density = integral over V -> unitInterval (product of volume, a probability measure) of the product of W over arcs of D. Integrand bounded measurable, no junk integral. Equivalent to the finite version (sampling / step tournamentons, as a recorded failure notes), which is open for general trees. No quirk. Skip.",
+   "points": 60
+  },
+  {
+   "id": "Arxiv.math.0703548.projective_module_isStablyFree",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for every torsion-free group G, every finitely generated projective Z[G]-module M is stably free. Checked Mathlib Module.IsStablyFree: the complement N must be FINITE free, so no Eilenberg-swindle quirk. This is vanishing of reduced K_0(Z[G]) for all torsion-free groups, a consequence of the Farrell-Jones conjecture, open in general and with no K-theory infrastructure in Mathlib. Skip.",
+   "points": 69
+  },
+  {
+   "id": "Erdos1004.erdos_1004",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal claim: for all real c>0, for all large naturals x there is n<=x with phi injective on Icc (n+1) (n+floor((log x)^c)). Needs all c. Not provable by a union bound: for every even d, m=d*q with q and (q+1)/2 prime gives phi(m)=phi(m+d) (density about 1/(d log^2 x)), so windows longer than about (log x)^3 heuristically always contain a collision; the claim may even be false for c>3, but a disproof needs prime pairs in every short interval. Ran a sieve to 2*10^7: longest distinct run is K=57 (x=10^4), 194 (10^6), 321 (10^7), 376 (2*10^7), about (log x)^2.1, growing slowly. Out of reach both ways. Skip.",
+   "points": 56
+  },
+  {
+   "id": "Erdos1159.erdos_1159",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal claim: exists natural C>1 such that every finite projective plane (Mathlib Configuration.ProjectivePlane, nondegenerate with a 3-point 3-line configuration, any order, not only Desarguesian) has a point set S meeting every line in between 1 and C points. Faithful to the open Erdos problem: only C*log n is known (Erdos-Silverman-Stein via random sets); a bounded constant is open even for PG(2,q). No degenerate planes slip through. Skip.",
+   "points": 59
+  },
+  {
+   "id": "Erdos1167.erdos_1167",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Formal claim: for finite r>=2, infinite lam, any ordinal gamma>=2 of colours and cardinals kappa_a>r, 2^lam -> (kappa_a+1)^(r+1) implies lam -> (kappa_a)^r (cardinalPartitionRel: every colouring of r-subsets has a colour i and a set of size exactly kappa_i all of whose r-subsets get i). This is the general negative stepping-up lemma of Erdos-Hajnal-Rado, proved only under regularity or finiteness hypotheses. Checked the cheap escape: targets kappa_b>lam make the conclusion false, but then the premise fails too (peak colouring of lex vs well order gives 2^lam -/-> (lam^+, r+2)^(r+1)). No quirk; singular cases open. Skip.",
+   "points": 59
+  },
+  {
+   "id": "Erdos274.erdos_274",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: EXISTS a group with more than one element and a finite exact coset covering with more than one part whose subgroups have pairwise different cardinalities (Cardinal.mk). Infinite G cannot work: by B.H. Neumann all parts of a finite coset partition have finite index, hence cardinality |G|, so two coincide. For finite G this is exactly a counterexample to Herzog-Schonheim; none is known, and the conjecture holds for all small and all solvable-type groups tested. Its negation is the open Herzog-Schonheim conjecture. Skip.",
+   "points": 60
+  },
+  {
+   "id": "Erdos274.herzog_schonheim",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: in any group with more than one element, every finite exact coset covering with more than one part has two subgroups of equal index (Subgroup.index, 0 for infinite index). Infinite-index parts cannot occur in a finite partition (Neumann), so the index-0 junk value gives nothing; the claim reduces to the Herzog-Schonheim conjecture for finite groups, open in general (known for pyramidal and supersolvable groups). No quirk. Skip.",
+   "points": 59
+  },
+  {
+   "id": "Erdos311.erdos_311",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: exists c in (0,1) with -log(delta N)/N -> c, delta N = sInf of nonzero values of |1 - sum_{n in A} 1/n| over A in Icc 1 N (set nonempty, contains 1). Only delta >= 1/lcm(1..N) is known, giving limsup <= 1; no exponential upper bound on delta is known, so even liminf > 0, existence of the limit and c<1 are all open. Asymptotic statement, no finite computation. Skip.",
+   "points": 59
+  },
+  {
+   "id": "Erdos33.erdos_33",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: answer must be the exact infimum over sets A with A + squares = N of limsup |A cap [1,N]| / sqrt N (in EReal; no junk, N=0 term irrelevant for limsup). Only bounds are known: > 1 (Erdos) and <= 2*phi^(5/2) ~ 6.66 (van Doorn); the extremal constant is unknown, so no explicit answer can be supplied. Skip.",
+   "points": 59
+  },
+  {
+   "id": "Erdos345.erdos_345",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: the set of k>=1 with T(k+1) < T(k) is infinite, T(k) the least m such that all n>=m are sums of distinct positive k-th powers (least-threshold witnesses, so no sInf junk). Known thresholds 0, 129, 12759, 5134241, 67898772, ... are computed one k at a time; nothing is known about infinitely many descents (or about finitely many). Infinite statement, no finite certificate. Skip.",
+   "points": 59
+  }
+ ]
+}

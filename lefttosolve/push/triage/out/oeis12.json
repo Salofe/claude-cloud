@@ -1,0 +1,101 @@
+{
+ "batch": "oeis12",
+ "results": [
+  {
+   "id": "OeisA86766.conjecture3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: answer = some(least odd prime p with (10^(p^2)-1)/(10^p-1) = Phi_{p^2}(10) prime) or none. p=3 fails (3 divides 1001001); for p>=5 there is no algebraic obstruction (prime factors are 1 mod p^2). No p^2 occurs in the known list of n with Phi_n(10) prime (A138940, from memory to n ~ 30000) and wiki notes cite Kamada tables: composite for every odd p<199. So a witness would be a prime of more than 39000 digits (no kernel certificate) and `none` needs a proof for all primes. Answer must be an explicit Option Nat: no quirk. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA228591.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: det of the n x n 0/1 matrix [i+j=2 or i+j odd composite] (1-based) is nonzero for all n>15. Parity splits it: a(n) = +-det(H_k)^2, H_k the k x k Hankel matrix of s_t=[2t+3 composite] (n=2k) or s_t=[2t+5 composite] (n=2k+1). So it says every such Hankel minor of the odd-composite indicator is nonzero: infinite and prime-dependent, no proof route. Search: Berlekamp-Massey profile mod 2^61-1 (H_k nonzero iff L_{2k-1}=k; reproduces all zeros n<=15): no singular H_k for 7<k<=60000, i.e. a(n) nonzero for 15<n<=120001. No quirk. Wiki: rival reduction PR #114369 open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA228623.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: det of the n x n symmetric Toeplitz 0/1 matrix [n+i-j and n-i+j both prime] is nonzero for odd n>120 (no Nat truncation: n+i-j>=1). For odd n entries vanish unless i-j is even, so a(n)=det T_{(n+1)/2} * det T_{(n-1)/2}, T_k=[u(|r-s|)], u(e)=[n-2e and n+2e prime]. A new prime-dependent matrix for each n: no proof route. Search (C, elimination mod 2^31-1; block formula checked exactly for n<80): odd zeros up to 1301 are exactly 1,5,7,9,13,17,19,21,27,31,33,37,41,43,53,55,61,83,85,95,119; none in 121..1301. No quirk. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA228624.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: Hankel det [i+j is a square], i,j=1..n, is nonzero for all n>21 (the Nat.sqrt test is faithful). Exact values for n<=90 are unstructured (..., -3944, 1352, 3963, ..., -17870; no recursion or factor pattern), so no algebraic proof in sight: it is nonvanishing of every Hankel minor of the theta-like series sum x^(m^2). Search by Berlekamp-Massey mod 2^61-1 (nonzero mod p proves nonzero over Z): the singular n<=60000 are exactly 1,2,4,6,7,11,14,15,21. No counterexample, no quirk. Open.",
+   "points": 33
+  },
+  {
+   "id": "OeisA228624.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: Hankel det [i+j is a cube], i,j=1..n, is nonzero for n>176 (the bounded-exists cube test is faithful). When (n,2n] contains a single cube c there is a clean recursion b(n)=+-b(c-n-1), but for large n the window holds about 0.26 n^(1/3) cubes and exact values become unstructured (n=177..200: 5,-24,-77,209,...,-86346). No proof route. Berlekamp-Massey mod 2^61-1: 126 singular n, the last is 176; none in 177..60000. No counterexample, no quirk. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA228828.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: {Nat.nth P n | n} is infinite, P m = (m^2+pi(m)) prime. Nat.nth returns 0 beyond a finite support, so this is exactly: infinitely many m with m^2+pi(m) prime. A prime-value problem at least as hard as n^2+1; no finite reduction and no quirk. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA229232.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for n>5, n!=13, (number of permutation lists of 1..n with all cyclically adjacent products minus 1 prime)/(2n) > 0, i.e. the graph on 1..n with i~j iff ij-1 prime has a Hamiltonian cycle (each cycle gives exactly 2n lists, so Nat division is harmless). It forces two primes jn-1 with j<n for every n (primes = -1 mod n below n^2): beyond Linnik-type results, so not provable now. For odd n the cycle must use edge 1-3 and otherwise alternate parity. Search: exact backtracking n<=72 plus Posa rotation heuristic find a cycle for every n in 6..200 except 13 (provably none for 3,5,13). No counterexample, no quirk.",
+   "points": 36
+  },
+  {
+   "id": "OeisA229969.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every n>5 is x+y+z with 1<=x<=y<=z and 2x-1,2y-1,2z-1,2xy-1,2xz-1,2yz-1 all prime (ranges x<=n/3, y<=(n-x)/2 are exact; no harmful Nat subtraction). Sun-type ternary additive problem with quadratic prime conditions; no finite reduction. Python: every n in 6..3000 is representable. No quirk. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA230241.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every n>5 has a prime p<n with 3p-10 prime (truncation 3p-10=0 for p<=3 is harmless) and (p-1)(n-p)-1 prime. Needs infinitely many primes p with 3p-10 prime plus a prime in a varying quadratic family for each n: open (Sun). Python: no failure for n in 6..20000. No quirk.",
+   "points": 36
+  },
+  {
+   "id": "OeisA230507.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every n>2 is x+y+z, 1<=x<=y<=z, each m in {x,y,z} having 2m+1 and 2m^3+1 prime. Already requires infinitely many m with 2m+1 and 2m^3+1 both prime (open, Bateman-Horn type) plus a ternary Goldbach statement over that thin set (587 such m up to 20000). Python: every n in 3..20000 is representable. Wiki: a reduction is merged, its open step remains. No quirk. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA230718.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: there are n>3, N>=3, 1<=k<=N-2 with k^n+...+(N-1)^n = N^n (a n != 0 iff that set is nonempty; no junk value). A proof needs an explicit witness and none is known; a disproof (no solution for every n>3) contains the Erdos-Moser equation (k=1): open. Python (prefix-sum hash, exact integers): no solution for n=4..40, N<=30000 (it recovers 1+2=3, 3^2+4^2=5^2, 3^3+4^3+5^3=6^3). Wiki reports an exhaustive search to n<=1050. Open either way.",
+   "points": 35
+  },
+  {
+   "id": "OeisA231201.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every n>1 is x+y with x,y>0 and 2^x+y prime (Sun's 1000-dollar conjecture; faithful, no junk). Asks for a prime in the sparse exponential family 2^x+n-x for every n: no known method, no finite reduction. Python: holds for n in 2..1500. Wiki: reduction step H2 (n>60) judged a known barrier. Open.",
+   "points": 36
+  }
+ ]
+}
