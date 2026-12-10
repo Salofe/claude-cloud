@@ -56,3 +56,4 @@ here (gh pulls API 403 for that repo). All six statements are read; none is prov
   convex geometry and spherical harmonics, far beyond Mathlib. SKIP.
 - mo-337798 #239280: q-Grassmannian twisted cyclic shift: fixed-point counts, Möbius orbit
   counts, cyclic sieving and a no-bivariate-CSP claim; research-level. SKIP.
+- mo-284408 (rival #222021): Calegari-Walker conjectures 4.4/4.5 (rationality of extremal rotation numbers for all words); open research. SKIP.
