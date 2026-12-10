@@ -228,3 +228,12 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
   mo-210098, mo-224253, mo-130339, mo-39048, mo-245516, arxiv-2206.08606, arxiv-2302.03539,
   arxiv-2611.34528, mse-453864, mo-461637, arxiv-2409.16778, mo-151131, mo-390055, arxiv-2310.04609,
   mo-389817, mo-469330, arxiv-2611.24563).
+
+## 05:21 UTC prebuild list (all lint OK, none staged)
+- mo-388876 #204655: H^2 regularity for the Poisson problem on an annulus (Sobolev/PDE). Feasibility 1.
+- mo-414562 #204477: Fourier self-reciprocal function that is not a power (improper integrals). Feasibility 2.
+- mo-227809 #204044: Vinogradov-type: averaged von Mangoldt exponential sums -> 0 for irrational alpha. Feasibility 0.
+- mo-306699 #203997: (R-1)^2 = 0 and the charpoly are easy, but IsP(reduction A) <-> IsP A and the
+  liftSet minor identity need Schur-complement theory for all principal minors of a 2n x 2n block
+  matrix. Feasibility 3 (over the 45-min box).
+- mo-311641 #203812: counting realizable line-arrangement sign tables (counts not computable in Lean). Feasibility 1.
