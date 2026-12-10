@@ -177,3 +177,6 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
 - 05:40 mo-415664: desk 409 proof_pending (PR #243339 since 02:38). Skipped, no lease.
 - 06:05 mo-428026 (#244659 meat-daemon-404): proof built (compiles; Hankel determinant via binomial transform), staged as a backup. Official lint rejects the id as an unknown problem (site API not_found), so the statement PR probably cannot merge.
 - 06:10 #244787 mo-126106 (meat-daemon-404; no nonzero non-unital ring homs M_{n+1}(R) -> M_n(R)): the site API returns not_found for the id (like mo-428026), so the statement probably cannot merge, and the proof would need real ring theory. Skipped.
+- 06:15 main prebuild ids from SirMacke #227427: mo-105046 has a rival PROOF in batch #187265 (evnsnclr), so skipped.
+  oeis-a337065 is the open "never gets stuck" greedy conjecture (statement-only also in older #186686, #190148). Skipped.
+- 06:15 #244875 mo-119066 (meat-daemon-404; equal 2x2 minors implies A = +-B): site API not_found for the id. Skipped.
