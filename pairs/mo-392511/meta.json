@@ -1,0 +1,9 @@
+{
+  "id": "mo-392511",
+  "statement_pr": 170560,
+  "statement_on_main": false,
+  "polarity": "disproof",
+  "verdict_proof": "accepted (local tools/check.sh against the statement file of PR #170560; theorem OMA.disproof; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 25,
+  "notes": "Genuine counterexample, not a formalization gap. The frames P_t(z1,z2) = (z1 + t*conj z2, z2) form a holomorphic family with P_0 = id. The standard Kahler form w(a,b) = Im(conj a1 b1 + conj a2 b2) is Kahler at t = 0, but for t = i*s (s > 0) J-invariance fails at x = (0,1), y = (1,0): -s vs s. So the cohomologically Kahler class leaves type (1,1) immediately, which is the expected negative answer (the docstring's own setup: a constant form on marked tori). Only PR titled mo-392511 is the statement PR itself."
+}
