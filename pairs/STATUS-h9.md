@@ -143,3 +143,4 @@ No proofs staged from this slice.
   Hecke characters, cone-monad algebras, microlocal defect measures, Sigma^0_3 ideals, minimal log
   discrepancies, ...). None rated 7+; nothing staged.
 - mo-278223 (AG #169276): PROOF staged, check.sh accepted.
+- mo-181695 (AG #169867): PROOF staged, check.sh accepted.
