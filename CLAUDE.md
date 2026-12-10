@@ -47,6 +47,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   proofs against the rival statement (pull/N/head), stage pairs/<id>/meta.json with statement_pr; collect.sh enrolls them
   in stmt_waits.txt and stmt_watch.sh files at the merge (~40 s). Pool list: lefttosolve/push/snipe_assign.json. Yield
   ~1 in 8 ids (10 of 77); bigdegenenergy harvests fresh merges in ~2 min, so never race a merge without a prebuilt proof.
+- Step points are HELD until the whole tree closes (join.txt): only build steps when ALL open steps of the reduction (and
+  ancestors) can be proved; lone easy H1s beside an open H2 pay 0. Closable-tree scan method: LEARNINGS 10 Dec 03:40.
 - Catalog variants: a free desk lease or a solved MAIN problem (teorth) does not mean the variant is solved; grep its FC file for
   `@[category research open]` first (27 Erdős variants checked 10 Dec: all open). Kind `known` entries: desk says solved elsewhere.
 - Lint the rival statement (tools/lint.py on statements/<id>.lean) before prebuilding: ids absent from the MO index or files

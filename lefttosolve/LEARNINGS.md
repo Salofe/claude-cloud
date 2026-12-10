@@ -1477,3 +1477,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   OEIS on-main free pool (6,116): helpers screened oe00-oe23 (1,680) with 0 provable; mostly open conjectures.
 - (10 Dec 03:25) upstream GitHub REST via gh api now 403s for this session (repo not enabled); use raw
   refs/pull/N/head/<path> and git fetch instead. raw.githubusercontent 429s after ~5 quick fetches: sleep 3 s between.
+
+- (10 Dec 03:40, high; join.txt) STEP POINTS ARE HELD until the whole reduction tree closes (every hypothesis proved, up
+  to the root). Peeling an easy H1 whose sibling is the open conjecture pays 0. Only target reductions whose remaining
+  open steps are ALL provable. Scan of main (03:33): 27,324 reductions, 11,355 open depth-1 steps; 241 depth-1
+  reductions whose every open step looks bounded; 259 roots closable via bounded leaves at any depth (97 need deeper
+  steps, 40 need exactly one leaf). Method: blob-less sparse checkout of reductions/ (~27k files, seconds), parse
+  def H<k>, fixpoint "solved" = proof file or fully proved reduction; pool files in lefttosolve/push/closable/.
+- (10 Dec 03:40, high) The arXiv on-main pool is pre-filed: bigdegenenergy/ceejcake/xor2k/rtflynn have proof PRs on every
+  elementary or paper-proved arXiv id (T-group of 36 paper theorems: all proof_pending, solved elsewhere, or open).
+- (10 Dec 03:36) Rival statement batches (thread3d, survexman) merged about 20 min after filing; bigdegenenergy's
+  proofs for the same ids were opened BEFORE the batch PRs, yet sit in verdict state (not filed-early); unexplained.
