@@ -1,0 +1,9 @@
+{
+  "id": "mo-361180",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "158923",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Pointers are determined slotwise by the evaluated map (indicator test vectors); explicit construction by choice; composition and identity slotwise. Overlap OK. Re-run the competitor title search before filing (rate-limited at staging)."
+}
