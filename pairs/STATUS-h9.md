@@ -89,3 +89,17 @@ proof. No pairs from this slice.
 - mo-365843 (#158170): new graph theorem + sharpness family; feasibility 1.
 - mo-283979 (#160952): midpoint-rule error n/(2m) for expected largest piece; plausible (Lipschitz areas) but multi-hour Lean; feasibility 2.
 - mo-280443 (#155007): 972-line six-part exact counting identities (Nash-Williams-Tutte machinery); feasibility 1.
+
+## Task 6 (main 04:55, 44 onmain ids)
+- mo-198038: feasible (integral algebra + bathtub inequality) but desk 409 proof_pending (#241225, bigdegenenergy).
+- arxiv-2506.19675: desk 409 proof_pending (#240402).
+- mo-233369 (rows of standard transition matrices distinct): no MO answer, needs structure theory; lease taken+released.
+- mo-514729 (concavity of entropy of recursive law): research; lease taken+released.
+- mo-434723: parts 1-2 definitional, but strong completeness for the logic of R and its complement
+  needs a non-standard canonical model; multi-hour; feasibility 2.
+- Research-level / open (no attempt): mo-19974, mo-207565, arxiv-2411.06953, mo-330892, mo-395834,
+  arxiv-2401.00270, mse-470527, mse-403786, mo-21520, mo-331431, mse-3043380, mo-249259, mse-49627,
+  mo-94626, arxiv-2503.10504 (3 MOLS(10), famous open), arxiv-2303.02832, mse-4806891, mo-245398,
+  arxiv-2405.05677, mo-208042, mo-453662, mo-112458, mo-168099, mo-488197, mo-28098, mse-833507,
+  arxiv-2201.11763, mo-171428, mo-212566, arxiv-2007.00182, mo-450427, arxiv-2406.04139, mo-34669
+  (Gilbreath), mo-317190, mo-292221, mo-312642, mo-191526, mo-314508, mo-145084.
