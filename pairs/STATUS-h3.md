@@ -171,3 +171,22 @@ No proofs produced.
   lost when the session ends; rewrite from this description. A proof idea to test: per-row
   cut positions j_r = clamp(ceil(alpha*r+beta)-1), with the sum of the partial sums F(r, j_r)
   required to equal 2^m - m - 1; look for a 2-adic obstruction.
+
+## arXiv batch2 (67 ids, on main, no proof), 03:30-04:00 UTC
+Read every statement. Most are open research conjectures (asymptotics, existence for all d,
+analytic number theory, geometry). Flagged and checked:
+- arxiv-2504.09429: PROVABLE as written (Lucas theorem gives parts 1-3; part 4 is a degree count
+  using p | C(2n,n) for p <= 2n < 2p). But the desk says proof_pending (rival #241888,
+  bigdegenenergy; also #115872). Skip.
+- arxiv-2312.15656: false as printed (the paper's discrete Gronwall lemma drops the factor tau on
+  sum beta). Counterexample: tau = 2, y = (0, 2, 0, ...), alpha = 0, beta = (1, 0, ...). This is a
+  paper-typo / formalization-gap disproof, NOT built: the desk says reported_solved_elsewhere,
+  and rival PRs #240398, #125611 and #123429 are open. For the user's decision only.
+- arxiv-1906.05798 (no odd strong alpha number): took and released a lease. No odd counterexample
+  for n <= 2*10^7 (C sieve), but the statement implies there is no odd perfect number
+  (sigma(n) = 2n with omega >= 2 would be a counterexample), so it is open. Skip.
+- arxiv-2012.06160 (rational points of the complete homogeneous curve for odd d >= 9): open beyond
+  d = 5, 7. Skip.
+- arxiv-2410.17379 (2-circulant ETFs for all d): open beyond d <= 165. Skip.
+- Trivially-true-as-formalized: none spotted.
+No proofs produced; no leases held.
