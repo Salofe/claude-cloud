@@ -37,8 +37,14 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   user OK or a rival fix PR). In blob-less clones never `git cat-file -e rev:path` (lazy blob fetch, minutes per call):
   use `git ls-tree` / raw.githubusercontent.com. Never pkill -f a pattern that appears in a Monitor command.
 - Proof-pending verdict queue was >8 h on 10 Dec (Fable session); its catalog triage found 0 of 547 ids feasible.
-- Physics pool (68 problems, /api/physics, no results from anyone on 10 Dec): open problems with a Lean or certified-bound
-  contract; statement PR first, then proof, title "Physics result: <id>". We solved monostable-simplex-9 there (moonshots/).
+- Physics pool (68 problems, /api/physics; ~411 open "Physics result" PRs, none merged, no physics/ dir on main 10 Dec):
+  Lean or certified-bound contract; statement PR first, then proof, title "Physics result: <id>". Fable proved
+  monostable-simplex-9 (moonshots/) but jsk1004ha's Lean disproof PR #231499 and 5 rival statements were filed first: not
+  filed. Search titles for the id before any physics work; points for physics are unconfirmed.
+- LIVE POOL (10 Dec 02:00): rival statement-only PRs (single "Statement: <id>" and [batch] rows without a proof). Reviewers
+  merged 66 statements + 48 batches in 12 h, ~5-8 h after filing; the first proof filed after the merge scores. Prebuild
+  proofs against the rival statement (pull/N/head), stage pairs/<id>/meta.json with statement_pr; collect.sh enrolls them
+  in stmt_waits.txt and stmt_watch.sh files at the merge (~40 s). Pool list: lefttosolve/push/snipe_assign.json.
 - Updated checker: oma-check uses upstream's new tools/lint.py with fresh data/{catalog,extra,extra2,extra3}.json; push kit in
   scratchpad push/ (collect.sh, file_batch.sh); helper sessions push pairs to claude/oma-pairs-h<k> in this repo.
 
