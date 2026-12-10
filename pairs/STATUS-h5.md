@@ -140,7 +140,7 @@ All 21 reductions skipped: each open step is the open core of its problem, not a
   (random graph construction): research-level.
 No leases held; nothing staged.
 
-## Counterexample hunt, oe31-oe40 (10 Dec ~04:40-05:30 UTC)
+## Counterexample hunt, oe31-oe40 (10 Dec ~03:20-03:42 UTC)
 Picked three Sun representation conjectures with sparse quartic/cubic terms, whose exceptional
 "a(n) = 1" lists end at a small n. Exact counts were computed by FFT convolution of indicator
 arrays (script pairs/h5_fft_hunt.py, nice 15, about 1 core). Each run reproduces the entry's listed
