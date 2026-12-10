@@ -71,3 +71,15 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
 - oeis-a064709 (no 9 consecutive integers each with exactly 2 distinct prime factors): this is the Eggleton-MacDougall
   conjecture itself (their theorem only excludes runs of 10+), so the S-unit reduction is exactly what they could
   not finish. Dropped without a deep attempt.
+
+## arXiv batch6 lines 1..34 (03:30 UTC machine clock)
+- Provable as written: arxiv-1809.06110 (3x3 traceless symmetric Q, quadrupole lemma; pure linear algebra:
+  off-diagonals vanish, 17q11 = 2q22 = 2q33 = c, then the trace forces c = 0). Desk: already_solved (open PR #239061).
+  Skipped.
+- Desk-blocked: arxiv-1908.11300 already_solved; arxiv-2010.14754 proof_pending #239722.
+- The paper's own conjecture, i.e. open: arxiv-2311.15334 (Linek's conjecture on i(T)), arxiv-1807.00908 (7x+-1
+  Collatz variant), arxiv-2310.07964 (Erdos-Szemeredi sum-product), arxiv-2103.10004 / arxiv-2108.13277 (Levi-Hadwiger
+  covering), arxiv-2111.13688 (lonely runner time).
+- Remaining ids are deep theorems from the papers (PDE, operator theory, cluster algebras, Oberwolfach, number fields,
+  bootstrap percolation, Turan asymptotics, central configurations), far beyond 3 h of Lean.
+- Formalization-gap / trivially-true-as-formalized: none spotted in a statement-level read.
