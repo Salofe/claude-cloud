@@ -1,0 +1,1 @@
+{"id":"mo-272593","kind":"open","statement_pr":170104,"lease":"none (statement not on main yet)","statement_on_main":false,"polarity":"proof","verdict_proof":"accepted (local check.sh, axioms propext/Classical.choice/Quot.sound)","notes":"Direct algebra: minors vanish in quotient, rank-one charts from pivot, lower-triangular Jacobian det -(qs)^3."}
