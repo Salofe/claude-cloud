@@ -1,0 +1,9 @@
+{
+ "id": "mo-218258",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "151150",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Witnesses: cube Q3 (layers 1,3,3,1) and the Wagner graph (layers 1,3,4); exact edist tables via edist_eq_two_iff / two_lt_edist_iff; check.sh accepted against the #151150 statement. No rival proof PR found."
+}
