@@ -103,3 +103,10 @@ proof. No pairs from this slice.
   arxiv-2405.05677, mo-208042, mo-453662, mo-112458, mo-168099, mo-488197, mo-28098, mse-833507,
   arxiv-2201.11763, mo-171428, mo-212566, arxiv-2007.00182, mo-450427, arxiv-2406.04139, mo-34669
   (Gilbreath), mo-317190, mo-292221, mo-312642, mo-191526, mo-314508, mo-145084.
+
+## Task 7 (main 05:09 prebuild: #244318, #244356)
+- arxiv-2109.05647, arxiv-2503.13815, mo-72130, mo-485951: rival proofs already pending against the unmerged statements (desk 409; mo-485951 #244329/#244424).
+- oeis-a364368: desk says reported_solved_elsewhere.
+- mo-414365: needs Stirling on Re=1/2 + |zeta|^{2k} mean values; feasibility 1; lease released.
+- mo-191347: full characterization of Z(C(x)) = <x> in S_n and A_n; multi-hour; feasibility 2; lease released.
+- oeis-a349044: disproof needs star-chain lower bound for N with M = 2^38; feasibility 1; lease released.
