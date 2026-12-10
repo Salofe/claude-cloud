@@ -1,9 +1,9 @@
 # Validation of gen10/policy.py.  usage: nice -n 15 python3 -I validate.py [ntrials] > validation.txt
 # (a) k = 2..6 against a plain brute force, k = 7, 8, 9 none;  (b) planted states (STD and DEF) + mutation tests;
 # (c) guided run along the known 12-part unitary perfect number;  (d) k = 10: zero survivors.
-import sys, random, time
+import sys, os, random, time
 from math import gcd, prod
-sys.path.insert(0, sys.path[0] if sys.path and sys.path[0] else '.')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import policy
 
 def is_pp(q):
