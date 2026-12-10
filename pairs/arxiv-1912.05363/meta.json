@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-1912.05363",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "149418",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Two linear_combination steps from the hypotheses plus ring; check.sh accepted against the #149418 statement. HomelessNoodles PR #167575 for this id is closed."
+}
