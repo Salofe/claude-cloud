@@ -1,0 +1,12 @@
+{
+  "id": "mo-316933",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": 131408,
+  "statement_on_main": false,
+  "polarity": "proof",
+  "lease": "none (statement not on main yet)",
+  "verdict_proof": "accepted (official tools/check.sh with the rival statement from pull/131408/head, byte-identical copy in rival_statement.lean; kernel accepted; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 45,
+  "file_when": "ONLY after statements/mo-316933.lean merges (earlier = filed-early rejection). Single-file PR titled mo-316933. Re-check if the merged statement differs from rival_statement.lean.",
+  "notes": "Kernel-of-linear-map argument: phi onto C gives codim 2; phi(e*g) = e(z) phi(g) with e(z) covering C gives maximality. Statement author fabiengrilleau."
+}
