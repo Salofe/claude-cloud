@@ -56,3 +56,11 @@ Checked 10 Dec 00:40 UTC.
 * Formalization-quirk disproof (NOT filed, needs the user's approval): mo-444233 is false at a = q = 1
   (and a = 1, q = 2): |2u| < q and |2v| < a force u = v = 0, so a*u + q*v = 0 != 1. It already has open PRs
   (#121346 and later).
+
+## Update 02:10 UTC: desk-filtered pass
+* Desk (problem=<id>) on 20 elementary-looking ids with open PRs: 11 proof_pending, 2 reported_solved_elsewhere,
+  7 too_many_leases (the account-wide limit of 10 leases is used up by other helpers, so the desk cannot screen
+  them). For those 7 I checked the rival proofs directly: mo-247354 #193917, mo-376929 #192549, mo-89880 #184506
+  and mo-165093 #154861 all pass our checker. mo-198749 (no alternating quotient of (2,3,7;10) up to degree
+  126) and mo-253180 (independent sets of size k in groups of order O(k^2)) have dead rival PRs but are
+  research-level.
