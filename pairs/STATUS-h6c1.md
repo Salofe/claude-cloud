@@ -117,3 +117,6 @@ Desk: 65 free, 2 proof_pending, 3 solved elsewhere (oe_desk.txt in scratchpad).
 - arxiv-2601.17314 (equivariant inverse Z-polynomials, Gao-Li-Xie Conjecture 1.4): research.
 - mo-454454 (word length for m-transitive permutation sets), mo-509392 (domino paths): research (seen in slice 1).
 - mo-516909 (a prime with 3^(p-1) = 1 mod p^3): neither known Mirimanoff prime (11, 1006003) works; open search problem.
+- 05:25 hunt ids: mo-19486 proof_pending (#241483). mo-19944 (symmetric unshellable triangulation of a tetrahedron):
+  existential; known unshellable balls (Rudin) need about 40 tetrahedra, and verifying IsTriangulation over the reals is far
+  past 30 min; lease released (too_hard). Not a counterexample-hunt target.
