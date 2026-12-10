@@ -11,24 +11,18 @@ def chunks(part_text):
     lines = part_text.split('\n')
     s = next(i for i, l in enumerate(lines) if l.startswith('namespace '))
     e = max(i for i, l in enumerate(lines) if l.startswith('end '))
-    body = lines[s + 1:e]
-    out, cur, pending_doc = [], [], False
-    for l in body:
-        top = l and not l[0].isspace()
-        if top and (l.startswith('/-') or DECL.match(l) or l.startswith('open ') or l.startswith('@[')):
-            if not pending_doc and cur:
-                out.append(cur); cur = []
-            pending_doc = l.startswith('/--') or (l.startswith('@[') and not DECL.match(l))
-            if l.startswith('/--') and not l.rstrip().endswith('-/'):
-                pending_doc = True
-        elif top and pending_doc:
-            pending_doc = False
+    out, cur, glued = [], [], False
+    for l in lines[s + 1:e]:
+        top = bool(l) and not l[0].isspace()
+        prefix = top and (l.startswith('/--') or l.startswith('@[') or l.startswith('set_option'))
+        starter = top and (prefix or l.startswith('/-') or l.startswith('open ') or DECL.match(l))
+        if starter and not glued and cur:
+            out.append(cur); cur = []
+        if prefix:
+            glued = True
+        elif top and DECL.match(l):
+            glued = False
         cur.append(l)
-        if l.rstrip().endswith('-/'):
-            pass
-        m = DECL.match(l)
-        if m and top:
-            pending_doc = False
     if cur: out.append(cur)
     return out
 
@@ -49,7 +43,7 @@ def replace(text, tag, part_text):
     have = declared(head + tail)
     keep = [ch for ch in chunks(part_text) if (name_of(ch) is None or name_of(ch) not in have)]
     first = text[i:].split('\n', 1)[0]
-    block = '\n'.join('\n'.join(ch).rstrip('\n') for ch in keep).strip('\n')
+    block = '\n\n'.join('\n'.join(ch).strip('\n') for ch in keep).strip('\n')
     return head + first + '\n' + block + '\n' + tail
 
 pb, pc = open(sys.argv[1]).read(), open(sys.argv[2]).read()
