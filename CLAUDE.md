@@ -37,6 +37,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   user OK or a rival fix PR). In blob-less clones never `git cat-file -e rev:path` (lazy blob fetch, minutes per call):
   use `git ls-tree` / raw.githubusercontent.com. Never pkill -f a pattern that appears in a Monitor command.
 - Proof-pending verdict queue was >8 h on 10 Dec (Fable session); its catalog triage found 0 of 547 ids feasible.
+- Physics pool (68 problems, /api/physics, no results from anyone on 10 Dec): open problems with a Lean or certified-bound
+  contract; statement PR first, then proof, title "Physics result: <id>". We solved monostable-simplex-9 there (moonshots/).
 - Updated checker: oma-check uses upstream's new tools/lint.py with fresh data/{catalog,extra,extra2,extra3}.json; push kit in
   scratchpad push/ (collect.sh, file_batch.sh); helper sessions push pairs to claude/oma-pairs-h<k> in this repo.
 
