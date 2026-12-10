@@ -1,0 +1,10 @@
+{
+  "id": "arxiv-1908.10766",
+  "statement_pr": 124969,
+  "statement_on_main": false,
+  "polarity": "proof",
+  "verdict_proof": "accepted (local tools/check.sh against the rival statement file from #124969; theorem OMA.solution; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: OK",
+  "minutes": 45,
+  "early_rivals": ["#125280 ignaciobernardo 2026-11-29T23:35Z (proof filed before the statement is on main)"],
+  "notes": "Change of variables (lintegral_abs_det_fderiv_eq_addHaar_image) with an explicit derivative sqrt(g) I + K x x^T whose determinant is 1; injectivity via norms; U open and disjoint from the open disc lies outside the closed disc."
+}

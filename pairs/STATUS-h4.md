@@ -74,3 +74,11 @@ No leases held.
 - oeis-a099119: SKIP, feas 1. IsGreatest for 20 offsets d needs S(k) != S(k-d) for ALL k beyond the estimate (finiteness of Kempner coincidences); only verified numerically (the OEIS says tested to 1e8).
 - mo-381751: SKIP, feas 1. Needs an explicit COMPUTABLE f equal to the exact minimum grid size for every n, with a correctness proof involving faces, colorings and areas. Collinear sets are trivially good (no transverse crossing), so f(n) <= n-1 and the polynomial bound is easy, but the exact minimum and the Computable proof are out of reach.
 - mo-515042: SKIP, feas 0. Zariski density of infinite torsion subsets of simple p-divisible formal groups: research (Lang-type statement), no Mathlib theory.
+## Prebuild list (old open statement PRs), 04:45 UTC
+- arxiv-1908.10766 (#124969): STAGED proof, accepted, feas 9. Early rival #125280 (the author's own proof, filed before the statement merged).
+- oeis-a104772 (#161840): SKIP. The rival statement FAILS upstream lint ("must contain exactly one theorem main : ...": binders before the colon), so it cannot merge as is. Provable if fixed (decode(encode n) = n under Goldbach is elementary).
+- oeis-a103990 (#102323): SKIP, feas 2. A closed form for an intricate rational recursion over all n (OEIS conjecture).
+- mse-1463216 (#112119): SKIP, feas 2. Theta(sqrt n) bounds for an optimal-stopping card game value.
+- oeis-a252838 (#128097): SKIP, feas 1. Even assuming the A252837 conjecture, it needs the theorem that primes appear in increasing order in the Yellowstone permutation.
+- mo-432716 (#159018): SKIP, feas 2. Existence of a maximum for a sup/inf rod-placement game value (compactness and continuity of measures).
+- mo-452736 (#110624), mo-267920 (#156912): PR head ref not found (closed or deleted). mo-463096 (#114473), mo-246819 (#147097), arxiv-2505.21477 (#149668): no statements/<id>.lean in the PR (only data/statements.json edits).
