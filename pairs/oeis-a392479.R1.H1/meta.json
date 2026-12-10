@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a392479.R1.H1",
+ "lease": "3b2ef0ec-b41c-4883-91f0-0ccd49084807",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh)",
+ "minutes": 10,
+ "notes": "STEP proof: file as proofs/oeis-a392479.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main; desk lease held (no pending proof). Old rival PRs #128794/#128791 are open but desk reports no pending proof."
+}
