@@ -50,3 +50,6 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
   slice3 steps dropped per main (step points held until the tree closes). Helpers h6c1..3 on shares 1..3.
 - 04:55 oe62 hunt (h6): no hits; margins all growing (details in scratch hunt/oe62_results.txt, summary: a215642 min #D 1 at p=42337
   then grows; a219252 family only 77 fails to 9.9e7; a223174 family only 25,49 fail to 9.9e7; a211200 next record needs n~1e12).
+- 05:10 oe61 hunt (h6): one genuine HIT, oeis-a173419 (p = 3359 reachable in 7 ops, 3358 needs 8; also 4909, 83537;
+  82 bad primes < 1e8 at depth 8), but two rival OMA.disproof PRs already exist (#131380 DavidZag 30 Nov, #242528
+  bigdegenenergy, desk proof_pending): not built. Other oe61 margins in scratch hunt/oe61w (none thin enough).
