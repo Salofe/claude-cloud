@@ -1,5 +1,9 @@
 # No monostable simplex in dimension 9 (10 Dec 2026, prize session)
 
+PRIORITY NOTE (10 Dec 02:05 UTC): this is an INDEPENDENT REDISCOVERY, not a first. Rivals had filed the same answer
+on the site before us: statement PRs from 8 Dec (udk13 #225762) and a Lean disproof by jsk1004ha (#231499, 9 Dec).
+We did not file. Lean parts B and C were stopped unfinished; part A is proved.
+
 Status: computer-assisted proof complete in exact arithmetic (Python, integers only). Lean formalization in
 progress (lean/). Site target: physics problem `monostable-homogeneous-simplex-dimension-nine` (posed by
 Dawson 1985; open case left by Dawson and Finbow, Monostatic simplexes III, 2001: none for d <= 8, some for

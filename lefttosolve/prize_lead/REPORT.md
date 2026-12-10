@@ -909,3 +909,15 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   already compiles) and two skeptical reviewers (independent exact verification; direct numerical search for a
   counterexample calibrated on d = 8 and d = 10; literature check).
 - Still running in parallel: the ten-part unitary perfect certificate (lefttosolve/moonshots/upn-classification/gen10/).
+
+### 02:05 UTC 10 Dec: CORRECTION. The simplex result and the ten-factor result were already done by rivals
+
+- The main session checked GitHub before filing: the monostable-simplex problem already had statement PRs from 8 Dec
+  and a rival Lean disproof (#231499, jsk1004ha, 9 Dec 02:48 UTC). Our proof (10 Dec ~01:35 UTC) is correct as far as
+  checked but it is an independent rediscovery, a day late. Nothing was filed; Lean parts B and C and both reviewers
+  were stopped. Kept: notes, certificates, Lean part A (proved), interface and assembly.
+- The physics pool is not untouched: 411 "Physics result" PRs on 65 of 68 ids. The physics triage was stopped.
+- The ten-factor unitary perfect case is already proved on upstream main (and the twelve-factor classification);
+  the ten-part design and build were stopped. Their drafts stay in moonshots/upn-classification/gen10/.
+- My error: I trusted /api/physics (`results: []`) and the literature, and did not search upstream PRs and upstream
+  main for the claims. Rule added to CLAUDE.md and LEARNINGS.
