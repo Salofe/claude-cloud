@@ -80,3 +80,15 @@ negative for all patterns with 10 nodes (largest t* = -6.84e-4, for the root wit
   LDL identity for the integer matrix of 2 q_y + mu (sum x)^2 gives positivity.
 - The site wants physics/statements/<id>.lean reviewed first, then physics/proofs/<id>.lean (PR title
   "Physics result: monostable-homogeneous-simplex-dimension-nine"; one file per PR; 500 kB limit).
+
+## Rival status (checked 10 Dec 02:35 UTC)
+
+- Validity check only (file compiled with our checkout, content not read): the rival disproof PR #231499 (jsk1004ha)
+  compiles without errors in 1419 s and its final theorem depends only on propext, Classical.choice, Quot.sound. It
+  is a VALID disproof of the statement of PR #226041 (stability defined by the Gram inequality on auxiliary
+  barycentric gradients).
+- Four other statement PRs use the geometric definition (#225762 udk13, the earliest, stated as a negation; #227407;
+  #235781; #238900). No proof PR targets them. lean/rival/proof-<PR>.lean holds our proof adapted to each of the five
+  statements (parts B and C to be pasted in with lean/rival/assemble.py).
+- Filing rule agreed with the main session: if #226041 is the statement that merges, do NOT file (a valid rival proof
+  exists). If one of the geometric statements merges, file the matching proof-<PR>.lean at once.
