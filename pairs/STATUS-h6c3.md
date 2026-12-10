@@ -175,3 +175,4 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
   no n < 4000 has concatenation(n) = 6 mod 7 and prime (BPSW). Any prime counterexample would have > 2400 digits, beyond
   a kernel-checkable primality proof. Not provable either (heuristically false). Nothing staged.
 - 05:40 mo-415664: desk 409 proof_pending (PR #243339 since 02:38). Skipped, no lease.
+- 06:05 mo-428026 (#244659 meat-daemon-404): proof built (compiles; Hankel determinant via binomial transform), staged as a backup. Official lint rejects the id as an unknown problem (site API not_found), so the statement PR probably cannot merge.
