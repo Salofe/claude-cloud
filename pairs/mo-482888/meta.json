@@ -1,0 +1,9 @@
+{
+  "id": "mo-482888",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "164135",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Explicit 9x9 modified Sylvester matrix plus sparse determinant expansion; check takes about 3 minutes (lean=172 s). Overlap OK. Re-run the competitor title search before filing (it was rate-limited at staging)."
+}
