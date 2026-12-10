@@ -367,3 +367,26 @@ Triaged every statement text locally on main (no lease taken, to spare the share
 - arxiv-2509.22648: LR-coefficient log-concavity along rays, a universal statement. Research. Skip.
 - mo-185143 (a model of a weak set theory), mo-428659 (invariant subspaces of X_k): research. Skip.
 No leases held.
+
+## AndrewG179 slice (1 Dec statement-only PRs, statements NOT on main; main's 06:10 UTC assignment)
+All staged files passed official lint, check.sh (accepted; axioms <= propext, Classical.choice, Quot.sound)
+and overlap_check (OK). There are no rival proof PRs: each id's title search shows only the statement PR.
+Each proof PR must wait for its statement PR to merge, since one filed before that fails CI.
+- mo-429060 (#170756): PROOF staged. dual = primal topology (finite closed cover of each simplex).
+- mo-424346 (#170733): PROOF staged. Sierpinski-topos internal logic, all clauses.
+- mo-422308 (#170727): PROOF staged. FPDim 2+phi forces rank <= 3, and rank 3 cannot be non-simple.
+- mo-417259 (#170684), mo-414822 (#170678), mo-409925 (#170658): the PRs have no statement file
+  (empty diff). Skip.
+- mo-401917 (#170586): PROOF staged. Symbol-estimate equivalence (C' = sum C_i; T = e_i).
+- mo-394958 (#170568): PROOF staged. b = t (v u)^-1 in the central ker p.
+- mo-392511 (#170560): DISPROOF staged. Genuine counterexample, P_t with t = s i.
+- mo-389628 (#170557): strict 2-adjunction from iso pre/post-composition. Probably true; heavy Cat
+  engineering (see below).
+- mo-384866 (#170555): DISPROOF staged. Genuine: a(z) = z, sqrt monodromy -1. The Hodge hypothesis is vacuous.
+- mo-380203 (#170540): PROOF staged. Chevalley word/contract identity.
+- mo-379144 (#170539): PROOF staged. Weighted Euler trace.
+- mo-378576 (#170537): PROOF staged. Properness plus eps = 1/(1+x^2) forces f = 0, not orbit-Morse.
+- mo-283398 (#170535): PROOF staged. Blow-up charts via expand-2 factorization.
+- mo-375377 (#170527): PROOF staged. Note: an early rival #230182 (Volkopat) exists; main to check.
+- mo-364575 (#170488): PROOF staged. f = 0 witness: the lax Lan exists, no strong one.
+- mo-361175 (#170478): PROOF staged. Tensor-train contraction by induction.
