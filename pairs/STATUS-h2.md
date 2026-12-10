@@ -248,3 +248,12 @@ All skipped, nothing staged. Feasibility 0-1 each:
 - arxiv-2110.01055, mo-120452, mo-217529, mo-289073, mo-326169, mo-346563, mo-379199, mo-412200, mo-476554, mo-496290, mo-511383, oeis-a345267 (#184541):
   research-level (partition kernels, quantum groups, Artin-group reduced words needing word-problem proofs, invariant theory, free skew fields,
   convex kissing, group homology of SO(2,1), existence of a Lenz-Barlotti I.6 plane (open), Hopf integrals, Vandiver-type class numbers): 0-1.
+
+## SirMacke/momiji555 statement-only PRs (06:05 UTC; no desk calls; nothing staged)
+- mo-278649 (#235697): Poincare series of lattices in SL(2,R), left vs right nonvanishing. Research, feas 0.
+- mo-277013 (#235109; an older competing statement PR #185281 by deepqntm also exists): every permutation is the Nakayama permutation of a connected f.d. Hopf algebra. Research, feas 0.
+- oeis-a060699 (#228490): a Mills-type constant with exponent 1.221 giving primes for ALL n. Open, feas 0 (finite part checkable but the infinite part is not).
+- mo-120967 (#227793): representability of the fppf normal-closure sheaf. Research AG, feas 0.
+- mo-111088 (#227427): differentiability of the space-time Brownian exit functional at the center. True via interior regularity of the backward heat equation (n=0 trivially), but no Mathlib support, feas 1.
+- arxiv-2610.27967 (#220996): biradial Fourier restriction estimates iff region. Harmonic analysis research, feas 0.
+No rival proof PRs found for these ids.
