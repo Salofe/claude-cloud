@@ -1,0 +1,3 @@
+{"id": "mo-364575", "statement_pr": 170488, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (kernel; axioms propext, Classical.choice, Quot.sound); overlap OK",
+ "notes": "Built against statement PR #170488 (AndrewG179). Witness f = 0, G n = {n}, H 0 = univ and H m = empty otherwise: H is the lax Lan, not strong; no strong Lan since {1} is not inside K 0 = {0}. Proof PR must wait for the statement to merge."}
