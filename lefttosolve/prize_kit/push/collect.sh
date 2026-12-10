@@ -16,6 +16,7 @@ for h in 1 2 3 4 5 6 7 8 9 10 11 6c1 6c2 6c3 fable; do
     git -C $REC show "origin/$b:pairs/$id/statement.lean" > $PUSH/stage/$id/statement.lean 2>/dev/null || rm -f $PUSH/stage/$id/statement.lean
     git -C $REC show "origin/$b:pairs/$id/proof.lean" > $PUSH/stage/$id/proof.lean
     git -C $REC show "origin/$b:pairs/$id/meta.json" > $PUSH/stage/$id/meta.json 2>/dev/null
+    git -C $REC show "origin/$b:pairs/$id/rival_statement.lean" > $PUSH/stage/$id/rival_statement.lean 2>/dev/null || rm -f $PUSH/stage/$id/rival_statement.lean
     echo "h$h" > $PUSH/stage/$id/from
   done
 done
