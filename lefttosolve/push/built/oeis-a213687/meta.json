@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a213687",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "241202",
+ "polarity": "proof",
+ "check": "upstream lint of the rival statement ok; official lint ok + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 23 s; overlap_check OK",
+ "notes": "explicit Erdos-Straus decomposition identity for p = 3 + 4k + 7t + 8kt (field_simp, ring); statement by bigdegenenergy, filed 9 Dec 20:44 UTC; medium flag risk"
+}
