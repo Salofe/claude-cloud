@@ -3,15 +3,23 @@
 Work list: mse_free idx 55..109, then mo_free idx 599 down to 450.
 
 ## Proofs pushed (all accepted by the official check.sh locally; overlap check OK; see pairs/<id>/meta.json)
-Pivot: the statement pool in my range was research-level or already sniped, so I proved free finite-range
-reduction steps (R*.H1) whose reduction is on main and the desk reports no pending proof:
-mo-181683.R2.H1, oeis-a002091.R1.H1, oeis-a196934.R1.H1, oeis-a159803.R1.H1, oeis-a273302.R1.H1,
-oeis-a261308.R1.H1, oeis-a335225.R1.H1, oeis-a279027.R1.H1, oeis-a117054.R1.H1, oeis-a219157.R1.H1,
-oeis-a286971.R1.H1, oeis-a261598.R1.H1, mo-332255.R1.H1, oeis-a224908.R1.H1, oeis-a392479.R1.H1,
-OeisA197630.conjecture.R1.H1, oeis-a062518.R1.H1.
-Several have OLD open rival PRs with the same title (e.g. LordMike #106991/#103827/#111565/#114287/#121345,
-julianibarz #140963, adammcarter #228349, AlexZander-666 #185436, muhuuh #128794) that the desk does not count as
-pending (rejected or stale); the desk granted us a lease for each.
+Pivot: the statement pool in my range was research-level or already sniped, so I proved free reduction
+steps (reduction on main, desk reports no pending proof, desk lease held):
+- finite-range certificates: mo-181683.R2.H1, oeis-a002091.R1.H1, oeis-a196934.R1.H1, oeis-a159803.R1.H1,
+  oeis-a273302.R1.H1, oeis-a261308.R1.H1, oeis-a335225.R1.H1, oeis-a279027.R1.H1, oeis-a117054.R1.H1,
+  oeis-a219157.R1.H1, oeis-a286971.R1.H1, oeis-a261598.R1.H1, mo-332255.R1.H1, oeis-a224908.R1.H1,
+  oeis-a392479.R1.H1, OeisA197630.conjecture.R1.H1, oeis-a062518.R1.H1, oeis-a394258.R1.H2,
+  oeis-a241658.R1.H1, oeis-a268913.R1.H1
+- with a kernel-verified table `Nat.nth Nat.Prime i = PL[i]` (walk with trial division / divisors):
+  oeis-a236541.R1.H1, oeis-a237253.R1.H1, oeis-a236138.R1.H1 (and oeis-a242277.R1.H1 if pushed)
+- real lemmas: OeisA197630.conjecture.R2.H1 (Lerch's formula), OeisA197630.conjecture.R2.H2,
+  oeis-a108897.R1.H2 (Gauss lemma + discriminants), Erdos396...R1.H2.R3.H1 (1 pt, p-adic peeling)
+- probably worthless (root already proved on main): oeis-a303120.R1.H1, oeis-a303120.R1.H2
+- raced: oeis-a227456.R1.H1 (rival PR #244795 by sashaMSU appeared minutes before ours)
+Several have OLD open rival PRs with the same title (LordMike, julianibarz, adammcarter, AlexZander-666,
+muhuuh, shingokmg, Briggs599, AaronChapman...) that the desk does not count as pending; desk granted leases.
+Lesson: check the ROOT's /api/problems solution before working a step (eltociear files reductions of
+already-solved roots, e.g. a303120, a088884).
 
 ## Unprovable steps (false as stated) -- NOT submitted
 - oeis-a084562.R1.H1: false at n = 0 (0 is even, numPartitions 0 = 0 <= 2, but 0 is not in the listed set).
@@ -55,6 +63,3 @@ mo-448408, mo-460494, mo-469786, mo-63626, mo-74632.
   mo-196609 (Prop 3 open; c>3ab case).
 - Remaining mse/mo ids in range: open conjectures or need theory Mathlib lacks (see triage).
 
-## Started but not finished
-- oeis-a227456.R1.H1 (19 pts, free): witnesses exist (exact DP for n <= 17) but my Hamiltonian-path heuristic fails
-  from n = 17 on; needs a better search (C DP works to n ~ 25) before the Lean certificate (Equiv.ofBijective).
