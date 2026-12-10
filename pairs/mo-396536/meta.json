@@ -1,0 +1,1 @@
+{"id": "mo-396536", "kind": "proof", "statement_pr": 168339, "statement_author": "AndrewG179", "check": "accepted (check.sh)", "overlap": "OK", "notes": "Scaling: u = const l gives l*||x||_p <= C*l^p for all l>0; impossible for p>1 (explicit l = (a/2C)^(1/(p-1)))."}
