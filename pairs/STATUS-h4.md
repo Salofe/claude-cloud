@@ -83,3 +83,12 @@ No leases held.
 - mo-432716 (#159018): SKIP, feas 2. Existence of a maximum for a sup/inf rod-placement game value (compactness and continuity of measures).
 - mo-452736 (#110624), mo-267920 (#156912): PR head ref not found (closed or deleted). mo-463096 (#114473), mo-246819 (#147097), arxiv-2505.21477 (#149668): no statements/<id>.lean in the PR (only data/statements.json edits).
 - mo-360516: STAGED proof (onmain), accepted; lease c1cdbe19 held for the filer.
+## 44-id onmain pool (05:00-05:50 UTC)
+Desk 409: mo-338015, mo-25118, mo-82608, mse-5042058, arxiv-2406.16647 (reported_solved_elsewhere); mo-510247, mo-70610 (proof_pending); arxiv-2303.05723 (statement_under_review).
+STAGED: mo-360516 (lease c1cdbe19 held for the filer).
+Skipped after reading (no lease held; all released at once):
+- mo-514297: open (x^4+3y^4=z^4+t^4 positive; MO answers report searches with none; my search to 1e4 found none).
+- mse-3897185: open as stated (no prime (n-1)^n+n to 1500 here, the post's comment says none to 15000; no general proof).
+- mo-432432, mo-13444, mo-111422, mse-2045783 (Giuga), mo-476578 (Sun), mo-395035, mo-188826: open number theory.
+- mo-346877 (norm-attaining operators into l2^2 dense), mo-320069 (half-transitive polytope), mo-330321, mo-209894, mo-316921, mo-319944, mo-290274, mo-184814, mo-336983, mo-506044, mo-510614, mo-511411, mo-256498, mo-315225, mo-373348, mo-403370, mo-500675, mo-503733: research-level or missing Mathlib theory.
+- arxiv-1809.10355, arxiv-2004.08528, arxiv-2110.02175, arxiv-2312.08911, arxiv-2605.04792, arxiv-2608.16086, arxiv-2609.06822, arxiv-2611.29726: the papers' open conjectures.
