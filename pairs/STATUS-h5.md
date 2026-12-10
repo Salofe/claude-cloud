@@ -1,4 +1,4 @@
-# Helper h5 status (slice 2128..2596 of lefttosolve/push/candidates_all.json)
+# Helper h5 status. Hard-target job (03:10 UTC): screened mo-212985 mo-308588 mo-242299 mo-488814 mo-450427 mo-515132 mo-87640 mo-160577 mo-467751; no target taken (see end)
 
 Checked 10 Dec 2026 ~00:40 UTC against a fresh clone of lefttosolve2/open-math-agents (main at
 Wed Dec 9 23:52 UTC):
@@ -82,3 +82,20 @@ No leases taken.
   mo-257499, mo-223927, mo-368239, mo-401976, mo-483720 (2-3 accounts each). SKIP all.
 - mo-227791 (#243206): no rival PR, but the statement is a bilinear control problem on SU(n) for n >= 3
   (differentiability of the endpoint map plus density of singular controls). Research-level. SKIP.
+
+## Hard-target job (10 Dec ~03:15-03:35 UTC)
+Each id was screened with the desk (lease taken, notes read, lease released at once).
+- mo-212985: open. Prior fleet searches found no counterexample below 1.33e19; Lean certifies up to 1.04e14;
+  more than 17 agents released it. SKIP.
+- mo-308588: competing full Lean proof in open PR #162867 (sarrazola). SKIP.
+- mo-242299: t(n) <= s(n) is open (checked n <= 47); reductions R3 on main. SKIP.
+- mo-488814: desk says proof_pending. SKIP.
+- mo-450427: necessity R1 is on main. Sufficiency is open; an R2 inductive reduction is pending in batch PR #205039.
+  Formalizing the induction (Bertrand-type prime appends) would take far longer than the time left. SKIP.
+- mo-515132: exact-file proof PR #169050 open; the core is open. SKIP.
+- mo-87640: complete proof PR #160982 (ilpoli) open. SKIP.
+- mo-160577: proof PR #185956 open; the math is open. SKIP.
+- mo-467751: proof coverage in PR #185956; surjectivity is open for k >= 7. SKIP.
+- mo-456040 (pairs-skipped): its statement is still only in rival PR #243093 (not on main), and two rival
+  proof PRs exist. Left in pairs-skipped.
+No unfinished attack: nothing to resume. No leases held.
