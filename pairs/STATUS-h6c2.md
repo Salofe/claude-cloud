@@ -111,3 +111,9 @@
 - arxiv-2509.13432 (Faber Problem 6.6): every connected Cayley digraph of out-degree 2 on groups of order 3..12 (cyclic, dihedral, C2^k, C2xC4, C3xC3, Q8, A4, C2xC6) has a 1-factorization with a sharply transitive word set containing [], [0], [1]. Non-Cayley vertex-transitive digraphs not covered. No counterexample; lease released.
 - a187785 deep run finished: no exception in [3e9, 3e10] (clean to 3e10 overall beyond 76106).
 - a392775 deep run finished: m(c,n) prime for all n <= 8000 (n >= |c|), c in {+-3,+-5,+-11,+-13,+-19}.
+
+## Old rival statement-only PRs, sub-window 2026-12-02 12:00-17:59 UTC
+- Open PRs listed: 477 (12 half-hour slices). Single-id titles, allowed authors, not excluded: 127 candidates.
+- Statement-only test (statements/ID.lean 200 in PR head, proofs/ID.lean 404, not on main): 1 (mo-352189, PR #184804, aysms).
+- mo-352189: exhaustion of a smooth manifold by open n-cells implies diffeomorphic to R^n, all n (n = 4 open; n != 4 needs h-cobordism-level theory). Rated 0. Not built.
+- Rated 7+: 0. Staged: 0.
