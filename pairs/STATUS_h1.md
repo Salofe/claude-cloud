@@ -274,3 +274,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - STAGED mo-488086 (rival PR #167893, proof): Coefficient formula for U_m of a Rankin-Cohen bracket: coeff_mk plus coeff_mul and sum manipulation. Check accepted.
 - STAGED mo-414384 (rival PR #165887, proof): Soundness of PK for the valuation with all atoms false, so the empty sequent is underivable. Check accepted. Competing statement PR #227323 exists (see alt if present).
 - STAGED mo-353186 (rival PR #168099, proof): No dual for the comodule N ->0 Q: C of any finite tensor has image in finitely supported functions on a fixed finite set, so it cannot be the identity. Check accepted.
+- STAGED mo-125266 (rival PR #169648, proof): 2D curvature: bilinearity plus alternation give R(u,v) = area(u,v) R(e0,e1); skew symmetry gives pairing = transpose = -output; the Pfaffian values follow. Check accepted.
