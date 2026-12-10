@@ -109,3 +109,11 @@ Desk: 65 free, 2 proof_pending, 3 solved elsewhere (oe_desk.txt in scratchpad).
   * oeis-a395477 (no semiprime with 542 partitions): none for n <= 400000; counts near 542 only around n = 13k-30k.
   * oeis-a400690 (a later prime cluster with gaps <= 8 spanning > 111): no later cluster spans even 80 below 3e8.
   * oeis-a326381 is Goormaghtigh's conjecture (open); a338566/a338567 finite lists look true (gap-product argument).
+
+## Task 8 (main 04:55): 11 statements on main, desk-gated 04:50 UTC (all leases released at once)
+- arxiv-1901.03787: proof_pending (#240723).  mo-482126, mo-370686, arxiv-2209.12142, mo-437908: proof_pending.
+- arxiv-2502.04540 (cops and robbers on Cayley graphs, weak win): research.
+- arxiv-2507.12737 (Total Coloring Conjecture, planar max degree 6): open conjecture.
+- arxiv-2601.17314 (equivariant inverse Z-polynomials, Gao-Li-Xie Conjecture 1.4): research.
+- mo-454454 (word length for m-transitive permutation sets), mo-509392 (domino paths): research (seen in slice 1).
+- mo-516909 (a prime with 3^(p-1) = 1 mod p^3): neither known Mirimanoff prime (11, 1006003) works; open search problem.
