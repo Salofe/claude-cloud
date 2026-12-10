@@ -8,3 +8,13 @@
 - Plan: (1) finish a rival-PR scan of the 1,453 unproved OEIS statements that avoid primes/asymptotics and prove any
   free tractable one (proof-only: pairs/<id>/proof.lean, meta says statement_on_main); (2) else MathOverflow
   questions without a statement (data/extra3.json.gz, ~15k), taking MO ids with id % 6 == 5 to avoid other helpers.
+
+## Progress (01:30 UTC)
+- pairs/oeis-a121255: proof only (statement on main since 29 Nov). Accepted locally. Three older rival proof PRs
+  (#140331, #164686, #195174) are valid under our checker but have sat with state "sent" and no verdict for 5-10 days;
+  the desk does not list them as pending. File as a single-file PR (title oeis-a121255); it may still lose to them.
+- pairs/oeis-a121254: statement + proof (batch pair). Model copied with attribution from the merged a121255 statement.
+  Rival statement-only PR #192301 (camellia2026) defines a by the conjectured g.f. (circular).
+- Triage notes: nearly every easy unproved statement is pending, flagged (content/open_review.json) or reported
+  solved elsewhere; desk/next?problem=<id> is the reliable filter (proof_pending / statement_under_review).
+- MO 314229 (oblong tilings) attempt recorded in lefttosolve/moonshots/mo-314229-oblongs/.
