@@ -62,3 +62,12 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
 - Since 9 Dec 20:00: only #241085 mo-106971 (PL vs TOP homeomorphism groups) and #242137 wpc-weak-cosmic-censorship
   (GR). Both research-level; skipped.
 - Main: stage every file as pairs/<id>/proof.lean (disproofs too); skip rival PRs #243093, #243206, #243207 (assigned to h2-h5).
+
+## Main's harder targets (03:10 UTC)
+- oeis-a284815 (Alekseyev: a(n)=0 for n >= 15): I ran a residue-tree search over k mod lcm(2..j+1, 10^j) with digit
+  conditions for indices < j. It does NOT die out: surviving classes are 3000 at depth 15, 30000 at 16, 7.5e6 at 31.
+  There are no exact n-digit solutions for n = 15..31 (rerun /tmp/a284815.py to reproduce). So no finite certificate
+  exists of this shape; proving it for all n needs a new idea. Dropped.
+- oeis-a064709 (no 9 consecutive integers each with exactly 2 distinct prime factors): this is the Eggleton-MacDougall
+  conjecture itself (their theorem only excludes runs of 10+), so the S-unit reduction is exactly what they could
+  not finish. Dropped without a deep attempt.
