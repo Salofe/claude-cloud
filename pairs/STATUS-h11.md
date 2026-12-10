@@ -68,3 +68,38 @@ GitHub title search right before starting (and before pushing).
 - oeis-a347529 (#243556): proof staged (accepted).
 - mo-476796 (#243595): proof staged (accepted).
 - Pack 2 skipped: mo-204356 (part 1's truth unclear: with p=g, q=3g the Bohr set at alpha=1/g, tiny eps, N=4g has exactly 9 elements, so the stated gcd construction fails); mo-260524, mo-126478, arxiv-2502.19998, arxiv-2603.08378, arxiv-2606.03176, mo-390702, mo-419631, mo-159473, mo-384591, mo-509304, arxiv-2606.26440 (research-level or missing Mathlib theory).
+
+## Margin-guided counterexample hunt, OEIS batches oe41-oe50 (started 03:47 UTC 10 Dec)
+700 statements; about 70 are ∀n ∃-representation claims and about 30 have explicit thresholds. Most are Sun-style
+representation conjectures whose counts grow (no thin margin), so they were not hunted. Margins measured:
+- a394657 (Goldbach over the greedy 3-smooth-gap primes A393798): the sequence holds about 42% of the primes up to 2e6;
+  counts grow; no hunt.
+- a394752 (octal game .404, last P-position 286): G computed to n = 300,000 (50x the 6,000 check); zeros are only
+  0, 1, 2, 20, 28, 86, 286; max G = 256. No counterexample.
+- a375580 (x+y+z = n with xyz a cube, a(n) > 0 for n > 176): the minimum count per dyadic window grows
+  (2 at 2^8..2^11, 5 at 8e3..3.2e4, 13 at 6.4e4..1.28e5); no zero to 130,000. Margin grows.
+- a375286 (|sum_{k<=n} (-2)^Omega(k)| < n for n >= 3078): a(n)/n oscillates with period x4 (pole of
+  1/(1+2^(1-s)) on Re s = 1). Peak |a/n| per x4 block: .9757 .9805 .9854 .9816 .9788 .9778 .9776 .9781 (to 1.7e10).
+  The limit is about 0.978, a margin of 2.2%; the conjecture looks true. No hit to 1.7e10.
+- a376055 (den - num of a greedy Egyptian sum = 1 for n >= 15): exact to n = 19 (D has 3,457 digits). Structure: with
+  S = 1 - 1/D, the next numerator is r = k - (D mod k) and a stays 1 iff r | D^2. D carries every odd prime below k,
+  so this is generic. No hunt.
+- a384955 (digit multinomial = n only for 1, 1512): every digit multiset with d <= 17 digits was checked, so all
+  n < 1e17. No other hit.
+- a379505 (a(n) = 1 iff n = 2^k): sigma(n) must be odd (n = m^2 or 2m^2) and T0 = (sigma - 2n + 1)/2 >= 0.
+  All n = m^2, 2m^2 with m <= 2e7 and T0 <= 2e6 checked (3,885 cases): none with exactly one split.
+- a365740 (longest phi-nondecreasing subsequence, a(n)+2 < b(n) for n >= 31957): computed to n = 2.048e8; the minimum of
+  b-a-2 per doubling block grows (1, 15, 42, ..., 113,901). No hunt.
+- a394957 (Pascal-row sumset non-maximal iff the listed families): checked n < 1700 (hash mod 2^61-1). No mismatch.
+- a389860 (totient fibres of size 1/2/3 never have an integer mean): every fibre with k <= 4.5e7 checked (phi to 3e8):
+  no size-1 fibre; 2.63e6 size-2 fibres all have odd sums; 975k size-3 fibres all have sum not divisible by 3.
+- a380354 / a380414 / a380415 (nested totients become eventually constant): last exception is 186 / 1109 / 319, the
+  stated thresholds, up to n = 1e5 / 1e5 / 3e5. With primes the trajectories never merge, so the cost is O(n^2).
+- a395008 (spread records satisfy a(n) = 4 a(n-5) for n >= 13): all 52 records to 3e7 obey it.
+- a367857 (least base with (b+1)^n a palindrome is C(n, n/2)+1): no smaller base for n <= 60 with b <= 2e5 (complete for
+  n <= 20); a run for n <= 30 with b < 1.552e8 (complete for n <= 30) is going.
+- Not hunted (margin grows or open-problem type): a361469 (needs an odd multiperfect number), a377879, a383578 (Wilson
+  primes), a362527 (prime gaps < sqrt(2p), true far past 2^64), a386703 (probability ~3/q(n)), a399995, a352503-a352632,
+  a387790, a389523, a390730, a390762, a398551, a360930 (rep counts grow like sqrt(n)/log^2 n).
+- Dropped for runtime: a354255 / a355895 (A090252/A354790 parity). The naive simulation is O(n^2) because small
+  composites stay blocked; it reached 6e4 terms with no mismatch.
