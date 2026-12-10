@@ -223,3 +223,4 @@ PR #244267 is a [batch] PR whose head contains main's files: all 10 statements a
 Desk: mo-100261, mo-130128, mo-151399, mo-245482, mo-250798, mo-28098, mo-352357, mo-364689, mo-490288 = proof_pending (rival proofs filed).
 - mo-426149: free at desk, skip, feas 1: open model-theory question (unstable NSOP theory where invariant types are coheirs); no formalization shortcut found. Lease released.
 - mo-204613 (#124492): skip, feas 2-3. Needs the von Neumann lemma (combinatorial row/column transposition argument on arbitrary Young tableaux), multi-hour; rival proof PR #125032 (DanielZagaynov) is rejected but likely re-pushed at the merge.
+- mo-235288 (koganei batch #200593): skip, feas 1. Asymptotics of the volume ratio of n points sharing a unit ball as n->inf, uniformly over r(n)->inf, plus C(d)->0: research-level analysis. (The PR's other id, mo-453553, already has a proof on main.)
