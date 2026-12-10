@@ -75,3 +75,11 @@ Existence questions, searched and released (no witness found):
 Open conjectures leased and released at once: mo-123918, mo-476578, mo-316208, mo-507809, mo-336352,
 mo-337954, mo-151173. Desk said proof_pending for mo-438697, mo-94992, mo-28358, mo-33359, mo-233553,
 mo-202933, and statement_under_review for mo-369735.
+
+## mo_unformalized_answered.json slice idx 1000..1199 (main-session message 01:50 UTC)
+All 200 entries have easy_tags = 0. The list's 715 easy-tag entries are idx 0..714. This slice is
+algebraic geometry, homotopy and category theory, PDE, operator algebras, mathematical physics, and
+soft or reference requests. I read the titles and tags of all 200, plus the question and top answer for the
+three that looked most concrete: mo-349048 (wrapping three balls: only rough bounds), mo-176033
+(literature question), mo-293254 (Berger-sphere distance: the answer gives no formula). No faithful
+statement with a complete, Mathlib-formalizable proof. No desk leases taken (the cap is shared).
