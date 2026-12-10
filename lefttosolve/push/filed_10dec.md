@@ -72,3 +72,15 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 | #245425 | arxiv-1912.05363 | watcher 07:04 (statement #149418 merged 07:04:16; no rival) |
 | #245441 | mo-392985 | watcher 07:04, but the Action opened the PR at 07:06:06; bigdegenenergy #245423 at 07:04:20: lost |
 | #245436 | mo-355250 | own disproof of an open MO question (local weakly symmetric non-symmetric algebra), 2 reviews genuine, 07:05 |
+| #245461 | oeis-a235363.R1.H2.R2.H1 | autofile 07:08 |
+| #245462 | oeis-a235363.R1.H2.R2.H2 | autofile 07:08 |
+| #245470 | arxiv-1902.06560 | watcher 07:09 (statement #150737; Interne52105110 #245507 later) |
+| #245527 | mo-426463 | watcher 07:16 (statement #151001; bigdegenenergy #245532 later) |
+| #245528 | mo-129069 | watcher 07:16; bigdegenenergy #245522 earlier: lost |
+| #245529 | mo-316933 | watcher 07:16 (statement #131408; no fresh rival) |
+| #245530 | mo-381633 | watcher 07:16; bigdegenenergy #245521 earlier: lost |
+| #245535 | arxiv-2407.09881 | watcher 07:16; bigdegenenergy #245533 two numbers earlier: lost |
+| #245536 | mo-368287 | watcher 07:16 (statement #150733) |
+- 07:16 burst: 6 filings took +40 s (vs +6 s) because the 30-min oma-base refresh fetch ran inside the flock during
+  the burst; fixed 07:19 (refresh daily, timeout 20 s). Title gate also misread a GitHub secondary-rate-limit body as a
+  rival PR (mo-234889; desk showed a real rival #240693 anyway); fixed (keep only lines starting with #).

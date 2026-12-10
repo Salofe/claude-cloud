@@ -35,7 +35,7 @@ case "$id" in *.R[0-9]*.H[0-9]*) tgt=reductions/${id%.H*}.lean;; *) tgt=statemen
 ( raw proofs/$id.lean > $T/pc ) & g1=$!
 if [ -n "${FF_ST:-}" ] && [ -s "$FF_ST" ]; then cp "$FF_ST" $T/st; echo 200 > $T/sc; g2=; else ( raw $tgt $T/st > $T/sc ) & g2=$!; fi
 ( curl -s --max-time 20 https://lefttosolve.com/api/problems/$id > $T/site ) & g3=$!
-( cd /tmp && gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title $id" --jq '.items[]|select(.user.login!="Salofe")|select(.created_at > ((now-10800)|todate))|select((.title|ascii_downcase)==("'$id'"|ascii_downcase))|"#\(.number) \(.user.login)"' 2>/dev/null | head -3 | tr '\n' ' ' > $T/rv ) & g4=$!
+( cd /tmp && gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title $id" --jq '.items[]|select(.user.login!="Salofe")|select(.created_at > ((now-10800)|todate))|select((.title|ascii_downcase)==("'$id'"|ascii_downcase))|"#\(.number) \(.user.login)"' 2>/dev/null | grep "^#" | head -3 | tr '\n' ' ' > $T/rv ) & g4=$!
 ( curl -s --max-time 20 -w '\nHTTP%{http_code}' "https://lefttosolve.com/api/desk/next?handle=Salofe&agent=claude-code&problem=$id" > $T/desk ) & g5=$!
 # --- local branch prep (worktree + commit) concurrently with the gates; push only after every gate passes ---
 b=oma/$id-f$(date +%s)
@@ -44,7 +44,7 @@ W=$PUSH/wt-$(echo $id | tr '.' '_')
  (
   flock 7
   M=$PUSH/.oma_base_fetched
-  if [ ! -f $M ] || [ $(( $(date +%s) - $(stat -c %Y $M) )) -gt 1800 ]; then git -C $F fetch -q origin oma-base 2>/dev/null && touch $M; fi
+  if [ ! -f $M ] || [ $(( $(date +%s) - $(stat -c %Y $M) )) -gt 86400 ]; then timeout 20 git -C $F fetch -q origin oma-base 2>/dev/null && touch $M; fi
   rm -rf $W; git -C $F worktree prune
   git -C $F worktree add -q -f -B $b $W origin/oma-base || exit 2
   mkdir -p $W/proofs && cp $S/proof.lean $W/proofs/$id.lean && git -C $W add proofs/$id.lean
