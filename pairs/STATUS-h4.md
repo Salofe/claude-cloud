@@ -8,3 +8,17 @@
 - mo-7097 (#224268): PUSHED pairs/mo-7097 (DISPROOF, accepted locally). Genuine counterexample: D3 with rotation subgroup.
 - oeis-a176898 (#187826): SKIP, Sun's congruence for all primes p > 3: open, infeasible.
 DONE (h4 list finished 02:45 UTC); now working on key h6 from its end backwards.
+## h6 list, from the end (rival statements in #225914 and #228955; all 12 pass lint)
+- mo-386516: SKIP, needs atomless complete Boolean algebras with a rigid complete embedding (research construction).
+- mo-381139: SKIP, needs Topology.CWComplex structures and non-CW covering spaces (no Mathlib support).
+- mo-181336: SKIP, zig-zag product expander iteration with an eigenvalue limit (research).
+- mo-178695: SKIP, C*-correspondences / Hilbert modules (no Mathlib support).
+- mo-166286: SKIP, monogenity search in number fields (Algebra.adjoin over rings of integers; deep).
+- mo-160695: SKIP, point counts of Fermat-type mapping spaces over finite fields (deep).
+- mo-154533: SKIP, Mellin-Barnes inversion limit (analytic, deep).
+- mo-151590: SKIP, hypercovers of schemes (no Mathlib support).
+- mo-431089: SKIP, Tricomi U twisted convolution on L^2 (deep analysis).
+- mo-425441: SKIP, BV harmonic-analysis estimate (deep).
+- mo-418244: SKIP, decomposability of dense-tail injective rays in the plane (continuum theory; no complete proof at hand).
+- mo-370703: SKIP, recursive-closure permutation groups (research).
+h6 list exhausted from the end: nothing provable in the time budget. Need more ids.
