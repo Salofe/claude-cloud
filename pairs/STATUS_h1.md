@@ -262,3 +262,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - STAGED mo-360554 (rival PR #110898): Poisson scan measure decomposition, check accepted; only open PR with this title.
 - STAGED mo-106359 (rival PR #108965): finite Legendre-sum/class-number table, check accepted; only open PR with this title.
 - STAGED mo-307106 (rival PR #108664): Jarlskog invariant symmetries, check accepted. Competing statement-only PR #226268 (Volkopat): adapt if that merges instead.
+- STAGED mo-452736 (rival PR #110571): divided-difference/braid identities, check accepted. PR #110624 (same author) has no file and a missing head ref.
