@@ -1,0 +1,8 @@
+{
+ "id": "mo-260730",
+ "statement_pr": 167806,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "statement is a negation; counterexample f = x0^3 + x0 x1^3 over closure of ZMod 3"
+}
