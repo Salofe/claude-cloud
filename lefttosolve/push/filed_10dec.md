@@ -15,3 +15,5 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 | #243288 | mo-301340 | proof (h6c2), statement on main; filed 02:31 UTC | https://github.com/lefttosolve2/open-math-agents/pull/243288 |
 - 03:54 UTC mo-181683.R2.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/243978 (step, 25 pts HELD until R2.H2 closes; h10 build)
 - 03:55 UTC oeis-a259940.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/243981 (step, 14 pts HELD until R1.H2 closes; h6c3 build)
+- 04:07 UTC oeis-a254617.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244048 (step, 14 pts HELD; R1.H2 is the open conjecture itself, so likely 0; h6c3 build)
+- 04:10 UTC fresh pool: 33 statements merged 02:17-04:00 (old 29-Nov PRs) with no post-merge proof PR; assigned to h1-h5, h8, h9 (pool in /tmp/freshpool.txt, ids in helper messages)
