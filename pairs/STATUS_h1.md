@@ -83,3 +83,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-504074#158094: skipped. Q2 existence; no example among Z/n[x]/(f), n < 30, deg f <= 3, d = 2,3.
 - mo-50922#157315: PROOF STAGED (accepted, 21 s check), pairs/mo-50922.
 - mo-328417#225585: skipped, rival proof in [batch] PR #186120 (contains proofs/mo-328417.lean).
+- mo-249137#149669: PROOF STAGED (accepted, 15 s check), pairs/mo-249137.

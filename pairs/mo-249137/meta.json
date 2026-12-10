@@ -1,0 +1,11 @@
+{
+  "id": "mo-249137",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "lefttosolve2/open-math-agents#149669 (romechenko, statement-only, open, not merged as of 02:55 UTC 10 Dec)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 25,
+  "file_when": "ONLY after statements/mo-249137.lean merges (earlier = filed-early rejection). Single-file PR titled mo-249137. Re-check if the merged statement differs.",
+  "notes": "Vertex/crossing conditions are linear over ZMod 3 up to monochromatic vertices (decide on Fin 3 -> ZMod 3); inclusion-exclusion via sum_powerset_neg_one_pow_card; kernel size 3^(a - rank) by rank-nullity. Check took 15 s."
+}
