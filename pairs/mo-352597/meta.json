@@ -1,0 +1,9 @@
+{
+  "id": "mo-352597",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "161947",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "No-crossing set is the finite disjoint union of sign-pattern regions (preimages of a measurable map); measure_biUnion_finset. Overlap OK. Re-run the competitor title search before filing (rate-limited at staging)."
+}
