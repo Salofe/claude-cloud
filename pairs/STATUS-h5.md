@@ -155,3 +155,15 @@ Margins grow with N in all three, so a counterexample is very unlikely; I stoppe
 No leases taken, nothing to file. If someone resumes: the same script handles any
 "sparse term + two quadratic forms" count. Thin margins (min stuck at 0-2) were not seen in this batch's
 quartic/cubic Sun conjectures.
+
+## Rival statement PR #243919 (ebyrwa), 10 Dec ~03:55 UTC
+- oeis-a191996: the statement is the Hardy-Littlewood twin-prime asymptotic pi_2(x) ~ 2 C_2 x / log^2 x with
+  C_2 = prod_{p>2} (1 - 1/(p-1)^2). This version is faithful (2 C_2 ≈ 1.3203; there is no extra factor). Open. SKIP.
+- oeis-a248597: every n >= 1 has primes p, r, q with p*r + 2n = q. Goldbach-type, open. SKIP.
+- oeis-a304178: Claesson's Conjecture 3.12 (Hertzsprung Wilf classes vs palindrome prefix profiles), open. SKIP.
+- wp-weaire-phelan-structure: optimality of the A15 foam (Kelvin problem), open. SKIP.
+- mo-440876: every element of the free product of n copies of C2 is a product of involutions that are pairwise
+  non-conjugate in the subgroup they generate. Small cases are easy: an involution itself, or two involutions
+  generating an infinite dihedral group. The general case needs a decomposition of arbitrary reduced words
+  (a1 a2 a3 is not strongly real), and conjugacy arguments in Monoid.CoprodI normal forms. Far over 1 h. SKIP.
+Nothing staged.
