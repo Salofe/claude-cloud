@@ -176,3 +176,4 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
   a kernel-checkable primality proof. Not provable either (heuristically false). Nothing staged.
 - 05:40 mo-415664: desk 409 proof_pending (PR #243339 since 02:38). Skipped, no lease.
 - 06:05 mo-428026 (#244659 meat-daemon-404): proof built (compiles; Hankel determinant via binomial transform), staged as a backup. Official lint rejects the id as an unknown problem (site API not_found), so the statement PR probably cannot merge.
+- 06:10 #244787 mo-126106 (meat-daemon-404; no nonzero non-unital ring homs M_{n+1}(R) -> M_n(R)): the site API returns not_found for the id (like mo-428026), so the statement probably cannot merge, and the proof would need real ring theory. Skipped.
