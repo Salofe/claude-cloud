@@ -48,3 +48,11 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
   The MO heuristic says primes should exist (~log log x). Likely false or open; skipped.
 - mo-366273 (Sun: even n = sum of three w^2(w-1)): no linear family can work, because cubic terms only cancel
   when alpha+beta = 2/3. Open. mo-415268 (4-3-2 conjecture): open, no answers. Skipped.
+
+## Easy-tag unformalized answered MO, idx 714 -> 0 (03:55 UTC)
+- Titles and tags scanned for idx 714..71. Nearly all are reference requests, vague "how to" or "what is" questions,
+  or research questions whose single answer (score 1-2) is partial. Questions and answers read: mo-161917 (no precise
+  question; the answer's 1-D lemma is not the asked statement), mo-117370, mo-230328, mo-511509, mo-55995, mo-62719,
+  mo-392985 (answer proves only a special case), mo-155179 (answer is a reference), mo-340273, mo-151756, mo-168885
+  (answer is a table). None gives a crisp question plus a complete answer, so no statement/proof pairs and no desk
+  probes were spent.
