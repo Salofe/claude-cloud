@@ -42,3 +42,12 @@ Held:
 - mo-408947: being rebuilt with a non-degenerate 3-chain witness (07:10), then re-reviewed.
 
 - 07:12 UTC: mo-408947 rebuilt with a non-degenerate witness (Fin 3 chain, reflective OFS E = id+(0<=1), M = id+(1<=2), K = max a (min b 1), H = id+(0,2)); accepted; two reviews genuine -> REVIEWED-OK, unheld (statement #168023 not yet on main; watcher files at merge).
+
+## 07:26 UTC batch (13 staged items)
+- REVIEWED-OK (genuine/genuine): mo-160646 (Li_{-3} not injective: z = sqrt3 - 2 and 0 both map to 0),
+  mo-313840 (corner compatibility U(0) = 0 fails for U = 1). Both statements still pending merge; the watcher files them.
+- HELD (genuine/gap, needs the user's OK): mo-261512 (d=1 case of a homogenization question; 1D gives the harmonic
+  mean), mo-323554 (k=0, g2 = dx^2/(1+x^2) has no lower bound c*g1), mo-504227 (circle, multiplier allowed; 1-dim only).
+- Not disproofs (positive proofs; meta said "not disproof", which my scan and mon_autofile misread): mo-291365,
+  mo-319950, mo-32345, mo-324153, mo-325569, mo-33417, mo-334719, mo-335946. apply_reviews had put 7 of them in
+  held.txt; removed at 07:27, and apply_reviews/mon_autofile now decide by OMA.disproof in proof.lean, not meta text.
