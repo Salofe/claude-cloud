@@ -1,0 +1,10 @@
+{
+  "id": "mo-265979",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "168241",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "polarity": "proof",
+  "verdict_proof": "accepted (official tools/check.sh against the rival statement from pull/168241/head, copy in rival_statement.lean; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "notes": "AndrewG179 1 Dec statement-only PR; own proof."
+}
