@@ -74,3 +74,16 @@ Checked 10 Dec 00:40 UTC.
   partial, heuristic, algorithmic or reference answers (e.g. mo-209824 answer: alpha near 2 "for many shapes";
   mo-392723: an analytic winding-number proof over Haar measure, far from an hour of Lean).
 * No pair produced; no lease was taken (the slice never reached the desk-probe step).
+
+## Update 02:45 UTC: snipe assignment (snipe_assign.json key h2)
+| id | statement PR | result |
+|---|---|---|
+| mo-381751 | #149536 | skip: asks for a computable f with polynomial bound on the least grid size of good point sets (crossing polygons, face 2-colorings, equal-area test): research-level |
+| mo-191539 | #147265 | skip: PR head ref no longer exists (pull/147265/head not found), so the statement cannot be fetched |
+| mo-494933 | #146340 | skip: needs Computable₂ of an enumeration of totally balanced hypergraphs; provable in principle, but a Primrec proof of the SpecialCycle test is several hours of work, and the statement trivializes the MO question (likely flagged) |
+| mo-381990 | #121746 | skip: open rival proof PRs #121775 and #239522 |
+| mo-83962 | #106702 | skip: open rival proof PRs #106710 and #226114 |
+| oeis-a342559 | #181666 | skip: open PR #150395 with the same title; also spherical-code optimality for 48 < n <= 120 (open) |
+| oeis-a379732 | #181666 | skip: densest packing of truncated tetrahedra = 207/208 (open), and rival PRs #112706, #200286 |
+| oeis-a399147 | #181666 | skip: no three sides of polygons P3..Pn concurrent, plus an exact crossing count, for all n: research-level; rival PR #115106 |
+| oeis-a399821 | #181666 | skip: infinitely many maximal prime clusters (Hardy-Littlewood type, open) |
