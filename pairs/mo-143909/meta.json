@@ -7,5 +7,6 @@
   "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
   "minutes": 7,
   "file_when": "ONLY after statements/mo-143909.lean merges (earlier = filed-early rejection). Single-file PR titled mo-143909. Re-check if the merged statement differs.",
-  "notes": "locally cyclic iff f.g. subgroups cyclic: Finset induction into a single zpowers; converse via closure {a,b}"
+  "notes": "locally cyclic iff f.g. subgroups cyclic: Finset induction into a single zpowers; converse via closure {a,b}",
+  "status": "LOST: statement already merged on main 29 Nov (my PR scan was stale); rival proof PRs 242790 (bigdegenenergy) and 242841 (jagraj28) filed 10 Dec ~01:55 UTC. Do not file."
 }
