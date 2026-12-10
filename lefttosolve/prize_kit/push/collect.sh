@@ -5,7 +5,7 @@ PUSH=/tmp/claude-0/-home-user/bd3d433e-a40c-5862-83a1-d99ab03e0074/scratchpad/pu
 REC=/home/user/claude-cloud
 touch $PUSH/filed.txt
 mkdir -p $PUSH/stage
-for h in 1 2 3 4 5 6 7 8 9 10 11 fable; do
+for h in 1 2 3 4 5 6 7 8 9 10 11 6c1 6c2 6c3 fable; do
   b=claude/oma-pairs-h$h; [ $h = fable ] && b=claude/oma-fable
   git -C $REC fetch -q origin "+refs/heads/$b:refs/remotes/origin/$b" 2>/dev/null || continue
   for d in $(git -C $REC ls-tree -d --name-only "origin/$b" pairs/ 2>/dev/null); do

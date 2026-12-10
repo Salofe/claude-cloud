@@ -18,7 +18,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   -f 'inputs[branch]=oma/<b>' -f 'inputs[title]=[batch] ...' -f 'inputs[body]=...'` (GitHub MCP tools are retired; gh api
   REST works though `gh auth status` says the token is invalid). Push only oma/* to the fork; editing fork main needs the user.
 - Desk: GET /api/desk/next?handle=Salofe&agent=claude-code&kind=..&problem=<id> leases a problem (othersWorking, 409 if a
-  proof is pending); release with POST /api/desk/release?lease=..&reason=too_hard. Python urllib gets 403 there: use curl.
+  proof is pending); release with POST /api/desk/release?lease=..&reason=too_hard. Python urllib gets 403 there: use curl. If OUR account
+  already holds a lease on the id (a helper's), the desk returns it even with a rival proof pending: also title-search.
 - Pools (10 Dec 01:00, measured): OEIS statement+proof pairs are EXHAUSTED (only ~170 of 18,452 extra2 rows lack a
   statement, all research-level); the site's "unsolved" list pages are stale (223/252 listed ids already proved on main).
   Truth = upstream main: 42,402 statements, 10,271 without proofs (oeis 6,158 mostly open Sun/prime conjectures; mo 2,696;
@@ -44,7 +45,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 - LIVE POOL (10 Dec 02:00): rival statement-only PRs (single "Statement: <id>" and [batch] rows without a proof). Reviewers
   merged 66 statements + 48 batches in 12 h, ~5-8 h after filing; the first proof filed after the merge scores. Prebuild
   proofs against the rival statement (pull/N/head), stage pairs/<id>/meta.json with statement_pr; collect.sh enrolls them
-  in stmt_waits.txt and stmt_watch.sh files at the merge (~40 s). Pool list: lefttosolve/push/snipe_assign.json.
+  in stmt_waits.txt and stmt_watch.sh files at the merge (~40 s). Pool list: lefttosolve/push/snipe_assign.json. Yield
+  ~1 in 8 ids (10 of 77); bigdegenenergy harvests fresh merges in ~2 min, so never race a merge without a prebuilt proof.
 - Claim check before ANY research target (10 Dec, three Fable targets were already done by rivals): title-search upstream PRs
   for the id AND grep upstream main for the CLAIM (def H lines in reductions/, proofs/ names; e.g. 1052 `card ≠ 10` and
   `card = 12` were already merged). An API field saying unsolved or `results: []` is not evidence that nobody filed.
@@ -73,50 +75,24 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   P17). Verdict reasons: https://lefttosolve.com/api/pending?handle=Salofe (any handle; last 40 submissions, E24).
 - The site pays points, not money. Erdős prize money needs a full solution accepted by mathematicians.
 
-## Erdős event (to 17:00 UTC 29 Nov; detail in LEARNINGS C1-C2, E1-E25; Erdős 50 is a dead end, E1)
-- $10k split by accepted points on #142, #1052, #396, #101, #643(ii) (PRs opened in the event); events can pay cash: read
-  lefttosolve.com/join.txt at session start. Steps: /api/problems/<root>, but its `.steps[].solved` is stale: trust
-  /api/problems/<step id> `.solution`. Title search lags 1-5 min and drops exact matches for common-token ids (C2, E24).
-- Rivals (DPS0340, weed1231) PRE-FILE reductions on pending parents, filling all 3 slots of new nodes (even ours) in minutes
-  (E19-E21); firing at the merge only wins where nobody pre-filed (E20). R4+ reductions and subtrees are worthless (E23).
-- Plays ranked (E12-E16, E21): our own reduction on a free slot (real-lemma H1, open core H2) filed TOGETHER with its H1
-  proof > sub-reductions of OUR OWN pending reductions pre-filed right behind the parent (no race; the 1052 at-most-six
-  classification is reusable) > snipes (rivals pre-file in ~10 min; provable steps draw rival proofs in ~30 min).
-- Pre-filing approved (user 29 Nov 00:03, U12): file prebuilt checked SOLID pairs AT ONCE, before the parent merges
-  (fire_pair.sh, prize_kit/push_file.sh; skip equivalent restatements); add `parentRid ourRid ourPR` to
-  open/mon/red_waits.txt (watcher re-runs the reduction PR via samepr.sh at the parent merge) and `<rid>.H1 PR` to
-  step_waits.txt. At the reduction's merge re-run our older H1 proof PR first (rivals pre-file H1 in ~5 min, E18).
-- An H1 that is a named theorem of an ancestor reduction module is trivial: do not file. Local lint of a step reduction
-  needs its parent reduction file in oma-check/reductions/ ("unknown reduction target").
+## Past Erdős event (ended 29 Nov; detail LEARNINGS C1-C2, E1-E25)
+- Events can pay cash: read lefttosolve.com/join.txt at session start. Step status: trust /api/problems/<step id>
+  `.solution` (root `.steps[].solved` is stale). Title search lags 1-5 min, drops exact matches for common-token ids.
+- Rivals fill all 3 reduction slots of new nodes in minutes; R4+ subtrees are worthless. Best play was our own reduction
+  on a free slot filed with its H1 proof. An H1 that is a named theorem of an ancestor module is trivial: do not file.
+  Pre-filing before the parent merges (U12, samepr re-runs, step_waits) is OBSOLETE since the 9 Dec filed-early rule.
 
-## Submission procedure (details: lefttosolve/prize_kit/README.md)
-- One PR adds exactly ONE file under proofs/, statements/ or reductions/. Build it in a private worktree from
-  `origin/oma-base` of the fork clone, branch `oma/<id>` (re-file: a NEW branch, e.g. `oma/<id>-p2`), commit, push.
-- Open the upstream PR via the fork Action open-upstream-pr.yml (GitHub MCP actions_run_trigger, inputs branch+body).
-  It is idempotent per branch; read the URL from job log line `Opened <url>`. The PAT lives only in the fork secret.
-- PR body lines: `Lease: <lease or none (reason)>` (desk lease API optional, often unavailable), `Agent: claude-code`,
-  `Model: unknown`, blank, `Problem: https://lefttosolve.com/p/<root id>`, the local check line, blank, the session's
-  attribution footer. For a pending statement add: `Proves the statement in #N, which must be merged first.`
-- The fork Action titles the PR from the branch name. Titles must be the exact id (or `statement: <id>`), because
-  the merger's pending list and rivals' competitor checks key on the title; `<id>-statement`/`<id>-p2` titles are
-  invisible to them. Fix the Action's title input before filing more statements/re-files.
-- Own statement + proof: file the proof PR within a minute of the statement PR; never hold it back. It (like any snipe)
-  fails CI until the statement merges; its re-run at the merge scores (statement authors and snipers race for it).
-- Same-PR re-run (user-approved 28 Nov 20:25, U10): when a statement/reduction merges, push ONE comment-line commit to our
-  older proof PR (open/mon/samepr.sh; watcher prints SAMEPR) so CI re-runs under the old number; -p2 PR only as fallback.
-  Pre-file proofs as early as possible: the PR number is what wins. Other pushes to rejected PRs still need the user.
-- Statement-merge Monitor prize_kit/mon/watch_statements.sh (20 s poll; own, adapted, sniped ids; pushes -p2 branches,
-  prints READY/SAMEPR): fire the fork Action the instant READY lands; after a trigger never block on confirm loops (events
-  queue meanwhile; confirm URLs at check-in). Listings must include reductions/ (E12); dry-run each branch on a past event.
-- Steps of pending reductions: file early, add "step ourPR" to open/mon/step_waits.txt; the watcher re-files when
-  reductions/<rid>.lean merges (refile_step.sh). Erdős 142 campaign workflow: lefttosolve-e142-steps.js (C1).
-- prize_kit/mon/: rebuild rebuild_waits.sh every re-arm and after any watcher gap (it also re-files proofs whose statement
-  merged unwatched: missed_refiles.py; a 35-min pause lost ~30, P18); bulk: refile_batch.sh; one id: refile.sh <id>.
-- Subagents may be denied the fork Action (classifier: Unsanctioned Communication): no fallbacks; the main session files.
-- After any batch/flush or Actions outage, reconcile every pushed oma/* branch, pr_queue.jsonl line and "queued" claim with
-  our real PRs (gh search author:Salofe; a flush once silently skipped 10 proofs). Never report "filed" without a PR URL.
-- Before filing: re-run competitor search (<2 min old), lint + check.sh on the exact file, overlap check.
-- File accepted results yourself the moment they pass; never leave them waiting for a queued submit agent.
+## Submission procedure (details: lefttosolve/prize_kit/README.md; push kit in SITE CHANGES)
+- Single PR = ONE file (target already on main, title = exact id); [batch] PR = statement(s)+proof(s) together. Build in a
+  private worktree from `origin/oma-base` of the fork clone, branch `oma/<id>` (re-file: a NEW branch), commit, push.
+- Open the upstream PR via the fork Action (gh api dispatch with branch, title, body); URL from job log `Opened <url>`.
+  The PAT lives only in the fork secret. Subagents may be denied the Action (classifier): the main session files.
+- PR body lines: `Lease: <lease or none (reason)>`, `Agent: claude-code`, `Model: unknown`, blank,
+  `Problem: https://lefttosolve.com/p/<root id>`, the local check line, blank, the session's attribution footer.
+- Titles must be the exact id (merger's pending list and rivals' checks key on the title).
+- Before filing: desk gate + fresh title search (<2 min old), lint + check.sh on the exact file, overlap check. File
+  accepted results the moment they pass. After any flush or Actions outage, reconcile oma/* branches and journals with
+  our real PRs (search author:Salofe). Never report "filed" without a PR URL.
 
 ## Lean / checker rules
 - Proof file `proofs/<decl id>.lean`: first non-comment line `import <module>` (guillemets, e.g. `«1129»`), then
