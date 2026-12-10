@@ -1,0 +1,4 @@
+{"id": "mo-106922", "statement_pr": 161448, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted by official check.sh against the PR #161448 statement file; axioms propext, Classical.choice, Quot.sound",
+ "minutes": 6,
+ "notes": "Witness Gamma = 1: flat since multiplication commutes; a = 1 at x = p contradicts any parallel coframe. Statement-only PR, no rival proof PR found."}
