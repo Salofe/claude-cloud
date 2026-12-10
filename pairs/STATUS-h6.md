@@ -44,3 +44,7 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
   the intended reading holds for bases 2..9). a215658 vs A192579 sets look equal up to 3000 (claim likely false, unprovable).
 - 04:00 oe10, oe11 (h6): 0 buildable. Report-only: oeis-a233515 likely GAP (formal set includes every Fibonacci prime,
   so finiteness would imply finitely many Fibonacci primes); oeis-a229088 is exactly "no odd multiperfect > 1" (open).
+- 04:30 closable/slice3 share i%4==0 (h6): 0 closable. #32 a146123.R1 (count over 2^256 subsets for n<=16: needs
+  transfer-matrix theory), #36 a373613.R1.H2 (= the open conjecture), #44 a395513.R1.H2 (density for all j),
+  #8/#28 a261176 (lower bounds over all labelings of 23x23 grids), #20 a276465 (deep), others open/huge.
+  slice3 steps dropped per main (step points held until the tree closes). Helpers h6c1..3 on shares 1..3.
