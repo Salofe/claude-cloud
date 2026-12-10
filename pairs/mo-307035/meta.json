@@ -1,0 +1,8 @@
+{
+ "id": "mo-307035",
+ "statement_pr": 169308,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "orbits disjoint; c p = w at a point of p"
+}
