@@ -1,0 +1,11 @@
+{
+  "id": "mo-287325",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "lefttosolve2/open-math-agents#165199 (AndrewG179, statement-only, open, not merged as of 03:16 UTC 10 Dec)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 12,
+  "file_when": "ONLY after statements/mo-287325.lean merges (earlier = filed-early rejection). Single-file PR titled mo-287325. Re-check if the merged statement differs.",
+  "notes": "Flip a variable outside the falsified clause: non-model count is never 1 for n > 3."
+}
