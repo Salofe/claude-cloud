@@ -180,3 +180,4 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
 - 06:15 main prebuild ids from SirMacke #227427: mo-105046 has a rival PROOF in batch #187265 (evnsnclr), so skipped.
   oeis-a337065 is the open "never gets stuck" greedy conjecture (statement-only also in older #186686, #190148). Skipped.
 - 06:15 #244875 mo-119066 (meat-daemon-404; equal 2x2 minors implies A = +-B): site API not_found for the id. Skipped.
+- 06:30 #244935 mo-358175 (Cauchy-type det != 0), #244945 mo-43298 (common eigenvector of commuting complex matrices): both ids not_found on the site, like meat-daemon-404's earlier ones. Skipped (mo-43298 would be easy if the id ever becomes valid).
