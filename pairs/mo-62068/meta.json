@@ -1,0 +1,4 @@
+{"id": "mo-62068", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "241210",
+ "statement_author": "YevhenDiachenko0", "polarity": "disproof (OMA.disproof)",
+ "verdict_proof": "accepted (check.sh 30 s)", "minutes": 10,
+ "notes": "Genuine answer 'no', not a formalization slip: the source asker suspects it is not a vector space. A zero element z needs min z.a u.a = u.a for every u, which fails for u on [z.a+1, z.a+2]. File as proofs/mo-62068.lean once statement PR #241210 merges (title mo-62068). No open PR titled mo-62068 at 02:40 UTC."}
