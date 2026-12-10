@@ -957,3 +957,6 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
 - Timeline: handed over 04:10, analysis and notes 04:15-04:35 (billiard reformulation, certificate lemma), attack
   launched 04:36, counterexample found by the mathematician agent about 04:51, Lean disproof accepted about 05:00.
 - Two skeptical reviews (independent mathematics; Lean audit) running before the main session files.
+- 05:11 UTC: both reviews CONFIRMED (review-math.md: lemmas re-derived, independent code, MO 440876 is unanswered and
+  the asker expected yes; review-lean.md: no hidden tricks, official pipeline re-run accepted in 22.5 s). Main session
+  told to file (single PR titled mo-440876, disproof).

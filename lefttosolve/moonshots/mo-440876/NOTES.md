@@ -4,6 +4,11 @@ Target on main since 10 Dec 03:42 UTC (statement PR #114928), 48 points, desk le
 50315026-08ff-40e6-b7a4-e51e11a44df2 (Salofe). Claim check 04:12 UTC: no proof PR after the merge; an older rival batch
 (#195204, 5 Dec) mentions the id with its own statement version. Statement: statement.lean in this folder.
 
+RESULT (10 Dec 05:11 UTC): the statement is FALSE (n = 4, w = a b a b c d b a d c d c). Proof: plan.md. Lean disproof:
+Disproof.lean, accepted by the official checker; two reviews confirmed (review-math.md, review-lean.md). The
+"conjecture" in point 3 below (minimal deletion sets are valid) is also false. Open: is the statement true for n = 3?
+(every word up to length 17 has a valid list.)
+
 ## Analysis so far (prize session, 04:15-04:35 UTC)
 
 G = W_n = free product of n copies of C2 with generators a_1..a_n = universal Coxeter group; it acts on its Cayley
