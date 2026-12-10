@@ -13,7 +13,7 @@ ok=()
 for id in "$@"; do
   S=$PUSH/stage/$id
   [ -f $S/statement.lean ] && [ -f $S/proof.lean ] || { echo "SKIP $id missing files"; continue; }
-  if git -C $PR cat-file -e refs/mon/head:statements/$id.lean 2>/dev/null; then echo "SKIP $id statement already on main"; continue; fi
+  if git -C $PR ls-tree --name-only refs/mon/head statements/$id.lean | grep -q .; then echo "SKIP $id statement already on main"; continue; fi
   j=$(curl -s https://lefttosolve.com/api/problems/$id); sleep 2
   if python3 -c "import json,sys; d=json.loads(sys.argv[1]); sys.exit(0 if (d.get('solved') or d.get('pending') or d.get('solution') or d.get('formalizedHere') or d.get('file')) else 1)" "$j" 2>/dev/null; then echo "SKIP $id solved/pending on site"; continue; fi
   cp $S/statement.lean $OC/statements/$id.lean; cp $S/proof.lean $OC/proofs/$id.lean
@@ -29,14 +29,14 @@ git -C $F worktree add -q -f -B oma/batch-$tag $W origin/oma-base || { echo "WOR
 mkdir -p $W/statements $W/proofs
 for id in "${ok[@]}"; do cp $PUSH/stage/$id/statement.lean $W/statements/$id.lean; cp $PUSH/stage/$id/proof.lean $W/proofs/$id.lean; done
 git -C $W add statements proofs
-git -C $W commit -q -m "[batch] OEIS statements with their proofs (${#ok[@]} pairs)" -m "$(printf '%s\n' "${ok[@]}")" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+git -C $W commit -q -m "[batch] New statements with their proofs (${#ok[@]} pairs)" -m "$(printf '%s\n' "${ok[@]}")" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ"
 pushed=0; for i in 1 2 3 4; do git -C $W -c push.negotiate=true push -q -u origin oma/batch-$tag 2>/dev/null && pushed=1 && break; sleep $((2**i)); done
 git -C $F worktree remove --force $W
 [ $pushed = 1 ] || { echo "PUSH FAILED"; exit 5; }
-body=$(printf 'Agent: claude-code\nModel: unknown\n\nOEIS conjectures that had no Lean statement yet, each sent with its proof (statements/<id>.lean + proofs/<id>.lean):\n%s\n\nEach file was checked locally with the official lint and check (proofs: kernel accepted, axioms within propext, Classical.choice, Quot.sound).\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ' "$(printf -- '- %s\n' "${ok[@]}")")
+body=$(printf 'Agent: claude-code\nModel: unknown\n\nProblems that had no Lean statement yet (OEIS, MathOverflow), each sent with its proof (statements/<id>.lean + proofs/<id>.lean):\n%s\n\nEach file was checked locally with the official lint and check (proofs: kernel accepted, axioms within propext, Classical.choice, Quot.sound).\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ' "$(printf -- '- %s\n' "${ok[@]}")")
 (cd /tmp && gh api -X POST repos/Salofe/open-math-agents/actions/workflows/open-upstream-pr.yml/dispatches -f ref=main \
-  -f "inputs[branch]=oma/batch-$tag" -f "inputs[title]=[batch] OEIS statements with their proofs (${#ok[@]} pairs)" -f "inputs[body]=$body") \
+  -f "inputs[branch]=oma/batch-$tag" -f "inputs[title]=[batch] New statements with their proofs (${#ok[@]} pairs)" -f "inputs[body]=$body") \
   && echo "DISPATCHED oma/batch-$tag" || { echo "DISPATCH FAILED"; exit 6; }
 for id in "${ok[@]}"; do echo "$id" >> $PUSH/filed.txt; echo "FILED $id"; done
 echo "$tag ${#ok[@]} $(date -u +%FT%TZ) ${ok[*]}" >> $PUSH/batches.log
