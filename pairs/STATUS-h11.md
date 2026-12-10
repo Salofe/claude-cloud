@@ -58,3 +58,7 @@ GitHub title search right before starting (and before pushing).
 - mo-492780 (#243275): proof staged (accepted). Rival proof PRs #243242/#243245/#243260/#243268 were filed before the statement merged.
 - mo-85401 (#243275): proof staged (accepted). Rival proof-only PRs were filed before the statement merged.
 - mo-69164 (#243275): proof staged (accepted).
+- mo-509182 (#243275): skipped. Needs S(S(b)*)* = b for Hopf *-algebras: convolution-inverse argument with conjugate-linear maps on tensor products. No Mathlib support; well over 1.5 h.
+- mo-458595 (#243301): skipped. Functor-of-points isomorphisms, tangent charts, restricted Lie algebras and a UEA functoriality clause: very large.
+- oeis-a307316 (#243301): skipped. Exact finrank of symmetric polynomials modulo momentum ideal = count of leafless multigraphs: research-level linear algebra.
+- mo-171802 (#243351): skipped. Banach-space approximation theory (bounded approximation property, separability, l1(R)); Mathlib lacks it.
