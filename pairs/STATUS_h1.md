@@ -260,3 +260,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-466820: built and accepted, but xor2k has an open proof PR #130462 (outside window). Marked do_not_file in meta.json.
 - STAGED mo-159342 (rival PR #110745): Burnside lemma, check accepted; only open PR with this title.
 - STAGED mo-360554 (rival PR #110898): Poisson scan measure decomposition, check accepted; only open PR with this title.
+- STAGED mo-106359 (rival PR #108965): finite Legendre-sum/class-number table, check accepted; only open PR with this title.
