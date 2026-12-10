@@ -279,3 +279,18 @@ All 20 triaged from the PR heads; none is provable or disprovable in about 20 mi
   of free nilpotent groups), mo-346408 (quantum group embedding), mo-405111 / mo-496296 / mo-511833 (Lie theory),
   arxiv-1807.03879 (random expanders), mo-261512 (tensor homogenization): research-level. SKIP.
 No desk leases taken; nothing staged.
+
+## Fresh rival PRs #244655-#244660 and hunt list 3, 10 Dec ~05:45 UTC
+(A) mo-350088 (#244660): I wrote a proof (Gershgorin via Mathlib's eigenvalue_mem_ball, plus the example !![0,1;-1/4,1]),
+    but lint rejects the statement: "mo-350088 is not a problem waiting for a statement" (not in the catalog). The same
+    rejection applies to mo-51887 (#244658) and mo-428026 (#244659). Their statement PRs cannot merge as filed, so
+    nothing is staged; proofs/mo-350088.lean is kept in the local checker only.
+    mo-103236 and mo-106386 (#244655) lint OK, but they are large multi-part constructions (enriched shift categories,
+    Bockstein pages). Hours of work. SKIP.
+(B) arxiv-2603.08510, mo-497120, mo-252688, mo-515472: reported_solved_elsewhere. mo-209515: proof_pending.
+    arxiv-2402.15886, mo-360496: too_many_leases (the cap is held by other helpers).
+    mo-360496 counterexample search anyway (C, all n <= 30000; P_k mod n for k < n against P_n and -P_n): no counterexample.
+    mse-2615963 (open core reduced on main), mo-303500 (Latin cube transversals, open), mo-322271 (Sun three-squares
+    thresholds, PR #214323 in flight), mo-315679 (R1 on main), mo-207236 (prime-gap equivalence; a counterexample needs
+    a prime gap of about 2 sqrt(p), beyond any known gap): SKIP.
+Nothing staged; no leases held.
