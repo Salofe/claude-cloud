@@ -1,0 +1,3 @@
+{"id": "mo-394958", "statement_pr": 170568, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (kernel; axioms propext); overlap OK",
+ "notes": "Built against statement PR #170568 (AndrewG179). b g := t g * (v g * u g)^-1 lies in ker p (central); fac u g h is in ker p too, and the identity follows by moving central factors. The cocycle law of a is not needed. Proof PR must wait for the statement to merge."}
