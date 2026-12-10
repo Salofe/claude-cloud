@@ -90,3 +90,14 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-288563#181666: skipped (Gaussian half-space optimality in W2; open).
 - mo-402126#181666: skipped (guardian reunion speed; research).
 - oeis-a222066#181666: skipped (densest 5-dim sphere packing; open).
+
+## Batch #221011 ids (02:15 UTC), all skipped after reading the rival statements
+- mo-116040: rational maps preserving analytic Jordan curves meeting the Julia set (complex dynamics; research).
+- mo-125147: balanced diffeomorphisms for periodic Riemannian metrics on R^n (research).
+- mo-173722: algebraicity over F5(t) of the 5-adic digit series of 2 (Christol-type; research).
+- mo-176900: undecidability of the theory of Borel bireducibility degrees (research).
+- mo-183044: finite basis of pseudoidentities for pseudovarieties satisfying Lee identities (research).
+- mo-196134: barycenter-closed measure ideals (functional analysis; research).
+- mo-198692: Borel equivalence relation strictly between E1 and the Louveau jump of E0 (research).
+- mo-215068: closure of the convex hull of iterated incenters is a tetrahedron (needs limit analysis of
+  incenter iterations in R^3; not a short proof).
