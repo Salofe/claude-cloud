@@ -86,3 +86,12 @@ Overstated (formalization stronger than the paper; flag for the user, do not bui
 - arxiv-2205.12017 states the sequenceability conjecture for all abelian groups (the paper: weak version, cyclic groups).
 Everything else in lines 1..34: research-level (PDE, probability, topology, analytic number theory, knots): skipped.
 No proofs built from this batch.
+
+## Task 6 (from parent h6, 03:25): OEIS batch oe08 (70 ids): 0 buildable
+Desk: 65 free, 2 proof_pending, 3 solved elsewhere (oe_desk.txt in scratchpad).
+- oeis-a165686 (g.f. identity, purely algebraic): TRUE (verified to 60 terms) but 2 open rival proof PRs (#243171, #243168): skipped.
+- a179406/a179784-6/a179790-5/a179798/a179800/a179812-4 (record minima of x^k - y^2): no x beyond any listed record
+  beats it (k=5 to 3e5, k=7 to 1e5, k=9 to 2e5, k=11 to 2e5, k=13/15 to 1e5): Hall-type, open.
+- a135528 = Gilbreath's conjecture; a145606/a181471 assume EffectiveABC (c < rad^2, believed true): open.
+- The rest are infinite/asymptotic claims (digit-restricted squares, prime gaps, sequence bijectivity, finiteness):
+  no finite or definitional shortcut found.
