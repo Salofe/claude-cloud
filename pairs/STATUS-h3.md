@@ -34,3 +34,16 @@ No pairs were produced by this helper.
   mo-299705 (unanswered), mo-303516 (only partial heuristics) and mo-379789 (no answers).
 - No formalization-quirk disproofs were found in this slice.
 No proofs produced.
+
+## Re-check after the flagged-list correction (01:40 UTC)
+- All elementary ids of the slice are in flagged_skip.txt (mo-262054, mo-191601, mo-23916,
+  mo-396107, mo-280031, mo-72801, mo-207708, mo-424040, mo-152588, mo-338963), and the desk also
+  answers statement_under_review for mo-351457.
+- mo-168204 (infinitude of primes): the desk answers proof_pending (rival PR #240573).
+- Leases taken and released as too_hard:
+  - mo-9731 (102 pts): Lew's open problem, f(Z^2) = N.
+  - mo-80550: injective up to n = 120 by brute force, but MathOverflow has no proof.
+- Possible formalization-quirk disproof, NOT done (needs the user's OK): mo-391223 has no
+  hypothesis on g. With g = 1 every input g^n % p^D is the same, while n % p^(D-1) varies when
+  D >= 2, so no dlog exists.
+- The remaining non-flagged ids are research-level (topology, operator theory, open number theory).
