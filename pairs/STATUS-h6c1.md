@@ -95,3 +95,17 @@ Desk: 65 free, 2 proof_pending, 3 solved elsewhere (oe_desk.txt in scratchpad).
 - a135528 = Gilbreath's conjecture; a145606/a181471 assume EffectiveABC (c < rad^2, believed true): open.
 - The rest are infinite/asymptotic claims (digit-restricted squares, prime gaps, sequence bijectivity, finiteness):
   no finite or definitional shortcut found.
+
+## Task 7 (parent h6, 03:40-04:30): slice3 steps, closable slice3, oe65-67 counterexample hunt
+- slice3 steps (later declared lone-step = 0 pts): oeis-a110077.R1.H1 accepted, staged as BACKUP behind rival batch #242739.
+  oeis-a279027.R1.H1 (Goldbach-type to 40000, 10 decide+kernel chunks, about 12 min check): its full check was OOM-killed
+  by a parallel search; lone step (H2 open), not re-run.
+- closable slice3 (i%4==1, 15 reductions): none buildable (a217157 uses adjacent digits, so no pigeonhole; a238194 needs
+  squarefreeness of n^n-sized numbers; rest open or infinite).
+- oe65-67 margin hunt (no hits):
+  * oeis-a387760 (64*3^k +- 1 twin primes only k = 1, 7): none for k < 4000 (run to 30000 in progress).
+  * oeis-a373348 (k = pq terms only 206, 500015): m must be p^(p-1) q^(q-1); exact digit search for every prime p <= 59
+    (q near 10^p): only the 2 known. A hit for p >= 17 would not be kernel-checkable anyway.
+  * oeis-a395477 (no semiprime with 542 partitions): none for n <= 400000; counts near 542 only around n = 13k-30k.
+  * oeis-a400690 (a later prime cluster with gaps <= 8 spanning > 111): no later cluster spans even 80 below 3e8.
+  * oeis-a326381 is Goormaghtigh's conjecture (open); a338566/a338567 finite lists look true (gap-product argument).
