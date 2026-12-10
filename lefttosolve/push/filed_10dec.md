@@ -68,3 +68,7 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 | #245283 | oeis-a342065.R1.H2 | autofile 06:45 |
 | #245365 | mo-219360 | watcher 06:58:40 (statement #151597 merged 06:58:39; bigdegenenergy #245367 one number later) |
 | #245368 | mo-161940 | watcher 06:58:43 (statement #151263 merged 06:58:38; bigdegenenergy #245366 filed 2 s earlier: likely lost) |
+| #245424 | arxiv-2609.12311 | watcher 07:04 (statement #150146 merged 07:04:25; bigdegenenergy #245427 later) |
+| #245425 | arxiv-1912.05363 | watcher 07:04 (statement #149418 merged 07:04:16; no rival) |
+| #245441 | mo-392985 | watcher 07:04, but the Action opened the PR at 07:06:06; bigdegenenergy #245423 at 07:04:20: lost |
+| #245436 | mo-355250 | own disproof of an open MO question (local weakly symmetric non-symmetric algebra), 2 reviews genuine, 07:05 |
