@@ -48,3 +48,9 @@ Triage done for all 150 (15 flagged by review; ~65 have open rival PRs; the rest
 - Update: restricting F2..F9 to periods {1,2,4} and F1 to 2520..10080, n=8 is solved in seconds
   (pattern in pairs/_work151173/sol8.txt, F1 period 10080) while n=9 dies at degree exactly 69 in
   every restart. Strong evidence the answer for n=9 is NO. (A lottery run continues in background.)
+- 04:30 UTC: n=9 lotteries (preperiod 1..6 for F2..F9, periods up to 24 incl. 5,7,9,10; F1 period
+  2520..10080): >10,000 restarts, best depth 87; n=8 under the same settings reaches 6000+ immediately.
+- Other quick searches (no hits): mo-415350 (x^3+1=(x-k)y^3) y <= ~15000; mo-514297 x,y,z,t < 1500;
+  mo-151173 lottery left running (nice 15) until the stop time.
+- Fresh statements merged in the last 3 h (mo-217459, mo-260694, arxiv-2606.15086, ...) all had rival
+  proof PRs within minutes; not raced.
