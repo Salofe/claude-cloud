@@ -343,3 +343,4 @@ Nothing staged.
 - mo-316932 (AG #166282): proof accepted, staged. linear homotopy to 0; open mapping kills entire maps strip -> R
 - mo-504227 (AG #168465): DISPROOF accepted, staged. L = exp(y+v) has EL = exp(y+v)(a+v-1), so hypothesis holds while conclusion (periodic phi with phi'=1) is impossible. FLAG: docstring says 'Test the proposed necessity' (no explicit refute wording); genuine counterexample, main decides
 - mo-146793 (AG #167941): proof accepted, staged. e central idempotent (IJ=JI=0); lift separability elements via e and 1-e
+- mo-338595 (AG #169344): proof accepted, staged. path-based trivialization; loops carry matching holonomy. Title search hit GitHub rate limit at staging (earlier search showed only #169344); recheck before filing

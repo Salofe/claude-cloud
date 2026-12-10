@@ -1,0 +1,8 @@
+{
+ "id": "mo-338595",
+ "statement_pr": 169344,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "path-based trivialization; loops carry matching holonomy. Title search hit GitHub rate limit at staging (earlier search showed only #169344); recheck before filing"
+}
