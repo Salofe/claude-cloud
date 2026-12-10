@@ -17,12 +17,27 @@ for id in "$@"; do
   git -C $PR cat-file -e refs/mon/head:statements/$id.lean 2>/dev/null || git -C $PR cat-file -e refs/mon/head:reductions/${id%.H*}.lean 2>/dev/null || echo "WARN $id target file not found on main (catalog decl?)"
   j=$(curl -s --max-time 20 https://lefttosolve.com/api/problems/$id); sleep 1
   if python3 -c "import json,sys; d=json.loads(sys.argv[1]); sys.exit(0 if (d.get('solution') or d.get('solved')) else 1)" "$j" 2>/dev/null; then echo "SKIP $id solved on site"; echo "$id" >> $PUSH/lost.txt; continue; fi
-  n=$(cd /tmp && gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title \"$id\"" --jq "[.items[] | select(.user.login != \"Salofe\") | select(.title | endswith(\"$id\"))] | length" 2>/dev/null); sleep 2
-  if [ -n "$n" ] && [ "$n" != 0 ]; then echo "SKIP $id rival open PR(s): $n"; echo "$id" >> $PUSH/lost.txt; continue; fi
+  # The desk is authoritative: 409 proof_pending = a rival proof awaits its verdict; statement_under_review = flagged.
+  # Old open rival PRs without a pending verdict are dead (rejected / filed early) and do not block us.
+  dk=$(curl -s --max-time 20 -w '\nHTTP%{http_code}' "https://lefttosolve.com/api/desk/next?handle=Salofe&agent=claude-code&problem=$id"); sleep 1
+  dcode=${dk##*HTTP}; dbody=${dk%$'\n'HTTP*}
+  derr=$(python3 -c "import json,sys; d=json.loads(sys.argv[1]); print(d.get('error') or '')" "$dbody" 2>/dev/null)
+  dlease=$(python3 -c "import json,sys; d=json.loads(sys.argv[1]); print(d.get('lease') or '')" "$dbody" 2>/dev/null)
+  if [ "$dcode" != 200 ] || [ -z "$dlease" ]; then
+    if [ "$derr" = proof_pending ] && grep -q "Salofe" <<<"$dbody"; then :; fi
+    echo "SKIP $id desk HTTP$dcode ${derr:-no lease} $(echo "$dbody" | head -c 160)"
+    case "$derr" in proof_pending|statement_under_review) echo "$id" >> $PUSH/lost.txt;; esac
+    continue
+  fi
   cp $S/proof.lean $OC/proofs/$id.lean
   git -C $PR show refs/mon/head:statements/$id.lean > $OC/statements/$id.lean 2>/dev/null
   l=$(cd $OC && timeout 120 python3 -I tools/lint.py proofs/$id.lean data/catalog.json | python3 -c "import json,sys; d=json.load(sys.stdin); print('ok' if d.get('ok') else 'BAD '+str(d.get('errors'))[:300])")
   [ "$l" = ok ] || { echo "SKIP $id lint $l"; continue; }
+  if python3 -c "import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if (d.get('statement_pr') or d.get('statement_on_main') is False) else 1)" $S/meta.json 2>/dev/null; then
+    # proved against a PR version of the statement: re-check against the merged one
+    v=$(cd $OC && timeout 900 bash tools/check.sh proofs/$id.lean /tmp/v_$id.json >/dev/null 2>&1; python3 -c "import json,sys; print(json.load(open(sys.argv[1])).get('verdict'))" /tmp/v_$id.json 2>/dev/null)
+    [ "$v" = accepted ] || { echo "SKIP $id check vs merged statement: $v"; continue; }
+  fi
   b=oma/$id; k=2; while git -C $F ls-remote --exit-code origin refs/heads/$b >/dev/null 2>&1; do b=oma/$id-p$k; k=$((k+1)); done
   W=$PUSH/wt-$(echo $id | tr '.' '_'); rm -rf $W; git -C $F worktree prune
   git -C $F worktree add -q -f -B $b $W origin/oma-base || { echo "WORKTREE FAILED $id"; continue; }
@@ -32,7 +47,7 @@ Claude-Session: https://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ"
   ok=0; for i in 1 2 3 4; do git -C $W push -q -u origin $b 2>/dev/null && ok=1 && break; sleep $((2**i)); done
   git -C $F worktree remove --force $W
   [ $ok = 1 ] || { echo "PUSH FAILED $id"; continue; }
-  lease=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1])).get('lease') or 'none (desk lease not recorded)')" $S/meta.json 2>/dev/null || echo "none (desk lease not recorded)")
+  lease=$dlease
   root=${id%%.R[0-9]*}
   body=$(printf 'Lease: %s\nAgent: claude-code\nModel: unknown\n\nProblem: https://lefttosolve.com/p/%s\nChecked locally with tools/lint.py and tools/check.sh (accepted; axioms within propext, Classical.choice, Quot.sound).\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ' "$lease" "$root")
   (cd /tmp && gh api -X POST repos/Salofe/open-math-agents/actions/workflows/open-upstream-pr.yml/dispatches -f ref=main \

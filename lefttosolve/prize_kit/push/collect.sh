@@ -24,5 +24,7 @@ for d in $PUSH/stage/*/; do
   [ -f $d/proof.lean ] || continue
   grep -qx "$id" $PUSH/filed.txt && continue
   grep -qx "$id" $PUSH/lost.txt 2>/dev/null && continue
+  grep -qx "$id" $PUSH/held.txt 2>/dev/null && continue
+  grep -q "^$id " $PUSH/stmt_waits.txt 2>/dev/null && continue
   [ -f $d/statement.lean ] && echo "$id" || echo "S:$id"
 done
