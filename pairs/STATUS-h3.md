@@ -1,3 +1,4 @@
+CHOSEN (harder-target phase, 03:15 UTC): mo-514243, mo-470571, mo-144208 (explored, none closed)
 # Helper h3: slice 1208..1667 of lefttosolve/push/candidates_all.json
 
 Checked 10 Dec 00:00-01:00 UTC against upstream main 7ebe19f (9 Dec 23:52 UTC).
@@ -147,3 +148,26 @@ No proofs produced.
 - mo-124243 (rival #243063), mo-190488 (#243068), mo-207976 (#243085), mo-247953 (#243064,
   #243071), mo-272965 (#243078, #243087), mo-373917 (#243179): research-level, and they also
   have rival PRs. Skip.
+
+## Harder targets on main (03:15-03:40 UTC): explored, none closed, no leases held
+- mo-514243 (no line splits Pascal rows 2..n+1, without the 1s, into equal sums): unanswered on
+  MathOverflow. Exhaustive search in C over all lines through two cells (any separating line can be
+  moved until it touches two cells; collinear cells handled as prefix/suffix) finds NO split
+  for n <= 40. A useful identity: with m = n+1, the half-sum is H = 2^m - m - 1, the bottom row sums
+  to H + (m-1), and the rows above sum to H - (m-1). Each row splits into a prefix/suffix at an
+  affine cut position. A proof would need 2-adic or size control of partial binomial row sums.
+  Research-level; no proof route found in 20 min.
+- mo-470571 (J(n^2+1) < J(n^4+1) for even n): the poser verified it to n = 10^6; I re-checked n < 3000.
+  A counterexample needs J(n^4+1) < (n^2+1)^2, heuristic probability about n^-4, so very likely
+  true but open (it implies n^4+1 is never a Wieferich prime). Skip.
+- mo-144208 ((sum k^a)^b = sum k^c => (1,2,3)): the MathOverflow answer only handles n = 2, 3 and
+  n = 8k-5, 8k-4 by size and mod-8 arguments; general n is open. A partial formalization would not
+  close the statement. Skip.
+
+### If someone resumes
+- mo-514243 search code (C, about 40 lines): enumerate lines through cell pairs (i,j) with i,j the
+  two lowest-index cells on the line; left-side sum plus prefix/suffix of the collinear cells,
+  compared with half the total; 128-bit sums are fine to n ~ 60. It ran in the scratchpad, which is
+  lost when the session ends; rewrite from this description. A proof idea to test: per-row
+  cut positions j_r = clamp(ceil(alpha*r+beta)-1), with the sum of the partial sums F(r, j_r)
+  required to equal 2^m - m - 1; look for a 2-adic obstruction.
