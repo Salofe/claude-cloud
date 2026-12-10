@@ -1,0 +1,4 @@
+{"id": "mo-77153", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "165764",
+ "lease": "none (statement not on main yet)", "statement_on_main": false, "polarity": "disproof",
+ "verdict_proof": "accepted (check.sh 13 s)",
+ "notes": "DISPROOF (OMA.disproof). AndrewG179 statement-only PR #165764; its docstring says the universal assertion is false already for A = B = Z/4Z (designed refutation, genuine). ZMod 4 is local and Henselian (one Newton step, since nonunits square to 0); in B/nil, 1 + 1 = 0, so a ring section would give 2 = 0 in ZMod 4."}
