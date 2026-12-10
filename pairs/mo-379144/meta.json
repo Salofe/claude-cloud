@@ -1,0 +1,3 @@
+{"id": "mo-379144", "statement_pr": 170539, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (kernel; axioms propext, Classical.choice, Quot.sound); overlap OK",
+ "notes": "Built against statement PR #170539 (AndrewG179). sign(-n*n) = sign n; cap of braid of weighted cup is a sum over the sigma type, collapsing to sum over S of b n * sign n * w n * x. Proof PR must wait for the statement to merge."}
