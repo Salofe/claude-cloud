@@ -329,3 +329,4 @@ Nothing staged.
 - mo-359145 (AG #168042): proof accepted, staged. unit vector orthogonal to span C; Pythagoras
 - mo-408947 (AG #168023): DISPROOF accepted, staged. counterexample on Bool (H independent of V); docstring: a counterexample here suffices
 - mo-247474 (AG #167712): proof accepted, staged. sum of discrete metrics; ModelCategory ext via the three classes
+- mo-415175 (AG #167979): proof accepted, staged. x = sqrt s - s gives fixed gap Phi 2 - Phi 1 > 0

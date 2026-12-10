@@ -1,0 +1,8 @@
+{
+ "id": "mo-415175",
+ "statement_pr": 167979,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "x = sqrt s - s gives fixed gap Phi 2 - Phi 1 > 0"
+}
