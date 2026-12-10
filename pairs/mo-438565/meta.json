@@ -1,0 +1,10 @@
+{
+  "id": "mo-438565",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "167963",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "polarity": "disproof",
+  "verdict_proof": "accepted (official tools/check.sh against the rival statement from pull/167963/head, copy in rival_statement.lean; OMA.disproof; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "notes": "DISPROOF. The statement's docstring announces the one-closed-point counterexample (designed refutation). Witness p=2, A=F_2, s=1: LHS 1-2^-k < 1, RHS (1-1/2)^-1 = 2."
+}
