@@ -57,3 +57,4 @@ GitHub title search right before starting (and before pushing).
   all accepted by our checker (no opening).
 - mo-492780 (#243275): proof staged (accepted). Rival proof PRs #243242/#243245/#243260/#243268 were filed before the statement merged.
 - mo-85401 (#243275): proof staged (accepted). Rival proof-only PRs were filed before the statement merged.
+- mo-69164 (#243275): proof staged (accepted).
