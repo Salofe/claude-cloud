@@ -159,3 +159,4 @@ No proofs staged from this slice.
 - mo-254203 (PR #168039 AndrewG179): PROOF accepted (main is the designed counterexample to the printed formula; rho(x/eps) vanishes on [1,2], u = 1). Source-typo based, flagged in meta notes; staged pairs/mo-254203 (07:13 UTC)
 - mo-46083 (PR #168418 AndrewG179): PROOF accepted locally, staged pairs/mo-46083 (07:16 UTC)
 - mo-95260 (PR #169594 AndrewG179): PROOF accepted locally, staged pairs/mo-95260 (07:19 UTC)
+- oeis-a181776 (PR #165603 AndrewG179): DISPROOF accepted locally (positive-sign formula as given is impossible since lambda(lambda n) <= n); source-sign based, flagged in meta; staged (07:20 UTC)
