@@ -32,21 +32,21 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   Call the desk BEFORE triage (h5 wasted 28 proofs on flagged ids, 10 Dec). Open-PR counts by title mislead.
 - MO unformalized: 15,580 questions, only 5 with accepted answers (rivals took those); unflagged MO statements left are
   mostly research-level. Expect low yield; the remaining wins are harder problems.
-- Push kit (scratchpad push/, durable copy lefttosolve/prize_kit/push/): mon_collect.sh (Monitor: helper branches ->
-  stage/, READY lines), file_batch.sh <tag> <ids> (pairs), file_single.sh <ids> (proof-only, title = id; desk-gated),
-  stmt_watch.sh (Monitor: files staged proofs the moment a pending statement in stmt_waits.txt merges), held.txt (needs
-  user OK or a rival fix PR). In blob-less clones never `git cat-file -e rev:path` (lazy blob fetch, minutes per call):
-  use `git ls-tree` / raw.githubusercontent.com. Never pkill -f a pattern that appears in a Monitor command.
+- Push kit (scratchpad push/, durable copy lefttosolve/prize_kit/push/): mon_collect.sh (Monitor: helper branches -> stage/,
+  READY lines; collect.sh enrolls metas with statement_pr + statement_on_main false in stmt_waits.txt); file_fast.sh <id>
+  (proof-only: concurrent gates raw/site/title/desk, local commit, push+dispatch only after all pass, ~8 s; retries the
+  dispatch and re-dispatches an Action run that failed, e.g. GitHub 502); stmt_watch4.sh (Monitor: git ls-remote main every
+  1.5 s + tree-only fetch, fires file_fast ~5 s after a merge; search-based watchers lag 60-70 s). held.txt = needs user OK.
+  Blob-less clones: never `git cat-file -e rev:path`; use ls-tree / blob hashes. Never pkill -f a Monitor's pattern.
 - Proof-pending verdict queue was >8 h on 10 Dec (Fable session); its catalog triage found 0 of 547 ids feasible.
 - Physics pool (68 problems, /api/physics; ~411 open "Physics result" PRs, none merged, no physics/ dir on main 10 Dec):
   Lean or certified-bound contract; statement PR first, then proof, title "Physics result: <id>". Fable proved
   monostable-simplex-9 (moonshots/) but jsk1004ha's Lean disproof PR #231499 and 5 rival statements were filed first: not
   filed. Search titles for the id before any physics work; points for physics are unconfirmed.
-- LIVE POOL (10 Dec 02:00): rival statement-only PRs (single "Statement: <id>" and [batch] rows without a proof). Reviewers
-  merged 66 statements + 48 batches in 12 h, ~5-8 h after filing; the first proof filed after the merge scores. Prebuild
-  proofs against the rival statement (pull/N/head), stage pairs/<id>/meta.json with statement_pr; collect.sh enrolls them
-  in stmt_waits.txt and stmt_watch.sh files at the merge (~40 s). Pool list: lefttosolve/push/snipe_assign.json. Yield
-  ~1 in 8 ids (10 of 77); bigdegenenergy harvests fresh merges in ~2 min, so never race a merge without a prebuilt proof.
+- LIVE POOL: rival statement-only PRs, incl. OLD 29 Nov-1 Dec ones that maintainers merge in bursts (10 Dec 04:00-04:45).
+  Skip PRs listed by /api/pending?handle=<author>&view=open-rejections (dead: 185 of 197 old candidates). Prebuild against
+  pull/N/head, stage with statement_pr. bigdegenenergy files PREBUILT proofs 5 s after a merge (mo-209824), others in ~30 s;
+  our best is ~25 s (the fork Action alone takes ~15 s), so we win only ids they cannot prove. Yield ~1 in 8.
 - "Filed early" claims need merged_at of EVERY PR titled with the id (is:pr in:title <id>): statements often land via an
   older PR minutes before rival proofs (10 Dec: 7/7 rival proofs I called early were valid). Our watcher times are not merge times.
 - Step points are HELD until the whole tree closes (join.txt): only build steps when ALL open steps of the reduction (and

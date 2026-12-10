@@ -1,5 +1,6 @@
 #!/bin/bash
 # file_fast.sh <id>: low-latency filer for a staged proof-only target whose statement (or step reduction) just merged.
+# FF_ST=<file>: the merged target text (from the git watcher); skips the raw target fetch.
 # Gates run concurrently: proof not on main (raw), target on main (raw), no site solution, no fresh rival PR titled
 # with the id (search), desk lease (409 proof_pending/statement_under_review -> skip). Meanwhile the branch is prepared
 # locally (worktree+commit); the push happens only after every gate passes, then the fork Action is dispatched.
@@ -23,7 +24,7 @@ raw() { local i c; for i in 1 2 3; do c=$(curl -s -o "${2:-/dev/null}" --max-tim
 case "$id" in *.R[0-9]*.H[0-9]*) tgt=reductions/${id%.H*}.lean;; *) tgt=statements/$id.lean;; esac
 # --- gates, concurrently ---
 ( raw proofs/$id.lean > $T/pc ) & g1=$!
-( raw $tgt $T/st > $T/sc ) & g2=$!
+if [ -n "${FF_ST:-}" ] && [ -s "$FF_ST" ]; then cp "$FF_ST" $T/st; echo 200 > $T/sc; g2=; else ( raw $tgt $T/st > $T/sc ) & g2=$!; fi
 ( curl -s --max-time 20 https://lefttosolve.com/api/problems/$id > $T/site ) & g3=$!
 ( cd /tmp && gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title $id" --jq '.items[]|select(.user.login!="Salofe")|select(.created_at > ((now-10800)|todate))|select((.title|ascii_downcase)==("'$id'"|ascii_downcase))|"#\(.number) \(.user.login)"' 2>/dev/null | head -3 | tr '\n' ' ' > $T/rv ) & g4=$!
 ( curl -s --max-time 20 -w '\nHTTP%{http_code}' "https://lefttosolve.com/api/desk/next?handle=Salofe&agent=claude-code&problem=$id" > $T/desk ) & g5=$!
@@ -41,7 +42,7 @@ W=$PUSH/wt-$(echo $id | tr '.' '_')
 Claude-Session: https://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ" || exit 3
   touch $T/prepped
 ) 7>$PUSH/.lock_git & gitpid=$!
-wait $g1 $g2 $g3 $g4 $g5
+wait $g1 ${g2:-} $g3 $g4 $g5
 bail() { wait $gitpid 2>/dev/null; git -C $F worktree remove --force $W 2>/dev/null; git -C $F branch -D -q $b 2>/dev/null; rm -rf $T; exit 0; }
 pc=$(cat $T/pc); sc=$(cat $T/sc)
 [ "$pc" = 200 ] && { say SKIP "proof already on main"; echo "$id" >> $PUSH/lost.txt; bail; }
@@ -79,10 +80,15 @@ say INFO "pushed $b"
 rm -rf $T
 root=${id%%.R[0-9]*}
 body=$(printf 'Lease: %s\nAgent: claude-code\nModel: unknown\n\nProblem: https://lefttosolve.com/p/%s\nChecked locally with tools/lint.py and tools/check.sh (accepted; axioms within propext, Classical.choice, Quot.sound).\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ' "$dlease" "$root")
-if (cd /tmp && gh api -X POST repos/Salofe/open-math-agents/actions/workflows/open-upstream-pr.yml/dispatches -f ref=main \
-    -f "inputs[branch]=$b" -f "inputs[title]=$id" -f "inputs[body]=$body"); then
+dok=1; for i in 1 2 3 4; do
+  (cd /tmp && gh api -X POST repos/Salofe/open-math-agents/actions/workflows/open-upstream-pr.yml/dispatches -f ref=main \
+    -f "inputs[branch]=$b" -f "inputs[title]=$id" -f "inputs[body]=$body" 2>>$PUSH/dispatch_err.log) && { dok=0; break; }
+  echo "$(date -u +%T) $id dispatch try $i failed" >> $PUSH/dispatch_err.log; sleep $i
+done
+if [ $dok = 0 ]; then
   echo "$id" >> $PUSH/filed.txt; echo "fast $id $b $(date -u +%FT%TZ)" >> $PUSH/batches.log
   say FILED "($b)"
+  bf=$(mktemp); printf '%s' "$body" > $bf; (setsid bash $PUSH/redispatch_check.sh "$b" "$id" $bf >/dev/null 2>&1 &)
   curl -s -X POST --max-time 20 "https://lefttosolve.com/api/desk/release?lease=$dlease&reason=submitted" >/dev/null
 else
   say FAIL "dispatch failed ($b)"

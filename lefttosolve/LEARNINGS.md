@@ -1545,3 +1545,16 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   at the desk hit the cap after 9. Release leases you are not working on; file_fast.sh releases after filing.
 - ~80 staged proofs wait on rival statement PRs #128k-#241k (h7 built most); those inside the bulk-merge range race
   bigdegenenergy, so filing latency now decides them.
+
+## 10 Dec 04:20-04:50 UTC: merge-race latency (confidence high, measured)
+- GitHub search reflects a merge only 60-70 s later (mo-209824: merged 04:38:35, our search watcher fired 04:39:47).
+  `git ls-remote` of upstream main takes ~0.5 s and a tree-only shallow fetch ~1.5 s, so stmt_watch4.sh (ls-remote every
+  1.5 s) detects merges in ~3-5 s. Fresh shallow clones vary 1.6-57 s; reuse one bare clone (scratchpad/wclone.git).
+- bigdegenenergy opened mo-209824's proof 5 s after the merge (prebuilt; they prebuild the same old-statement pool) and
+  mo-278779's 28 s after; mo-369751 36 s. Our path: detect 5 s + gates/push 7 s + fork Action ~15 s = ~27 s.
+  mo-278779 would have been a near tie but GitHub returned HTTP 502 inside the Action; file_fast now re-dispatches.
+- /api/pending?handle=<author>&view=open-rejections pages (100 per page, `next` cursor) through every OPEN but rejected PR of
+  an author. Of 197 old (29 Nov-1 Dec) open statement PRs whose id has no statement on main, 112 were open rejections; 85 live
+  candidates went to helpers (13 prebuilt within 15 min).
+- Desk returns task "formalize" (points 0) for a statement merged seconds ago (site DB lags); the lease still works as the
+  gate. Git push --delete to the fork is refused (403): never pre-push branches we might need to retract.
