@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a108897.R1.H2",
+ "lease": "a8284e4f-d053-4aa6-87bc-2da02915e9c6",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh)",
+ "minutes": 15,
+ "notes": "STEP proof (Gauss lemma + discriminant): file as proofs/oeis-a108897.R1.H2.lean (single-file PR titled with the id). Reduction R1 merged ~06:10 UTC; no rival step PR at 06:20 UTC; desk lease held. Root open."
+}
