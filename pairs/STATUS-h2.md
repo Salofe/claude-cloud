@@ -1,4 +1,4 @@
-CHOSEN IDS (03:15 UTC): selecting from a desk scan of the 675 free arxiv-* statements on main; ids are added here before any work starts
+CHOSEN IDS: none (03:50 UTC). The desk-free arxiv statements I triaged are open problems, and the provable ones are already taken (see last section).
 # Helper h2 status (slice 748..1207 of lefttosolve/push/candidates_all.json)
 
 Checked 10 Dec 00:40 UTC.
@@ -126,3 +126,17 @@ No leases taken.
 | mo-242599 (#243093) | rival PR #243074: skipped (strictly singular operators on Lp, C[0,1]) |
 | mo-261680 (#243093) | rival PRs #243062, #243070: skipped (Galois cohomology of the cyclotomic tower) |
 | mo-457111 (#243093) | no rival PR; skipped: three claims on L2 operator norms (n/2 bound for every Hermitian matrix, an exact value for J - I, and equality with half the spectral spread under transitive symmetry) need eigenvalue and operator-norm machinery, well over the 1.5 h limit |
+
+## Update 03:50 UTC: harder on-main targets (arxiv-* with no proof on main)
+* 675 arxiv-* statements on main have no proofs/<id>.lean. A desk scan of the first 61 (stopped, because it
+  ties up the shared lease cap): 49 FREE, 6 proof_pending, 6 reported_solved_elsewhere. FREE essentially means
+  open: e.g. arxiv-1807.00908 (Barina's 7x±1 conjecture; checked all n < 300000 reach 1), arxiv-1801.04770
+  ((a^n-2)(b^n-2) = x^2 forces n <= 6; no solution with a, b < 400 for 7 <= n <= 39), arxiv-1809.08324
+  (Seymour-Spirkl Conjecture 1.5, implies Caccetta-Haggkvist), arxiv-1804.06328, 1806.07720 and 1807.04826
+  (research).
+* The provable known results among them are all taken by rival PRs filed in the last day (bigdegenenergy,
+  Interne52105110, xor2k, vadimloginov, evnsnclr). Desk: proof_pending for arxiv-2401.00066 (Stirling/rising
+  factorial), arxiv-2504.09429, arxiv-2507.08970 and arxiv-2307.03037; reported_solved_elsewhere for
+  arxiv-2309.13370 and arxiv-2006.10209; statement_under_review for arxiv-2109.07985; proof_pending for
+  arxiv-2106.11568.
+* No lease held; no attack started, so nothing to resume.
