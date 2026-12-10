@@ -31,3 +31,16 @@
   Both are probably flagged or held, since nobody has filed them.
 - Suggestion for the main session: helper capacity on OEIS pairs is now idle. The live upstream
   activity (PR numbers around 242,1xx) is in mo-* questions, reduction steps and batch PRs.
+
+## v2/v2b slices (main-session message 00:55 UTC; checked ~02:10 UTC)
+Every id in candidates_v2.json 226..251 and candidates_v2b.json 238..271 already has statements/<id>.lean
+on upstream main (so these are proof-only targets). 34 of the 60 already have proofs/<id>.lean on main.
+The 26 without a proof and why I skipped them:
+- 2D cellular automata x-axis (A279143 Rule 137, A279144, A284026, A284027; open, d37, 20 pts, free):
+  the Rule-137 state is not eventually periodic. The centre has period 6 only up to L1 radius ~40-60 and
+  the nested structure keeps growing, so the x-axis needs a closed form for the whole growing 2D
+  pattern. Not doable today; a 2D pattern-closure approach would be a multi-hour research job.
+- Open problems: A237588 (sigma(n) = 2n - 1 only for powers of 2), A228947 (s(n) = phi(n) only for
+  n = 2), A400802/A401036/A401119 (APN exponents, Dobbertin), A087970 (Collatz maxima), A112695
+  (Collatz), A053617/A165545 (non-D-finite), A263613, A075127, A016729, A214294 (packing bound),
+  A235112, A239273/A118738 (asymptotics), A215594, A399145, A347943, A022558, A029766.
