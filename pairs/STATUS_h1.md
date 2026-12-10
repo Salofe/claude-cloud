@@ -283,3 +283,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-414384: added proof_alt_227323.lean for the competing statement #227323 (accepted).
 - STAGED mo-85821 (rival PR #165394, proof): Lift the sections through the coproduct (Sigma.desc) to get a section of g, split the short exact sequence (Splitting.ofExactOfSection), and compose the generating epi with the retraction r. Check accepted.
 - STAGED mo-139522 (rival PR #167684, proof): Orbit decomposition of Perm V under (Aut B x Aut A) via an explicit MulAction: orbit classes as I, orbit-stabilizer for n_i, the sigma-fiber equivalence for the factorial sum, and fiberwise sums for invariant f. Check accepted.
+- STAGED mo-308539 (rival PR #167965, proof): (=>): beta is induced by F on G/Z and t(x) = F(s x) s(beta x)^-1. (<=): F(g) = alpha(z_g) t(Pg) s(beta(Pg)) is a bijective hom extending alpha, using the cocycle identity and centrality. Check accepted.
