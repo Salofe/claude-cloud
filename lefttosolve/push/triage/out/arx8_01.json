@@ -1,0 +1,69 @@
+{
+ "batch": "arx8_01",
+ "results": [
+  {
+   "id": "arxiv-1909.07141",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Skip: main is exactly '2n-2 cuts suffice for every n>=2' (Segal-Halevi / Crew-Narayanan-Spirkl), open for all n>=3 (best known 3n-4); definition of DivisionWithCuts is faithful (closed intervals, non-atomic probability measures on [0,1]), no junk case. Even n=2 needs a Stromquist-Woodall type topological argument absent from Mathlib."
+  },
+  {
+   "id": "arxiv-1911.10590",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "nature": "real-open-conjecture",
+   "plan": "Skip: IsSalem is the standard notion (a unit-circle conjugate forces a reciprocal minimal polynomial; Lehmer's number itself satisfies it, so not vacuous). main = 'Lehmer's number 1.17628 is the smallest Salem number', a famous open problem."
+  },
+  {
+   "id": "arxiv-2001.08705",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Skip: the formal game is a correct safety-game encoding of the eternal colouring game (k=0,1 never win; round reset and turn order right for even n), probability is the true G(n,p) weight. main = Conjecture 1.3 (a constant-factor improvement of the pn/2 bound w.h.p. for even n, p not 1/r): open, asymptotic random-graph game analysis."
+  },
+  {
+   "id": "arxiv-2003.11441",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Skip: Payne nodal line conjecture for bounded simply connected smooth planar domains (nodal set of every second Dirichlet eigenfunction is a simple arc joining two distinct boundary points). Definitions faithful (classical eigenfunctions, one-sided smooth boundary); known only for convex domains; no simply connected counterexample is known."
+  },
+  {
+   "id": "arxiv-2007.01490",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Skip: Yamaguchi-Yokura Question 4.3 (sum of rank pi_k r^k <= P_X(r) at the radius r for rationally hyperbolic X when the series converges there). r=0 case is trivial but r>0 needs rational homotopy theory (Sullivan models, loop space homology growth); S2 v S2 type examples diverge at the radius so no cheap witness; Mathlib cannot compute any pi_k tensor Q or singular homology of a concrete space."
+  },
+  {
+   "id": "arxiv-2009.03418",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Skip: main is cr(K_n) = H(n) for ALL n, the Harary-Hill conjecture (known only for n <= 12). Drawing definitions are sound (ProperCrossing satisfiable by a local identity chart, no triple points, tangencies excluded, hill n = 0 for n <= 4 matches), so no slip makes it false or trivial."
+  },
+  {
+   "id": "arxiv-2010.15941",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Skip: Benedetto-Ih Conjecture 1.2. The valuation conditions force w restricted to K to be equivalent to the v-adic valuation (valuation ring = localisation of O_K at v), so integralRelativeTo is the genuine (alpha),S-integrality over all places of the algebraic closure. Finiteness of integral PCF parameters needs arithmetic equidistribution / Baker-Ih-Rumely machinery, proved in the paper only under a technical hypothesis."
+  },
+  {
+   "id": "arxiv-2101.09718",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Skip: n in S iff n odd and sigma(n)/n = 2x/(x+1) (deficiency 2n-sigma(n) divides sigma(n)). Counts up to 10^1..10^7: 2,3,7,15,28,48,81 versus 10 ln k = 23..161, growing about x1.7 per decade, so the claimed limit 1 looks false, but refuting it needs unconditional control of S at infinity: neither infinitude nor finiteness of S is known (one-prime and prime-power extensions of a fixed m give only finitely many solutions; longer chains need primes of special form)."
+  }
+ ]
+}
