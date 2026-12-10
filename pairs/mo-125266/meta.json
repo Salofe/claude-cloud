@@ -1,0 +1,4 @@
+{"id": "mo-125266", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "169648",
+ "lease": "none (statement not on main yet)", "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (check.sh 12 s)",
+ "notes": "AndrewG179 statement-only PR #169648 (1 Dec). In 2D, R(u,v) = area(u,v) R(e0,e1) by bilinearity and alternation; the matrix and Pfaffian claims follow from skew."}
