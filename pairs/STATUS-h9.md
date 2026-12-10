@@ -37,3 +37,11 @@ Triage done for all 150 (15 flagged by review; ~65 have open rival PRs; the rest
   periodic factor * (1 - X^(kL)) = truncation, kernel-checked identity (1-X^T) N = R D, coefficient
   recurrence, finite check. Only an n=9 sign pattern is missing.
 - 0 rival PRs (GitHub search). Desk lease refused (account at 10-lease limit).
+- Results (04:15 UTC): randomized-restart DFS (rdfs.c) finds eventually periodic sign choices for
+  n=6 (F1 period 60/240) and n=7 (F1 period 1680) in minutes; n=8 reaches degree ~5000 (not yet verified).
+  For n=9 EVERY tried family stalls at degree 65-82 (periods up to 24 for k>=2, F1 up to 5040), as does
+  the unrestricted DFS. Pole-footprint analysis: n<=8 admit configurations with disjoint simple poles,
+  n=9 does not (needs zero-cancellation). Evidence the n=9 answer is NO; a Lean disproof would need an
+  exhaustive search tree of >1e8 nodes. Stopped.
+- n=7 pattern saved in pairs/_work151173/sol7.txt (for the record; the statement is n=9 only).
+- mo-406938 (a^b+b^c+c^a=d^e): none with a,b,c < 120 (running). mo-368284: none with odd n <= 5e6.
