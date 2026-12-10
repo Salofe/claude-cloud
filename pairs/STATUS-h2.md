@@ -203,3 +203,12 @@ No tree closable by us; nothing staged.
   multiplicative persistence, A4290 (9k-digit bound = open), a023108 (196), Erdos128, 1-factorization, Green39,
   elliptic rank <=31, a127208.R2.H1 (Baker-type; H2 pending), a082613, a033919 (dual Sierpinski, huge primes),
   mse-1803721.H2 (unbounded), arxiv-2610.21210 (planar hypohamiltonian <34 search), Erdos647.R4.H2/A262403 (not open).
+
+## Fresh-merge pool (04:10 UTC), ids mo-509304 arxiv-1806.10184 oeis-a340497 mo-352236 mo-184814
+- mo-509304: skip, feas 0. Irrationality of the Apollonian gasket dimension, open.
+- arxiv-1806.10184: skip, feas 0. Hausdorff dim of the mean-median limit graph > 1; the limit function's existence/regularity is itself conjectural.
+- oeis-a340497: skip deep attempt, feas 2. Sigrist-Sloane conjectured g.f. (2021, open). C simulation of A340488 to 1.5e10 terms:
+  formula matches every n <= 81919 (b-file stops at 4095), no disproof. Proof needs the full block structure of the XOR-count sequence over a List-based def.
+- mo-352236: skip, feas 0. Uniform measure maximises the expected triangle area on S^2, research-level, no Mathlib sphere-integral toolkit.
+- mo-184814: skip, feas 1. True via Yang/Bourgin Borsuk-Ulam for free involutions; Mathlib has no Borsuk-Ulam at all (only n=1 is IVT-level).
+No leases taken. Nothing staged.
