@@ -1,0 +1,4 @@
+{"id": "mo-422613", "statement_pr": 97257, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "proof.lean accepted by official check.sh against the PR #97257 statement file; proof_for_226610.lean accepted against the competing statement PR #226610 (Volkopat, different text). Axioms propext, Classical.choice, Quot.sound",
+ "minutes": 30,
+ "notes": "Two statement PRs exist: #97257 (max-otc, the listed one) and #226610 (Volkopat). File proof.lean if #97257 merges, proof_for_226610.lean if #226610 merges. max-otc's own proof PR #104217 is currently rejected (could be re-pushed). Argument: b -> class of v_b is a D-linear map from the infinite-dimensional Crossed D into the finite homology, so its kernel is nonzero."}

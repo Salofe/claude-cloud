@@ -214,3 +214,4 @@ No tree closable by us; nothing staged.
 No leases taken. Nothing staged.
 - arxiv-2501.12055 (#109942, max-otc): PROVED, staged pairs/arxiv-2501.12055 (check accepted 17 s), feas 7. Risk: author's own open PR #109985 under the same title.
 - mo-106922 (#161448, futurum-dev): PROVED, staged pairs/mo-106922 (Gamma = 1), feas 10.
+- mo-422613 (#97257 max-otc; competing statement #226610 Volkopat): PROVED for both statement texts, staged pairs/mo-422613, feas 8.
