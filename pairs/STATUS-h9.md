@@ -156,3 +156,4 @@ No proofs staged from this slice.
 - mo-323554 (PR #167854 AndrewG179): DISPROOF accepted locally (a=1, b=1/(1+x^2)), staged pairs/mo-323554 (07:08 UTC)
 - mo-272593 (PR #170104 AndrewG179): PROOF accepted locally, staged pairs/mo-272593 (07:10 UTC)
 - mo-105489 (PR #167735 AndrewG179): PROOF accepted locally, staged pairs/mo-105489 (07:11 UTC)
+- mo-254203 (PR #168039 AndrewG179): PROOF accepted (main is the designed counterexample to the printed formula; rho(x/eps) vanishes on [1,2], u = 1). Source-typo based, flagged in meta notes; staged pairs/mo-254203 (07:13 UTC)
