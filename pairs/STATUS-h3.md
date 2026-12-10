@@ -299,3 +299,12 @@ No steps built; no leases taken.
 - mo-160695 (#225914): point counts of spaces of rational maps to Fermat hypersurfaces over
   finite fields, recursion plus a failed-asymptotic disproof. Research, far over 1 h. Skip.
 - mo-172670: PROVED and staged in pairs/mo-172670 (check.sh accepted). Feasibility was 9; no blocker.
+- arxiv-2606.26440: research (asymptotic of prime-indexed Gauss sums over F_q[x]). Feasibility 0;
+  blocker: needs the paper's analytic number theory over function fields.
+- mo-513379: research (an asymptotic count of roots of (P(P(z))-z)/(P(z)-z) in the disk, with a
+  separation bound). Feasibility 0; blocker: an explicit polynomial family plus root localization.
+- mo-437309: research (a heuristic limit for the average longest run of Legendre symbols).
+  Feasibility 0; blocker: open analytic number theory.
+- mo-265169: research (characterizing the genus-2 surface group by subgroup ranks). Feasibility 0.
+  The trivial group, free groups and Z^4 all violate the rank hypothesis, so there is no
+  small-case disproof; blocker: geometric group theory.
