@@ -64,3 +64,5 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 - skipped: oeis-a268913.R1.H1 (proof already on main)
 | #245118 | oeis-a237253.R1.H1 | autofile 06:24 |
 | #245144 | oeis-a236138.R1.H1 | autofile 06:28 |
+| #245248 | oeis-a242277.R1.H1 | autofile 06:41 |
+| #245283 | oeis-a342065.R1.H2 | autofile 06:45 |
