@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-2006.03013",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "149047",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "g -> g(e) is a Z-linear bijection Hom_H(He, M) -> eM (injective since g(h e) = h g(e), inverse y -> y m'); check.sh accepted against the #149047 statement. No rival proof PR found."
+}
