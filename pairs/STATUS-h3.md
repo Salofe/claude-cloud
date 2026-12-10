@@ -86,7 +86,8 @@ No pairs produced.
 No proofs produced.
 
 ## Second snipe batch (14 ids), 02:30 UTC
-  statements/mo-328417.lean AND proofs/mo-328417.lean, so it is skipped per the rules.
+- mo-328417 (#225585): proof built at main's request and accepted locally against #225585's
+  statement; staged in pairs/mo-328417 (commit 8d0c049). Older rival PR #186120 is also open.
 - mo-390160 (#225914): Robba ring over Witt vectors, p-adic analysis. Research. Skip.
 - mo-390611 (#225914): pro-representability of functors CommRing -> Type, categorical. Research. Skip.
 - mo-288563 (#181666): Gaussian Wasserstein optimality of the half-space. Research. Skip.
