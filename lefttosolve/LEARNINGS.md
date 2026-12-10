@@ -1510,12 +1510,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   a Fable screen of the remaining batches would be wasted.
 - Lean memory: one decide +kernel over a list retains roughly 13 MB per pattern-sized case; chunk into theorems of
   150-200 cases. Always run through lefttosolve/prize_kit/leanrun.sh (kills Lean above an anonymous-memory limit).
-- (10 Dec 04:00, high) bigdegenenergy opens proof-only PRs for rival statement ids BEFORE the statement is on main (03:09-03:37;
-  some before the statement PR existed, e.g. #243654 < #243656 for oeis-a388851). join.txt 236: such PRs are "REJECTED FOR
-  GOOD" (label filed-early; harryxo #109709 for mo-143909 carries it). The desk still answers proof_pending for them until
-  the merger closes them, and the other harvesters also stand back, so the first post-merge proof should win. The auto-mode
-  classifier DENIED filing while the early PR is still open (forced file_force.sh); the user must approve that, else
-  rej_watch.sh files via the normal gate once the early PR closes. Helpers prebuild these ids with meta early_rivals.
+- (10 Dec 04:10, high; CORRECTS a wrong 04:00 note) I claimed bigdegenenergy's proofs for 7 ids (mo-418953, oeis-a388851,
+  oeis-a347529, arxiv-2101.08249, mo-143909, mo-476796, oeis-a213687) were filed early. WRONG: each statement had merged
+  minutes earlier through an OLDER statement PR (e.g. mo-418953 via harryxo #120803 merged 03:06:12, proof 03:09:16;
+  mo-476796 via #239273 merged 03:06:10, Masquer proof 4 s later). Fable caught it via pull_request.merged_at. Our
+  stmt_watch "STMT-MERGED" time is when OUR watcher noticed (or enrolled), not the merge time, and the statement PR we
+  enrolled is often not the one that lands the file. The classifier correctly blocked the forced filing; nothing filed.
+  Rule: before calling a rival "filed early", get merged_at of EVERY PR titled with the id (is:pr in:title <id>).
+  Old 29 Nov statement PRs are being merged in bulk now, so watch ids by path, and rivals file 0-10 min after.
 
 ## 10 Dec 2026, 04:05 UTC: how the statement-then-proof rivals work (prize session; confidence high, measured)
 - bigdegenenergy files "Statement: <id>" alone, waits for the human review, and opens the proof PR 1 to 20 minutes after

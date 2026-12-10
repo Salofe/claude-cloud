@@ -47,9 +47,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   proofs against the rival statement (pull/N/head), stage pairs/<id>/meta.json with statement_pr; collect.sh enrolls them
   in stmt_waits.txt and stmt_watch.sh files at the merge (~40 s). Pool list: lefttosolve/push/snipe_assign.json. Yield
   ~1 in 8 ids (10 of 77); bigdegenenergy harvests fresh merges in ~2 min, so never race a merge without a prebuilt proof.
-- Early rival proofs (10 Dec): bigdegenenergy files proof PRs before the statement merges; those are rejected for good
-  (filed-early), so prebuild such ids anyway. Filing while the early PR is still open needs the user's OK (classifier
-  denied it); otherwise push/rej_watch.sh files via the normal gate once the early PR closes (LEARNINGS 10 Dec 04:00).
+- "Filed early" claims need merged_at of EVERY PR titled with the id (is:pr in:title <id>): statements often land via an
+  older PR minutes before rival proofs (10 Dec: 7/7 rival proofs I called early were valid). Our watcher times are not merge times.
 - Step points are HELD until the whole tree closes (join.txt): only build steps when ALL open steps of the reduction (and
   ancestors) can be proved; lone easy H1s beside an open H2 pay 0. Closable-tree scan method: LEARNINGS 10 Dec 03:40.
 - Catalog variants: a free desk lease or a solved MAIN problem (teorth) does not mean the variant is solved; grep its FC file for
