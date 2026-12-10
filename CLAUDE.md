@@ -17,15 +17,15 @@ none". Durable: `lefttosolve/` README.md (PR table), proofs `*.lean`, STRATEGY.m
   /api/desk/release?lease=..&reason=too_hard. 409 statement_under_review (FLAGGED, content/open_review.json: never
   credited) or proof_pending (live rival) -> skip; a lease -> go (old rival PRs are dead). Our own (helper's) lease
   returns even with a rival proof pending: title-search too. Max 10 live leases per handle (too_many_leases = retry
-  later, not a skip). An id whose statement is NOT on main gets a counted task=formalize lease: release it at once.
+  later, not a skip). HTTP 429 too_many_waiting once >100 of our PRs await verdicts (blocked 24 filings 10 Dec): keep <90. An id whose statement is NOT on main gets a counted task=formalize lease: release it at once.
 - Pools (10 Dec; truth = upstream main, not site lists): OEIS statement+proof pairs EXHAUSTED; 10,271 of 42,402
   statements unproved (oeis 6,158 mostly open conjectures; mo 2,696, open d55 ~61 pts; arxiv 664), but 0 of ~320 free
   mo/arxiv and 0/547 catalog ids were feasible; of 388 fresh merges 281 were proof_pending, 75 free (research-level),
   yet hard leftovers can win (mo-510784). /api/problems/<id>: taken = solution non-null or formalizedHere.
 - Push kit (scratchpad push/, durable copy prize_kit/push/): mon_collect.sh (Monitor: helper branches -> stage/);
   file_fast.sh <id> (proof-only: gates raw/site/title/desk during the fork push, dispatch only after all pass, ~8 s;
-  retries dispatches and failed Action runs, e.g. GitHub 502); stmt_watch5.sh (Monitor: ls-remote main every 1.5 s,
-  fires file_fast ~5 s after a merge; search lags 60-70 s; one instance only: chain successors with an until-pgrep
+  retries dispatches and failed Action runs, e.g. GitHub 502); stmt_watch5.sh (Monitor: ls-remote main every 1 s, 3 s
+  timeout + retry (15 s hangs cost mo-445103), fires file_fast ~3 s after a merge; prepush.sh pre-pushes branches; search lags 60-70 s; one instance only: chain successors with an until-pgrep
   wait); mon_autofile.sh; held.txt = needs user OK. Never pkill -f a Monitor's pattern. The fork Action itself can
   queue 1-2 min (mo-392985 lost that way). Helpers must push pairs/<id>/proof.lean (disproofs too) to claude/oma-pairs-h<k> in this repo.
 - LIVE POOL: rival statement-only PRs, mainly OLD ones (29 Nov-8 Dec; push/batchfiles2.sh lists those in [batch] PRs)
@@ -184,6 +184,7 @@ none". Durable: `lefttosolve/` README.md (PR table), proofs `*.lean`, STRATEGY.m
   report by final text or a committed file; poll list_sessions(children: true); get the first prompt right (E25).
 - Never SendMessage to an agent running inside a Workflow: it forks a second copy (E17). Stop and relaunch instead.
 - Bash background jobs stop at 30 min default (max 2 h): pass timeouts, checkpoint, make runs resumable.
+- Spend: 11 helpers cost ~$845 on 10 Dec and hit the monthly spend limit at 07:36 UTC (all agents failed, 8 h lost).
 - Watchers (Monitor tool) beat check-ins. Before race hunts, test one cheap fork Action run; if "Actions has been
   disabled", give the user the exact settings URL at once and stop new races; while Actions is down, park work.
 - Shared upstream clone (/home/user/guillaumebaud-coder/open-math-agents): fetch only into private refs

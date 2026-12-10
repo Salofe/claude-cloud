@@ -1736,3 +1736,24 @@ steps). Upstream repo lefttosolve2/open-math-agents (moved from GuillaumeBAUD-co
   accepted). Desk: 263 free, 152 proof_pending, 46 reported_solved_elsewhere. The top-16 by answer score were all
   famous open problems (answers are surveys): rank by refutation keywords instead (21 ids), not by score.
 - Fork Action latency (medium): mo-392985 dispatched ~07:04:21 but the Action opened #245441 at 07:06:06, 106 s later.
+
+## 10 Dec push end (written 17:50 UTC, after a 07:45-17:39 outage)
+- Spend limit (high): the account's monthly spend limit was hit about 07:36 UTC. Every helper session and workflow
+  agent failed ("You've hit your monthly spend limit"); 11 helpers cost about $845 in all (h6 and h7 about $155 each).
+  The main session's worker then restarted and only resumed at 17:39, so 8 h of the push were lost. Watch spend before a
+  multi-helper night; background Bash jobs also end at their 2-h limit (watcher, autofiler, prepush loop died ~09:30).
+- Desk waiting cap (high, new rule seen 07:44): /api/desk/next answers HTTP 429 too_many_waiting when a handle has
+  more than 100 PRs waiting for a verdict ("waiting":112,"cap":100). It blocked 24 ready filings 07:44-09:30. Keep the
+  waiting count under ~90 (GET /api/pending?handle=Salofe) and spend the slots on the most valuable ids first.
+- Watcher blind spells (high): git ls-remote through the proxy sometimes hung for the full 15 s timeout, twice in a
+  row. mo-445103: statement merged 07:29:56, rival bigdegenenergy filed 07:30:17, we only saw the merge at 07:30:35.
+  Fix in stmt_watch5.sh: 3 s timeout, one immediate retry, 1 s poll.
+- Race timing (medium): with pre-pushed branches (prepush.sh) file_fast dispatches 2-4 s after detection; the fork
+  Action adds 10-14 s, or 1.5 min when GitHub queues it (mo-225402 lost that way). bigdegenenergy filed 3-30 s after
+  merges. Won mo-469142, mo-452244, mo-304453 (07:22); lost mo-225402, mo-182256, mo-445103, oeis-a248370.
+- Proposed (needs the user's OK, not done): a watch mode for the fork Action that waits on upstream main inside one
+  long job and opens PRs ~2 s after a merge (draft: prize_kit/push/open-upstream-pr.watch.yml).
+- Secondary rate limits (high): manual search loops from the main session tripped GitHub's secondary limit and broke
+  the title gate (a rate-limit body read as a rival PR; fixed with grep "^#"). No manual searches during sweeps.
+- Leftovers (medium): of 110 staged proofs whose statements merged during the outage, rivals had filed proofs for most
+  within hours (many at 12:32-12:35 UTC); the 17:41 final pass filed only the free ones.

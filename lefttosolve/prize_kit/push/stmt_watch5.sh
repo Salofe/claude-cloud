@@ -12,7 +12,9 @@ git -C $W ls-tree --name-only $prev statements/ reductions/ proofs/ | sort > $PU
 declare -A fired
 echo "WATCH5 start main=${prev:0:10} $(wc -l < $PUSH/.tree5_prev) paths $(date -u +%H:%M:%S)"
 while true; do
-  sha=$(timeout 15 git ls-remote $URL refs/heads/main 2>/dev/null | cut -f1)
+  # two staggered ls-remote probes (one can hang on the proxy); first non-empty answer wins
+  sha=$(timeout 3 git ls-remote $URL refs/heads/main 2>/dev/null | cut -f1)
+  if [ -z "$sha" ]; then echo "$(date -u +%H:%M:%S) ls-remote timeout" >> $PUSH/watch4.log; sha=$(timeout 3 git ls-remote $URL refs/heads/main 2>/dev/null | cut -f1); fi
   if [ -n "$sha" ] && [ "$sha" != "$prev" ]; then
     t0=$(date +%s.%N)
     timeout 90 git -C $W fetch -q --depth=1 --filter=blob:none origin +refs/heads/main:refs/heads/main 2>/dev/null
@@ -44,5 +46,5 @@ while true; do
       mv $PUSH/.tree5_new $PUSH/.tree5_prev; prev=$new
     fi
   fi
-  sleep 1.5
+  sleep 1
 done

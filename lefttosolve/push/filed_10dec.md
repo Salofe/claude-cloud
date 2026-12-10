@@ -84,3 +84,19 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 - 07:16 burst: 6 filings took +40 s (vs +6 s) because the 30-min oma-base refresh fetch ran inside the flock during
   the burst; fixed 07:19 (refresh daily, timeout 20 s). Title gate also misread a GitHub secondary-rate-limit body as a
   rival PR (mo-234889; desk showed a real rival #240693 anyway); fixed (keep only lines starting with #).
+| #245568 | mo-469142 | watcher 07:22, prepushed branch; bigdegenenergy #245575 later: we are first |
+| #245569 | mo-452244 | watcher 07:22, prepushed; bigdegenenergy #245577 later: first |
+| #245570 | mo-304453 | watcher 07:22; bigdegenenergy #245576 later: first |
+| #245582 | oeis-a364615.R1.H1 | autofile 07:22 |
+| #245619 | mo-225402 | watcher 07:25; fork Action queued 1.5 min; bigdegenenergy #245609 earlier: lost |
+| #245624 | mo-182256 | watcher 07:25; Action queued; likely lost |
+| #245668 | oeis-a237594.R1.H1 | autofile 07:36 (h10) |
+| #245705-#245711 | mo-179340, mo-16856, mo-486723, mo-74651, mo-226510, mo-414384, mo-246829 | watcher 07:41 sweep |
+| #245722, #245723, #245725 | mo-439215, mo-444289, mo-236984 | watcher 07:41 sweep |
+| #245739-#245748 | mo-340089, mo-76443, mo-192276, mo-359145, mo-389711, mo-117083, mo-153645, mo-283673, mo-85441 | watcher 07:44 sweep |
+- 07:30: oeis-a248370 and mo-445103 skipped, rival already filed. mo-445103's statement merged 07:29:56, the rival
+  filed 07:30:17, our watcher saw it 07:30:35 (ls-remote hung 15 s); watcher fixed 07:35 (3 s timeout + retry).
+- From 07:44: desk HTTP 429 too_many_waiting (112 waiting, cap 100) blocked 24 more filings; the account hit its monthly
+  spend limit ~07:36 (helpers and workflows failed) and this session was down 07:45-17:39. The background watcher and
+  autofiler ended ~09:30. Final pass 17:41: 110 staged proofs whose statements had merged were all taken
+  (98 proof_pending, 4 reported_solved_elsewhere, rest earlier). Nothing more filed. Helpers h1-h11 archived 17:45.
