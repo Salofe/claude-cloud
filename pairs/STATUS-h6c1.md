@@ -1,0 +1,28 @@
+# Helper h6c1 status (10 Dec 2026, slice: pairs/h6_pool/mo_free_unflagged.json, index % 3 == 0, 535 ids)
+
+Checker set up at ~/oma (formal-conjectures 9097e2f90e66, ready 02:05 UTC).
+
+## Result so far (02:45 UTC): no proof pushed
+- Slice triage: theorem statements of all 535 ids read (one-line dump) plus titles. Almost all are open
+  research questions (RH/GRH, Goldbach-type, Tarski monsters, o-minimality, PDE, Banach spaces...).
+- StackExchange API (questions endpoint, all 535 ids): only ONE has an accepted answer (mo-415812,
+  Chabauty-Coleman on y^3 = x^4 + x + 1: not Lean-feasible). The rivals' sweep already took the answered ones.
+- So this pool is the hard residue; expect ~0 provable ids. Desk probes skipped (no id reached proving stage).
+
+## Ids checked numerically (no counterexample, so no disproof; all look open)
+- mo-131973 (p | sum k^k iff p in {17,19}): only 17,19 for p < 12000.
+- mo-503999 (1001 only palindrome = product of 3 consecutive primes): none other for primes < 3e6.
+- mo-461219, mo-183108, mo-363012 (x,y < 20000), mo-470571 (n < 3000), mo-516513 (557 odd primitive abundant
+  n < 3e6), mo-490051 (all union-closed families n <= 3, 2e5 random n = 4..7): no counterexample.
+- mo-375295 (four Pythagorean couples, a1b1+a2b2=a3b3, a4b4=a3b3+a2b2): no c <= 3e6 (all c, not only
+  4-rep ones); equivalent to double points with sines s1, s2, s1+s2, s1+2s2: same family as mo-245688.
+- mo-245688 (y1, y2, y1+y2, y1-y2 rational sines): none with common denominator <= 2e6, nor heights < 60.
+- mo-336352 (n^2 = c(4ab-a-b)-b, 3 | n): n odd has a=1, b=(n^2+1)/2, c=1; n = 0 mod 6 needs a divisor
+  of (4a-1)n^2+a in fixed residue classes (Erdos-Straus-like; smallest a varies 2..20 for n <= 400): open.
+- mo-296166: MO comment: verified below 2^65; open.
+- mo-412623 (Recaman digit-count iteration): all n <= 2e5 become periodic within 24 steps; no proof idea.
+
+## Skipped (open / research-level / no Mathlib theory), by theme
+Everything else in the slice: open number theory (prime patterns, Diophantine, Fibonacci, Bernoulli),
+group theory (Kaplansky, Tarski monsters, profinite), analysis/PDE/Banach, algebraic geometry, set theory,
+complexity. No formalization quirk found that makes a statement false or trivially true.
