@@ -1,0 +1,8 @@
+{
+ "id": "mo-166286",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "225914",
+ "polarity": "proof",
+ "check": "official lint ok + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 39 s; overlap_check OK; re-verified by the prize session",
+ "notes": "discriminant of the minimal polynomial equals the field discriminant iff Z[a] is the ring of integers; plus the search wrapper"
+}

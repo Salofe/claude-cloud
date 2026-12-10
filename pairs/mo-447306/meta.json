@@ -1,0 +1,8 @@
+{
+ "id": "mo-447306",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "162530",
+ "polarity": "disproof",
+ "check": "official lint ok + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 70 s; overlap_check OK; re-verified by the prize session",
+ "notes": "genuine mathematical disproof: parity map sends a separated set to a binary distance-4 code with fibres of size at most 2, so |C| <= 2|B|; reviewers may still flag the statement"
+}

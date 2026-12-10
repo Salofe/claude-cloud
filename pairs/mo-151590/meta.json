@@ -1,0 +1,8 @@
+{
+ "id": "mo-151590",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "225914",
+ "polarity": "disproof",
+ "check": "official lint ok + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 38 s; overlap_check OK; re-verified by the prize session",
+ "notes": "genuine counterexample (constant cosimplicial rings Z -> Z x Z, diagonal): the n = 0 matching square is not a pullback"
+}
