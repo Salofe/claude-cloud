@@ -194,3 +194,4 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
 - 06:52 mo-219810 (#169201): DISPROOF staged (Dirac measure on Unit cannot push forward to Lebesgue on (0,1)). Accepted locally; overlap OK; no rival.
 - 06:53 mo-85821 (#165394): proof staged (split via section from lifting hypothesis). Accepted; overlap OK; no rival.
 - AndrewG179 list finished: 10 of 10 staged (mo-219810 is a DISPROOF).
+- 06:58 #245403 mo-297463 (moopmopper; MCI closures in profinite completions of f.g. residually finite p-groups): research-level, skipped.
