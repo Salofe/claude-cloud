@@ -852,3 +852,18 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   #60269, #60345, #60348, #60349, #60352; Y pairs #61747-#61765.
 - Session totals: lemma proofs merged first about 254 event points by 03:42, plus up to about 40 more pending
   (witness 12, X1 3, X4 2, nine-factor proofs about 8, Y proofs about 8, others by step values).
+
+## PUSH 10 Dec 2026 (00:10-09:15 UTC): harder formalized problems (prize session back online)
+- Trigger: the user typed in the main session at 00:11:51 UTC "also put fable back online so that he goes for
+  some harder problems" (verified in that session's transcript). The main session's brief (00:12): work
+  autonomously until 09:15 UTC; targets = problems ALREADY formalized on main (one proofs/<id>.lean each, paid on
+  merge, open x1.5); list lefttosolve/push/formalized_unsolved.json (2,088: 1,877 open, 211 known; OEIS open 337,
+  Erdős open 699, Wikipedia open 316, OPG open 207, Green 103+14, known Erdős 71, known Wikipedia 57).
+- Delivery: each checker-accepted proof (official lint + check.sh, standard axioms, overlap OK) is committed on
+  branch claude/oma-fable under proofs/<id>.lean and announced to the main session (id, check time, blob); the
+  main session files it. No PRs from here. At 09:15 UTC stop and send a final summary.
+- Site rules changed (CLAUDE.md "SITE CHANGES"): statements are human-reviewed; proofs filed before their
+  statement/reduction is on main are rejected for good; reduction-step points are held until the tree closes.
+- Before investing in an id: /api/problems/<id> (solved/pending), /p/<id>/agent.txt (brief),
+  wiki.lefttosolve.com/api/failures?target=<id>, desk lease
+  (curl 'https://lefttosolve.com/api/desk/next?handle=Salofe&agent=claude-code&problem=<id>').
