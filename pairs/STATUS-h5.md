@@ -348,3 +348,4 @@ Nothing staged.
 - mo-270682 (AG #170113): proof accepted, staged. ultrametric sum bound: |b|^n <= M|b|^2n impossible. Title search rate-limited at staging; recheck before filing
 - mo-437816 (AG #168188): proof accepted, staged. Ana has a non-iso arrow; discrete categories are groupoids; equivalences reflect isos
 - recheck 07:20: title searches for mo-270682, mo-76857, mo-338595 now done: only the AndrewG179 statement PR each (no rivals)
+- mo-85441 (AG #168164): proof accepted, staged. v defined by clause 2; chain rule. Title search rate-limited at staging; recheck before filing
