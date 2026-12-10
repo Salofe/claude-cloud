@@ -103,3 +103,8 @@
 - mo-466361 (statement PR #187512, harryxo, open): PROOF prebuilt and accepted against their exact file (13.5 s); staged pairs/mo-466361/{proof.lean, rival_statement.lean, meta.json}.
 - oeis-a245713 (#187828): provable (injective order-compatible encoding) but a second open PR #200370 "[batch] 2 files: oeis-a245713" exists: skipped.
 - All other statement-only files: research-level or open (closest: mo-390297 no counterexample to m=8; mo-393231 hinges on RH).
+
+## Priority counterexample hunt (main 05:25)
+- arxiv-2001.06995 (strong Novak, symmetric disjoint orbit representatives): holds for EVERY cyclic STS(v) difference family with v <= 43 (2, 4, 32, 240, 2048, 28480, 395648 families for v = 7..43). No counterexample; lease released (too_hard).
+- mo-514678 (permutation of {-N..N} with a_i^2 - 4 a_(i-1) a_(i+1) square): backtracking finds solutions for every N <= 14 in < 1 s, so no counterexample; a general construction looks research-level. Lease released.
+- Deep runs: a253628 clean to 1e11 (finished); a187785 running to 3e10.
