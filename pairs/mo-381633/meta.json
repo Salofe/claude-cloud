@@ -1,0 +1,9 @@
+{
+ "id": "mo-381633",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "150781",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Part 1 from indep_iSup_of_disjoint with S = {i}; part 2: G = bot, and conversely degree 0 forces no edges, then mutual independence by induction over finite index sets; check.sh accepted against the #150781 statement. No rival proof PR found."
+}
