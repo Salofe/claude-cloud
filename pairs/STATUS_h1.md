@@ -189,3 +189,16 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
   mo-223687 (Schubert expansions), mo-365464, oeis-a176898 (Sun-type congruence mod p).
 - On main already: mo-245644 (Godel class comprehension; large), mo-415664, mo-13538, oeis-a145819,
   mo-381751: research-level.
+
+## Fresh-merge pool (04:10 UTC): no deep attempt worth it, nothing staged
+- oeis-a333846: Legendre's conjecture as stated. Feasibility 0 (open).
+- oeis-a127929: infinitude of pure Collatz primes + equidistribution mod 18. Feasibility 0 (open).
+- arxiv-2512.21154: Kalinin-Shkolnikov Conjecture 2.3 (equi-affine loci, Haar Holder means). Feasibility 0.
+- mo-330321: a non-algebraizable holomorphic germ on C^2 exists. Feasibility 1. Needs an analytic
+  invariant separating a germ from all polynomial germs (moduli of curve singularities); no Mathlib
+  support for local analytic classification.
+- mo-457111: three parts in the L2 operator norm: (1) the n/2 * max-off-diagonal bound for every symmetric
+  matrix, (2) distance of J - I to diagonals is n/2, (3) transitive symmetry gives half the spectral
+  diameter. Part (2) is elementary (test vectors 1/sqrt n and e_i - e_j with d_i + d_j >= 2 mean d give
+  >= n/2; c = (n-2)/2 attains it), but (1) is a sharp operator-norm inequality and (3) needs averaging
+  over the symmetry group plus Hermitian eigenvalue API. Feasibility 2 (all three parts needed).
