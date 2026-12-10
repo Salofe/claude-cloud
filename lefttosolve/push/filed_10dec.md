@@ -54,3 +54,11 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 - #244860 oeis-a303120.R1.H1 (auto 05:54), #244879 oeis-a303120.R1.H2 (auto 05:56), #244886 mo-309906 (watcher 05:57, statement merged 05:57), #244907 oeis-a394258.R1.H2 (auto 06:01), #244928 Erdos396...R3.H1 (auto 06:04, deep step, HELD), mo-163563 (watcher 06:04, PR number pending in search).
 - LOST mo-358571 (FRESHFREE, 45 pts): our disproof (Z/2Z vs Z, no additive section) passed check at 05:59; a rival proof inside a [batch] PR merged 05:57 as "[site] 1 files (claim c2026121005312...)". Title search showed only the statement PR and the desk gave us a lease: batch proofs are invisible to both.
 - 06:00 assigned 42 old statement-only ids (SirMacke [batch] PRs 227427-236458, AtTheGallows 241015, momiji555 220996, zggf-zggf 222021) to h2,h5,h9,h11,h4,h6,h8 (6 each); 18 AndrewG179 singles #170478-170756 to h3; 17 AndrewG179 singles #170164-170447 to local workflow wf_08e4dce3-56a; told h7 to stop at #170159.
+
+## 06:05-06:23 UTC filings
+- #244941 mo-163563 (watcher), #244965 OeisA197630.conjecture.R2.H1 (auto)
+- #245014 mo-168851, #245043 mo-249137, #245095 mo-299073, #245107 mo-339758, #245108 mo-62719 (statement-merge watcher)
+- #245057 oeis-a236541.R1.H1, #245060 oeis-a241658.R1.H1, #245099 oeis-a108897.R1.H2 (autofile, helper prebuilds)
+- #245104 mo-510784 (main session, own proof after Fable ran out: Penrose-inverse estimates, sharp constant (1+sqrt n)/2,
+  official check accepted in 56 s; xor2k #143362 filed 30 Nov before statement #127313 merged 10 Dec 04:36 = filed early)
+- skipped: oeis-a268913.R1.H1 (proof already on main)
