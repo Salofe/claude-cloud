@@ -1,0 +1,8 @@
+{
+ "id": "mo-261512",
+ "statement_pr": 169239,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "DISPROOF",
+ "notes": "a=1,b=4: integral forced to 5/4. FLAG: docstring is neutral ('necessary instance of the proposed construction'), but the falsity is mathematical (harmonic vs geometric mean), not a formalization gap; main decides. Rival #181348 (Jingbei-Bai) is a statement"
+}

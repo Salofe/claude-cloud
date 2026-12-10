@@ -336,3 +336,4 @@ Nothing staged.
 - mo-260730 (AG #167806): proof accepted, staged. statement is a negation; counterexample f = x0^3 + x0 x1^3 over closure of ZMod 3
 - mo-106381 (AG #169619): proof accepted, staged. annihilator inclusions; atoms meeting x lie below x
 - mo-160646 (AG #168117): DISPROOF accepted, staged. Li_-3 vanishes at 0 and sqrt3-2; docstring: we disprove existence
+- mo-261512 (AG #169239): DISPROOF accepted, staged. a=1,b=4: integral forced to 5/4. FLAG: docstring is neutral ('necessary instance of the proposed construction'), but the falsity is mathematical (harmonic vs geometric mean), not a formalization gap; main decides. Rival #181348 (Jingbei-Bai) is a statement
