@@ -174,3 +174,4 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
 - 05:30 hunt: mo-439695 desk reported_solved_elsewhere (arXiv 1310.8413), skipped. mo-294527 (lease probed and released):
   no n < 4000 has concatenation(n) = 6 mod 7 and prime (BPSW). Any prime counterexample would have > 2400 digits, beyond
   a kernel-checkable primality proof. Not provable either (heuristically false). Nothing staged.
+- 05:40 mo-415664: desk 409 proof_pending (PR #243339 since 02:38). Skipped, no lease.
