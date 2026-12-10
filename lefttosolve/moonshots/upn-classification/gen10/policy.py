@@ -36,6 +36,9 @@ CFG = {
     'PVW': 3,       # pivot iff PVW * (estimated number of pivot children) < Lp
     'DPVW': 1,      # same inside DEF states
     'D1K': 8,       # DEF j = 1: use the x-loop iff it has at most D1K + 1 candidates, else the y-loop
+    'Z2': 1,        # j = 2: bound both parts by the TW-type bound Z instead of W (pivot loops, rule Z2)
+    'STR': 1,       # j = 2, both parts odd: 2-adic stride for the plain loop (rule STRIDE)
+    'TP2': 3,       # exponent TP used when the pivot prime is 2
     'DTW': 1,       # DEF j = 2, P odd, r odd: loop the power of two with the TW bound (rule DTW)
     'D1E': 1,       # DEF j = 1: x runs over multiples of the r-free part of E only
     'YT': 0,        # DEF j = 1 y-loop bound: 1 = D (1 + c), 0 = W(2, D)
@@ -68,6 +71,7 @@ class Search:
         s.guide = None                  # optional guide set (validation c)
         s.cap = None
         s.cut = None                    # optional set of frontier states treated as already refuted
+        s.mut = None                    # validation only: name of a deliberately UNSOUND rule variant
     # ------------------------------------------------------------------ bookkeeping
     def tick(s, key):
         s.steps += 1; s.lv[key] = s.lv.get(key, 0) + 1
@@ -94,16 +98,35 @@ class Search:
                 while C % p == 0: s.tick('strip'); C //= p
         if C > 1:
             nf += 1                                 # C has a prime factor outside the list
-            if s.cfg['COF'] and C < s.COFB: r = C   # C is prime (no prime factor below PB, C < nextprime^2)
+            if s.cfg['COF'] and C < s.COFB * (10**6 if s.mut == 'COF' else 1): r = C   # C is prime (no prime factor below PB, C < nextprime^2)
         return r, nf
     def npow(s, r, lo, hi):
         """cheap estimate of the number of powers of r in [lo, hi] (policy only, no soundness role)"""
         a = hi.bit_length() - max(lo, r).bit_length()
         return 2 + (a // (r.bit_length() - 1) if a > 0 else 0)
-    def thr(s, c, D):
+    def thr(s, c, D, r):
         """deferral threshold (policy only): powers of the pivot prime >= thr are deferred"""
         cfg = s.cfg
-        return 2**cfg['TB'] * (c if cfg['TC'] else D)**cfg['TP']
+        return 2**cfg['TB'] * (c if cfg['TC'] else D)**(cfg['TP2'] if r == 2 else cfg['TP'])
+    def zbound(s, j, N, D, m, y0=None):
+        """rule Z2: upper bound for both parts when two parts (STD) / two other parts (DEF) remain; else W"""
+        if y0 is None:
+            if j != 2 or not s.cfg['Z2']: return W(j, D)
+            mm = max(m, D // (N - D) + 1)
+            if s.mut == 'Z2': return D * mm // (N * mm - D * (mm + 1)) // 2
+            return D * (mm + 1) // (N * mm - D * (mm + 1))
+        if j == 2 and s.cfg['Z2']:
+            mm = max(m, D // (N - D) + 1)
+            A = N * mm * y0 - D * (mm + 1) * (y0 + 1)
+            if s.mut == 'DZ2': return D * mm // (N * mm - D * (mm + 1)) // 2
+            if A > 0: return D * (mm + 1) * (y0 + 1) // A
+        return W(j + 1, D)
+    def stride(s, M, Z):
+        """rule STRIDE: both remaining parts u, v odd and <= Z, M a power of two dividing (1+u)(1+v):
+        then STR := M / gcd(M, H) divides 1 + u and 1 + v, H := the largest power of two <= Z + 1"""
+        H = 2**((Z + 1).bit_length() - 1)
+        if s.mut == 'STR': H = max(1, H // 8)
+        return M // gcd(M, H)
     def gvok(s, Pn, Dn):
         """rule GV: the reduced denominator of a state is coprime to P"""
         return gcd(Dn // gcd(Dn, 2 * Pn), Pn) == 1
@@ -125,7 +148,7 @@ class Search:
         if N <= D: return                                           # rule RATIO
         if j == 1: return s.last(P, m, D, ch)                       # rule L1
         if (m + 1)**j * D < N * m**j: return                        # rule FEAS
-        if cfg['V2'] and P % 2 == 0 and N % (2**j * low2(D)) != 0: return      # rule V2
+        if cfg['V2'] and P % 2 == 0 and N % (2**(j + (s.mut == 'V2')) * low2(D)) != 0: return      # rule V2
         if P % 2 == 1 and j == 2: return s.tw(P, m, D, ch)          # rule TW
         if j <= cfg['PVJ']:
             c = D // (N - D) + 1
@@ -133,12 +156,16 @@ class Search:
             if Lp > cfg['LPMIN']:
                 E = D // gcd(D, N)
                 r, nf = s.factor(E, 0)
-                if cfg['OM'] and nf > j: return                     # rule OM
+                if cfg['OM'] and nf > j - (s.mut == 'OM'): return                     # rule OM
                 if r:
-                    thr = s.thr(c, D) if cfg['DEFER'] else W(j, D)
+                    thr = min(s.thr(c, D, r), s.zbound(j, N, D, m)) if cfg['DEFER'] else s.zbound(j, N, D, m)
                     if cfg['PVW'] * s.npow(r, m, thr) < Lp:
                         return s.pivot(j, P, m, D, r, ch)           # rule PV / PVD
-        s.plain(j, P, m, D, ch)                                     # rule PLAIN
+        st = 2
+        if cfg['STR'] and j == 2 and P % 2 == 0:                    # rule STRIDE (both parts odd)
+            L2 = low2(N)
+            st = max(2, s.stride(L2 // gcd(L2, D), s.zbound(2, N, D, m) if cfg['Z2'] else W(2, D)))
+        s.plain(j, P, m, D, ch, st)                                 # rule PLAIN
     def last(s, P, m, D, ch):
         N = 2 * P
         if D % (N - D) == 0:
@@ -149,12 +176,12 @@ class Search:
         N = 2 * P
         if gcd(x, P) == 1 and (x + 1) * D < N * x and s.gvok(P * x, D * (x + 1)):
             s.node(j - 1, P * x, mn, D * (x + 1), ch + (x,))
-    def plain(s, j, P, m, D, ch):
-        N = 2 * P; x = m if m % 2 == 1 else m + 1; n = 0
+    def plain(s, j, P, m, D, ch, st=2):
+        N = 2 * P; x = m + (st - 1 - m % st); n = 0                 # first x >= m with st | x + 1
         while True:                                                 # smallest part odd
             s.tick('lp%d%s' % (j, 'o' if P % 2 else 'e')); n += 1
             if (x + 1)**j * D < N * x**j: break
-            s.child(j, P, D, x, x + 1, ch); x += 2
+            s.child(j, P, D, x, x + 1, ch); x += st
         s.loopmax('lp', n)
         if P % 2 == 1:                                              # smallest part the power of two
             T = 2; n = 0
@@ -165,13 +192,13 @@ class Search:
                 T *= 2
             s.loopmax('T', n)
     def pivot(s, j, P, m, D, r, ch):
-        cfg = s.cfg; Wb = W(j, D); y = r; n = 0
-        thr = s.thr(D // (2 * P - D) + 1, D)
+        cfg = s.cfg; Wb = s.zbound(j, 2 * P, D, m); y = r; n = 0
+        thr = s.thr(D // (2 * P - D) + 1, D, r)
         while True:
             s.tick('pv%d' % j); n += 1
             if y > Wb: break
             if cfg['DEFER'] and y >= thr:
-                s.dnode(j - 1, P, m, D, r, y, ch); break           # rule PVD: all powers >= y at once
+                s.dnode(j - 1, P, m, D, r, y * r if s.mut == 'PVD' else y, ch); break    # rule PVD: all powers >= y at once
             if y >= m: s.child(j, P, D, y, m, ch)
             y *= r
         s.loopmax('pv', n)
@@ -180,7 +207,7 @@ class Search:
         N = 2 * P
         cc = D // (N - D) + 1; mm = max(m, cc)
         A = N * mm - D * (mm + 1); B = D * (mm + 1); T = 2; n = 0
-        if s.cfg['TWJ'] and cc > 2: T = 2**(cc.bit_length() - 1)   # 2^log2(cc) <= cc; smaller T have no z
+        if s.cfg['TWJ'] and cc > 2: T = 2**(cc.bit_length() - 1 + (s.mut == 'TWJ'))   # 2^log2(cc) <= cc; smaller T have no z
         while True:
             s.tick('tw'); n += 1
             if T * A > B: break
@@ -210,14 +237,16 @@ class Search:
         if j == 0:                                                  # rule D0: y = D / (N - D)
             if D % (N - D) == 0:
                 y = D // (N - D)
-                if y >= y0 and gcd(y, P) == 1 and s.ispow(y, r): s.survive('D0', sorted(ch + (y,)))
+                if y >= y0 + (s.mut == 'D0') and gcd(y, P) == 1 and s.ispow(y, r): s.survive('D0', sorted(ch + (y,)))
             return
         if (m + 1)**j * (y0 + 1) * D < N * m**j * y0: return        # rule DFEAS
-        if cfg['V2'] and P % 2 == 0 and N % (2**(j + 1) * low2(D)) != 0: return     # rule V2 (j + 1 odd parts)
+        if s.mut == 'DFEAS' and (m + 1)**j * D < N * m**j: return
+        if cfg['V2'] and P % 2 == 0 and N % (2**(j + 1 + (s.mut == 'DV2')) * low2(D)) != 0: return     # rule V2 (j + 1 odd parts)
         if j == 1: return s.d1(P, m, D, r, y0, ch)                  # rule D1
         if cfg['DTW'] and j == 2 and P % 2 == 1 and r != 2:         # rule DTW
             cc = D // (N - D) + 1; mm = max(m, cc)
             A = N * mm * y0 - D * (mm + 1) * (y0 + 1)
+            if s.mut == 'DTW': return s.dtw(P, m, D, r, y0, cc, N * mm - D * (mm + 1), D * (mm + 1), ch)
             if A > 0: return s.dtw(P, m, D, r, y0, cc, A, D * (mm + 1) * (y0 + 1), ch)
         if cfg['DPV'] and j <= cfg['PVJ']:
             c = D // (N - D) + 1
@@ -225,21 +254,31 @@ class Search:
             if Lp > cfg['LPMIN']:
                 E = D // gcd(D, N)
                 q, nf = s.factor(E, r, y0)
-                if cfg['OM'] and nf > j: return                     # rule OM (primes other than r)
-                if q and cfg['DPVW'] * s.npow(q, m, W(j + 1, D)) < Lp:
+                if cfg['OM'] and nf > j - (s.mut == 'DOM'): return                     # rule OM (primes other than r)
+                if q and cfg['DPVW'] * s.npow(q, m, s.zbound(j, N, D, m, y0)) < Lp:
                     return s.dpivot(j, P, m, D, r, y0, q, ch)       # rule DPV
-        s.dplain(j, P, m, D, r, y0, ch)                             # rule DPLAIN
+        st = 2
+        if cfg['STR'] and j == 2 and (P % 2 == 0 or r == 2):        # rule STRIDE (both other parts odd)
+            Z = s.zbound(2, N, D, m, y0)
+            if P % 2 == 0:
+                L2 = low2(N); M = L2 // gcd(L2, D)
+            else:
+                M = 2 * y0 // gcd(2 * y0, D)
+            st = max(2, s.stride(M, Z))
+        s.dplain(j, P, m, D, r, y0, ch, st)                         # rule DPLAIN
     def dchild(s, j, P, D, r, y0, x, mn, ch):
         N = 2 * P
+        if s.mut == 'DCHILD' and (x + 1) * (y0 + 1) * D >= N * x * y0: return
         if gcd(x, P) == 1 and x % r != 0 and (x + 1) * D < N * x and s.gvok(P * x, D * (x + 1)):
             s.dnode(j - 1, P * x, mn, D * (x + 1), r, y0, ch + (x,))
-    def dplain(s, j, P, m, D, r, y0, ch):
+    def dplain(s, j, P, m, D, r, y0, ch, st=2):
         N = 2 * P; Ny = N * y0; Dy = D * (y0 + 1)
-        x = m if m % 2 == 1 else m + 1; n = 0
+        if s.mut == 'DPLAIN': Ny = N; Dy = D
+        x = m + (st - 1 - m % st); n = 0                            # first x >= m with st | x + 1
         while True:                                                 # smallest other part odd
             s.tick('dlp%d%s' % (j, 'o' if P % 2 else 'e')); n += 1
             if (x + 1)**j * Dy < Ny * x**j: break
-            s.dchild(j, P, D, r, y0, x, x + 1, ch); x += 2
+            s.dchild(j, P, D, r, y0, x, x + 1, ch); x += st
         s.loopmax('dlp', n)
         if P % 2 == 1 and r != 2:                                   # smallest other part the power of two
             T = 2; n = 0
@@ -260,7 +299,8 @@ class Search:
             T *= 2
         s.loopmax('dtw', n)
     def dpivot(s, j, P, m, D, r, y0, q, ch):
-        Wb = W(j + 1, D); x = q; n = 0
+        Wb = s.zbound(j, 2 * P, D, m, y0); x = q; n = 0
+        if s.mut == 'DPV': Wb = D
         while True:
             s.tick('dpv%d' % j); n += 1
             if x > Wb: break
@@ -273,10 +313,11 @@ class Search:
         c = D // (N - D) + 1; lo = max(m, c)                        # x >= c since (N-D) x > D
         if y0 * (N - D) > D:
             X = D * (1 + y0) // (y0 * (N - D) - D)                  # y >= y0 forces x <= X
+            if s.mut == 'D1X': X = D * y0 // (y0 * (N - D) - D) - 1
             if X < lo: return
             if P % 2 == 1 and r != 2:                               # rule D1T: x is the power of two
                 T = 2; n = 0
-                if cfg['TWJ'] and lo > 2: T = 2**(lo.bit_length() - 1)
+                if cfg['TWJ'] and lo > 2: T = 2**(lo.bit_length() - 1 + (s.mut == 'D1T'))
                 while True:
                     s.tick('d1T'); n += 1
                     if T > X: break
@@ -284,7 +325,8 @@ class Search:
                     T *= 2
                 s.loopmax('d1T', n); return
             Eo = D // gcd(D, N)                                     # rule D1X: x is a multiple of Eo
-            if cfg['D1E']:
+            if s.mut == 'D1E': Eo *= 3
+            elif cfg['D1E']:
                 Eo //= gcd(Eo, y0)
                 while Eo % r == 0: s.tick('strip'); Eo //= r
             else: Eo = 1
@@ -297,6 +339,7 @@ class Search:
                     s.d1test(P, D, r, y0, Eo * t, ch); t += 1
                 s.loopmax('d1x', n); return
         Yb = D * (1 + c) if cfg['YT'] else W(2, D)                  # rule D1Y: enumerate y = y0 * r^i <= Yb
+        if s.mut == 'D1Y': Yb = D
         y = y0; n = 0
         while True:
             s.tick('d1y'); n += 1
