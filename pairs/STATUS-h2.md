@@ -215,3 +215,4 @@ No leases taken. Nothing staged.
 - arxiv-2501.12055 (#109942, max-otc): PROVED, staged pairs/arxiv-2501.12055 (check accepted 17 s), feas 7. Risk: author's own open PR #109985 under the same title.
 - mo-106922 (#161448, futurum-dev): PROVED, staged pairs/mo-106922 (Gamma = 1), feas 10.
 - mo-422613 (#97257 max-otc; competing statement #226610 Volkopat): PROVED for both statement texts, staged pairs/mo-422613, feas 8.
+- mo-204074 (#158277 ruben-deev): PROVED, staged pairs/mo-204074, feas 7. Proof does not fit the competing statement #158568 (Gram form, would need isometry extension; not built).

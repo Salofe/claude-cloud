@@ -1,0 +1,4 @@
+{"id": "mo-204074", "statement_pr": 158277, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted by official check.sh against the PR #158277 statement file (ruben-deev); axioms propext, Classical.choice, Quot.sound",
+ "minutes": 35,
+ "notes": "N A = lexicographic minimum of the compact orbit (O(d) or SO(d) times permutations), built by successive coordinate minimisation. Competing statement PR #158568 (marcusbuffett) has a DIFFERENT text (Gram normal form); this proof does NOT fit it. [batch] PR #240757 also mentions the id."}
