@@ -142,3 +142,13 @@ Filtered the 700 statements to the 211 with a finite-witness or exception-list s
   (smallest values 4, 13, 19, 28, 35 at q = 5, 17, 7, 37, 11) and grows (Hall). Searched all primes q < 10^6: no hit.
 - a064708/a064709 (no 9 consecutive integers with omega = 2): known searches go far beyond our reach; no new margin data.
 No formalization gaps noticed. No leases taken.
+
+## Fresh-merge pool (main-session message 04:10 UTC)
+- mo-464110: PROVED and staged (pairs/mo-464110, commit 0f8ab75). Official check accepted; feasibility 9.
+  Rival #124951 (marcusbuffett) was filed 29 Nov, before the statement merged.
+- mo-260524: research (topology of the Hausdorff limit of bit-reversed Laver table plots); feasibility 0.
+  Blocker: Laver table structure theory.
+- mo-162982: research (unanswered MO question: integral inequality under a Zygmund-type log condition);
+  feasibility 1. Blocker: no known proof; Weiss-Zygmund is not in Mathlib.
+- arxiv-2108.09089: research (Dini condition necessary for uniqueness of large solutions; open in the paper);
+  feasibility 0. Blocker: elliptic PDE theory.
