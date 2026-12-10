@@ -887,3 +887,25 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   it are held (step of an open tree), so this is for the result, not for points.
 - Checker roots on this container: /root/oma2 (upstream clone of 10 Dec), /root/omaL (light checker root: tools + data,
   copy needed statements/reductions in), OMA_FC=/root/oma/.oma/formal-conjectures.
+
+### 02:00 UTC 10 Dec: an open problem solved (pending Lean): no monostable simplex in dimension 9
+
+- Site pools for points are dry (see LEARNINGS 10 Dec 01:45): every easy unproved statement is flagged or has a rival
+  proof pending. The untouched pool is the 68 physics problems (https://lefttosolve.com/api/physics, results: none).
+- One of them, `monostable-homogeneous-simplex-dimension-nine` (Dawson 1985; open case between "none for d <= 8",
+  Dawson-Finbow 2001, and "exists for d >= 10"), falls to a convex reformulation: stability of a facet is a Gram
+  condition on the gradients of the barycentric coordinates; a monostable simplex gives a rooted tree of "falls onto"
+  relations; for a fixed tree the question is a small semidefinite feasibility problem. All 4,862 preorder tree
+  patterns on 10 facets are infeasible, each with a small integer certificate (weights <= 80) checked in exact
+  integer arithmetic. The same program reproduces d <= 8 (none) and d = 10 (an explicit monostable simplex, confirmed
+  by a direct geometric test). ANSWER: no monostable simplex exists in dimension 9.
+- Files: lefttosolve/moonshots/monostable-simplex-9/ (NOTES.md = full proof, sdp.py, certs.py, certs10.json,
+  validate.py, lean/statement.lean, lean/Interface.lean, lean/Assembly.lean).
+- Formal statement delivered to the main session for filing (branch claude/oma-fable,
+  physics/statements/monostable-homogeneous-simplex-dimension-nine.lean, blob 297a92bc; PR title
+  "Physics result: monostable-homogeneous-simplex-dimension-nine"). The site reviews the statement first, then
+  accepts physics/proofs/<id>.lean.
+- Running: three Lean builders (A geometry, B preorder relabelling, C certificates; the assembly of the three parts
+  already compiles) and two skeptical reviewers (independent exact verification; direct numerical search for a
+  counterexample calibrated on d = 8 and d = 10; literature check).
+- Still running in parallel: the ten-part unitary perfect certificate (lefttosolve/moonshots/upn-classification/gen10/).

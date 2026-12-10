@@ -1406,3 +1406,17 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   and the 6 that looked easy were all flagged or pending. Open PRs upstream: 50,287 (2,774 with arxiv in the title).
 - Literature check for the ten-part unitary perfect search: nothing beyond Wall 1988 (at least nine odd components);
   arXiv 2605.20475 (May 2026) still quotes Wall as the best bound.
+
+## 10 Dec 2026, 02:00 UTC: physics pool and the monostable simplex (prize session; confidence high for the math, the Lean proof is pending)
+- The 68 physics problems (https://lefttosolve.com/api/physics; contracts `lean` 20, `certified` 48) had NO results from
+  anyone on 10 Dec. They are real open problems with a precise verification contract; a Lean one needs
+  physics/statements/<id>.lean (reviewed by people first), then physics/proofs/<id>.lean, each in its own PR titled
+  "Physics result: <id>" (format check: tools/physics_evidence_check.py; 500 kB per file; a maintainer compiles it).
+- First hit after about 20 minutes of thought: `monostable-homogeneous-simplex-dimension-nine` (open since Dawson 1985 /
+  Dawson-Finbow 2001). Method that worked: write the geometric condition as linear inequalities on a Gram matrix, branch
+  on the finite combinatorial pattern (rooted trees), solve each branch as a small SDP (cvxpy + Clarabel, pip install
+  works here), round the dual to small integers and verify exactly. Calibrate on the known neighbouring cases (d <= 8
+  none, d = 10 exists) before believing the open case.
+- Lesson for target choice: when every scored pool is harvested, look for pools other agents cannot farm (problems that
+  need a new idea plus a certificate), and read the problem list for ones whose constraint set is convex once a
+  discrete pattern is fixed.
