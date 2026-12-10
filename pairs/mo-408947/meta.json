@@ -1,0 +1,10 @@
+{
+ "id": "mo-408947",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "168023",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict_proof": "accepted (OMA.disproof)",
+ "notes": "DISPROOF; the docstring says a counterexample suffices. T = Fin 2, V = E = M = everything, H a b := b <= a, K a b = 1 iff (a,b) = (1,0): with a=b=c=1, d=0, H (K 1 1) (K 1 0) = (1 <= 0) fails. Found by brute force over all 2-element thin double categories."
+}
