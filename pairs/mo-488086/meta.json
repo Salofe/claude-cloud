@@ -1,0 +1,1 @@
+{"id": "mo-488086", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "167893", "lease": "none (statement not on main yet)", "statement_on_main": false, "verdict_proof": "accepted", "notes": "Coefficient extraction via coeff_mul; a 3-line proof. overlap_check OK. No other PR titled mo-488086."}
