@@ -83,3 +83,19 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
 - Remaining ids are deep theorems from the papers (PDE, operator theory, cluster algebras, Oberwolfach, number fields,
   bootstrap percolation, Turan asymptotics, central configurations), far beyond 3 h of Lean.
 - Formalization-gap / trivially-true-as-formalized: none spotted in a statement-level read.
+
+## OEIS batch oe06 (70 ids; 03:50 UTC machine clock)
+- Desk: 69 free, oeis-a081978's neighbours all free; 1 reported_solved_elsewhere. All leases released at once.
+- Nothing is provable as written within 2 h. Almost every id states an open OEIS conjecture: Carmichael totient
+  (a085758), Brocard-type x!+y! squares (a082871, includes the y = 0/1 Brocard case), unique sums of 5th/6th/7th
+  powers (a088677/a088703/a088719), Gilbreath (a089582), Ryser transversals (a091323), Tutescu (a099118/a099120/
+  a099143), Goldbach-type arithmetic-derivative preimages (a098699/a098700/a099302), 2^k digit 0 (a094776), lists of
+  unique 3-square partitions (a094739/a094740/a096017/a095812: completeness is only conditional), reverse-and-add
+  non-joining (a091675/a092210/a092212/a089494), greedy-permutation surjectivity (a082607, a083125, a083754,
+  a087357, a094044, a094339, a094340, a095258, ...), finiteness sets (a088110, a088256, a088260, a088268, a088288,
+  a089339, a090086, a091340, a091443, a087714, a093504, a088060, a088113), repunit factor counts (a095371).
+- Greedy-termination conjectures checked for a congruence obstruction (the only possible finite certificate):
+  a083518 (k = 0 mod p always survives, so no covering), a086554 (same), a088647 (sequence 1,1,3,7,73,433,607,
+  13381,37279,4800307 and then nothing below 1e7, but residues of 10 terms cannot cover any modulus p >= 11, and
+  mod 2, 3, 7 each leave >= 1 class, so CRT leaves candidates). No proof possible this way; open.
+- Formalization-gap / trivially-true: none spotted.
