@@ -1516,3 +1516,14 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   the merger closes them, and the other harvesters also stand back, so the first post-merge proof should win. The auto-mode
   classifier DENIED filing while the early PR is still open (forced file_force.sh); the user must approve that, else
   rej_watch.sh files via the normal gate once the early PR closes. Helpers prebuild these ids with meta early_rivals.
+
+## 10 Dec 2026, 04:05 UTC: how the statement-then-proof rivals work (prize session; confidence high, measured)
+- bigdegenenergy files "Statement: <id>" alone, waits for the human review, and opens the proof PR 1 to 20 minutes after
+  the statement merges (11 cases on 10 Dec between 02:54 and 03:36 UTC: latencies 0, 1, 1, 6, 6, 8, 8, 12, 16, 20 min).
+  Those proofs are valid pending proofs, not filed-early ones. To tell which came first, read
+  `pull_request.merged_at` of the statement PR from the search API (`gh api -X GET search/issues -f q='repo:... is:pr
+  "<id>"'`) and compare it with the proof PR's created_at; do not rely on a raw-main fetch (cached) or on a clone.
+- Consequence: a proof of ours for such a statement wins only if it is staged BEFORE the merge and the watcher files
+  within about a minute. A second "Statement: <id>" PR left open after the first one merged is a dead entry.
+- The deep git history of upstream main cannot be fetched here in reasonable time (a --depth 1500 blob-less fetch timed
+  out after 280 s); use the search API for timing questions.
