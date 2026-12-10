@@ -1,0 +1,1 @@
+{"id": "mo-341709", "kind": "proof", "statement_pr": 165822, "statement_author": "AndrewG179", "check": "accepted (check.sh)", "overlap": "OK", "notes": "Koopman via Lp.compMeasurePreserving\u2097\u1d62 (g\u207b\u00b9 \u2022), ofSurjective; cylinder clause via ae_eq_comp and coord."}
