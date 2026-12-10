@@ -1,0 +1,23 @@
+# Helper h6c3 status (10 Dec 2026)
+
+Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Checker set up at ~02:40 UTC
+(formal-conjectures 9097e2f90e66).
+
+## Result: no proofs pushed (02:00-03:10 UTC triage)
+- Read every statement (comment-stripped, sorted by length); asymptotic/analytic ones (Tendsto, ~, transcendence,
+  measure theory, manifolds, categories) skipped on sight.
+- StackExchange API (questions endpoint, 6 calls): 0 of 534 questions have an accepted answer; 455 have no answer at
+  all. Every answered one checked (303516, 230473, 326138, 472452, 181683, 294527, 179168, 385747, 515744, 368401,
+  514297, 9731) only has partial results or heuristics. The slice is open research problems.
+- Witness searches (all negative):
+  - mo-415350 (x^3+1 = (x-k)y^3, 0<k<x): none for x < 200000 (search may have stopped early at the 600 s timeout).
+  - mo-514297 (x^4+3y^4 = z^4+t^4): none with all < 1500 (MO answer: none <= 2500 either).
+  - mo-409340 (y^2 = degree-12 poly, x != 0, +-1): none with |num| <= 2000, den < 400.
+  - mo-490792 (n^6+6^n never prime): even n, odd n not divisible by 7 (factor 7), and 3 | n (sum of cubes) are easy,
+    but n = 161, 245, 259, 329, 385 have no prime factor < 1e5: no covering, so it is open.
+- Looked at and skipped as research or infeasible computation: mo-309010 (3-MOLS(10) search), mo-514640 (lower bound
+  needs search over 9-subsets of 1296 words), mo-393993, mo-199861, mo-470376, mo-515132, mo-371297, mo-282159
+  (doubly exponential growth), mo-391906, mo-9731, mo-389960 (the floor division in the statement does not make it
+  easy), mo-385747 (the MO proof only covers n <= 10^11111), mo-326138 (MO evidence says the statement is false;
+  proving unboundedness looks infeasible), mo-179168 (the dimension-n case is the Alon-Tarsi/Jaeger problem).
+- Formalization-quirk falsities found: none.
