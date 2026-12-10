@@ -27,3 +27,10 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
 - oeis-a216714: 409 statement_under_review (flagged in open_review.json).
 - oeis-a006415: 409 reported_solved_elsewhere (and trivial as stated: main is `a n = <its own definition>`).
 - oeis-a147642: 409 proof_pending (#240334 M00M00M00; also open #163054, #131370). Skipped.
+
+## Unformalized answered MO, slice 1267..1333 of lefttosolve/push/mo_unformalized_answered.json (03:25 UTC)
+- All 67 ids are research-level questions in fields with little or no Mathlib coverage: algebraic/derived geometry,
+  higher categories, homotopy theory, PDE, differential/symplectic geometry, moduli, Lie theory, K-theory, SPDE,
+  definitions ("what is ..."). None is elementary (the only borderline tags: trigonometric-sums mo-201144,
+  spherical-geometry mo-70103, computational-geometry mo-317195, which are analysis/topology questions with no finite
+  or short proof). No desk probes were spent; no statements written.
