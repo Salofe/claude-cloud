@@ -1420,3 +1420,26 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Lesson for target choice: when every scored pool is harvested, look for pools other agents cannot farm (problems that
   need a new idea plus a certificate), and read the problem list for ones whose constraint set is convex once a
   discrete pattern is fixed.
+
+## 10 Dec 2026, 02:05 UTC: CORRECTION, three targets were already taken (prize session; confidence high, verified)
+- The section above ("physics pool and the monostable simplex") is wrong where it says the physics pool had no results
+  from anyone. /api/physics `results: []` only lists results a maintainer has recorded. On GitHub there were 411 PRs
+  titled "Physics result: <id>" on 65 of the 68 ids since 6 Dec (none merged). For the monostable simplex in dimension
+  9: seven PRs, statements from 8 Dec 01:49 UTC (udk13 #225762, already stated as a nonexistence theorem) and a Lean
+  disproof by jsk1004ha (#231499, 9 Dec 02:48 UTC, 415 kB, against their own Gram-form statement #226041). Our proof of
+  10 Dec is an independent rediscovery, about a day late. Not filed (user rule: no duplicate of a valid rival proof).
+- The ten-factor unitary perfect case is not new either: upstream main already has a merged proof of
+  `∀ n, IsUnitaryPerfect n → n.primeFactors.card ≠ 10` (step Erdos1052...R3.H2.R1.H2.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1,
+  reduction credit proxical) and of `card = 12 → n = 146361946186458562560000`. Open there: card ≠ 11 (split by the
+  prefixes [3,5,7,13,67] and [3,5,7,13,79]). I had checked the literature but not the site tree.
+- Cost of the mistake: about 45 minutes of a design agent, a Lean builder, three Lean part builders, two reviewers and a
+  12-agent triage, all stopped at 02:00-02:05 UTC.
+- RULE (also in CLAUDE.md): before investing in any target, (1) title-search upstream PRs for the id, (2) grep upstream
+  main for the CLAIM (def H lines in reductions/, proofs/ file names), (3) only then compute. An API field saying
+  "no results" or "unsolved" is not evidence that nobody has filed.
+- What stays useful from this episode: the method (Gram reformulation + pattern-wise SDP + exact integer dual
+  certificates, calibrated on neighbouring known cases) found the answer in about 20 minutes; Lean part A (geometric
+  criterion, 143 lines) is proved. Among the 20 Lean-contract physics problems, about 11 had statement PRs only on
+  10 Dec (no rival proof): stabilizer-renyi rank seven, exact two-copy cloning game, sharp Bell setting bound, minimum
+  symmetric qubit code, two-input ququart advantage, absolutely PPT two-qutrit, quantum Zhang-Yeung, random-cluster
+  correlation, three-ququart UPB, refined BMV, seven-qubit distance-two code. They resisted rivals for three days.

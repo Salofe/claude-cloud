@@ -109,6 +109,25 @@ def direct_weights(V, i):
         assert dot(r, [V[a][c] - V[idx[0]][c] for c in range(d)]) == 0
     return mu
 
+def lean_stable(V, i):
+    # literal transcription of StableFacet in lean/statement.lean:  exists w with w_i = 0, w_j > 0 (j != i),
+    # sum_j w_j = 1 and  sum_c (G_c - sum_l w_l v_l c) (v_j c - v_k c) = 0  for all j, k != i.
+    # For affinely independent vertices the equalities determine w uniquely, so the predicate holds iff that w is positive.
+    n = len(V); d = n - 1
+    G = [sum(V[l][c] for l in range(n)) / Fr(n) for c in range(d)]
+    idx = [k for k in range(n) if k != i]; k0 = idx[-1]
+    rows = []; rhs = []
+    for j in idx[:-1]:
+        e = [V[j][c] - V[k0][c] for c in range(d)]
+        rows.append([dot(V[l], e) for l in idx]); rhs.append(dot(G, e))
+    rows.append([1] * d); rhs.append(1)
+    w = solve(rows, rhs)
+    assert w is not None                                    # uniqueness of w
+    r = [G[c] - sum(w[t] * V[l][c] for t, l in enumerate(idx)) for c in range(d)]
+    for j in idx:
+        for k in idx: assert sum(r[c] * (V[j][c] - V[k][c]) for c in range(d)) == 0
+    return all(x > 0 for x in w)
+
 def area_vectors(V):
     # (A) outward area vectors: generalized cross product of the edge vectors of facet i, scaled so that
     # |N_i| = (d-1)! * area(facet i); orientation fixed by <N_i, v_i - f_0> < 0.
@@ -137,6 +156,7 @@ def analyse(V, want_area=True):
     ok &= all(dot(g[i], Gc) + c[i] == Fr(1, n) for i in range(n))                    # lambda_i(G) = 1/(d+1)
     st_gram = [all(Gm[i][j] < Gm[i][i] for j in range(n) if j != i) for i in range(n)]
     st_dir = []; mus = []
+    st_lean = [lean_stable(V, i) for i in range(n)]
     for i in range(n):
         mu = direct_weights(V, i); mus.append(mu)
         st_dir.append(all(x > 0 for x in mu.values()))
@@ -155,7 +175,8 @@ def analyse(V, want_area=True):
             if j != i and Gm[i][j] >= Gm[i][i]: ok &= Gm[j][j] > Gm[i][i]
     mx = max(Gm[i][i] for i in range(n))
     ok &= all(st_gram[i] for i in range(n) if Gm[i][i] == mx)
-    return dict(ok=ok, gram=st_gram, direct=st_dir, area=st_area, G=Gm, mu=mus, g=g)
+    ok &= st_lean == st_dir                                  # the Lean predicate is the direct geometric test
+    return dict(ok=ok, gram=st_gram, direct=st_dir, area=st_area, lean=st_lean, G=Gm, mu=mus, g=g)
 
 def random_simplex(d, kind):
     while True:
@@ -180,7 +201,7 @@ def section_L1(quick):
             mism += bad
             k = sum(R['direct']); minstab[d] = min(minstab.get(d, 99), k)
     check(mism == 0, 'Lemma 1 mismatch on random simplices')
-    print('  random integer simplices: %d, mismatches (gram vs KKT projection vs area vectors, and all identities): %d' % (tot, mism))
+    print('  random integer simplices: %d, mismatches (Gram criterion vs KKT projection vs Lean predicate vs area vectors, and all identities): %d' % (tot, mism))
     print('  least number of stable facets seen, by dimension:', minstab)
     check(all(minstab[d] >= 2 for d in minstab if d <= 9), 'a simplex with one stable facet in d <= 9 was found')
     # boundary cases: <g_0, g_1> = |g_0|^2 exactly, so the projection onto facet 0 has weight 0 at vertex 1
@@ -294,6 +315,19 @@ def prufer_tree(n, rng):
             if z not in seen: seen.add(z); parent[z] = x; st.append(z)
     return parent, root
 
+def lean_gen(n):
+    # transcription of parentOf / ancAux / anc / gen from lean/Interface.lean (lists, newest position first)
+    def parentOf(p, k):
+        t = max(0, len(p) - k)
+        return p[t] if t < len(p) else 0
+    def ancAux(p, fuel, k):
+        if fuel == 0 or k == 0: return [0]
+        return [k] + ancAux(p, fuel - 1, parentOf(p, k))
+    def anc(p): return ancAux(p, len(p), len(p))
+    L = [[]]
+    for _ in range(n): L = [[a] + p for p in L for a in anc(p)]
+    return [tuple([None] + [parentOf(p, k) for k in range(1, len(p) + 1)]) for p in L]
+
 def section_L2(certs, quick):
     print('L2. Pattern set and relabelling')
     n = 10
@@ -326,6 +360,9 @@ def section_L2(certs, quick):
     check(all(e['par'][0] == -1 and len(e['par']) == 10 for e in certs), 'certs10.json: malformed par')
     print('  certs10.json: %d entries, %d distinct, missing %d, extra %d'
           % (len(C), len(set(C)), len(S1 - set(C)), len(set(C) - S1)))
+    LG = lean_gen(9)
+    check(len(LG) == 4862 and set(LG) == S1, 'transcription of gen 9 (Interface.lean) differs from the pattern set')
+    print('  transcription of `gen 9` from lean/Interface.lean: %d lists, as a set equal to the pattern set: %s' % (len(LG), set(LG) == S1))
     shapes = {canon(p) for p in S1}
     a = a000081(11)
     check(len(shapes) == a[10] == 719, 'number of shapes is not A000081(10) = 719')
@@ -411,15 +448,17 @@ def bordered_minors_negative(Q):
     n = len(Q); H = [[0] + [1] * n] + [[1] + Q[i][:] for i in range(n)]
     return all(int_det([row[:m] for row in H[:m]]) < 0 for m in range(3, n + 2))
 
-def section_L3(certs, quick):
-    print('L3. Certificates (four exact tests, three coordinate systems)')
-    n = 10
+def section_L3(certs, quick, n=10, label='L3. Certificates, 10 facets (four exact tests, three coordinate systems)'):
+    print(label)
+    pats = set(dyck_patterns(n))
+    got = [tuple(None if x == -1 else x for x in e['par']) for e in certs]
+    check(len(got) == len(set(got)) == len(pats) and set(got) == pats, 'certificate file does not cover the pattern set exactly (n=%d)' % n)
     Bdiff = [[int(r == k) - int(r == k + 1) for r in range(n)] for k in range(n - 1)]       # e_k - e_{k+1}
     Blast = [[int(r == k) - int(r == n - 1) for r in range(n)] for k in range(n - 1)]       # e_k - e_9
     bad = 0; maxy = 0; miny = 10 ** 9; zero_y = 0; minpiv = None; worst = None
     for idx, e in enumerate(certs):
         par = [None if x == -1 else x for x in e['par']]; y = e['y']
-        good = len(y) == 9 and all(isinstance(v, int) and not isinstance(v, bool) and v >= 0 for v in y)
+        good = len(y) == n - 1 and all(isinstance(v, int) and not isinstance(v, bool) and v >= 0 for v in y)
         if not good: bad += 1; continue
         maxy = max(maxy, max(y)); miny = min(miny, min(y)); zero_y += sum(v == 0 for v in y)
         Q = twoQ(par, y)
@@ -444,13 +483,13 @@ def section_L3(certs, quick):
         if not good: bad += 1
         elif t1:
             # scale-free margin: smallest pivot ratio is not canonical; record det / (sum y)^9 as a tightness proxy
-            m = Fr(int_det(A1), sum(y) ** 9)
+            m = Fr(int_det(A1), sum(y) ** (n - 1))
             if minpiv is None or m < minpiv: minpiv = m; worst = e['par']
         if quick and idx > 300: break
     check(bad == 0, 'a certificate failed an exact test')
     print('  certificates checked: %d, failures: %d' % (len(certs) if not quick else 302, bad))
     print('  y range: min %d, max %d, zeros %d (y_i >= 0 is all Lemma 3 needs)' % (miny, maxy, zero_y))
-    print('  tightest (smallest det of the restricted form / (sum y)^9): %.3e at par = %s' % (float(minpiv), worst))
+    print('  tightest (smallest det of the restricted form / (sum y)^(n-1)): %.3e at par = %s' % (float(minpiv), worst))
 
 # ----------------------------------------------------------------------------- C: controls
 # An integer 10-simplex (11 vertices in Z^10). Found by the referee with a separate floating point SDP for the
@@ -461,10 +500,11 @@ def section_C():
     print('C.  Control: an explicit monostable 10-simplex (exact), and why the method cannot certify 11 facets')
     V = [[Fr(x) for x in v] for v in SIMPLEX10]; n = len(V)
     R = analyse(V, want_area=True)
-    check(R['ok'] and R['gram'] == R['direct'] == R['area'], 'control: criteria disagree')
+    check(R['ok'] and R['gram'] == R['direct'] == R['area'] == R['lean'], 'control: criteria disagree')
+    check(sum(R['lean']) == 1, 'control: the transcription of StableFacet does not hold for exactly one facet')
     k = sum(R['direct'])
-    print('  stable facets by direct exact geometry: %s (count %d); Gram criterion and area vectors agree: %s'
-          % ([i for i in range(n) if R['direct'][i]], k, R['gram'] == R['direct'] == R['area']))
+    print('  stable facets by direct exact geometry: %s (count %d); Gram criterion, area vectors and the transcription of the Lean predicate agree: %s'
+          % ([i for i in range(n) if R['direct'][i]], k, R['gram'] == R['direct'] == R['area'] == R['lean']))
     check(k == 1, 'control simplex is not monostable')
     if k != 1: return
     root = R['direct'].index(True)
@@ -507,6 +547,9 @@ if __name__ == '__main__':
     section_L1(quick)
     S1 = section_L2(certs, quick)
     section_L3(certs, quick)
+    p9 = os.path.join(HERE, 'certs9.json')
+    if os.path.exists(p9) and not quick:
+        section_L3(json.load(open(p9)), quick, n=9, label='L3b. Bonus: certs9.json, 9 facets (d = 8, the known Dawson-Finbow case)')
     section_C()
     if '--sdp' in sys.argv: section_sdp(S1)
     print('RESULT:', 'ALL CHECKS PASSED' if not FAIL else 'FAILURES: %s' % FAIL)

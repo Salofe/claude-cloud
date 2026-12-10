@@ -45,6 +45,9 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   merged 66 statements + 48 batches in 12 h, ~5-8 h after filing; the first proof filed after the merge scores. Prebuild
   proofs against the rival statement (pull/N/head), stage pairs/<id>/meta.json with statement_pr; collect.sh enrolls them
   in stmt_waits.txt and stmt_watch.sh files at the merge (~40 s). Pool list: lefttosolve/push/snipe_assign.json.
+- Claim check before ANY research target (10 Dec, three Fable targets were already done by rivals): title-search upstream PRs
+  for the id AND grep upstream main for the CLAIM (def H lines in reductions/, proofs/ names; e.g. 1052 `card ≠ 10` and
+  `card = 12` were already merged). An API field saying unsolved or `results: []` is not evidence that nobody filed.
 - Updated checker: oma-check uses upstream's new tools/lint.py with fresh data/{catalog,extra,extra2,extra3}.json; push kit in
   scratchpad push/ (collect.sh, file_batch.sh); helper sessions push pairs to claude/oma-pairs-h<k> in this repo.
 
