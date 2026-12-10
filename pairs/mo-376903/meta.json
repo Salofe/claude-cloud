@@ -1,0 +1,11 @@
+{
+  "id": "mo-376903",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "lefttosolve2/open-math-agents#169080 (AndrewG179, statement-only, open, not merged as of 04:18 UTC 10 Dec)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 4,
+  "file_when": "ONLY after statements/mo-376903.lean merges (earlier = filed-early rejection). Single-file PR titled mo-376903. Re-check if the merged statement differs.",
+  "notes": "Phi = exp (no zero), Psi = exp - eps/2 (has a zero); empty vs nonempty fibers"
+}
