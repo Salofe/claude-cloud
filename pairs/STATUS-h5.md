@@ -323,3 +323,4 @@ Nothing staged.
 - mo-234889 (AG #151131): proof accepted, staged. 2x2 identity; rival #240693 is statement-only
 - mo-476959 (AG #165866): proof accepted, staged. Rayleigh quotient identity; rival #166098 (Kay0k1) is statement-only
 - mo-195892 (AG #169174): proof accepted, staged. indicator of singletons; sup = indicator of V
+- mo-182268 (AG #169869): proof accepted, staged. explicit reduction witness M+w; first coordinate forces n=1
