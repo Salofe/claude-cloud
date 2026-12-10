@@ -67,3 +67,22 @@ Brute force in C (n <= 30) reproduces the OEIS data and the claimed g.f. exactly
 so no disproof. A proof needs a structural lattice-point count of a semilinear set (symmetric AND lex-least under
 576 permutation pairs) in a 6-dim cone: an Ehrhart-type quasi-polynomial with period 36. Far beyond 2 h.
 Desk lease taken at 03:13 and released at once.
+
+## Task 5 (from parent h6, 03:15): arXiv batch5 lines 1..34 (statements merged on main)
+Desk at 03:20 UTC: 26 free, 5 proof_pending (1901.03787, 1912.08734, 2203.12077, 2210.03789, 2111.13134/... see desk.txt),
+3 reported_solved_elsewhere (1809.05975, 2208.07418, 2308.16885).
+Provable-as-written ones were all already taken:
+- arxiv-2203.12077 (RM(1,4) coset weight enumerators; finite, verified in Python): proof_pending #241821.
+- arxiv-1912.08734 (sup of |e^{-i tau w} - 1| = 2|sin|): proof_pending #240615.
+- arxiv-1901.03787 (Lemma 4.13, pointwise Finsupp arithmetic): proof_pending.
+Free ones checked for counterexamples (none found):
+- arxiv-2205.12017 (sequenceability of every A without 0 in any abelian group): all subsets of Z2^3, Z3^2, Z4xZ2 sequenceable.
+- arxiv-1908.05879 (tree multiset dimension: md + diam <= n + 1): holds for all trees n <= 8.
+- arxiv-2005.01272 (Andrews-Beck type congruences mod 11/13): first three hold for n <= 3: open q-series conjectures.
+Overstated (formalization stronger than the paper; flag for the user, do not build):
+- arxiv-2107.03197 states that NO perfect triangle exists (all three medians and the area rational): famous open problem;
+  the paper treats two rational medians.
+- arxiv-1809.05975 states Hadwiger's conjecture for every t (the paper: K_9^= minor, t = 9 only); desk says solved elsewhere.
+- arxiv-2205.12017 states the sequenceability conjecture for all abelian groups (the paper: weak version, cyclic groups).
+Everything else in lines 1..34: research-level (PDE, probability, topology, analytic number theory, knots): skipped.
+No proofs built from this batch.
