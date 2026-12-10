@@ -142,6 +142,8 @@ No proofs staged from this slice.
 - Ratings: all <= 3 (multi-part 50-750 line formalizations: ribbon Hopf axioms over comm rings,
   Hecke characters, cone-monad algebras, microlocal defect measures, Sigma^0_3 ideals, minimal log
   discrepancies, ...). None rated 7+; nothing staged.
+
+## AndrewG179 slice (main 06:40; my lines 1, 2 and odd)
 - mo-278223 (AG #169276): PROOF staged, check.sh accepted.
 - mo-181695 (AG #169867): PROOF staged, check.sh accepted.
 - mo-139549 (AG #169130): PROOF staged, check.sh accepted.
