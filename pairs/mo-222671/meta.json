@@ -1,0 +1,8 @@
+{
+ "id": "mo-222671",
+ "statement_pr": 153625,
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict": "DISPROOF accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound; overlap OK",
+ "notes": "Built against statement PR #153625 (statement author). DISPROOF (genuine). The converse of the second Whitehead lemma fails already for the 1-dimensional abelian Lie algebra C over C: every alternating bilinear form on a 1-dim space vanishes (so H^2 with trivial coefficients is 0), but an abelian nonzero Lie algebra is not semisimple (subsingleton_of_hasTrivialRadical_lie_abelian). Proof file adds import Mathlib for C. Title search at staging: {;   \"documentation_url\": \"https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits\",;   \"message\": \"You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) If you reach out to GitHub Support for help, please include the request ID 8204:2F46A5:253638:69F5D8:6B1A5234.\"; }. Proof PR must wait for the statement to merge."
+}
