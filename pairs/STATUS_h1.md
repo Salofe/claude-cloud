@@ -272,3 +272,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 ## AndrewG179 1 Dec slice (main 06:40), my even lines, lowest PR first
 - STAGED mo-77153 (rival PR #165764, disproof): DISPROOF of the universal claim with A = B = ZMod 4 (HenselianLocalRing proved by hand via binomExpansion; the reduced quotient is ZMod 2, which has no ring section). The docstring says the claim is false. Check accepted.
 - STAGED mo-488086 (rival PR #167893, proof): Coefficient formula for U_m of a Rankin-Cohen bracket: coeff_mk plus coeff_mul and sum manipulation. Check accepted.
+- STAGED mo-414384 (rival PR #165887, proof): Soundness of PK for the valuation with all atoms false, so the empty sequent is underivable. Check accepted. Competing statement PR #227323 exists (see alt if present).
