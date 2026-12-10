@@ -268,3 +268,6 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - STAGED mo-155179 (rival PR #101281): potential ring identities via commuting endomorphisms, check accepted. Competing statement PR #228822 (different formulation) is not covered.
 - STAGED mo-253356: #110006 -> proof.lean; competing #228791 -> proof_alt_228791.lean. Both accepted (quaternion pair not real-conjugable).
 - Slice summary (07:09 UTC): 9 staged (mo-392985, mo-159342, mo-360554, mo-106359, mo-307106, mo-452736, mo-431022, mo-155179, mo-253356 with 2 variants); 2 in pairs-skipped (rival proofs). Remaining statement-only ids are research-level; 17 PRs have dead head refs.
+
+## AndrewG179 1 Dec slice (main 06:40), my even lines, lowest PR first
+- STAGED mo-77153 (rival PR #165764, disproof): DISPROOF of the universal claim with A = B = ZMod 4 (HenselianLocalRing proved by hand via binomExpansion; the reduced quotient is ZMod 2, which has no ring section). The docstring says the claim is false. Check accepted.

@@ -1,0 +1,12 @@
+{
+ "id": "mo-77153",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "165764",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict_proof": "accepted",
+ "minutes": 12,
+ "notes": "DISPROOF of the universal claim with A = B = ZMod 4 (HenselianLocalRing proved by hand via binomExpansion; the reduced quotient is ZMod 2, which has no ring section). The docstring says the claim is false. Check accepted.",
+ "verdict": "DISPROOF"
+}
