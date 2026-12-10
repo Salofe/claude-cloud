@@ -17,3 +17,13 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 - 03:55 UTC oeis-a259940.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/243981 (step, 14 pts HELD until R1.H2 closes; h6c3 build)
 - 04:07 UTC oeis-a254617.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244048 (step, 14 pts HELD; R1.H2 is the open conjecture itself, so likely 0; h6c3 build)
 - 04:10 UTC fresh pool: 33 statements merged 02:17-04:00 (old 29-Nov PRs) with no post-merge proof PR; assigned to h1-h5, h8, h9 (pool in /tmp/freshpool.txt, ids in helper messages)
+- 04:15 UTC mo-372406 -> https://github.com/lefttosolve2/open-math-agents/pull/244065 (h5; statement #124801 merged 03:53:04; marcusbuffett proof #124818 was filed 29 Nov = filed early, dead)
+- 04:15 UTC mo-172670 -> https://github.com/lefttosolve2/open-math-agents/pull/244066 (h3; statement #146654 merged 03:53:03; rival #146673 filed 30 Nov = early)
+- 04:16 UTC mo-369751 -> https://github.com/lefttosolve2/open-math-agents/pull/244072 (h7 prebuild; LOST by 1 s to bigdegenenergy #244071; statement #128044 merged 04:15:59, our watcher saw it at 04:16:17)
+- 04:16 UTC oeis-a196934.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244074 (step, HELD: R1.H2 open)
+- 04:16 UTC oeis-a002091.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244075 (step, HELD: R1.H2 open)
+- 04:20 UTC mo-464110 -> https://github.com/lefttosolve2/open-math-agents/pull/244088 (h8; statement on main; only rival marcusbuffett #124951 filed 29 Nov = early)
+- 04:21 UTC oeis-a159803.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244092 (step, HELD until the tree closes)
+- 04:21 UTC oeis-a273302.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244095 (step, HELD)
+- 04:24 UTC oeis-a261308.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244108 (step, HELD)
+- 04:40 UTC prebuild pool: 85 old open statement PRs (29 Nov-1 Dec) that are NOT open rejections (/api/pending?handle=<author>&view=open-rejections) and whose id has no statement/proof on main; split over h1-h6, h8, h9 (~11 each) + 10 FRESHFREE ids (merged 04:15, no rival proof after 8 min).
