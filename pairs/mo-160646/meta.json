@@ -1,0 +1,10 @@
+{
+ "id": "mo-160646",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "168117",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict_proof": "accepted (OMA.disproof)",
+ "notes": "DISPROOF; the docstring states the intended refutation. Li_{-3}(0) = 0 = Li_{-3}(sqrt 3 - 2) since 1 + 4z + z^2 vanishes at z = sqrt 3 - 2, which lies in the open unit disk, so no left inverse g exists."
+}
