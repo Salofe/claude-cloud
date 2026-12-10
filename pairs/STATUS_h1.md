@@ -202,3 +202,7 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
   diameter. Part (2) is elementary (test vectors 1/sqrt n and e_i - e_j with d_i + d_j >= 2 mean d give
   >= n/2; c = (n-2)/2 attains it), but (1) is a sharp operator-norm inequality and (3) needs averaging
   over the symmetry group plus Hermitian eigenvalue API. Feasibility 2 (all three parts needed).
+
+## 04:40 UTC list
+- mo-447083, mo-345963: proofs already on upstream main; skipped (lease released).
+- mo-339758 #161100: PROOF STAGED (accepted, 15 s), pairs/mo-339758. Feasibility was 6.
