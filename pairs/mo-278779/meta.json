@@ -7,5 +7,6 @@
   "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
   "minutes": 5,
   "file_when": "ONLY after statements/mo-278779.lean merges (earlier = filed-early rejection). Single-file PR titled mo-278779. Re-check if the merged statement differs.",
-  "notes": "sup norm on R x R: x = (1,0), y = (1/a, 2/a) passes at a, fails at a/2"
+  "notes": "sup norm on R x R: x = (1,0), y = (1/a, 2/a) passes at a, fails at a/2",
+  "status": "LOST: statement merged ~04:43 UTC; bigdegenenergy filed #244261 at 04:43:26, Interne52105110 #244363 at 04:51. No Salofe PR seen at 04:56."
 }

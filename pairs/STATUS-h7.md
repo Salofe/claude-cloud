@@ -40,6 +40,14 @@ statement PR number and the "file only after merge" rule). All passed the local 
 Caveat: these statements may be flagged in human review (several only loosely match their source), and
 some statement PRs are days old and unmerged. File each proof only if its statement merges unchanged.
 
+## ALERT 04:56 UTC: statements are merging in bulk NOW (PRs #104k-#158k merged 04:29-04:43)
+
+bigdegenenergy files a proof within ~1 minute of each statement merge (mo-369751: 1 s before us;
+mo-278779: our proof was ready, nobody on our side filed). To score, a watcher must file
+pairs/<id>/proof.lean the moment statements/<id>.lean appears on main. pairs/READY-h7.tsv lists every
+prepared id with its statement PR number; the oldest PR numbers merge first (marcusbuffett 150k-160k,
+AndrewG179 165k-170k next).
+
 ## Update ~04:00-04:40 UTC: more snipe-prep proofs (same rules: file only after the statement merges)
 
 Machine-readable list: pairs/READY-h7.tsv (97 entries). Each id was checked (gh search + main ls-tree) when
