@@ -1,0 +1,303 @@
+import Mathlib
+
+/-!
+Part C (certificates) of the Lean proof that no monostable simplex exists in dimension nine.
+
+For every preorder pattern `p ∈ gen 9` a table gives nonnegative integer weights `y_1, …, y_9`
+(packed in base 128). A generic fraction-free elimination checker `ms9C_pd`, run by the kernel,
+shows that the integer matrix `ms9C_patU p y` of the quadratic form
+`2 ∑ m, y_m t_m (t_m - t_(parentOf p m))` (with `t_0 = -(t_1 + … + t_9)`) is positive definite.
+-/
+
+namespace OMA.Physics.MonostableSimplexNine
+
+/-- Inner product on `Fin 9 → ℝ`, written out. -/
+def dot (x y : Fin 9 → ℝ) : ℝ := ∑ c, x c * y c
+
+/-- Parent position of position `k` (`1 ≤ k ≤ p.length`). -/
+def parentOf (p : List ℕ) (k : ℕ) : ℕ := p.getD (p.length - k) 0
+
+/-- Ancestors-or-self of position `k`, with fuel. -/
+def ancAux (p : List ℕ) : ℕ → ℕ → List ℕ
+  | 0, _ => [0]
+  | fuel + 1, k => if k = 0 then [0] else k :: ancAux p fuel (parentOf p k)
+
+/-- Ancestors-or-self of the last position. A new position may be attached to any of them. -/
+def anc (p : List ℕ) : List ℕ := ancAux p p.length p.length
+
+/-- All preorder patterns with `n + 1` positions. -/
+def gen : ℕ → List (List ℕ)
+  | 0 => [[]]
+  | n + 1 => (gen n).flatMap (fun p => (anc p).map (fun a => a :: p))
+
+/-! ### Generic quadratic forms on lists -/
+
+/-- `∑ i, u_i t_i` (truncated at the shorter list). -/
+noncomputable def ms9C_dotL : List ℤ → List ℝ → ℝ
+  | a :: u, x :: s => (a : ℝ) * x + ms9C_dotL u s
+  | _, _ => 0
+
+/-- `a • u - c • r`, padding the shorter list with zeros. -/
+def ms9C_zw (a c : ℤ) : List ℤ → List ℤ → List ℤ
+  | x :: xs, y :: ys => (a * x - c * y) :: ms9C_zw a c xs ys
+  | [], ys => ys.map (fun y => (-c) * y)
+  | xs, [] => xs.map (fun x => a * x)
+
+theorem ms9C_dotL_map (a : ℤ) : ∀ (u : List ℤ) (t : List ℝ),
+    ms9C_dotL (u.map (fun x => a * x)) t = a * ms9C_dotL u t
+  | [], t => by simp [ms9C_dotL]
+  | x :: u, [] => by simp [ms9C_dotL]
+  | x :: u, z :: t => by
+    simp only [List.map_cons, ms9C_dotL, ms9C_dotL_map a u t]
+    push_cast; ring
+
+theorem ms9C_dotL_zw (a c : ℤ) : ∀ (u r : List ℤ) (t : List ℝ),
+    ms9C_dotL (ms9C_zw a c u r) t = a * ms9C_dotL u t - c * ms9C_dotL r t
+  | [], r, t => by
+    rw [show ms9C_zw a c [] r = r.map (fun y => (-c) * y) by cases r <;> rfl, ms9C_dotL_map]
+    simp [ms9C_dotL]
+  | x :: u, [], t => by
+    rw [show ms9C_zw a c (x :: u) [] = (x :: u).map (fun y => a * y) by rfl, ms9C_dotL_map]
+    simp [ms9C_dotL]
+  | x :: u, y :: r, [] => by simp [ms9C_zw, ms9C_dotL]
+  | x :: u, y :: r, z :: t => by
+    simp only [ms9C_zw, ms9C_dotL, ms9C_dotL_zw a c u r t]
+    push_cast; ring
+
+/-- The quadratic form of an upper triangular integer matrix (list of rows, row `i` starting at the
+diagonal entry): `∑ i, U_ii t_i² + 2 ∑ i < j, U_ij t_i t_j`, written row by row. -/
+noncomputable def ms9C_F : List (List ℤ) → List ℝ → ℝ
+  | row :: U, t0 :: t => t0 * (ms9C_dotL row (t0 :: t) + ms9C_dotL row (0 :: t)) + ms9C_F U t
+  | _, _ => 0
+
+theorem ms9C_F_nil_right (U : List (List ℤ)) : ms9C_F U [] = 0 := by
+  cases U <;> rfl
+
+theorem ms9C_F_headD (U : List (List ℤ)) (t0 : ℝ) (t : List ℝ) :
+    ms9C_F U (t0 :: t) = t0 * (ms9C_dotL (U.headD []) (t0 :: t) + ms9C_dotL (U.headD []) (0 :: t))
+      + ms9C_F U.tail t := by
+  cases U with
+  | nil => simp [ms9C_F, ms9C_dotL]
+  | cons row U => simp [ms9C_F]
+
+/-- One step of fraction-free elimination with pivot `a` and the rest `r` of the pivot row. -/
+def ms9C_elim (a : ℤ) : List ℤ → List (List ℤ) → List (List ℤ)
+  | [], U => U.map (fun row => row.map (fun x => a * x))
+  | ri :: r, U => ms9C_zw a ri (U.headD []) (ri :: r) :: ms9C_elim a r U.tail
+
+theorem ms9C_F_scale (a : ℤ) : ∀ (U : List (List ℤ)) (t : List ℝ),
+    ms9C_F (U.map (fun row => row.map (fun x => a * x))) t = a * ms9C_F U t
+  | [], t => by simp [ms9C_F]
+  | row :: U, [] => by simp [ms9C_F]
+  | row :: U, t0 :: t => by
+    simp only [List.map_cons, ms9C_F, ms9C_dotL_map, ms9C_F_scale a U t]
+    ring
+
+theorem ms9C_F_elim (a : ℤ) : ∀ (r : List ℤ) (U : List (List ℤ)) (t : List ℝ),
+    ms9C_F (ms9C_elim a r U) t = a * ms9C_F U t - (ms9C_dotL r t) ^ 2
+  | [], U, t => by
+    rw [ms9C_elim, ms9C_F_scale]
+    cases t <;> simp [ms9C_dotL]
+  | ri :: r, U, [] => by simp [ms9C_elim, ms9C_F_nil_right, ms9C_dotL]
+  | ri :: r, U, t0 :: t => by
+    rw [ms9C_elim, ms9C_F, ms9C_dotL_zw, ms9C_dotL_zw, ms9C_F_elim a r U.tail t, ms9C_F_headD U t0 t]
+    simp only [ms9C_dotL]
+    ring
+
+theorem ms9C_length_elim (a : ℤ) : ∀ (r : List ℤ) (U : List (List ℤ)),
+    U.length ≤ (ms9C_elim a r U).length
+  | [], U => by simp [ms9C_elim]
+  | ri :: r, U => by
+    have := ms9C_length_elim a r U.tail
+    simp only [ms9C_elim, List.length_cons, List.length_tail] at this ⊢
+    omega
+
+/-- Positive definiteness checker (fraction-free Gaussian elimination, fuel `n`). -/
+def ms9C_pd : ℕ → List (List ℤ) → Bool
+  | 0, U => U.isEmpty
+  | _ + 1, [] => true
+  | _ + 1, [] :: _ => false
+  | n + 1, (a :: r) :: U => decide (0 < a) && ms9C_pd n (ms9C_elim a r U)
+
+theorem ms9C_dotL_zero : ∀ (r : List ℤ) (t : List ℝ), (∀ x ∈ t, x = 0) → ms9C_dotL r t = 0
+  | [], t, _ => by simp [ms9C_dotL]
+  | a :: r, [], _ => by simp [ms9C_dotL]
+  | a :: r, z :: t, h => by
+    simp only [ms9C_dotL]
+    rw [h z (by simp), ms9C_dotL_zero r t (fun x hx => h x (by simp [hx]))]
+    ring
+
+theorem ms9C_pd_sound : ∀ (n : ℕ) (U : List (List ℤ)), ms9C_pd n U = true →
+    ∀ t : List ℝ, t.length ≤ U.length → 0 ≤ ms9C_F U t ∧ (ms9C_F U t = 0 → ∀ x ∈ t, x = 0)
+  | n, U, _, [], _ => by simp [ms9C_F_nil_right]
+  | 0, U, h, t0 :: t, ht => by
+    simp only [ms9C_pd, List.isEmpty_iff] at h
+    subst h
+    simp at ht
+  | n + 1, [], _, t0 :: t, ht => by simp at ht
+  | n + 1, [] :: U, h, t0 :: t, _ => by simp [ms9C_pd] at h
+  | n + 1, (a :: r) :: U, h, t0 :: t, ht => by
+    simp only [ms9C_pd, Bool.and_eq_true, decide_eq_true_eq] at h
+    obtain ⟨ha, hrest⟩ := h
+    have hlen : t.length ≤ (ms9C_elim a r U).length := by
+      have := ms9C_length_elim a r U
+      simp at ht
+      omega
+    obtain ⟨h0, h1⟩ := ms9C_pd_sound n _ hrest t hlen
+    have key : (a : ℝ) * ms9C_F ((a :: r) :: U) (t0 :: t)
+        = ((a : ℝ) * t0 + ms9C_dotL r t) ^ 2 + ms9C_F (ms9C_elim a r U) t := by
+      rw [ms9C_F_elim]
+      simp only [ms9C_F, ms9C_dotL]
+      ring
+    have ha' : (0 : ℝ) < a := by exact_mod_cast ha
+    have hnn : 0 ≤ ms9C_F ((a :: r) :: U) (t0 :: t) := by
+      have : 0 ≤ (a : ℝ) * ms9C_F ((a :: r) :: U) (t0 :: t) := by
+        rw [key]; positivity
+      by_contra hc
+      have hc' := lt_of_not_ge hc
+      nlinarith
+    refine ⟨hnn, fun hz => ?_⟩
+    rw [hz, mul_zero] at key
+    have hsq : ((a : ℝ) * t0 + ms9C_dotL r t) ^ 2 = 0 := by nlinarith [sq_nonneg ((a : ℝ) * t0 + ms9C_dotL r t)]
+    have hF : ms9C_F (ms9C_elim a r U) t = 0 := by nlinarith [sq_nonneg ((a : ℝ) * t0 + ms9C_dotL r t)]
+    have ht0 := h1 hF
+    have hd := ms9C_dotL_zero r t ht0
+    rw [hd, add_zero] at hsq
+    have : (a : ℝ) * t0 = 0 := by simpa using hsq
+    have ht00 : t0 = 0 := by
+      rcases mul_eq_zero.mp this with h | h
+      · exact absurd h (ne_of_gt ha')
+      · exact h
+    intro x hx
+    rcases List.mem_cons.mp hx with h | h
+    · rw [h, ht00]
+    · exact ht0 x h
+
+/-- The matrix of `2 (u·t) (v·t)`. -/
+def ms9C_prodU : List ℤ → List ℤ → List (List ℤ)
+  | ui :: u, vi :: v => (2 * ui * vi :: ms9C_zw ui (-vi) v u) :: ms9C_prodU u v
+  | _, _ => []
+
+theorem ms9C_F_prodU : ∀ (u v : List ℤ) (t : List ℝ),
+    ms9C_F (ms9C_prodU u v) t = 2 * ms9C_dotL u t * ms9C_dotL v t
+  | [], v, t => by simp [ms9C_prodU, ms9C_F, ms9C_dotL]
+  | ui :: u, [], t => by
+    rw [show ms9C_prodU (ui :: u) [] = [] by rfl]
+    cases t <;> simp [ms9C_F, ms9C_dotL]
+  | ui :: u, vi :: v, [] => by simp [ms9C_prodU, ms9C_F, ms9C_dotL]
+  | ui :: u, vi :: v, t0 :: t => by
+    rw [ms9C_prodU, ms9C_F, ms9C_F_prodU u v t]
+    simp only [ms9C_dotL, ms9C_dotL_zw]
+    push_cast; ring
+
+/-- Sum of two upper triangular matrices (padding with zeros). -/
+def ms9C_addU : List (List ℤ) → List (List ℤ) → List (List ℤ)
+  | r :: U, q :: V => ms9C_zw 1 (-1) r q :: ms9C_addU U V
+  | [], V => V
+  | U, [] => U
+
+theorem ms9C_F_addU : ∀ (U V : List (List ℤ)) (t : List ℝ),
+    ms9C_F (ms9C_addU U V) t = ms9C_F U t + ms9C_F V t
+  | [], V, t => by
+    rw [show ms9C_addU [] V = V by cases V <;> rfl]
+    cases t <;> simp [ms9C_F]
+  | r :: U, [], t => by
+    rw [show ms9C_addU (r :: U) [] = r :: U by rfl]
+    cases t <;> simp [ms9C_F]
+  | r :: U, q :: V, [] => by simp [ms9C_addU, ms9C_F]
+  | r :: U, q :: V, t0 :: t => by
+    simp only [ms9C_addU, ms9C_F, ms9C_dotL_zw, ms9C_F_addU U V t]
+    push_cast; ring
+
+theorem ms9C_F_foldr (t : List ℝ) : ∀ L : List (List (List ℤ)),
+    ms9C_F (L.foldr ms9C_addU []) t = (L.map (fun U => ms9C_F U t)).sum
+  | [] => by cases t <;> simp [ms9C_F]
+  | U :: L => by simp [ms9C_F_addU, ms9C_F_foldr t L]
+
+/-! ### The matrix of a pattern -/
+
+/-- The list `c e_k`. -/
+def ms9C_unitL (k : ℕ) (c : ℤ) : List ℤ := List.replicate k 0 ++ [c]
+
+theorem ms9C_dotL_unitL (c : ℤ) : ∀ (k : ℕ) (s : List ℝ), ms9C_dotL (ms9C_unitL k c) s = c * s.getD k 0
+  | 0, [] => by simp [ms9C_unitL, ms9C_dotL]
+  | 0, z :: s => by simp [ms9C_unitL, ms9C_dotL]
+  | k + 1, [] => by simp [ms9C_unitL, ms9C_dotL]
+  | k + 1, z :: s => by
+    have := ms9C_dotL_unitL c k s
+    simp only [ms9C_unitL] at this ⊢
+    simp [List.replicate_succ, ms9C_dotL, this]
+
+theorem ms9C_dotL_ones : ∀ (n : ℕ) (s : List ℝ), ms9C_dotL (List.replicate n 1) s = (s.take n).sum
+  | 0, s => by cases s <;> simp [ms9C_dotL]
+  | n + 1, [] => by simp [ms9C_dotL]
+  | n + 1, z :: s => by simp [List.replicate_succ, ms9C_dotL, ms9C_dotL_ones n s]
+
+/-- The linear form `t_m - t_j` in the variables `t_1, …, t_9`, where `t_0 = -(t_1 + … + t_9)`. -/
+def ms9C_vecV (m j : ℕ) : List ℤ :=
+  ms9C_zw 1 (-1) (ms9C_unitL (m - 1) 1) (if j = 0 then List.replicate 9 1 else ms9C_unitL (j - 1) (-1))
+
+/-- The matrix of `2 ∑ m, y_m t_m (t_m - t_(parentOf p m))`. -/
+def ms9C_patU (p y : List ℕ) : List (List ℤ) :=
+  ((List.range 9).map (fun i => ms9C_prodU (ms9C_unitL i (y.getD i 0 : ℤ))
+    (ms9C_vecV (i + 1) (parentOf p (i + 1))))).foldr ms9C_addU []
+
+/-- The value of `t_j` from `s = [t_1, …, t_9]`. -/
+noncomputable def ms9C_T (j : ℕ) (s : List ℝ) : ℝ := if j = 0 then -(s.take 9).sum else s.getD (j - 1) 0
+
+theorem ms9C_F_patU (p y : List ℕ) (s : List ℝ) :
+    ms9C_F (ms9C_patU p y) s = ((List.range 9).map (fun i =>
+      2 * ((y.getD i 0 : ℝ) * s.getD i 0) * (s.getD i 0 - ms9C_T (parentOf p (i + 1)) s))).sum := by
+  rw [ms9C_patU, ms9C_F_foldr, List.map_map]
+  congr 1
+  apply List.map_congr_left
+  intro i _
+  simp only [Function.comp, ms9C_F_prodU, ms9C_dotL_unitL, ms9C_vecV, ms9C_dotL_zw, ms9C_T,
+    Nat.add_sub_cancel]
+  split_ifs with hj
+  · rw [ms9C_dotL_ones]; push_cast; ring
+  · rw [ms9C_dotL_unitL]; push_cast; ring
+
+/-! ### The kernel check -/
+
+/-- The certificate check for one pattern. -/
+def ms9C_check (p y : List ℕ) : Bool := ms9C_pd 9 (ms9C_patU p y) && Nat.ble 9 (ms9C_patU p y).length
+
+/-- Nine base-128 digits. -/
+def ms9C_unpack : ℕ → ℕ → List ℕ
+  | 0, _ => []
+  | n + 1, w => w % 128 :: ms9C_unpack n (w / 128)
+
+/-- Every pattern passes the check with its packed weights. -/
+def ms9C_allOK : List (List ℕ) → List ℕ → Bool
+  | [], _ => true
+  | _ :: _, [] => false
+  | p :: ps, w :: ws => ms9C_check p (ms9C_unpack 9 w) && ms9C_allOK ps ws
+
+theorem ms9C_allOK_mem : ∀ (G : List (List ℕ)) (W : List ℕ), ms9C_allOK G W = true →
+    ∀ p ∈ G, ∃ y, ms9C_check p y = true
+  | [], _, _, p, hp => by simp at hp
+  | _ :: _, [], h, _, _ => by simp [ms9C_allOK] at h
+  | q :: G, w :: W, h, p, hp => by
+    simp only [ms9C_allOK, Bool.and_eq_true] at h
+    rcases List.mem_cons.mp hp with rfl | hp
+    · exact ⟨_, h.1⟩
+    · exact ms9C_allOK_mem G W h.2 p hp
+
+theorem ms9C_allOK_split : ∀ (W1 W2 : List ℕ) (G : List (List ℕ)) (n : ℕ),
+    ms9C_allOK (G.take n) W1 = true → W1.length = n → ms9C_allOK (G.drop n) W2 = true →
+    ms9C_allOK G (W1 ++ W2) = true
+  | [], W2, G, n, _, hn, h2 => by
+    subst hn; simpa using h2
+  | w :: W1, W2, [], n, _, _, _ => by simp [ms9C_allOK]
+  | w :: W1, W2, p :: G, n, h1, hn, h2 => by
+    obtain ⟨n, rfl⟩ : ∃ k, n = k + 1 := ⟨n - 1, by simp at hn; omega⟩
+    simp only [List.take_succ_cons, ms9C_allOK, Bool.and_eq_true, List.drop_succ_cons] at h1 h2
+    simp only [List.cons_append, ms9C_allOK, Bool.and_eq_true]
+    exact ⟨h1.1, ms9C_allOK_split W1 W2 G n h1.2 (by simpa using hn) h2⟩
+
+/-- `gen 9` with the first `500 k` patterns dropped. -/
+def ms9C_G : ℕ → List (List ℕ)
+  | 0 => gen 9
+  | k + 1 => (ms9C_G k).drop 500
+
