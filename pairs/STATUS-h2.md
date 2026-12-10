@@ -64,3 +64,13 @@ Checked 10 Dec 00:40 UTC.
   and mo-165093 #154861 all pass our checker. mo-198749 (no alternating quotient of (2,3,7;10) up to degree
   126) and mo-253180 (independent sets of size k in groups of order O(k^2)) have dead rival PRs but are
   research-level.
+
+## Update 02:25 UTC: mo_unformalized_answered.json idx 200..399 (statement + proof pairs)
+* Triaged all 200 titles and tags. Almost all are research-level (automorphic forms, Iwasawa theory,
+  forcing/large cardinals, SPDE, motives) or soft or reference requests; none has a complete answer that could
+  be formalized in about an hour.
+* Read the question and top answer for the 12 that looked most elementary: mo-315780, mo-165204, mo-392985,
+  mo-392723, mo-41725, mo-302342, mo-209824, mo-153813, mo-484780, mo-176580, mo-153994, mo-275935. All have only
+  partial, heuristic, algorithmic or reference answers (e.g. mo-209824 answer: alpha near 2 "for many shapes";
+  mo-392723: an analytic winding-number proof over Haar measure, far from an hour of Lean).
+* No pair produced; no lease was taken (the slice never reached the desk-probe step).
