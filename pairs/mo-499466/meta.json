@@ -1,0 +1,9 @@
+{
+  "id": "mo-499466",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "158127",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Functoriality for one direction; unopUnop composed with reflexivePair for the converse. Proves marcusbuffett #158127's file; later statement-only PR #234273 (Volkopat) exists."
+}
