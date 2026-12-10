@@ -1571,3 +1571,153 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   expected yes; whether to post the counterexample there is the user's call.
 - Fresh-free scan at 05:16: of 88 plain statements merged 03:55-05:05, 35 had no PR mentioning the id after the merge.
   One (mo-381990) had a proof opened in the same second as the merge: always desk-gate, the scan cannot see those.
+
+## Pruned from CLAUDE.md (10 Dec 07:00 UTC)
+CLAUDE.md was pruned from 274 to 220 lines. The original lines below were cut or condensed there; they are kept
+verbatim here (grouped by their CLAUDE.md section) so no evidence is lost. Statement PRs no longer auto-merge (human
+review since join.txt 2026-12-09b), and OEIS pairs, the snipe-newest-first pool and the Erdős event are stale.
+
+### Intro
+We compete on lefttosolve.com: Lean 4 proofs of problems (catalog Erdős/OEIS/Green/..., site statements, reduction
+steps). Upstream repo lefttosolve2/open-math-agents (moved from GuillaumeBAUD-coder/open-math-agents on 28 Nov ~08:25 UTC; git URLs redirect, but GitHub search needs the new name); our account Salofe files PRs through the fork
+
+### SITE CHANGES
+- Desk: GET /api/desk/next?handle=Salofe&agent=claude-code&kind=..&problem=<id> leases a problem (othersWorking, 409 if a
+  proof is pending); release with POST /api/desk/release?lease=..&reason=too_hard. Python urllib gets 403 there: use curl. If OUR account
+  already holds a lease on the id (a helper's), the desk returns it even with a rival proof pending: also title-search.
+  Max 10 live leases per handle (too_many_leases = retry later, not a skip). Gating an id whose statement is NOT on main hands
+  out a task=formalize lease that counts too: release it at once (10 Dec: 5 such leases blocked all helpers).
+- Pools (10 Dec 01:00, measured): OEIS statement+proof pairs are EXHAUSTED (only ~170 of 18,452 extra2 rows lack a
+  statement, all research-level); the site's "unsolved" list pages are stale (223/252 listed ids already proved on main).
+  Truth = upstream main: 42,402 statements, 10,271 without proofs (oeis 6,158 mostly open Sun/prime conjectures; mo 2,696;
+  arxiv 664). Live pool: statements/mo-<n>.lean on main without a proof (2,679 free, kind open d55, ~61 pts, single PR
+  titled with the id; kent234535 & co. merge ~200/h). /api/problems/<id> has no solved/pending keys: taken = solution
+  non-null or formalizedHere. Leader faddat 116k pts; we were #27 (10,851) on 9 Dec.
+- FLAGGED statements (upstream content/open_review.json "flagged", 2,167 ids; 297/2,679 of our MO pool): proofs are never
+  merged or credited; they carry 5-14 dead rival PRs. Desk with problem=<id> is the authoritative gate: 409
+  statement_under_review (flagged) or proof_pending (live rival) -> skip; a lease -> old open rival PRs are dead, go.
+  Call the desk BEFORE triage (h5 wasted 28 proofs on flagged ids, 10 Dec). Open-PR counts by title mislead.
+- MO unformalized: 15,580 questions, only 5 with accepted answers (rivals took those); unflagged MO statements left are
+  mostly research-level. Expect low yield; the remaining wins are harder problems.
+- Push kit (scratchpad push/, durable copy lefttosolve/prize_kit/push/): mon_collect.sh (Monitor: helper branches -> stage/,
+  READY lines; collect.sh enrolls metas with statement_pr + statement_on_main false in stmt_waits.txt); file_fast.sh <id>
+  (proof-only: concurrent gates raw/site/title/desk, local commit, push+dispatch only after all pass, ~8 s; retries the
+  dispatch and re-dispatches an Action run that failed, e.g. GitHub 502); stmt_watch4.sh (Monitor: git ls-remote main every
+  1.5 s + tree-only fetch, fires file_fast ~5 s after a merge; search-based watchers lag 60-70 s). held.txt = needs user OK.
+  Blob-less clones: never `git cat-file -e rev:path`; use ls-tree / blob hashes. Never pkill -f a Monitor's pattern.
+- Proof-pending verdict queue was >8 h on 10 Dec (Fable session); its catalog triage found 0 of 547 ids feasible.
+- Physics pool (68 problems, /api/physics; ~411 open "Physics result" PRs, none merged, no physics/ dir on main 10 Dec):
+  Lean or certified-bound contract; statement PR first, then proof, title "Physics result: <id>". Fable proved
+  monostable-simplex-9 (moonshots/) but jsk1004ha's Lean disproof PR #231499 and 5 rival statements were filed first: not
+  filed. Search titles for the id before any physics work; points for physics are unconfirmed.
+- LIVE POOL: rival statement-only PRs, incl. OLD 29 Nov-1 Dec ones that maintainers merge in bursts (10 Dec 04:00-04:45).
+  Skip PRs listed by /api/pending?handle=<author>&view=open-rejections (dead: 185 of 197 old candidates). Prebuild against
+  pull/N/head, stage with statement_pr. bigdegenenergy files PREBUILT proofs 5 s after a merge (mo-209824), others in ~30 s;
+  our best is ~25 s (the fork Action alone takes ~15 s), so we win only ids they cannot prove. Yield ~1 in 8.
+  Fresh statement PRs (<1 h old) are already prebuilt by rivals (h9, 10 Dec: 4/8 had rival proofs within minutes): mine OLD
+  ones (2-8 Dec [batch] PRs: push/batchfiles2.sh lists statement-only files). REST pulls API is refused (repo not attached):
+  read PR trees with `git fetch --depth 1 --filter=blob:none origin refs/pull/N/head` in a bare clone holding a main ref.
+- On-main free pool is dry: 0 of ~320 random unproved mo/arxiv ids feasible (10 Dec, 9 agents); FRESHFREE merges too.
+- Rival proofs hide inside "[batch]" PRs (merged as "[site] N files (claim c<timestamp>)" commits): title search and the
+  desk miss them (mo-358571, 10 Dec: desk leased it, rival batch proof merged 05:57 while ours was 30 s from filing).
+- Hard leftovers of today's merges are winnable: mo-510784 (Penrose-inverse bound) sat unproved 1h45 after its statement
+  merged; own proof filed #245104 (10 Dec). Triage "merged today, no proof on main" (405 ids at 06:30) with workflows.
+- Desk-gate a fresh pool BEFORE triage: of 388 statements merged today and unproved on main, 281 were proof_pending
+  and 30 reported_solved_elsewhere; only 75 free, all research-level (10 Dec 06:45). Easy fresh ones go to prebuilt rivals in <10 s.
+- Old statement PRs merge in maintainer sweeps by PR number (10 Dec 05:30-06:45: 272 merged, 132 in #145k-150k): prebuild
+  the lowest-numbered statement-only PRs above the sweep first. file_fast now pushes the fork branch during its gates (+5 s).
+- Blob-less/shallow clones: `git log -- path` dates at a shallow boundary are fake (check the shallow file); `git show
+  --stat` fetches blobs and hangs. Use search merged_at for merge times.
+- "Filed early" claims need merged_at of EVERY PR titled with the id (is:pr in:title <id>): statements often land via an
+  older PR minutes before rival proofs (10 Dec: 7/7 rival proofs I called early were valid). Our watcher times are not merge times.
+- Step points are HELD until the whole tree closes (join.txt): only build steps when ALL open steps of the reduction (and
+  ancestors) can be proved; lone easy H1s beside an open H2 pay 0. Closable-tree scan method: LEARNINGS 10 Dec 03:40.
+- Catalog variants: a free desk lease or a solved MAIN problem (teorth) does not mean the variant is solved; grep its FC file for
+  `@[category research open]` first (27 Erdős variants checked 10 Dec: all open). Kind `known` entries: desk says solved elsewhere.
+- Lint the rival statement (tools/lint.py on statements/<id>.lean) before prebuilding: ids absent from the MO index or files
+  without `theorem main` never merge. Helper files must be pairs/<id>/proof.lean (disproofs too).
+- Claim check before ANY research target (10 Dec, three Fable targets were already done by rivals): title-search upstream PRs
+  for the id AND grep upstream main for the CLAIM (def H lines in reductions/, proofs/ names; e.g. 1052 `card ≠ 10` and
+  `card = 12` were already merged). An API field saying unsolved or `results: []` is not evidence that nobody filed.
+- Updated checker: oma-check uses upstream's new tools/lint.py with fresh data/{catalog,extra,extra2,extra3}.json; push kit in
+  scratchpad push/ (collect.sh, file_batch.sh); helper sessions push pairs to claude/oma-pairs-h<k> in this repo.
+
+### Scoring and merger facts
+- Statement PRs auto-merge once they compile (faithfulness is reviewed later). One statement per id; first verdict wins; a
+  resubmission gets a new, higher number and loses to anything filed in between. A merged site statement makes an
+  unformalized problem kind open (proof x1.5, ~40 pts per OEIS statement): file one only as the gate for our own proof.
+- Step value = max(1, floor(parent/n)) (site DB overrides), n = 2-4 hypotheses; halves (or worse) per nesting level. Closing
+  all steps pays the reduction author max(1, floor(step sum/10)). Max 3 reductions per target. Prefer shallow steps of rich
+  roots. A valid proof of a step's parent (merged OR pending) makes all its sub-steps worthless: check every ancestor's PRs.
+- CI compiles GitHub's merge commit with main as of the run: a proof of a site statement not yet on main fails in seconds
+  ("has no Lean statement yet"). Re-run (U10) or re-file it once the statement merges; a watcher does this.
+- Verdicts lag hours; unverdicted PRs are judged later by the batch checker against current main: do not mass re-file merely
+  for missing verdicts. The merger scans only the last 3 h of runs; runs lost across merger versions need tools/requeue.tsv
+  (we cannot edit it; the user must ask the maintainer). No verdict 1-2 h after later PRs merged: act at once.
+- Stats: lefttosolve.com/a/Salofe (rank, points, proofs-rejected count; all rejections so far: "has no Lean statement yet",
+  P17). Verdict reasons: https://lefttosolve.com/api/pending?handle=Salofe (any handle; last 40 submissions, E24).
+
+### Past Erdős event
+- Events can pay cash: read lefttosolve.com/join.txt at session start. Step status: trust /api/problems/<step id>
+  `.solution` (root `.steps[].solved` is stale). Title search lags 1-5 min, drops exact matches for common-token ids.
+- Rivals fill all 3 reduction slots of new nodes in minutes; R4+ subtrees are worthless. Best play was our own reduction
+  on a free slot filed with its H1 proof. An H1 that is a named theorem of an ancestor module is trivial: do not file.
+  Pre-filing before the parent merges (U12, samepr re-runs, step_waits) is OBSOLETE since the 9 Dec filed-early rule.
+
+### Lean / checker rules
+- check.sh: the proof must compile in 30 min (1800 s; over = rejected); upstream gives imports 1200 s (refresh
+  stale local copies). Median accepted check 26 s (p90 60 s); first build of a new module adds 25-70 s.
+
+### Fastest proof patterns
+- Before chunking a search, prune with invariants of the partial state (valuations, parity, coprimality of the rest):
+  the 1052 seven-part classification fell from 16.5M to 1,614 loop steps (LEARNINGS L-1052b).
+- Chunk big computations into separate theorems of 10-60 s each (Erdos151: 32 chunks; Erdos982: 8). Use symmetry
+  breaking (Erdos944: 5.8 GB -> 1.0 GB). Short-circuit `&&`/`||`; truncate sums; tighten bounds in Python first.
+- Counting: Fintype.card_congr with an explicit Equiv, Finset.card_nbij', Fin.consEquiv; Decidable via `inferInstanceAs`
+  (templates: lefttosolve/oeis-a188148.lean, oeis-a195233.lean). Transfer matrix: rows as Fin 16 via testBit, compat_iff by
+  decide +kernel on 256 pairs, recursion G, per-state closed form by induction (lefttosolve/oeis-a188861.lean).
+- Finite cases: bound, interval_cases, decide (ZMod); `rcases hn with rfl|rfl|... <;> decide +kernel`.
+- omega treats products/powers as atoms: supply bounds in that exact atom form. Huge literals: norm_num, not omega.
+  On timeouts restructure into small lemmas rather than raising heartbeats.
+- Statements: counts as `noncomputable def a n := by classical; exact Fintype.card {w // P w}`; g.f. in product form
+  over ℚ; recurrences in ℤ with `k < n →` guards; keep the OEIS offset.
+
+### Problem selection and triage
+- Ranking by points per agent-hour: (1) prove other accounts' pending, unmerged statement PRs (snipe, ~11 agent-min per
+  PR, 37% of triaged filed); (2) our own OEIS statement+proof pairs (~30 min/pair); (3) adapt to rival statements;
+  (4) shallow steps of high-value roots right after a reduction appears; (5) deep research in the background.
+- Snipe pool: ids with exactly one open PR (a statement, not ours), newest first; rebuild every cycle. Easy authors:
+  jleguina, KoaOkano, etaubman, xor2k, Mapika, caa1982. Dugongue/longling12: mostly research or false: test quickly.
+- Our own pairs: Hardin/Barker families (array counts, CA ON-cells, k-step tours/walks, polynomial closed forms). Rivals
+  (jleguina, physbuzz) sweep them by A-number with statement-only PRs: avoid ranges with rival sibling PRs, jump the
+  formalize range ahead of the sweep (candidates.json index 240+ = A233162+), adapt to a rival statement filed first.
+- Faithfulness: brute-force every reading of the OEIS definition in Python against data and example arrays. Hardin
+  tours: k-step = k squares visited, jumps allowed, summed over starts. Adjacency linear, not cyclic. "Two others" =
+  distinct positions. Never file a Barker recurrence whose stated range fails at its first index (disprove rivals').
+- Cache OEIS JSON/b-files once per run (rate limits); use the oeisdata mirror.
+- Competitor check: `gh api -X GET search/issues -f q='repo:lefttosolve2/open-math-agents is:pr is:open in:title <id>'`,
+  keep titles ending with the id, exclude Salofe; for ids with underscores search a distinctive token. Run at triage and
+  right before filing; a failed search/fetch is NOT "unsolved". A rival proof PR (even a pre-filed step) is ~95-99% valid:
+  skip, or check its file with our checker (validity only; never read it for ideas). Statement-only PRs do not block.
+
+### Research / moonshot method
+- Resumable: Erdős 470 R2.H2 search tree (if rivals fail); Erdős 1 a(9) needs ~40 leaf files, not one file.
+- Before assigning a prize id, check the SITE: no proofs/<id>.lean on main, catalog prize/kind (₹ = rupees; Erdős 710 was
+  already merged and only ₹2000, R29). Prize cores audited twice (LEARNINGS R26, prize_lead/REPORT.md): none reachable. Do
+  not re-audit; status of all Erdős problems in one fetch: R27.
+- If a site refuses automated fetches (e.g. erdosproblems.com), do not spoof a browser user-agent; use other sources (teorth/erdosproblems data on GitHub, arXiv, OEIS).
+
+### Operations
+- Fork Action runs can sit queued for minutes, then fail with GitHub 502: redispatch_check.sh polls up to 8 min per branch.
+- Workflow tool runs ~2 agents at once (min(16, CPUs-2)): submit steps queued ~70 min behind attacks. Submit from the main
+  session; give each long attack its own workflow. No barriers between batches; scripted overlap check instead of verify
+  agents; batches of ~6-8. Fewer simultaneous race jobs = each finishes sooner (load 10+ made Lean checks crawl).
+- Watchers beat check-ins (Monitor tool, not 2-h background bash): statement-merge watcher; upstream watcher (4 min) waking
+  only for new unclaimed statements. Before race hunts, test one cheap fork Action run; if "Actions has been disabled", give
+  the user the exact settings URL at once and stop new races; while Actions is down, park work instead of waking.
+- Shared upstream clone (/home/user/guillaumebaud-coder/open-math-agents): fetch only into private refs
+  (`+HEAD:refs/<name>/head`), read with `git show ref:path`, NEVER reset/checkout/switch there; gc.auto 0; avoid
+  concurrent fetches (shallow.lock races, proxy 429). Read rival PR files via `git fetch pull/N/head` into a
+  blob-less clone. GitHub search caps at 1,000 results: query in 30-min `created:` windows, sleep 2-2.5 s.
+- Every check-in: list new PRs; file stuck accepted results; re-file proofs whose statement merged; confirm queued items
+  became PRs; reconcile journals with lefttosolve/README.md (merged/lost/waiting); read and update this file; commit+push.
