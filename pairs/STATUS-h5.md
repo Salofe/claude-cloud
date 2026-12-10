@@ -326,3 +326,4 @@ Nothing staged.
 - mo-182268 (AG #169869): proof accepted, staged. explicit reduction witness M+w; first coordinate forces n=1
 - mo-307035 (AG #169308): proof accepted, staged. orbits disjoint; c p = w at a point of p
 - mo-381130 (AG #168299): proof accepted, staged. Mathlib open quotient map + proper-action T2 instance
+- mo-359145 (AG #168042): proof accepted, staged. unit vector orthogonal to span C; Pythagoras

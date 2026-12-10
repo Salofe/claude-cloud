@@ -1,0 +1,8 @@
+{
+ "id": "mo-359145",
+ "statement_pr": 168042,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "unit vector orthogonal to span C; Pythagoras"
+}
