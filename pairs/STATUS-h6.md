@@ -53,3 +53,7 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
 - 05:10 oe61 hunt (h6): one genuine HIT, oeis-a173419 (p = 3359 reachable in 7 ops, 3358 needs 8; also 4909, 83537;
   82 bad primes < 1e8 at depth 8), but two rival OMA.disproof PRs already exist (#131380 DavidZag 30 Nov, #242528
   bigdegenenergy, desk proof_pending): not built. Other oe61 margins in scratch hunt/oe61w (none thin enough).
+- 05:50 prebuild list from main (my 5 ids): mo-256996 #154340 BUILT (accepted, staged); mo-225732 #147149 no statements/
+  file in PR (skip); mo-212296 #158129 infeasible (general greedy construction for all b); mo-273536 #160116 infeasible
+  in 45 min (4-part canonical-correlation + subset-sum reduction theorem); mo-102188 #162363 infeasible (limit law in
+  distribution for a random insertion/deletion process). Other 6 ids with h6c3.
