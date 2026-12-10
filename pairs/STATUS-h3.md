@@ -257,3 +257,20 @@ No steps built; no leases taken.
 - Skipped: oeis-a227156 (needs exact A008407 values for all k, not computable at scale);
   a160325/a160326/a267861/a210531 (counts grow polynomially, no thin margin); the iteration
   conjectures in oe24/oe26/oe27 (a counterexample needs non-termination, not a finite witness).
+
+## Pre-merge snipe ids from thread3d PRs #243890 / #243910 (05:35 UTC): nothing staged
+- oeis-a019952 (#243910): FALSE AS WRITTEN, but a FORMALIZATION-GAP. The statement requires
+  a 1 = 8, b 1 = 7 and a n + b n = digit n for n >= 1, where digit n is a single decimal digit
+  (at most 9), while 8 + 7 = 15. A disproof needs only that (floor(...) % 10 < 10). NOT built:
+  it exploits a slip in the formalization, so it needs the user's OK.
+- mo-377534 (#243910): irrationality of zeta(3/2), an open problem. Skip.
+- mo-426472 (#243910): RH + Goldbach => density-one log^(2+eps) radius bound, research. Skip.
+- arxiv-2512.21154 (#243910): tropical Holder means over the space of lattices, research analysis. Skip.
+- arxiv-2412.10214 (#243890): the four equidistribution statements are the paper's main bijective
+  theorem (mirror symmetry alone does not give them). Over 1 h. Skip.
+- mo-390057 (#243890): needs a nontrivial complete Boolean algebra, not of the form P(P(Y)),
+  with a complete-lattice-free generating set (with X empty this already needs a rigid
+  complete BA with no nontrivial complete endomorphism). Research. Skip.
+- mo-410198 (#243890): a separately-affine map R^n -> R^m (m < n) that is not locally open at a
+  point whose image is interior to the range. Unanswered on MathOverflow. Natural attempts like
+  (x, xy) fail because f(x) lies on the frontier of the range. Research. Skip.
