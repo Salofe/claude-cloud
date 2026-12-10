@@ -141,3 +141,14 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
 - mo-364660 (#107727): research-level (for every large prime p, a low-weight multiple of a cyclotomic factor mod q).
   Skipped.
 - arxiv-2009.10774 (#110815): dimension conjecture for real T-value spaces (open). Skipped.
+
+## Main's on-main list (04:55 UTC): statements read from upstream main; none feasible in ~30 min, so no leases taken
+- mo-253180: independent sets of size k in groups of order O(k^2) needs a real construction (open-ish). Skip.
+- mo-154544: Ramsey-filter game plus positive pseudo-intersection; no short argument found, and a counterexample
+  would need a Ramsey filter. Skip.
+- mo-198739 (solvable points on abelian varieties over Q), mo-450198 (K-injectives, Grothendieck categories),
+  arxiv-2501.02639 (flatness of Hessenberg families), arxiv-2007.00967 (p-elements bound): deep theorems. Skip.
+- mo-312148, mo-184308: huge custom category / triangulated-model structures, six-clause statements. Skip.
+- mo-310097: a Tarski monster with p = 5 (known only for p > 10^75). Open. Skip.
+- arxiv-1906.02538: complete classification of universal ternary forms on progressions. Skip.
+- mo-24352: convex equipartition (Nandakumar-Ramana Rao, all n): not formalizable in hours. Skip.
