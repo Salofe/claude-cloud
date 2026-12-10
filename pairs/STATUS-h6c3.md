@@ -26,3 +26,4 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
 - oeis-a341920: 409 proof_pending (PR #240221, since 9 Dec 17:08).
 - oeis-a216714: 409 statement_under_review (flagged in open_review.json).
 - oeis-a006415: 409 reported_solved_elsewhere (and trivial as stated: main is `a n = <its own definition>`).
+- oeis-a147642: 409 proof_pending (#240334 M00M00M00; also open #163054, #131370). Skipped.
