@@ -40,6 +40,9 @@ if [ -n "${FF_ST:-}" ] && [ -s "$FF_ST" ]; then cp "$FF_ST" $T/st; echo 200 > $T
 # --- local branch prep (worktree + commit) concurrently with the gates; push only after every gate passes ---
 b=oma/$id-f$(date +%s)
 W=$PUSH/wt-$(echo $id | tr '.' '_')
+# a branch pre-pushed by prepush.sh with the same proof bytes skips the worktree, commit and push entirely
+pre=0; if [ -f $S/prepushed ]; then read pb ph < $S/prepushed; [ -n "$pb" ] && [ "$ph" = "$(sha256sum < $S/proof.lean | cut -c1-64)" ] && pre=1; fi
+if [ $pre = 1 ]; then b=$pb; touch $T/prepped $T/pushed; (exit 0) & gitpid=$!; say INFO "using prepushed $b"; else
 (
  (
   flock 7
@@ -56,8 +59,9 @@ Claude-Session: https://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ" || exit
  # push to OUR fork while the gates run (no PR is opened until the dispatch below)
  for i in 1 2 3; do git -C $W push -q -u origin $b 2>/dev/null && { touch $T/pushed; break; }; sleep $i; done
 ) & gitpid=$!
+fi
 wait $g1 ${g2:-} $g3 $g4 $g5
-bail() { wait $gitpid 2>/dev/null; git -C $F worktree remove --force $W 2>/dev/null; git -C $F branch -D -q $b 2>/dev/null; rm -rf $T; exit 0; }
+bail() { wait $gitpid 2>/dev/null; [ $pre = 1 ] || { git -C $F worktree remove --force $W 2>/dev/null; git -C $F branch -D -q $b 2>/dev/null; }; rm -rf $T; exit 0; }
 pc=$(cat $T/pc); sc=$(cat $T/sc)
 [ "$pc" = 200 ] && { say SKIP "proof already on main"; echo "$id" >> $PUSH/lost.txt; bail; }
 [ "$sc" = 200 ] || { say SKIP "$tgt not on main (HTTP $sc)"; bail; }
@@ -101,7 +105,7 @@ dok=1; for i in 1 2 3 4; do
   echo "$(date -u +%T) $id dispatch try $i failed" >> $PUSH/dispatch_err.log; sleep $i
 done
 if [ $dok = 0 ]; then
-  echo "$id" >> $PUSH/filed.txt; echo "fast $id $b $(date -u +%FT%TZ)" >> $PUSH/batches.log
+  rm -f $S/prepushed; echo "$id" >> $PUSH/filed.txt; echo "fast $id $b $(date -u +%FT%TZ)" >> $PUSH/batches.log
   say FILED "($b)"
   bf=$(mktemp); printf '%s' "$body" > $bf; (setsid bash $PUSH/redispatch_check.sh "$b" "$id" $bf >/dev/null 2>&1 &)
   curl -s -X POST --max-time 20 "https://lefttosolve.com/api/desk/release?lease=$dlease&reason=submitted" >/dev/null
