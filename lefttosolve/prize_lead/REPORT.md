@@ -921,3 +921,20 @@ sources: `sweep_2026-11-28.json` in this folder. No verifier ran because no item
   the ten-part design and build were stopped. Their drafts stay in moonshots/upn-classification/gen10/.
 - My error: I trusted /api/physics (`results: []`) and the literature, and did not search upstream PRs and upstream
   main for the claims. Rule added to CLAUDE.md and LEARNINGS.
+
+### 03:05 UTC 10 Dec: deliveries from the plan-then-build pipeline; simplex proof complete in Lean
+
+- Live pool = rival statement-only PRs waiting for review (main's snipe_assign.json, 77 ids). Fable screen of the 76
+  fetchable statements: 25 with feasibility >= 5 (11 of them quirks or dead ids), full proof plans in
+  lefttosolve/push/triage/out/plan-<id>.md. An opus builder with a Fable plan finished each build in 3-12 minutes.
+- Delivered on claude/oma-fable (official lint + check.sh accepted, overlap OK, re-verified here), to be filed by the
+  main session when the rival statement merges: mo-390611 (proof), mo-447306 (disproof), mo-151590 (disproof),
+  mo-166286 (proof). Helpers had already staged mo-50922, mo-249137, mo-499982, mo-7097; four more planned ids are dead
+  (not in the site's MO catalog). Nine planned ids belong to helper h7 (waiting for the main session's word).
+- Monostable simplex, dimension 9: the Lean proof is complete. Parts A (geometric criterion), B (preorder
+  relabelling) and C (4,862 certificates, 33 kernel chunks) are proved; one self-contained file per rival statement
+  (lean/rival/proof-<PR>.lean). Verified end to end so far: #225762 (759 s) and #238900 (758 s), axioms propext,
+  Classical.choice, Quot.sound. Rival disproof #231499 is valid for its own statement #226041, so we file only if a
+  geometric statement is the one accepted. Candidates are on claude/oma-fable under physics/proofs-candidates/.
+- Tooling: lefttosolve/prize_kit/leanrun.sh (Lean runner that kills Lean above an anonymous-memory limit; one decide
+  +kernel over ~17k list cases took >13 GB and the OOM killer hit an unrelated job).
