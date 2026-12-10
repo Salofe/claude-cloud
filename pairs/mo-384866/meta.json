@@ -1,0 +1,3 @@
+{"id": "mo-384866", "statement_pr": 170555, "statement_on_main": false, "polarity": "disproof",
+ "verdict_proof": "accepted (kernel; axioms propext, Classical.choice, Quot.sound); overlap OK",
+ "notes": "DISPROOF against statement PR #170555 (AndrewG179). The Hodge hypothesis is vacuous (each T maps into or out of the zero submodule). Counterexample a(z)=z, r=1/4, w(t)=(1/2)exp(pi i t): w(0)=1/2, w(1)=-1/2, f = indicator of 1/2. Genuine mathematical falsity (square-root monodromy), not a formalization gap. Proof PR must wait for the statement to merge."}
