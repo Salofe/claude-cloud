@@ -1,0 +1,1 @@
+{"id": "mo-157728", "kind": "proof", "statement_pr": 169801, "statement_author": "AndrewG179", "check": "accepted (check.sh)", "overlap": "OK", "notes": "edge left 1 -> right 1 is mono; pullback cone from right Empty commutes trivially but has no lift to left 1."}
