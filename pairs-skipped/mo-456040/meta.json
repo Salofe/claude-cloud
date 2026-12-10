@@ -1,0 +1,7 @@
+{
+ "id": "mo-456040",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "243093",
+ "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+ "notes": "NOT STAGED for auto-filing: open PRs titled exactly mo-456040 exist (#243065 bigdegenenergy, #243277 Interne52105110), probably pre-filed proofs. Proof: nerve of a preorder is isomorphic to chains (monotone maps), the iso induces a homeomorphism of realizations, nondegenerate = strictly monotone via Mathlib. The statement is close to textbook, so review may flag it as trivial."
+}

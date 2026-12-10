@@ -74,3 +74,7 @@ here (gh pulls API 403 for that repo). All six statements are read; none is prov
 - Erdos147.janzer_conjecture: open in general (only even r and r = 3 cases are known); extremal-number bounds
   are far beyond Mathlib. SKIP.
 No leases taken.
+
+## Snipe job 2 (rival batch PRs #243093/#243206/#243207), 10 Dec ~04:10 UTC
+- mo-456040 (#243093): PROVED (check.sh accepted, overlap OK), but open PRs titled exactly the id exist
+  (#243065 bigdegenenergy, #243277 Interne52105110), so it is NOT staged; proof kept in pairs-skipped/mo-456040/.
