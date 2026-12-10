@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a342065.R1.H2",
+ "lease": "see desk (leased 06:45 UTC via lease.sh)",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh)",
+ "minutes": 20,
+ "notes": "STEP proof (cyclotomic + Gauss-free field argument, no-fixed-divisor): file as proofs/oeis-a342065.R1.H2.lean (single-file PR titled with the id). Reduction R1 merged ~06:40 UTC; no rival PR at 06:50 UTC. Root open."
+}
