@@ -29,12 +29,14 @@ CFG = {
     'PVJ': 99,      # pivot only at nodes with j <= PVJ
     'DEFER': 1,     # deferred pivot (rule PVD + all DEF rules); 0 = enumerate powers up to W as in gen9
     'DPV': 1,       # pivot inside DEF states (rule DPV)
-    'TB': 10,       # deferral threshold: first power y of r with y >= 2^TB * D^TP is deferred
-    'TP': 1,
+    'TB': 10,       # deferral threshold: the first power y of r with y >= 2^TB * B^TP is deferred, where
+    'TP': 1,        #   B = c = D / (N - D) + 1 if TC else D
+    'TC': 1,
     'LPMIN': 4,     # look for a pivot only if the loop-length proxy Lp exceeds LPMIN
     'PVW': 3,       # pivot iff PVW * (estimated number of pivot children) < Lp
     'DPVW': 1,      # same inside DEF states
     'D1K': 8,       # DEF j = 1: use the x-loop iff it has at most D1K + 1 candidates, else the y-loop
+    'DTW': 1,       # DEF j = 2, P odd, r odd: loop the power of two with the TW bound (rule DTW)
     'D1E': 1,       # DEF j = 1: x runs over multiples of the r-free part of E only
     'YT': 0,        # DEF j = 1 y-loop bound: 1 = D (1 + c), 0 = W(2, D)
     'TWJ': 1,       # start the power-of-two loops of TW / D1 at 2^log2(lower bound) instead of 2
@@ -76,10 +78,11 @@ class Search:
         s.nsurv += 1
         if len(s.survivors) < 1000: s.survivors.append((why, parts))
     # ------------------------------------------------------------------ rule TD: bounded trial division
-    def factor(s, E, excl):
+    def factor(s, E, excl, y0=1):
         """E >= 1. Returns (r, nf): nf <= number of distinct primes of E other than excl; r = a prime of E
         other than excl (the largest one found), or 0. One gcd, then a scan of the prime list."""
         if excl:
+            E //= gcd(E, y0)                        # y0 is a power of excl: removes excl^min(v, e0) at once
             while E % excl == 0: s.tick('strip'); E //= excl
         s.tick('gcd')
         g = gcd(E, s.PRIM); C = E; r = 0; nf = 0
@@ -97,6 +100,10 @@ class Search:
         """cheap estimate of the number of powers of r in [lo, hi] (policy only, no soundness role)"""
         a = hi.bit_length() - max(lo, r).bit_length()
         return 2 + (a // (r.bit_length() - 1) if a > 0 else 0)
+    def thr(s, c, D):
+        """deferral threshold (policy only): powers of the pivot prime >= thr are deferred"""
+        cfg = s.cfg
+        return 2**cfg['TB'] * (c if cfg['TC'] else D)**cfg['TP']
     def gvok(s, Pn, Dn):
         """rule GV: the reduced denominator of a state is coprime to P"""
         return gcd(Dn // gcd(Dn, 2 * Pn), Pn) == 1
@@ -128,7 +135,7 @@ class Search:
                 r, nf = s.factor(E, 0)
                 if cfg['OM'] and nf > j: return                     # rule OM
                 if r:
-                    thr = 2**cfg['TB'] * D**cfg['TP'] if cfg['DEFER'] else W(j, D)
+                    thr = s.thr(c, D) if cfg['DEFER'] else W(j, D)
                     if cfg['PVW'] * s.npow(r, m, thr) < Lp:
                         return s.pivot(j, P, m, D, r, ch)           # rule PV / PVD
         s.plain(j, P, m, D, ch)                                     # rule PLAIN
@@ -159,7 +166,7 @@ class Search:
             s.loopmax('T', n)
     def pivot(s, j, P, m, D, r, ch):
         cfg = s.cfg; Wb = W(j, D); y = r; n = 0
-        thr = 2**cfg['TB'] * D**cfg['TP']
+        thr = s.thr(D // (2 * P - D) + 1, D)
         while True:
             s.tick('pv%d' % j); n += 1
             if y > Wb: break
@@ -208,12 +215,16 @@ class Search:
         if (m + 1)**j * (y0 + 1) * D < N * m**j * y0: return        # rule DFEAS
         if cfg['V2'] and P % 2 == 0 and N % (2**(j + 1) * low2(D)) != 0: return     # rule V2 (j + 1 odd parts)
         if j == 1: return s.d1(P, m, D, r, y0, ch)                  # rule D1
+        if cfg['DTW'] and j == 2 and P % 2 == 1 and r != 2:         # rule DTW
+            cc = D // (N - D) + 1; mm = max(m, cc)
+            A = N * mm * y0 - D * (mm + 1) * (y0 + 1)
+            if A > 0: return s.dtw(P, m, D, r, y0, cc, A, D * (mm + 1) * (y0 + 1), ch)
         if cfg['DPV'] and j <= cfg['PVJ']:
             c = D // (N - D) + 1
             Lp = (j * c - m) // 2 if j * c > m else 0
             if Lp > cfg['LPMIN']:
                 E = D // gcd(D, N)
-                q, nf = s.factor(E, r)
+                q, nf = s.factor(E, r, y0)
                 if cfg['OM'] and nf > j: return                     # rule OM (primes other than r)
                 if q and cfg['DPVW'] * s.npow(q, m, W(j + 1, D)) < Lp:
                     return s.dpivot(j, P, m, D, r, y0, q, ch)       # rule DPV
@@ -238,6 +249,16 @@ class Search:
                 if T >= m: s.dchild(j, P, D, r, y0, T, T + 1, ch)
                 T *= 2
             s.loopmax('dT', n)
+    def dtw(s, P, m, D, r, y0, cc, A, B, ch):
+        """P odd, r odd, others = the power of two T and an odd z: loop T, the child is a DEF state with j = 1"""
+        T = 2; n = 0
+        if s.cfg['TWJ'] and cc > 2: T = 2**(cc.bit_length() - 1)
+        while True:
+            s.tick('dtw'); n += 1
+            if T * A > B: break
+            if T >= m: s.dchild(2, P, D, r, y0, T, m, ch)
+            T *= 2
+        s.loopmax('dtw', n)
     def dpivot(s, j, P, m, D, r, y0, q, ch):
         Wb = W(j + 1, D); x = q; n = 0
         while True:
@@ -264,6 +285,7 @@ class Search:
                 s.loopmax('d1T', n); return
             Eo = D // gcd(D, N)                                     # rule D1X: x is a multiple of Eo
             if cfg['D1E']:
+                Eo //= gcd(Eo, y0)
                 while Eo % r == 0: s.tick('strip'); Eo //= r
             else: Eo = 1
             t = (lo + Eo - 1) // Eo
