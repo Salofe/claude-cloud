@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-1910.12161",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "145694",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Logarithmic derivative over the roots: every complex polynomial splits (IsAlgClosed.splits), then Splits.eval_derivative_div_eval_of_ne_zero. check.sh accepted against the #145694 statement; ember-lab-admin #147679 is closed."
+}
