@@ -48,3 +48,5 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 - 05:10 UTC mo-440876 DISPROOF -> https://github.com/lefttosolve2/open-math-agents/pull/244572 (Fable; counterexample to MathOverflow 440876, which is unanswered; both skeptical reviews CONFIRMED: lefttosolve/moonshots/mo-440876/review-math.md, review-lean.md; lease 37dac5b7; kind open, 48 pts; first proof PR after statement #114928)
 - #244581 oeis-a392479.R1.H1 (auto-filed 05:12 UTC, helper prebuild)
 - #244593 OeisA197630.conjecture.R1.H1 (auto-filed 05:15 UTC, helper prebuild)
+- 05:33 UTC oeis-a062518.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/244688 (auto-file at 05:30 hit GitHub HTTP 502 while the run sat queued ~1 min; redispatch_check.sh slept a fixed 35 s and missed it; re-dispatched by hand. Fixed: redispatch_check.sh now polls up to 8 min.)
+- 05:30 UTC disk full (session quota ~69 GB): a fetch of HEAD into the 22 GB shared upstream clone filled it. Freed prclone/prclone3/prclone4 and the fair-traversal census data. Never fetch HEAD into the shared clone; use the small bare clones.
