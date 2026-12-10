@@ -1,0 +1,3 @@
+{"id": "oeis-a110077.R1.H1", "kind": "onmain", "lease": "none (desk: proof_pending)", "points": 16, "polarity": "proof",
+ "verdict_proof": "accepted (check.sh 32 s)", "minutes": 35,
+ "notes": "BACKUP ONLY: rival batch PR #242739 (charlesbreeze, 01:43 UTC) is pending for this step. File only if that one is rejected. Bool coverage checker + table of subset sums; 4882812499 prime via a binary-split trial-division checker."}
