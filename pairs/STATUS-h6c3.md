@@ -171,3 +171,6 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
   mo49925_check.py: d^2 = 0, torus HR rank 15, e12 not exact, e12^w = d(-e245), pairing with closed forms = 0), so
   it is TRUE. A Lean proof needs ~4096 real-valued dBasis facts through an integer transfer, an estimated 3+ h.
   Not started before the 09:15 stop. The others are 100-1360-line multi-part answers. Skipped.
+- 05:30 hunt: mo-439695 desk reported_solved_elsewhere (arXiv 1310.8413), skipped. mo-294527 (lease probed and released):
+  no n < 4000 has concatenation(n) = 6 mod 7 and prime (BPSW). Any prime counterexample would have > 2400 digits, beyond
+  a kernel-checkable primality proof. Not provable either (heuristically false). Nothing staged.
