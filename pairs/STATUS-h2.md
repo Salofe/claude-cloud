@@ -217,3 +217,8 @@ No leases taken. Nothing staged.
 - mo-422613 (#97257 max-otc; competing statement #226610 Volkopat): PROVED for both statement texts, staged pairs/mo-422613, feas 8.
 - mo-204074 (#158277 ruben-deev): PROVED, staged pairs/mo-204074, feas 7. Proof does not fit the competing statement #158568 (Gram form, would need isometry extension; not built).
 - mo-309906 (#111576 Trlstanc): PROVED, staged pairs/mo-309906, feas was 4. Rival proof PR #131441 (julianibarz) is currently rejected.
+
+## survexman #244267 list (05:10 UTC)
+PR #244267 is a [batch] PR whose head contains main's files: all 10 statements are ALREADY ON MAIN (identical blobs), no proof on main.
+Desk: mo-100261, mo-130128, mo-151399, mo-245482, mo-250798, mo-28098, mo-352357, mo-364689, mo-490288 = proof_pending (rival proofs filed).
+- mo-426149: free at desk, skip, feas 1: open model-theory question (unstable NSOP theory where invariant types are coheirs); no formalization shortcut found. Lease released.
