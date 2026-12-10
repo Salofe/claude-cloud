@@ -1,0 +1,10 @@
+{
+  "id": "mo-339085",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "243919",
+  "lease": "none (statement not on main yet)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement from #243919; theorem OMA.solution; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: OK",
+  "early_rivals": ["#243932 bigdegenenergy 2026-12-10T03:45Z", "#116223 DanielZagaynov 2026-11-29T20:02Z"],
+  "file_when": "ONLY after statements/mo-339085.lean merges. Single-file PR titled mo-339085. Re-check if the merged statement differs.",
+  "notes": "Elementary: T divides M^2-4rt (odd M) or 2(m^2-rt) (M=2m) plus a parity argument; maxima attained at x=(T-M)/2, x=-m, x=a-m. The size hypotheses are only used to get r >= 2, hence m^2 != rt by coprimality."
+}

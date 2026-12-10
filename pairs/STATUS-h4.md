@@ -65,3 +65,4 @@ Triage of every open step: in each reduction at least one step is the open conje
 - Big finite counts (oeis-a288760 counts of about 1e8, oeis-a261177 permutations for n <= 13, oeis-a146126 a(18) about 1.6e7 arrays, oeis-a376118 terms below 100^12): beyond the 1e9-step kernel budget without a new structural idea.
 No leases held.
 - arxiv-1805.09126 (#243919): STAGED proof, accepted. Early rivals #243923, #114374.
+- mo-339085 (#243919): STAGED proof, accepted. Early rivals #243932, #116223.
