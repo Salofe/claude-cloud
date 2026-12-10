@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a002091.R1.H1",
+ "lease": "8b2ab612-a10d-48f1-8d4e-0b4042ef22b3",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh)",
+ "minutes": 15,
+ "notes": "STEP proof: file as proofs/oeis-a002091.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main, no pending proof at 04:35 UTC. Kernel check of odd k<=300."
+}
