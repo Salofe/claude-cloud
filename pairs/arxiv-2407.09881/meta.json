@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-2407.09881",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "150508",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "(x,y) -> phi(mu)^x phi(lon)^y is an injective hom (chi kills the y-part, torsion-freeness the rest) onto the image of the closure; check.sh accepted against the #150508 statement. No rival proof PR found."
+}
