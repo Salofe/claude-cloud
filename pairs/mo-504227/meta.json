@@ -1,0 +1,8 @@
+{
+ "id": "mo-504227",
+ "statement_pr": 168465,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "DISPROOF",
+ "notes": "L = exp(y+v) has EL = exp(y+v)(a+v-1), so hypothesis holds while conclusion (periodic phi with phi'=1) is impossible. FLAG: docstring says 'Test the proposed necessity' (no explicit refute wording); genuine counterexample, main decides"
+}
