@@ -108,3 +108,4 @@
 - arxiv-2001.06995 (strong Novak, symmetric disjoint orbit representatives): holds for EVERY cyclic STS(v) difference family with v <= 43 (2, 4, 32, 240, 2048, 28480, 395648 families for v = 7..43). No counterexample; lease released (too_hard).
 - mo-514678 (permutation of {-N..N} with a_i^2 - 4 a_(i-1) a_(i+1) square): backtracking finds solutions for every N <= 14 in < 1 s, so no counterexample; a general construction looks research-level. Lease released.
 - Deep runs: a253628 clean to 1e11 (finished); a187785 running to 3e10.
+- arxiv-2509.13432 (Faber Problem 6.6): every connected Cayley digraph of out-degree 2 on groups of order 3..12 (cyclic, dihedral, C2^k, C2xC4, C3xC3, Q8, A4, C2xC6) has a 1-factorization with a sharply transitive word set containing [], [0], [1]. Non-Cayley vertex-transitive digraphs not covered. No counterexample; lease released.
