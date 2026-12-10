@@ -298,3 +298,4 @@ No steps built; no leases taken.
 - mo-431089 (#228955): L^2 boundedness of a twisted convolution with Tricomi U kernels. Research. Skip.
 - mo-160695 (#225914): point counts of spaces of rational maps to Fermat hypersurfaces over
   finite fields, recursion plus a failed-asymptotic disproof. Research, far over 1 h. Skip.
+- mo-172670: PROVED and staged in pairs/mo-172670 (check.sh accepted). Feasibility was 9; no blocker.

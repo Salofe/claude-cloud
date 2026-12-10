@@ -1,0 +1,8 @@
+{
+  "id": "mo-172670",
+  "statement_on_main": true,
+  "lease": "fb82d6c9-e6e8-4fc1-a163-78e6cc46f80b",
+  "verdict_proof": "accepted (official tools/check.sh against statements/mo-172670.lean on main; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 25,
+  "notes": "Ideals of a Boolean algebra form a frame (implication-ideal argument) and B is order-isomorphic to the complemented ideals (complemented iff principal). Only open PR titled mo-172670 is #146673 (marcusbuffett, 30 Nov), opened before the statement merged, so it was filed early; the desk gave us a fresh lease (no proof_pending)."
+}
