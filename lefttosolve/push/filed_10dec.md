@@ -46,3 +46,5 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 - 05:10 UTC on-main pool result: 0 of ~320 ids feasible across h1-h9 + local (desk 409s or research-level). Switched all helpers to prebuilds for new rival statement-only PRs (h2 #244267, h9 #244318/#244356, h6 #244397/#244438/#244500+).
 - Upstream REST pulls API is refused for this session (repo not attached); shallow `git fetch --depth 1 --filter=blob:none origin refs/pull/N/head` in a FRESH bare clone works in ~1 s (the shared clone's pull fetches hit sideband disconnects).
 - 05:10 UTC mo-440876 DISPROOF -> https://github.com/lefttosolve2/open-math-agents/pull/244572 (Fable; counterexample to MathOverflow 440876, which is unanswered; both skeptical reviews CONFIRMED: lefttosolve/moonshots/mo-440876/review-math.md, review-lean.md; lease 37dac5b7; kind open, 48 pts; first proof PR after statement #114928)
+- #244581 oeis-a392479.R1.H1 (auto-filed 05:12 UTC, helper prebuild)
+- #244593 OeisA197630.conjecture.R1.H1 (auto-filed 05:15 UTC, helper prebuild)
