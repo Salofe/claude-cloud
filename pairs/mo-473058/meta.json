@@ -1,0 +1,8 @@
+{
+ "id": "mo-473058",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "241197",
+ "polarity": "proof",
+ "check": "official lint ok + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 11 s; overlap_check OK; re-verified by the prize session",
+ "notes": "explicit example F(x,y) = (y, T x) with a plateau tent map: horseshoe and not triangular; flag risk medium"
+}

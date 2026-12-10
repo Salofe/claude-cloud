@@ -1,0 +1,8 @@
+{
+ "id": "mo-214610",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "241219",
+ "polarity": "disproof",
+ "check": "official lint ok + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 14 s; overlap_check OK; re-verified by the prize session",
+ "notes": "genuine counterexample: Sturmian coding of an irrational rotation with an integer-valued roof, time-one map not ergodic; an earlier rival proof PR 228609 was filed before any statement merged"
+}

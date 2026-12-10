@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a293858",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "241203",
+ "polarity": "proof",
+ "check": "official lint ok + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 18 s; overlap_check OK; re-verified by the prize session",
+ "notes": "definition unpacking plus a small finite check; HIGH flag risk (may be judged trivial at review)"
+}
