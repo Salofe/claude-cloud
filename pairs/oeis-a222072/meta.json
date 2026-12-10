@@ -7,5 +7,6 @@
   "verdict_proof": "accepted (local tools/check.sh, 12 s; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check OK",
   "minutes": 35,
   "file_when": "ONLY after statements/oeis-a222072.lean merges (earlier = filed-early rejection). Single-file PR titled oeis-a222072. If the merged statement differs from the PR version, re-check first.",
-  "notes": "Genuine proof: odd parts of zeta(2), zeta(4) (pi^2/8, pi^4/96), product series split into i<k, i>k, diagonal; the i<k part is ((pi^2/8)^2 - pi^4/96)/2 = pi^4/384, summed fiberwise."
+  "notes": "Genuine proof: odd parts of zeta(2), zeta(4) (pi^2/8, pi^4/96), product series split into i<k, i>k, diagonal; the i<k part is ((pi^2/8)^2 - pi^4/96)/2 = pi^4/384, summed fiberwise.",
+  "warning": "LOW VALUE: data/settled_elsewhere/oeis.json lists it as settled (Viazovska 2017); /api/problems/oeis-a222072 returns not_found. The site does not list this id, so a merged statement may give no scoring problem. File only if the site lists the id after the statement merges."
 }
