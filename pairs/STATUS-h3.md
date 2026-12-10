@@ -86,8 +86,6 @@ No pairs produced.
 No proofs produced.
 
 ## Second snipe batch (14 ids), 02:30 UTC
-- mo-328417 (#225585): BACKUP PROOF BUILT (main asked), accepted locally against #225585 statement; staged in pairs/mo-328417 (older rival #186120 also open).
-  witness, all checked by hand to be true), BUT rival PR #186120 (joaonevess, 3 Dec, open) carries
   statements/mo-328417.lean AND proofs/mo-328417.lean, so it is skipped per the rules.
 - mo-390160 (#225914): Robba ring over Witt vectors, p-adic analysis. Research. Skip.
 - mo-390611 (#225914): pro-representability of functors CommRing -> Type, categorical. Research. Skip.
