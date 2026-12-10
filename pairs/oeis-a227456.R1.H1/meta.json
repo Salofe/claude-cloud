@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a227456.R1.H1",
+ "lease": "98812c49-9b3d-479d-9b14-56e415848f29",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 103 s)",
+ "minutes": 40,
+ "notes": "STEP proof: file as proofs/oeis-a227456.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main; no rival PR at 05:50 UTC but desk showed othersWorking=1: FILE FAST."
+}
