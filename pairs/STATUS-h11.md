@@ -66,3 +66,4 @@ GitHub title search right before starting (and before pushing).
 - oeis-a388851 (#243656): proof staged (accepted).
 - arxiv-2101.08249 (#243656): proof staged (accepted).
 - oeis-a347529 (#243556): proof staged (accepted).
+- mo-476796 (#243595): proof staged (accepted).
