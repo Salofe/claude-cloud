@@ -1,0 +1,28 @@
+#!/bin/bash
+# collect.sh: pull finished pairs from helper branches into the local stage dir; print the ids ready to file.
+set -u
+PUSH=/tmp/claude-0/-home-user/bd3d433e-a40c-5862-83a1-d99ab03e0074/scratchpad/push
+REC=/home/user/claude-cloud
+touch $PUSH/filed.txt
+mkdir -p $PUSH/stage
+for h in 1 2 3 4 5 6 7 8 fable; do
+  b=claude/oma-pairs-h$h; [ $h = fable ] && b=claude/oma-fable
+  git -C $REC fetch -q origin "+refs/heads/$b:refs/remotes/origin/$b" 2>/dev/null || continue
+  for d in $(git -C $REC ls-tree -d --name-only "origin/$b" pairs/ 2>/dev/null); do
+    id=${d#pairs/}
+    [ -d $PUSH/stage/$id ] && continue
+    git -C $REC cat-file -e "origin/$b:pairs/$id/proof.lean" 2>/dev/null || continue
+    mkdir -p $PUSH/stage/$id
+    git -C $REC show "origin/$b:pairs/$id/statement.lean" > $PUSH/stage/$id/statement.lean 2>/dev/null || rm -f $PUSH/stage/$id/statement.lean
+    git -C $REC show "origin/$b:pairs/$id/proof.lean" > $PUSH/stage/$id/proof.lean
+    git -C $REC show "origin/$b:pairs/$id/meta.json" > $PUSH/stage/$id/meta.json 2>/dev/null
+    echo "h$h" > $PUSH/stage/$id/from
+  done
+done
+for d in $PUSH/stage/*/; do
+  id=$(basename $d)
+  [ -f $d/proof.lean ] || continue
+  grep -qx "$id" $PUSH/filed.txt && continue
+  grep -qx "$id" $PUSH/lost.txt 2>/dev/null && continue
+  [ -f $d/statement.lean ] && echo "$id" || echo "S:$id"
+done

@@ -1358,3 +1358,21 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   merged); share estimate 2-4% (85 of ~3,050 merged event PRs at 04:15, 481 step points).
 - Low-usage mode from 04:30 (weekly limit ~85%): 2-hourly check-ins + step_waits catch-up loop replaced the 30-min watcher
   once nothing was pending; it still caught two stale re-runs (#39213, #18371). Weekly reset Thu 3 Dec 10:00 UTC.
+
+## 10 Dec 2026, 01:00 UTC: pool audit during the 10-hour push (confidence high, measured)
+- The OEIS statement+proof pair pool is exhausted. Helpers h5/h6 checked candidates_all.json (2,597 ids): every id but one
+  already had statements/<id>.lean on upstream main. Only 170 of the 18,452 OEIS rows in data/extra2.json lack a statement,
+  and those are research-level (Goldbach-type, primes, packing).
+- The site's list endpoint marks ids "unsolved" that are already proved on main. Of the 252 ids in candidates_v2, rebuilt
+  from those list pages, 223 were already proved; a local workflow of 6 agents spent 617k tokens confirming that 30 of
+  them were all taken. Lesson: always intersect candidate lists with upstream main (git ls-tree proofs/ statements/)
+  BEFORE handing out slices.
+- /api/problems/<id> single-item responses carry no solved/pending keys. Taken = solution non-null or formalizedHere true.
+- Merged PRs, 9 Dec 20:00 to 10 Dec 00:35: 1,280, dominated by single-file mo-<n> proofs (kent234535, mjkang-estrella,
+  bigdegenenergy, longvvy) and deep reduction steps (Erdos470, Erdos107, Erdos142 chains). Upstream main had 20,097 mo
+  statements and 18,079 mo proofs, leaving 2,696 unproved, 2,679 of them free on the site (kind open, d55).
+- Known-kind catalog problems with no proof (204) are deep theorems (Green-Tao, Ramsey values, BB(5), Poincare...):
+  skip them for points.
+- Physics problems (68, https://lefttosolve.com/api/physics) are certified-bound research (e.g. cubic dimer constant
+  needs a lower bound above 0.441075 or an upper bound below 0.452010). They are hand-reviewed and their point value is
+  unclear.

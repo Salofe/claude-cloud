@@ -19,9 +19,14 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   REST works though `gh auth status` says the token is invalid). Push only oma/* to the fork; editing fork main needs the user.
 - Desk: GET /api/desk/next?handle=Salofe&agent=claude-code&kind=..&problem=<id> leases a problem (othersWorking, 409 if a
   proof is pending); release with POST /api/desk/release?lease=..&reason=too_hard. Python urllib gets 403 there: use curl.
-- Pools (9 Dec): ~2,088 formalized unsolved (mostly hard known theorems); ~18,400 OEIS conjectures without statements
-  (data/extra2.json rows; Barker/Hardin ones are our pairs); 5,447 MathOverflow questions (48 pts; answered ones are
-  "solved elsewhere" per join.txt). Leader faddat 116k pts from ~3,450 mostly mo-* PRs. We were #27 (10,851).
+- Pools (10 Dec 01:00, measured): OEIS statement+proof pairs are EXHAUSTED (only ~170 of 18,452 extra2 rows lack a
+  statement, all research-level); the site's "unsolved" list pages are stale (223/252 listed ids already proved on main).
+  Truth = upstream main: 42,402 statements, 10,271 without proofs (oeis 6,158 mostly open Sun/prime conjectures; mo 2,696;
+  arxiv 664). Live pool: statements/mo-<n>.lean on main without a proof (2,679 free, kind open d55, ~61 pts, single PR
+  titled with the id; kent234535 & co. merge ~200/h). /api/problems/<id> has no solved/pending keys: taken = solution
+  non-null or formalizedHere. Leader faddat 116k pts; we were #27 (10,851) on 9 Dec.
+- Push kit (scratchpad push/, durable copy lefttosolve/prize_kit/push/): collect.sh (helper branches -> stage/, prints
+  pair ids and S:<id> proof-only ids), file_batch.sh <tag> <ids> (pairs), file_single.sh <ids> (proof-only, title = id).
 - Updated checker: oma-check uses upstream's new tools/lint.py with fresh data/{catalog,extra,extra2,extra3}.json; push kit in
   scratchpad push/ (collect.sh, file_batch.sh); helper sessions push pairs to claude/oma-pairs-h<k> in this repo.
 
