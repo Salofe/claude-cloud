@@ -38,3 +38,17 @@ Research notes (not proofs) for two no-PR statements, in case a long attack is w
   vanishes identically in n needs each edge-sum class s to satisfy sum 1/(a-b) = 0; odd-difference
   classes need >= 4 edges spanning ~35 (e.g. d = 7,-15,-21,-35). SAT (pysat) finds no gadget
   with block size <= 40 and classes of <= 5 edges. Base cases for every residue would also be needed.
+
+## 10 Dec ~02:00 UTC: wider sweep (non-OEIS) and stop
+
+- 4098 non-OEIS statements on main have no proof (mo 2679, arxiv 668, wp 253, opg 199, mse 163).
+  Every trivially provable one checked has a swarm of open proof PRs awaiting verdicts:
+  mo-194961 (12 open), mo-172405 (10), mo-106892 (10), mo-100844 (8), mo-442447 (8),
+  mo-480250 (3), mo-104889 (7). The rest are open problems (mse-16887: no solution below 7.9e7).
+- A322099, periodic-path version (edges v -> v+delta_v with period k; cancellation only needed per
+  residue class of edge sums mod 2k): exact-cover search with zero-sum signed difference sets
+  (|d| <= 46, at most 4 edges per class) finds permutation covers for k = 8..24, but none is a
+  single bi-infinite path. Odd zero-sum sets are rare (3 with |d| <= 45), which is the obstruction.
+
+Result: no pairs pushed by h1. candidates_all.json needs regenerating from a fresh upstream clone
+(statements/ and proofs/ on main) before helpers are given slices again.
