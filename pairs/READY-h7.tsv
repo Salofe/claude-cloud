@@ -10,7 +10,7 @@ mo-124552	236100	meat-daemon-404	proof	ready	pairs/mo-124552/proof.lean
 mo-126017	165491	AndrewG179	proof	ready	pairs/mo-126017/proof.lean
 mo-127743	169659	AndrewG179	proof	ready	pairs/mo-127743/proof.lean
 mo-128822	169664	AndrewG179	proof	ready	pairs/mo-128822/proof.lean
-mo-129069	150311	marcusbuffett	proof	ready	pairs/mo-129069/proof.lean
+mo-129069	150311	marcusbuffett	proof	ready	LOST (bigdegenenergy #245522 first; ours #245528)
 mo-141938	169708	AndrewG179	proof	ready	pairs/mo-141938/proof.lean
 mo-142818	169714	AndrewG179	proof	ready	pairs/mo-142818/proof.lean
 mo-143143	168424	AndrewG179	proof	ready	pairs/mo-143143/proof.lean
@@ -28,7 +28,7 @@ mo-179309	160443	marcusbuffett	proof	ready	pairs/mo-179309/proof.lean
 mo-179340	157091	ihor-sokoliuk	proof	ready	pairs/mo-179340/proof.lean
 mo-180689	167998	AndrewG179	disproof	ready-needs-user-OK	pairs/mo-180689/proof.lean
 mo-181765	165296	AndrewG179	proof	ready	pairs/mo-181765/proof.lean
-mo-182256	150685	marcusbuffett	proof	ready	pairs/mo-182256/proof.lean
+mo-182256	150685	marcusbuffett	proof	ready	LOST? (bigdegenenergy #245612 at 07:26:15; no Salofe PR seen 07:27)
 mo-186038	155495	marcusbuffett	proof	ready	pairs/mo-186038/proof.lean
 mo-192276	168071	AndrewG179	proof	ready	pairs/mo-192276/proof.lean
 mo-194176	169901	bry789123-star	proof	ready	pairs/mo-194176/proof.lean
@@ -42,7 +42,7 @@ mo-219360	151597	marcusbuffett	proof	FILED#245365(first,1s ahead of rival #24536
 mo-219705	169947	AndrewG179	proof	ready	pairs/mo-219705/proof.lean
 mo-220736	169204	AndrewG179	proof	ready	pairs/mo-220736/proof.lean
 mo-224658	167717	AndrewG179	proof	ready	pairs/mo-224658/proof.lean
-mo-225402	160751	romechenko	proof	ready	pairs/mo-225402/proof.lean
+mo-225402	160751	romechenko	proof	ready	LOST (bigdegenenergy #245609 first; ours #245619)
 mo-235889	168356	AndrewG179	proof	ready	pairs/mo-235889/proof.lean
 mo-236172	165930	AndrewG179	proof	ready	pairs/mo-236172/proof.lean
 mo-236984	165416	AndrewG179	proof	ready	pairs/mo-236984/proof.lean
@@ -100,7 +100,7 @@ mo-372602	167722	AndrewG179	proof	ready	pairs/mo-372602/proof.lean
 mo-376903	169080	AndrewG179	proof	ready	pairs/mo-376903/proof.lean
 mo-376916	158086	marcusbuffett	proof	ready	pairs/mo-376916/proof.lean
 mo-378802	164468	bry789123-star	proof	ready	pairs/mo-378802/proof.lean
-mo-381633	150781	marcusbuffett	proof	ready	pairs/mo-381633/proof.lean
+mo-381633	150781	marcusbuffett	proof	ready	LOST (bigdegenenergy #245521 first; ours #245530)
 mo-38411	164085	bry789123-star	proof	ready	pairs/mo-38411/proof.lean
 mo-389425	168132	AndrewG179	disproof	ready	pairs/mo-389425/proof.lean
 mo-390325	170558	AndrewG179	proof	ready	pairs/mo-390325/proof.lean
@@ -117,7 +117,7 @@ mo-418696	170688	AndrewG179	proof	ready	pairs/mo-418696/proof.lean
 mo-421011	170717	AndrewG179	disproof	ready	pairs/mo-421011/proof.lean
 mo-421814	168101	AndrewG179	proof	ready	pairs/mo-421814/proof.lean
 mo-424795	236102	meat-daemon-404	proof	ready	pairs/mo-424795/proof.lean
-mo-426463	151001	marcusbuffett	proof	ready	pairs/mo-426463/proof.lean
+mo-426463	151001	marcusbuffett	proof	ready	FILED #245527 (first; rival #245532)
 mo-436583	168430	AndrewG179	proof	ready	pairs/mo-436583/proof.lean
 mo-437069	154347	marcusbuffett	proof	ready	pairs/mo-437069/proof.lean
 mo-445103	161382	marcusbuffett	proof	ready	pairs/mo-445103/proof.lean
@@ -125,7 +125,7 @@ mo-445329	168219	AndrewG179	disproof	ready	pairs/mo-445329/proof.lean
 mo-44704	167994	AndrewG179	proof	ready	pairs/mo-44704/proof.lean
 mo-44893	156692	marcusbuffett	proof	ready	pairs/mo-44893/proof.lean
 mo-451607	165690	AndrewG179	proof	ready	pairs/mo-451607/proof.lean
-mo-452244	151464	marcusbuffett	proof	ready	pairs/mo-452244/proof.lean
+mo-452244	151464	marcusbuffett	proof	ready	FILED #245569 (first; rival #245577)
 mo-461229	169475	AndrewG179	proof	ready	pairs/mo-461229/proof.lean
 mo-462317	156585	marcusbuffett	proof	ready	pairs/mo-462317/proof.lean
 mo-480666	158428	marcusbuffett	proof	ready	pairs/mo-480666/proof.lean
