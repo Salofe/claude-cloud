@@ -120,3 +120,7 @@ Desk: 65 free, 2 proof_pending, 3 solved elsewhere (oe_desk.txt in scratchpad).
 - 05:25 hunt ids: mo-19486 proof_pending (#241483). mo-19944 (symmetric unshellable triangulation of a tetrahedron):
   existential; known unshellable balls (Rudin) need about 40 tetrahedra, and verifying IsTriangulation over the reals is far
   past 30 min; lease released (too_hard). Not a counterexample-hunt target.
+- 05:40 hunt ids: mo-403116 (finite group, H^2(G;Z/2) != 0 but H^4 = H^5 = H^6 = 0): needs mod-2 group cohomology computations
+  that Mathlib can't do; released. mo-407089 (maximal Ramsey colorings): every case with some a_i = 2 reduces to 2 colors
+  (true); the first real 3-color case (3,3,3) holds (Clebsch colorings, alpha = 5 = R(3,3)-1); any Lean disproof would need
+  exact multicolor Ramsey numbers. Released.
