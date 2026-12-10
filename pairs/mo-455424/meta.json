@@ -1,0 +1,9 @@
+{
+  "id": "mo-455424",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "160052",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Explicit functor from the action (constant maps act constantly by the decoding bijection), eight-case functoriality, uniqueness by factoring through nat. Overlap OK. Re-run the competitor title search before filing (rate-limited at staging)."
+}

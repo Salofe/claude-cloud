@@ -128,3 +128,4 @@ Skipped after reading (no lease held; all released at once):
 - mo-301548 (#164152, marcusbuffett): STAGED proof (rated 7). Competitor search rate-limited at staging: re-check before filing.
 - mo-237409 (#161814): STAGED proof (rated 8). No rival proof PR.
 - mo-301548: competitor re-check: only #164152 (statement) and #228783 (Volkopat, no proofs/ file; later statement PR).
+- mo-455424 (#160052): STAGED proof (rated 7). Competitor search rate-limited at staging: re-check before filing.
