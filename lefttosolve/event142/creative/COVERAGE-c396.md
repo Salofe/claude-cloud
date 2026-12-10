@@ -1,4 +1,4 @@
-# Coverage of the pentagonal search (K=18), generated 2026-12-10T02:36:35Z
+# Coverage of the pentagonal search (K=18), generated 2026-12-10T02:47:35Z
 # y-line: s = 2y+1, n = (s^2-1)/24 + c, c in {0,1,2}.  Every listed range was scanned with 0 witnesses unless stated.
 Z0           y in [981, 340000000)  witnesses=0
 early-A(v2)  y in [340000000, 8214619264)  witnesses=0
