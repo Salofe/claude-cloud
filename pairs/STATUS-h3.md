@@ -380,8 +380,7 @@ Each proof PR must wait for its statement PR to merge, since one filed before th
 - mo-401917 (#170586): PROOF staged. Symbol-estimate equivalence (C' = sum C_i; T = e_i).
 - mo-394958 (#170568): PROOF staged. b = t (v u)^-1 in the central ker p.
 - mo-392511 (#170560): DISPROOF staged. Genuine counterexample, P_t with t = s i.
-- mo-389628 (#170557): strict 2-adjunction from iso pre/post-composition. Probably true; heavy Cat
-  engineering (see below).
+- mo-389628 (#170557): PROOF staged. Strict 2-adjunction built from the inverses of pre/post.
 - mo-384866 (#170555): DISPROOF staged. Genuine: a(z) = z, sqrt monodromy -1. The Hodge hypothesis is vacuous.
 - mo-380203 (#170540): PROOF staged. Chevalley word/contract identity.
 - mo-379144 (#170539): PROOF staged. Weighted Euler trace.
