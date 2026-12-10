@@ -319,3 +319,21 @@ No steps built; no leases taken.
 - mo-428504 (#155615): matching-polynomial trade existence. Research, feasibility 1.
 - mo-344747 (#158998): classification of primary ideals in monogenic orders. Research, feasibility 1.
 - mo-124326 (#161815): representation-theory statement about 2-transitive suborbits. Research, feasibility 2.
+
+## On-main pool of 45 ids (05:40 UTC): none feasible in ~30 min, no desk calls
+Triaged every statement text locally on main (no lease taken, to spare the shared lease cap):
+- Open / research number theory: mo-350730 (Fibonacci/Lucas primitive roots), mo-104444, mo-59485
+  (Roth-type), mo-170350, mse-1416221, mse-1402023 (odd-perfect-flavoured), mo-461354,
+  mo-311650 (RH equivalence), mo-358006, mo-347272, mo-23163, arxiv-2606.03627.
+- Analysis / operator theory: mo-500661, mo-513812, mo-242599, arxiv-2312.06076, mo-225395,
+  arxiv-2605.05557, mo-499720.
+- Algebra / categories / logic: mo-243922, mo-295062, mo-483011, mo-467292, mo-244099, mo-219064,
+  mo-334931, mo-359038, mo-394095, mo-313327, arxiv-2301.09804, mo-489897.
+- Combinatorics / graphs: mo-455518 (Sperner property), arxiv-2403.19573, arxiv-2206.06942,
+  mo-88864, arxiv-2211.14482, arxiv-2101.01100, mo-325358, mo-495426, arxiv-2606.30287,
+  mo-479342 (coefficient positivity).
+- Topology: mo-393559, mo-506354 (MA + aleph_1-dense sets).
+- The two closest: mo-511750 (needs non-periodicity of the iterated det-sequence map; the 0th term
+  is invariant, so constant sequences are fixed points, but no elementary bad sequence was found)
+  and mo-369515 (M_n = C^{(x)n} + (C^T)^{(x)n} has n+1 distinct irreducible charpoly factors; needs
+  the spectral decomposition). Both are over 30 min.
