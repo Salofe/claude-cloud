@@ -1,0 +1,9 @@
+{
+  "id": "mo-293640",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "158285",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Both sides expand to sum_{x,y} f x g y a(x y h); counterexample to the other order with delta functions at (0 1), (1 2). Check.sh accepted against their file; overlap OK; no rival proof PR."
+}
