@@ -119,3 +119,4 @@ Skipped after reading (no lease held; all released at once):
 - mo-187194 (#160827): STAGED proof (rated 8). No rival proof PR.
 - mo-225490 (#158819): STAGED proof (rated 8). No rival proof PR.
 - mo-373157 (#161804): STAGED proof (rated 8). No rival proof PR.
+- mo-332079 (#160684): STAGED proof (rated 7). Also statement-only #226321 by Volkopat (proof targets #160684). No rival proof PR.

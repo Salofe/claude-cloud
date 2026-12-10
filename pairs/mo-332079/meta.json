@@ -1,0 +1,9 @@
+{
+  "id": "mo-332079",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "160684",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Kernel dimension b-|s| via Lagrange interpolation / root bound, then Projectivization.card''. Proves marcusbuffett #160684's file; a later statement-only PR #226321 (Volkopat) exists and would need a separate proof if it merged first."
+}
