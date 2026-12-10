@@ -75,3 +75,13 @@
 - a253628 (psi(n) mod n = 1 iff n prime; reduces to squarefree n with prod(p+1) = 1 mod n): no composite up to 1.5e9.
 - a252865 (consecutive prime terms only at n in {2,10,38,50,56}): simulated 3e5 terms, hits exactly 10, 38, 50, 56 (plus 2).
 - a272617 needs n = 1 mod 3 and any witness is a 1000+-digit prime (not Lean-checkable); a246133, a263429 (Wolstenholme-type) skipped.
+
+## Counterexample hunt oe81-oe87 (446 ids; no hits so far)
+- 311 are infinitude claims and 89 are asymptotics (Tendsto / IsEquivalent): not refutable by a finite witness.
+- a401378 (square n with consecutive prime factors => coprime part of sigma(n) has >= 2 prime factors): no counterexample for intervals of 2-4 consecutive primes below 80 with exponents 2..8.
+- a392775 (Sun: least modulus m(c,n) prime for c = +-3 mod 8, n >= |c|): no composite m for c = +-3, +-5, +-11, +-13 with n <= 300 (c = 3, -3 also to 1600); deep run to n = 8000 for c in {+-3,+-5,+-11,+-13,+-19} in progress.
+
+## Deep runs (3 thinnest margins), started 03:52 UTC
+- a187785 segmented search n in [1e8, 3e9] (already clean to 1e8).
+- a253628 segmented search n in [1.5e9, 2e10] (already clean to 1.5e9).
+- a392775 n <= 8000 for 10 values of c.
