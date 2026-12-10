@@ -109,3 +109,9 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
   reduction itself says the archived grid scores 429647 > 429467, so the witness may not exist), oeis-a085495.R1.H1
   (Nebe-Plesken classification), ranges up to 1e7..1e27 (a233549, a046040, a352305, ternary Goldbach, a288244),
   mo-29233 (n up to 7000 polynomial products), Erdos/Green colorings, density hypothesis, Mirimanoff.
+- 04:55: STAGED OeisA229969.conjecture_5b.R3.H1 (19 pts, accepted, 8 min). The rest of the share was reviewed and is
+  infeasible: a133223 (needs ~60-digit prime certificates), a051179 (Fermat-factor certificates, F_9 has a 99-digit
+  factor), arxiv-2607.23004 H2 (max clique over 4095 subsets), Green14 W(3,k) colorings (SAT-size), ternary Goldbach H3
+  (prime gaps below 1e27), a288244/a352305/a046040/a233549 (ranges 1e7..1e16).
+- Watcher: new rival statement-only batch PRs #243869 erdos-1163 (asymptotic) and #243854 mo-285448 (Vinogradov
+  error term) are research-level; skipped.
