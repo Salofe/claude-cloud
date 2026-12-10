@@ -1,0 +1,11 @@
+{
+  "id": "oeis-a222072",
+  "kind": "proof-only for a RIVAL's pending statement",
+  "statement_pr": "lefttosolve2/open-math-agents#241193 (bigdegenenergy, statement-only, open, not merged as of 10 Dec 01:40 UTC)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh, 12 s; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check OK",
+  "minutes": 35,
+  "file_when": "ONLY after statements/oeis-a222072.lean merges (earlier = filed-early rejection). Single-file PR titled oeis-a222072. If the merged statement differs from the PR version, re-check first.",
+  "notes": "Genuine proof: odd parts of zeta(2), zeta(4) (pi^2/8, pi^4/96), product series split into i<k, i>k, diagonal; the i<k part is ((pi^2/8)^2 - pi^4/96)/2 = pi^4/384, summed fiberwise."
+}
