@@ -1,0 +1,11 @@
+{
+  "id": "mo-505990",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "lefttosolve2/open-math-agents#168435 (AndrewG179, statement-only, open, not merged as of 04:12 UTC 10 Dec)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 8,
+  "file_when": "ONLY after statements/mo-505990.lean merges (earlier = filed-early rejection). Single-file PR titled mo-505990. Re-check if the merged statement differs.",
+  "notes": "DISPROOF (intended: statement docstring says a disproof on this family refutes the source identity): f = 2 + sin x at x = pi/2 gives -2/9 vs 2/9 (the identity forces f'' = 0)"
+}
