@@ -7,5 +7,10 @@
  "polarity": "proof",
  "verdict_proof": "accepted",
  "minutes": 8,
- "notes": "Soundness of PK for the valuation with all atoms false, so the empty sequent is underivable. Check accepted. Competing statement PR #227323 exists (see alt if present)."
+ "notes": "Soundness of PK for the valuation with all atoms false, so the empty sequent is underivable. Check accepted. Competing statement PR #227323 exists (see alt if present). Competing statement #227323 is covered by proof_alt_227323.lean (accepted locally).",
+ "alt": {
+  "statement_pr": "227323",
+  "proof": "proof_alt_227323.lean",
+  "verdict_proof": "accepted"
+ }
 }
