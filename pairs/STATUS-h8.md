@@ -44,3 +44,21 @@ The 26 without a proof and why I skipped them:
   n = 2), A400802/A401036/A401119 (APN exponents, Dobbertin), A087970 (Collatz maxima), A112695
   (Collatz), A053617/A165545 (non-D-finite), A263613, A075127, A016729, A214294 (packing bound),
   A235112, A239273/A118738 (asymptotics), A215594, A399145, A347943, A022558, A029766.
+
+## MathOverflow slices (main-session messages 01:05 / 01:20 UTC; work 01:05-01:45 UTC)
+Slice mo_free idx 2100..2399 (299 ids without proofs on main). Desk probe of every id (each lease released at once):
+51+ leaseable, the rest 409 (statement_under_review, proof_pending, reported_solved_elsewhere, already_solved).
+- Every elementary-looking statement in the slice (20 checked: mo-331213, mo-130105, mo-220040, mo-182948,
+  mo-137659, mo-126852, mo-380192, mo-381308, mo-401078, mo-70548, mo-357963, mo-252390, mo-348907,
+  mo-223156, mo-162476, mo-393440, mo-336383, mo-490637, ...) is flagged statement_under_review.
+- Leaseable ones are genuine research questions; none has an accepted MO answer. Tried and released:
+  mo-511399 (6 square values of (ax+1)(bx+1)(cx+1): open, best known 5), mo-480766 (x^4+y^3+z^2+1=0
+  infinitely many: open in Grechuk's book; no integer polynomial family with deg x = 1, deg y = 2 found),
+  mo-294527 (heuristic only), mo-212985 (open).
+- Second slice idx 1350..1499 (reverse): 127 unflagged ids without proofs, read all statements; all research
+  level. mo-337981 (n / Var(divisors n) injective): no collision for m, n <= 200000. mo-308588 (5 products =>
+  4 products; Kohl 2018, open): useful lemma found: for x, y with c = [x,y] != 1, the triple (x, y, (yx)^-1)
+  has products {1, c, x^-1 c x, (yx)^-1 c (yx)}, so exactly 4 iff c commutes with none of x, y, yx. In random
+  S4-S7 samples this triple always works when the coincidence is of the "same middle" type (acb = bca),
+  never uniformly for the "cyclic" type (abc = bca); class-2 groups need another argument. Released.
+- Desk returned too_many_leases at ~01:25 UTC (the lease cap seems to be shared by all Salofe sessions).
