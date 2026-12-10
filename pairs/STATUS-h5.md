@@ -185,3 +185,12 @@ Nothing staged.
 - mo-486158: Mordell-Weil rank stabilization in the cyclotomic Z_p tower (Iwasawa theory), far beyond Mathlib.
   Feasibility 0. SKIP.
 - mo-168851 (#147114): PROVED and staged (feasibility 8). Early rival #147127 predates the merge.
+- arxiv-2610.20182 (#128247): true (a Kloosterman Fourier swap; I had the proof sketched), but it merged before I built it,
+  and bigdegenenergy filed #244152 at 04:33 UTC. SKIP.
+- arxiv-2306.05025 (#106348), arxiv-2007.08819 (#112225): these PRs are proof/batch PRs and contain no statements/<id>.lean. arxiv-1906.01533 (#110670): ref not fetchable. SKIP.
+- oeis-a101900 (#114497): open dotted-pattern avoidance conjecture. Feasibility 1. SKIP.
+- arxiv-2506.03319 (#124996): token-jumping reconfiguration theorem for all graphs. Research. Feasibility 1. SKIP.
+- mo-65121 (#153291): Bergman-kernel minimality iff reproducing property, complex analysis. Feasibility 1. SKIP.
+- mo-84271 (#158121): Gumbel limit of a cdf sequence, hard analysis. Feasibility 2. SKIP.
+- mo-157915 (#160098): extremal volume ratios over norms, research. Feasibility 1. SKIP.
+- mo-198895 (#162009): existence of a program with o(k^5) running time, a large construction. Feasibility 1. SKIP.
