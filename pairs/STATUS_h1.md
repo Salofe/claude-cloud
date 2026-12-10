@@ -246,3 +246,10 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
   in [-3,3]); the asker proves it only up to degree 27. Open.
 - mo-379789, mo-440527, mo-206188, mo-368401: not finitely testable here (all n; classification of
   simple groups; arbitrary finite groups without GAP; rational Cauchy orthogonality for every n).
+
+## Counterexample hunt batch 2 (05:39 UTC), nothing staged, no leases held
+- mo-26890: no counterexample. Brute force over every connected graph on at most 7 vertices (networkx atlas), every k up to the edge connectivity and every ordered (k+1)-tuple found a trail. Claim looks true.
+- arxiv-2303.15610: not finitely testable (topological drawings of K_n; a published theorem). Skipped.
+- mo-490051: no counterexample. Exhaustive over union-closed families with n at most 4, plus 300k random families and hill-climbing for n=5..9. The power set gives equality.
+- mo-143656: no counterexample. 2.75M random injective 3-layer instances with k=3..8 were all 6-colorable (DSatur backtracking); k=2 is K8 minus a perfect matching (chi 4); k=1 is vacuous.
+- mo-403860: needs a poly-time TM2 construction; not computer-testable, and a proof is too large. Skipped.
