@@ -41,3 +41,9 @@ h6 list exhausted from the end: nothing provable in the time budget. Need more i
 - mo-395384: SKIP, homeomorphism CP^{n+m+1} -> join-type quotient (point-set topology of projective spaces; multi-hour).
 - mo-474293: SKIP, rival proof PRs already open (#243164, #243176, #243190).
 - oeis-a353063: SKIP, rival proof PRs already open (#243156, #243161, #243178 + batches).
+## Hard-target job (03:15-03:45 UTC): no result, leases released
+- mo-268590 (palindromic in 4 consecutive bases; disproof = a 4-palindrome): C search found NO number palindromic in bases b..b+3 for all b <= 3000 with 2-4 digits in base b+3, and b <= 200 with 5-6 digits (1.9e10 candidates). Numbers palindromic in 3 consecutive bases form a structured family (one per odd b >= 27, e.g. b=27 N=12223), so the naive count of expected 4-palindromes (about 3 for b <= 1000) does not apply. Rivals have merged reductions (mo-268590.R1, R2, ...).
+- mo-446506 (16a+5 = x^2+y^2+z^4): no counterexample for n = 16a+5 <= 4e9. The minimum number of z values that work rises with n (1 below 1e6, 2 below 1e7, 3 below 1e8, 5 below 1e9), so the statement looks true; a proof is research-level.
+- mo-303500 (Latin cube transversals): exhaustive for n <= 4 (all cubes have transversals); random composed cubes A(i,B(j,k)) etc.: 20000 of order 5 and 3000 of order 6 all have transversals, found instantly. No counterexample in sight.
+### If someone resumes
+- mo-268590: search code is in the scratchpad (lost at session end). Idea: parametrize the 3-base family (N palindromic in b+1, b+2, b+3, 3 digits, odd b) and prove algebraically that it is never palindromic in base b, then search only the mixed-digit-count cases (N close to b^3 or b^4).
