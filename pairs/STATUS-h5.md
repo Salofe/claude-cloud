@@ -40,3 +40,19 @@ returns 404 not_found_or_already_formalized for formalized ids.
   mo-411941. All answers are partial, heuristic, or rely on theory Mathlib lacks
   (Vasconcelos regular sequences, Brownian exit times, elliptic-curve dynamics, lattices over orders).
 - No statements were filed and no leases are held.
+
+## Snipe assignment h5 (rival bigdegenenergy statement-only PRs), 10 Dec ~03:10 UTC
+Rival-proof check (gh search, open PRs): only the statement PRs, plus batch #221064 (shubhamphal,
+includes mo-86653) and batch #187708 (mettavector, mo-337798); their file lists are not readable
+here (gh pulls API 403 for that repo). All six statements are read; none is provable in ~45 min:
+- mo-138111 #239543: 7-part claim on pi_1 of the reduced subgroup poset (Alexandrov topology,
+  FundamentalGroup, free groups, simple groups); research-level, parts look doubtful. SKIP.
+- mo-273196 #239542: exterior powers / current Lie algebra homology bundle; heavy algebra. SKIP.
+- mo-223687 #239521: Schubert polys vs elementary monomials, unitriangular change of basis with a
+  nonnegative inverse, all n; research-level combinatorics. SKIP.
+- mo-365464 #239422: interactive chromatic number, 7 parts incl. LP duality (IsLeast over edge
+  distributions), complete-graph and odd-cycle exact thresholds; multi-hour at best. SKIP.
+- mo-86653 #239298: local minimality of the ball for V^(1/3)/generalized width over SO(3);
+  convex geometry and spherical harmonics, far beyond Mathlib. SKIP.
+- mo-337798 #239280: q-Grassmannian twisted cyclic shift: fixed-point counts, Möbius orbit
+  counts, cyclic sieving and a no-bivariate-CSP claim; research-level. SKIP.
