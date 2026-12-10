@@ -274,3 +274,17 @@ No steps built; no leases taken.
 - mo-410198 (#243890): a separately-affine map R^n -> R^m (m < n) that is not locally open at a
   point whose image is interior to the range. Unanswered on MathOverflow. Natural attempts like
   (x, xy) fail because f(x) lies on the frontier of the range. Research. Skip.
+
+## arxiv-2412.10214 attempt (05:45-06:00 UTC, stopped at the checkpoint)
+- Brute-forced the formalized Words for n = 0..6 (counts 1, 2, 6, 24, 120, 720, 5040, so the
+  encoding is a bijection with permutations). All four equidistributions hold for these n,
+  so the statement is not degenerate and is likely true.
+- Looked for a cheap proof. The left-right mirror only gives (p,q,r,s) -> (s,r,q,p). The needed
+  swaps (r <-> s fixing q, p <-> q fixing s, etc.) are NOT realized by a right-side-only
+  involution: (r,s) is not symmetric after conditioning on the full left data (fails from n = 3).
+  So a proof needs the paper's global bijection or generating-function argument on this custom
+  encoding, far over the 2 h box. Not built; no lease taken.
+- If someone resumes: the Python enumerator (DFS over letters, chaining
+  lb(i+1)+rb(i+1)+1 = la(i)+ra(i)+[i<first]+[i<last]) reproduces (n+1)! words. The first step
+  would be an explicit bijection to permutations and mapping the four statistics to the 13-2,
+  31-2, 2-13 and 2-31 adjacency counts of the paper.
