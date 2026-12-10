@@ -21,6 +21,18 @@ mse-3550096, mo-145270, mo-339373, mo-89053, mo-394010, mo-480592, mo-233210, mo
 mo-140747, mo-162370, mo-279930, mo-368072, mo-373572, mo-391224, mo-422502, mo-437949, mo-440715, mo-44431,
 mo-448408, mo-460494, mo-469786, mo-63626, mo-74632.
 
+## Extra scans beyond the work list (03:00-03:40 UTC container clock)
+- All MO/MSE free statements screened with the desk (lease released at once): ~130 free in my range, all open problems.
+- Easy-looking ids elsewhere were already taken (proof_pending): mo-298910, mo-423760, mo-217459, mo-260694,
+  mo-436622, mo-117877, mo-38044, mo-51819, mo-94992, mo-233553, mo-114290, mo-44431, mse-2049089.R1.H2,
+  mo-412276.R1.H2.R1.H1. mo-369735 flagged. Rivals file easy statements and reducers pre-file their own easy steps.
+- Searches with no hit (so no disproof/witness): mo-450483 (k<=40 denominators), mo-415350 (d<3e5 via CF),
+  mo-406938 (a,b,c<160), mo-26720 (p^k-p collisions <=1e15), mo-336352 (n<=3000), mo-245688, mo-511399,
+  mo-450685 (a,b<=4e4), mo-363834 (small groups), mo-268590 (N<=1e10, b<=3000), mo-80550 (n<400),
+  mse-16887 (x,y<=6e4), mo-514297 (<=3000), mo-313312 (p<2e5), mo-368284 (n<3e6), mse-3779447 (x<2e6),
+  mse-3336724 (k<2e5), mse-3587363, mse-3683851, mse-1803721 (n<3e7), mse-2615963 (n<6e4; composite side
+  reduces to a pseudoprime question), mse-4806891 (sides<=1500).
+
 ## Skipped: research-level / open (triage notes)
 - Counterexample searches came up empty: mse-5097283 (n<5000), mse-3206134 (n<=8, a,d<300), mse-5099977 (n<2e4),
   mse-2751545 (n<2e4), mse-1838931 (p<3000), mse-3897185 (n<400), mse-5153000 (m<1e6), mse-2490483 (p<2e5),
