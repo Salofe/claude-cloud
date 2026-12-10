@@ -190,3 +190,16 @@ a proof of its own id. All six were skipped as research-level for a 15-min timeb
 - Looked at and rated < 7: mo-269408 (custom game theory), mo-337233 (needs an irreducible subalgebra; the 1-dim cases
   fail), mo-155179 (needs a Pruefer direct-summand theorem), mo-463096 (research), mo-16746 (second-derivative calculus),
   mo-435600 / mo-179798 / mo-342050 (large custom category structures), mo-148627 (W1 lower bound).
+- Later in the slice (07:00-07:25 UTC):
+  - STAGED mo-301548 (#228783): [a,b) ~ [a',b'] in char 2 via explicit inverse AlgHoms. CAUTION: the older #164152 uses
+    Mathlib quaternions with N = u^2+uv-av^2. As far as I can see, the norm form of K(i) for i^2 = a i + 1 is
+    x^2+axy+y^2, a different Artin-Schreier class, so #164152 may be false as stated. Not verified; not attempted.
+  - STAGED mo-244240 (#228466): Kepler level set compact iff E < 0.
+  - mo-498332: also an accepted proof for the older statement #156546 (proof_for_statement_156546.lean).
+  - Re-query of the rate-limited windows: 52 more single-id PRs, none statement-only (43 hasproof, 9 nostmt).
+  - Not built (heavy, > 1.5 h each): mo-332079 (finrank of degree-d forms through collinear points; Mathlib has
+    Projectivization.card_of_finrank but no finrank_homogeneousSubmodule), mo-16746 (second-derivative calculus plus
+    Mathlib's Laplacian), mo-148627 (W1 with couplings), mo-219176 (rank of permMatrix - 1), mo-143710 (alternating sum over
+    connected graphs), mo-73538 (convexity iff Hessian PSD for MvPolynomial), mo-307106 (Jarlskog identity under unitarity).
+- Slice total: 8 ids staged (mo-203931, mo-26294, mo-397275, mo-498332 (+alt 156546), mo-114015, mo-253356 (+alt 110006),
+  mo-301548, mo-244240), all accepted by check.sh with the rival statement in place, overlap OK.
