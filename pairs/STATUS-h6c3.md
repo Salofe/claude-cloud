@@ -160,3 +160,8 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
   flagged in review. Spot checks for a cheap false conjunct (e.g. #244387 adamsPsi2 parts) found none. Skipped.
   oeis-a227281 (smallest difference of a k-term prime AP is the primorial, k > 7) is open. Skipped.
 - 05:10: nine more kent234535 statement-only PRs (#244399-#244453: mo-400980, mo-416300, mo-419825, mo-425995, mo-426111, mo-432075, mo-434525, mo-439790, mo-449861). Same multi-part style (59-350 lines). Skipped.
+- 05:10 main targets from charlesbreeze #244438 (that PR itself is a single step proof): mo-101284 (lamplighter graph:
+  one end plus dead ends in annuli), mo-181932 (homotopy braid group presentation; pure quotient iso and finite
+  presentability), mo-416273 (Bezout-type: > 64 real solutions forces a curve; Bezout is not in Mathlib). All three
+  statements are on main and are far beyond ~45 min. Skipped, no leases.
+- Watcher narrowed to odd PRs > #244500, excluding bigdegenenergy.
