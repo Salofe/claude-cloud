@@ -83,3 +83,14 @@ soft or reference requests. I read the titles and tags of all 200, plus the ques
 three that looked most concrete: mo-349048 (wrapping three balls: only rough bounds), mo-176033
 (literature question), mo-293254 (Berger-sphere distance: the answer gives no formula). No faithful
 statement with a complete, Mathlib-formalizable proof. No desk leases taken (the cap is shared).
+
+## Snipe assignment (snipe_assign.json "h8"; main-session message 01:57 UTC). Rival statements read via
+## git fetch of pull/<N>/head in my own clone (the REST API for that repo is not enabled for this session).
+No open proof PR for any of the six (search: only bigdegenenergy statement PRs). All skipped as infeasible:
+- mo-499930 #240069: Lipschitz domain smooth inner approximation (five-part statement with cones, Λ_j homeomorphisms, coordinate cylinders, surface measures). Far beyond 45 min.
+- mo-415664 #240064: Littlewood-Richardson coefficients (product rule for Schur polynomials, determinant sum formula, Durfee-square reduction, ...). Several deep parts.
+- mo-266461 #240054: Bessel Sturm-Liouville expansions (zeros of J1, ODE eigenfunctions, orthogonality, convergence). Mathlib lacks Bessel theory.
+- mo-13538 #240049: Hausdorff-measure realization by a compatible metric (dimension theory). Research-level.
+- mo-308218 #239767: #(group structures on X / convergent automorphism towers) = 2^#X. Needs 2^κ pairwise
+  non-convergent transfinite automorphism towers (Just-Shelah-Thomas style). Far beyond 45 min.
+- mo-90076 #239636: H_2 of free nilpotent p-groups via Witt ranks. Needs group homology computations Mathlib lacks.
