@@ -1,0 +1,9 @@
+{
+  "id": "mo-292406",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "161917",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Pointwise bound: pairs through a point of S must contain it; for x outside S the first coordinate is injective by a cross-product lemma. check.sh accepted against their file; overlap OK; no rival proof PR."
+}
