@@ -1,0 +1,10 @@
+{
+  "id": "arxiv-1805.09126",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "243919",
+  "lease": "none (statement not on main yet)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement from #243919; theorem OMA.solution; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: OK",
+  "early_rivals": ["#243923 bigdegenenergy 2026-12-10T03:44Z", "#114374 ceejcake 2026-11-29T19:34Z"],
+  "file_when": "ONLY after statements/arxiv-1805.09126.lean merges. Single-file PR titled arxiv-1805.09126. Re-check if the merged statement differs.",
+  "notes": "Product rules by direct algebra (field_simp; ring, with split_ifs for the boundary closures); the sign claim follows from the 4th and 2nd moments: if all c k (k != 0) were >= 0, the 4th moment 0 forces each c k d_k^4 = 0, so the 2nd moment would be 0, not 2."
+}
