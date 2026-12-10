@@ -68,3 +68,10 @@
 - Nearly all are Zhi-Wei Sun representation conjectures ("every n > N has x+y=n with ... prime") whose counts grow; not worth hunting.
 - Mersenne family a176547, a176549, a217494-a217501, a217620, a217621, a221902, a221903 ("f(n) prime => 2^f(n)-1 composite", f = 2n^2+bn+c): checked every known Mersenne exponent (51 + M136279841) against each quadratic: only hits are n=0 (excluded by 1 <= n in a221902/a221903) and n=2 for a221902 (31, explicitly excluded). No disproof.
 - a187785 (n = x + T(t), 6x-1 and 6x+1 prime): margin small (min count 1 near 3e5, 3 near 1e6, 4 near 2e6) but no zero beyond the listed 76106 up to n = 1e8.
+
+## Counterexample hunt oe75-oe80 (420 ids; no hits)
+- Again dominated by Sun-style representation conjectures (growing counts) and Cramer/Firoozbakht-type gap claims (a275235, a263023, a246781/2/810, a262061: verified far beyond reach elsewhere).
+- Mersenne family a243888-a243891, a243957, a243958 (f = 2n^2+bn+c): no known Mersenne exponent equals an admissible f(n) beyond the excluded ones.
+- a253628 (psi(n) mod n = 1 iff n prime; reduces to squarefree n with prod(p+1) = 1 mod n): no composite up to 1.5e9.
+- a252865 (consecutive prime terms only at n in {2,10,38,50,56}): simulated 3e5 terms, hits exactly 10, 38, 50, 56 (plus 2).
+- a272617 needs n = 1 mod 3 and any witness is a 1000+-digit prime (not Lean-checkable); a246133, a263429 (Wolstenholme-type) skipped.
