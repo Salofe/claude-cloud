@@ -1,0 +1,8 @@
+{
+ "id": "mo-160646",
+ "statement_pr": 168117,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "DISPROOF",
+ "notes": "Li_-3 vanishes at 0 and sqrt3-2; docstring: we disprove existence"
+}

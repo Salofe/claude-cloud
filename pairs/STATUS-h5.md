@@ -335,3 +335,4 @@ Nothing staged.
 - mo-209414 (AG #169091): proof accepted, staged. integrand = (f' g)'; x^n has L2 norm (2n+1)^(-1/2)
 - mo-260730 (AG #167806): proof accepted, staged. statement is a negation; counterexample f = x0^3 + x0 x1^3 over closure of ZMod 3
 - mo-106381 (AG #169619): proof accepted, staged. annihilator inclusions; atoms meeting x lie below x
+- mo-160646 (AG #168117): DISPROOF accepted, staged. Li_-3 vanishes at 0 and sqrt3-2; docstring: we disprove existence
