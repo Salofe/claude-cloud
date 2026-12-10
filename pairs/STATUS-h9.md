@@ -158,3 +158,4 @@ No proofs staged from this slice.
 - mo-105489 (PR #167735 AndrewG179): PROOF accepted locally, staged pairs/mo-105489 (07:11 UTC)
 - mo-254203 (PR #168039 AndrewG179): PROOF accepted (main is the designed counterexample to the printed formula; rho(x/eps) vanishes on [1,2], u = 1). Source-typo based, flagged in meta notes; staged pairs/mo-254203 (07:13 UTC)
 - mo-46083 (PR #168418 AndrewG179): PROOF accepted locally, staged pairs/mo-46083 (07:16 UTC)
+- mo-95260 (PR #169594 AndrewG179): PROOF accepted locally, staged pairs/mo-95260 (07:19 UTC)
