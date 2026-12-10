@@ -1,0 +1,4 @@
+{"id": "mo-308539", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "167965",
+ "lease": "none (statement not on main yet)", "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (check.sh 14 s)",
+ "notes": "AndrewG179 statement-only PR #167965 (1 Dec). Forward: beta = QuotientGroup.congr of F, t x = F(s x) s(beta x)^-1. Backward: F g = alpha(g s(pi g)^-1) t(pi g) s(beta(pi g)), shown multiplicative, injective and surjective."}
