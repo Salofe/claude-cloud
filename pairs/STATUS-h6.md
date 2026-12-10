@@ -67,3 +67,6 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
 - 07:05 old-SirMacke list (my 2): mo-295013 (#236458) needs the Jordan curve theorem for theta graphs (not in Mathlib):
   skipped. mo-29107 (#235697): older rival batch #225377 (shubhamphal) contains statement AND proof: skipped.
   h6c1: mo-151545, mo-149138; h6c3: mo-105046, oeis-a337065 (pending).
+- 07:40 window 2026-12-02 00:00-06:00 (h6): 569 open PRs listed (4 of 12 half-hour slices lost to the shared search
+  rate limit), 146 single-id candidates after exclude_ids, 0 statement-only (all were proof PRs for statements already on
+  main or carried their own proof). Staged 0. Helpers: 06-12 h6c1, 12-18 h6c2, 18-24 h6c3.
