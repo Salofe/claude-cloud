@@ -22,3 +22,9 @@ DONE (h4 list finished 02:45 UTC); now working on key h6 from its end backwards.
 - mo-418244: SKIP, decomposability of dense-tail injective rays in the plane (continuum theory; no complete proof at hand).
 - mo-370703: SKIP, recursive-closure permutation groups (research).
 h6 list exhausted from the end: nothing provable in the time budget. Need more ids.
+## Erdős variants job (02:30 UTC)
+- Erdos694.carmichael: SKIP, it is Carmichael's totient conjecture (open; the variant asks for n>0 with a unique totient preimage).
+- Erdos125.positive_upper_density: SKIP, open. erdosproblems.com/125 (edited 30 Mar 2026): lower density is 0 (DeepMind), lower density <= 0.696 and |C∩[1,x]| >> x^0.9777 (Hasler-Melfi); no result on the upper density.
+- Erdos125.zero_density: SKIP, open (needs upper density 0; unknown, see above).
+- Erdos125.zero_lower_positive_upper_density: SKIP, open (lower = 0 is known, but positive upper density is unknown).
+- Erdos205.odd_counterexamples: SKIP, open (the catalog says so; the known constructions are divisible by large powers of 2).
