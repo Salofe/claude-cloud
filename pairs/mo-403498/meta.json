@@ -1,0 +1,1 @@
+{"id":"mo-403498","kind":"open","statement_pr":167996,"lease":"none (statement not on main yet)","statement_on_main":false,"polarity":"proof","verdict_proof":"accepted (local check.sh, axioms propext/Quot.sound)","notes":"Flat formula isF(t, rho, c) asserting t = c with fresh existential names for every node's arguments; atoms rewritten via it; connectives by induction."}

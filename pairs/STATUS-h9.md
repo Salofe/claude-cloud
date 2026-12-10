@@ -161,3 +161,5 @@ No proofs staged from this slice.
 - mo-95260 (PR #169594 AndrewG179): PROOF accepted locally, staged pairs/mo-95260 (07:19 UTC)
 - oeis-a181776 (PR #165603 AndrewG179): DISPROOF accepted locally (positive-sign formula as given is impossible since lambda(lambda n) <= n); source-sign based, flagged in meta; staged (07:20 UTC)
 - mo-257936 (PR #170060 AndrewG179): DISPROOF accepted locally (D4-type group, sat = union of axes), staged (07:25 UTC)
+- mo-403498 (PR #167996 AndrewG179): PROOF accepted locally, staged pairs/mo-403498 (07:27 UTC)
+- mo-323466 (PR #165849 AndrewG179): SKIPPED (curve through zero-cycle on smooth projective variety; needs Bertini-type theory absent from Mathlib)
