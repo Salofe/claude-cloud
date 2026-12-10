@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a237594.R1.H1",
+ "lease": "b341dd1b-3427-4eeb-ba11-a0d8b8b731c6",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 11 s)",
+ "minutes": 25,
+ "notes": "STEP proof (primitive roots bell(q) mod p, p <= 1000; Bell numbers via a structural list proved equal to Nat.bell): file as proofs/oeis-a237594.R1.H1.lean (single-file PR titled with the id). Reduction R1 merged ~07:31 UTC; desk lease held; root open. GitHub search was rate-limited at 07:50 so no fresh rival-PR search."
+}
