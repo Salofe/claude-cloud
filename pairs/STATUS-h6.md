@@ -48,3 +48,5 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
   transfer-matrix theory), #36 a373613.R1.H2 (= the open conjecture), #44 a395513.R1.H2 (density for all j),
   #8/#28 a261176 (lower bounds over all labelings of 23x23 grids), #20 a276465 (deep), others open/huge.
   slice3 steps dropped per main (step points held until the tree closes). Helpers h6c1..3 on shares 1..3.
+- 04:55 oe62 hunt (h6): no hits; margins all growing (details in scratch hunt/oe62_results.txt, summary: a215642 min #D 1 at p=42337
+  then grows; a219252 family only 77 fails to 9.9e7; a223174 family only 25,49 fail to 9.9e7; a211200 next record needs n~1e12).
