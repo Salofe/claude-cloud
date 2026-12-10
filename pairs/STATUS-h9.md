@@ -54,3 +54,15 @@ Triage done for all 150 (15 flagged by review; ~65 have open rival PRs; the rest
   mo-151173 lottery left running (nice 15) until the stop time.
 - Fresh statements merged in the last 3 h (mo-217459, mo-260694, arxiv-2606.15086, ...) all had rival
   proof PRs within minutes; not raced.
+
+## Task 2 (from main, 01:52): mo_unformalized_answered.json idx 1600..1799
+Triaged all 200 by title/tags; read question+answers for the only elementary-looking ones:
+- mo-286234 (Collatz invariant sets): literature request, no theorem.
+- mo-370597 (billiard cycle lengths): numerical answer only.
+- mo-37411 (non-compact indecomposable continua): answer proves a reformulated claim, not the asked
+  cardinality question; an exact statement would be flagged.
+- mo-35585 (Hilbert space, countable union of closed totally disconnected sets): yes via complete
+  Erdos space + connectification; far beyond Mathlib.
+- mo-223289 (distance density): empirical answer.
+The rest are algebraic geometry / topology / PDE / category theory without a complete elementary
+proof. No pairs from this slice.
