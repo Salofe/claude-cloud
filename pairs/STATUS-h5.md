@@ -305,3 +305,16 @@ Nothing staged; no leases held.
   theory, with no Mathlib support for inherent ambiguity. SKIP.
 - mo-115022 (#227427): Selberg-class and extended-class L-function axioms. Research. SKIP.
 Nothing staged.
+
+## Window 2026-12-01 rival statement-only PRs, 10 Dec ~06:30-06:55 UTC
+Candidates: 2104 open PRs listed in that window; 603 are single-id titles outside exclude_ids.txt; only 31 are not yet on main;
+2 are proof PRs (#168244, #168767); 17 are statement-only, all lint OK. Rated 7+: none.
+- mo-340273 (#172254): x^3 + y^3 + 2z^3 = 148 and = 671 have integer solutions. C search over |x|, |z| <= 20000 (y solved
+  exactly): no solution for either. Open (cubic-forms type). Rated 2.
+- mo-509165 (#169904): nested-radical root formulas of a quartic in terms of a root of a cubic. Messy but plausible; rated 4.
+- mo-468032 (#164179): |J_nu(x)| <= 1 for nu, x >= 0 (Bessel bound). Needs the Bessel integral representation. Rated 3.
+- mo-173670 (#165086): pi(x+y) - pi(y) <= pi(x), the second Hardy-Littlewood conjecture (believed false). Rated 0.
+- mo-117472, mo-509688, mo-214358, mo-497272, mo-420301, mo-224562, mo-512635, mo-436469, mo-8724, mo-125540,
+  mo-193415, mo-204232, mo-431661: research-level (homological algebra, analysis, set theory, dynamics, manifolds,
+  representation theory, Banach lattices). Rated 0-2.
+Nothing staged.
