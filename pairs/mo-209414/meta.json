@@ -1,0 +1,9 @@
+{
+ "id": "mo-209414",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "169091",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Part 1: the Green identity holds for every b because the integrand is (f' g)' and f' vanishes at 0 and 1 (FTC). Part 2: u = x^n has |u 1| = 1 while its L2 norm is 1/sqrt(2n+1), so no constant C works. check.sh accepted against the #169091 statement."
+}
