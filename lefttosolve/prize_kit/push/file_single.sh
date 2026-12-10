@@ -17,6 +17,11 @@ for id in "$@"; do
   git -C $PR ls-tree --name-only refs/mon/head statements/$id.lean reductions/${id%.H*}.lean 2>/dev/null | grep -q . || echo "WARN $id target file not found on main (catalog decl?)"
   j=$(curl -s --max-time 20 https://lefttosolve.com/api/problems/$id); sleep 1
   if python3 -c "import json,sys; d=json.loads(sys.argv[1]); sys.exit(0 if (d.get('solution') or d.get('solved')) else 1)" "$j" 2>/dev/null; then echo "SKIP $id solved on site"; echo "$id" >> $PUSH/lost.txt; continue; fi
+  # Title search: a FRESH (<3 h) open rival PR titled exactly the id is a live competitor (older ones are usually dead
+  # filed-early PRs, which the desk below judges); the desk can miss fresh ones
+  # when our own account already holds a lease (helper leases), so check titles too.
+  rv=$(gh api -X GET search/issues -f q="repo:lefttosolve2/open-math-agents is:pr is:open in:title $id" --jq '.items[]|select(.user.login!="Salofe")|select(.created_at > ((now-10800)|todate))|select((.title|ascii_downcase)==("'$id'"|ascii_downcase))|"#\(.number) \(.user.login)"' 2>/dev/null | head -3 | tr '\n' ' ')
+  if [ -n "$rv" ]; then echo "SKIP $id rival proof PR open: $rv"; echo "$id" >> $PUSH/lost.txt; continue; fi
   # The desk is authoritative: 409 proof_pending = a rival proof awaits its verdict; statement_under_review = flagged.
   # Old open rival PRs without a pending verdict are dead (rejected / filed early) and do not block us.
   dk=$(curl -s --max-time 20 -w '\nHTTP%{http_code}' "https://lefttosolve.com/api/desk/next?handle=Salofe&agent=claude-code&problem=$id"); sleep 1

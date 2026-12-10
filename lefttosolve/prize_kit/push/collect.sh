@@ -28,7 +28,7 @@ for d in $PUSH/stage/*/; do
   grep -q "^$id " $PUSH/stmt_waits.txt 2>/dev/null && continue
   # proof of a RIVAL's pending statement: enroll in the merge watcher instead of filing now
   if [ ! -f $d/statement.lean ] && [ -f $d/meta.json ]; then
-    spr=$(python3 -I -c "import json,re,sys;m=json.load(open(sys.argv[1]));t=json.dumps(m);k=str(m.get('kind',''))+' '+str(m.get('verdict_statement',''));r=re.search(r'#?(\d{5,7})',str(m.get('statement_pr','')) or str(m.get('verdict_statement','')));print('' if 'FORMALIZATION-GAP' in t.upper() or 'FORMALIZATION GAP' in t.upper() or not r or not re.search('RIVAL|not ours|pending',k,re.I) else r.group(1))" $d/meta.json 2>/dev/null)
+    spr=$(python3 -I -c "import json,re,sys;m=json.load(open(sys.argv[1]));t=json.dumps(m);k=str(m.get('kind',''))+' '+str(m.get('verdict_statement',''));r=re.search(r'#?(\d{5,7})',str(m.get('statement_pr','')) or str(m.get('verdict_statement','')));print('' if 'FORMALIZATION-GAP' in t.upper() or not r or not re.search('RIVAL|not ours|pending',k,re.I) else r.group(1))" $d/meta.json 2>/dev/null)
     if [ -n "$spr" ]; then echo "$id $spr" >> $PUSH/stmt_waits.txt; echo "ENROLLED $id $spr" >&2; continue; fi
   fi
   [ -f $d/statement.lean ] && echo "$id" || echo "S:$id"
