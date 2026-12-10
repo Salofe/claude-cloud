@@ -1,0 +1,1 @@
+{"id": "mo-117083", "statement_pr": 167987, "statement_on_main": false, "verdict": "accepted (check.sh) against AndrewG179's exact statement", "polarity": "proof", "notes": "A injective: kernel element is orthogonal to span(k o f), hence to its closure V, hence zero; V complete as a closed subspace; sections x = k (f x); continuity via inner product. Overlap OK."}
