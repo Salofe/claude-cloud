@@ -160,3 +160,18 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
   2509.18788, 2510.24490, 2512.23204, 2602.07563, 2603.16658, 2604.15042, 2605.13567, 2606.12271,
   2607.10971, 2610.12078, 2610.33990, 2610.41977, 2611.12152).
 - No formalization-gap falsities found in this batch.
+
+## Steps (slice1) and closable reductions (closable/slice1, 60 reductions), 03:35-04:45 UTC
+- step_slices/slice1 dropped after confirming join.txt: step points are held until the tree closes
+  (main agreed). Most cheap H1s there sit next to an open-tail H2.
+- closable/slice1: nothing feasible found, nothing staged, no leases held.
+  * oeis-a391205.R1 (H1,H2): no finite residue proof. 5783 residues mod 10^6 avoid a 7 in the low six
+    digits of m^k for all k <= 14, so the steps need high-digit information.
+  * oeis-a391120.R1 (H1,H2): uncovered residues grow with the modulus (J=8: 24016 classes), same issue.
+  * oeis-a217157.R1 (H1..H4): lifting the 102 open classes mod 1000 to mod 10^J leaves a constant
+    fraction uncovered (J=8: 93085 lifts), so low digits alone cannot close them.
+  * Others are open conjectures in disguise or far past the kernel budget: Green14 W(3,k) SAT
+    certificates, Ramsey/Erdos23 graph enumerations on 20-25 vertices, SnakeInBox dims 7-8,
+    Thue-type bounds (a245621, a198443), GRH-type (Erdos770), infinite tails (a336585, a393029,
+    a354499, a373634, a360929, a357741, mse-1426354), digit statements on 3^k (a238939),
+    LebesgueNagell, Erdos159/1052/128, Constant14 (ZFC independence), mo-200568 (analysis).
