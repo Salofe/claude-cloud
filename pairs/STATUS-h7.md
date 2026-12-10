@@ -42,32 +42,56 @@ some statement PRs are days old and unmerged. File each proof only if its statem
 
 ## Update ~04:00 UTC: more snipe-prep proofs (same rules: file only after the statement merges)
 
-None of the prepared statements had merged on main at 03:25 UTC (git ls-tree origin/main).
+At 03:50 UTC every id below except mo-143909 had only its rival statement PR open (no proof PRs; gh search).
+mo-143909 is LOST (its statement was already on main; two rival proof PRs filed ~01:55 UTC).
+DISPROOFS: mo-389425 and mo-143728 assert a proposal the MO answer refutes (the statements test it), so a
+disproof is the intended answer, not a formalization gap. oeis-a147638/oeis-a036492 disproofs need user OK (U4).
 
 | id | rival statement PR | notes |
 |---|---|---|
 | mo-115039 | #168090 (AndrewG179) | coefficients 0, m, m+1 give u1 = 1 and u1 = 0 |
 | mo-142818 | #169714 (AndrewG179) | cubic negative on (9/2, 6) |
+| mo-143143 | #168424 (AndrewG179) | center nontrivial + Cauchy gives central order-p subgroup; converse by card G = card(G/K) * p |
 | mo-143728 | #169744 (AndrewG179) | DISPROOF (statement tests a false proposal): ZMod 4 gives 8 vs 4 points |
+| mo-143909 | #109609 (harryxo) | **LOST** locally cyclic iff f.g. subgroups cyclic: Finset induction into a single zpowers; converse via closure {a,b} |
+| mo-16655 | #167820 (AndrewG179) | det((AB)^T AB) = det(A)^2 det(B^T B); part 2 is integral_image_eq_integral_abs_det_fderiv_smul |
+| mo-181765 | #165296 (AndrewG179) | cancel a smul x; substitute y = a x |
 | mo-206998 | #155318 (marcusbuffett) | Statement is vacuous-looking (minimizer is the constant 0); proofs of vacuous statements may not be merged. Low value. |
 | mo-220736 | #169204 (AndrewG179) | Explained multiplicities are bounded by the total count, so the bounded enumeration is complete |
+| mo-225402 | #160751 (romechenko) | DFT of correlation: swap sums, translate x -> x - sigma y, character multiplicativity |
 | mo-236172 | #165930 (AndrewG179) | fix hypotenuse 1, b -> 0 forces 2 <= C(1)^2 b |
 | mo-247982 | #154378 (marcusbuffett) | p=2: 3,5 prime, 9 = 3*3; odd p: 2 divides p+1 |
+| mo-252434 | #164045 (bry789123-star) | Wielandt: a b^(n+1) - b^(n+1) a = (n+1) b^n, b^n never 0, so n+1 <= 2/a//b/ for all n |
+| mo-25759 | #158687 (marcusbuffett) | logistic injective + telescoping along a walk; converse with component indicator |
 | mo-27763 | #170121 (AndrewG179) | Chip-by-chip rotor routing equals bulk split: closed form of dispatch by induction |
+| mo-278779 | #158239 (marcusbuffett) | sup norm on R x R: x = (1,0), y = (1/a, 2/a) passes at a, fails at a/2 |
 | mo-284972 | #170159 (AndrewG179) | constant 1 has degree 0 not 1 |
 | mo-287325 | #165199 (AndrewG179) | Flip a variable outside the falsified clause: non-model count is never 1 for n > 3. |
+| mo-294644 | #167855 (AndrewG179) | coeff via coeff_X_add_one_pow; a = 1 gives coefficient n at k = 0, never eventually constant |
+| mo-299073 | #155420 (marcusbuffett) | coprime to y-primorial iff minFac > y; fiberwise count by minFac; part 2 uses one prime > y on S |
+| mo-352518 | #164293 (bry789123-star) | monic degree 2: irreducible iff no roots; sqrt(-c) root when c <= 0; algebraically closed C |
 | mo-352931 | #160855 (vince-gonzalez) | Complete graph connected; common neighbour exists when /V/>2. Trivial; review may flag it. |
 | mo-354580 | #165329 (AndrewG179) | eigen-decomposition (v +- sigma v)/2, uniqueness from sigma v = a - b |
+| mo-357167 | #169361 (AndrewG179) | D(Dx) = (dA + A^2) x by d^2 = 0 and the Leibniz rule; x = 1 for the converse |
+| mo-369751 | #128044 (bry789123-star) | split U = (U minus V) + (U inter V); coprime disjoint prime products; gcd via Nat.gcd_mul_right |
 | mo-38411 | #164085 (bry789123-star) | Divisor sum of k-distinct-prime indicator = C(omega(n),k) via bijection with k-subsets of prime factors |
 | mo-389425 | #168132 (AndrewG179) | DISPROOF (statement tests a false proposal; intended negative answer): identity kernel has rank n+1 > n |
 | mo-390325 | #170558 (AndrewG179) | Coefficient comparison: X^3 divides product forces a vertex/atP zero |
+| mo-394791 | #158546 (marcusbuffett) | B(a+l,a+l) - B(a,a) = 2B(a,l) + B(l,l); coset algebra |
 | mo-395560 | #167741 (AndrewG179) | p = X, m = 1 gives nabla 0 = 1 |
 | mo-402357 | #164049 (bry789123-star) | geometric sum < p^k; pairing d with n/d makes sigma(n) divisible by 4 (resp. 3) |
 | mo-413523 | #226176 (Volkopat) | Explicit order iso P_{i,j} to Fin (j-i-1) -> Bool via elements strictly between i and j |
+| mo-417198 | #165403 (AndrewG179) | finite lattice; covby via U + span x; interval above U = subspaces of the quotient = subspaces of K^i |
+| mo-418696 | #170688 (AndrewG179) | Q = u + u* + (1 - p) with u = st(ts)*; central q would give 1 = t*s*q t s = 0 |
+| mo-426463 | #151001 (marcusbuffett) | xyz = -xyz by four anticommutations; unital case 1 = -1 |
+| mo-461229 | #169475 (AndrewG179) | chain-rule derivatives; integrand = exp(-k^2(t+s)) exp(2k^2 r), integral_exp_mul_Iic |
 | mo-462317 | #156585 (marcusbuffett) | Distributive lattice cancellation; Gauss lemma and lcm over Z. Trivial; review may flag it. |
 | mo-482623 | #181952 (vince-gonzalez) | Direct Mathlib lemma. Trivial statement; review may flag it. |
 | mo-487411 | #154919 (marcusbuffett) | i e = e smul 1 is a hom; both g*i(e) and i(e)*g equal e smul g |
+| mo-496150 | #165584 (AndrewG179) | u = p^(a+n) c |
 | mo-498723 | #167957 (AndrewG179) | Pure logic. Trivial; review may flag it. |
+| mo-503825 | #169502 (AndrewG179) | (uv)' = u'v + uv', (uv)'' = 2u'v' - 2uv, (uv)''' = -4(uv)' |
+| mo-61999 | #169538 (AndrewG179) | variation-of-constants formula by induction; //S^k x// <= (a+b)^k //x// and squeeze |
 | mo-82866 | #165360 (AndrewG179) | Explicit Hodge star; s dy evaluated on dy forces value -1 at (1,0) |
 | mo-86316 | #168478 (AndrewG179) | Factorisation through T via choice. Elementary. |
 | mo-86859 | #168484 (AndrewG179) | Direct Mathlib lemma. Trivial; review may flag it. |
