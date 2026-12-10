@@ -36,3 +36,8 @@ complexity. No formalization quirk found that makes a statement false or trivial
 ## Recommendation for the main session
 This slice (index % 3 == 0 of mo_free_unflagged.json) holds no id a helper can prove in an hour.
 Better use of helper time: pending rival statements (snipes) or OEIS pairs, not this residue.
+
+## mo-445553 (priority from parent): dropped, no lease taken
+F(p^e) = e*p, so power families (c = q^e, b = c - 1) lose a factor e*q that cancels the p-adic gain of b.
+For a = 1, the only c <= 2e7 with F(c-1)F(c) < c is c = 57122 (239^2 + 1). An infinite family needs
+c > rad(abc) * (product of exponents), beyond known elementary abc constructions: looks open.
