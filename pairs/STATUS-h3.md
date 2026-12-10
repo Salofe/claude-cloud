@@ -190,3 +190,21 @@ analytic number theory, geometry). Flagged and checked:
 - arxiv-2410.17379 (2-circulant ETFs for all d): open beyond d <= 165. Skip.
 - Trivially-true-as-formalized: none spotted.
 No proofs produced; no leases held.
+
+## OEIS on-main batches oe00, oe01, oe02 (210 ids), 04:00-04:30 UTC: no provable entry found
+- oe00: almost all are open conjectures, "probably finite" digit statements, or statements whose
+  finite part hides an unbounded problem:
+  - a074980: excluding x needs Mordell equations m^3 - n^2 = x.
+  - a267969: k not in the data, e.g. 7, needs non-periodicity of a 5x+1 orbit.
+  - a214321: needs growth of a Kelly-type sequence.
+  - a147642: about 6.4M real-log merit comparisons.
+  - a084826 and a084829: optimal ball packings.
+- oe01: nothing provable. Closest: a074987 (some m != n with m <= 2n and phi(m) = phi(n)). It is easy
+  for odd n (m = 2n) and n = 2 mod 4 (m = n/2), and for 4 | n there is a case chain
+  (3 not dividing n: 3n/2; 3 || n: 2n/3; 9 | n, 7 not dividing n: 7n/6; 7 || n: 6n/7; ...) that
+  does not close in general. The C check up to 5*10^6 finds no failure (max m/n = 2, at n = 1).
+  Carmichael-flavoured; skip.
+- oe02: representation-everywhere conjectures (Sun style), prime-gap and Collatz-type statements,
+  P-recursive recurrences of order 16-28 (a271670-a271674, very large certificates), and
+  open "finite list" statements. Nothing provable in 2 h.
+- No formalization-gap or trivially-true entries noticed in these three batches.
