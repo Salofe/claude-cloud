@@ -267,3 +267,15 @@ Nothing staged; no leases taken.
 - mo-391774: the second conjunct asks whether the nonnegative integers are a bounded-fold Diophantine set, and the first
   asks whether bounded-fold equals single-fold. Matiyasevich-type open questions. SKIP.
 All leases released; nothing staged.
+
+## Prebuild list 3 (old batch PRs #181348-#190792), 10 Dec ~05:40 UTC
+All 20 triaged from the PR heads; none is provable or disprovable in about 20 min:
+- mo-427796: a line-removal game on PG(2,7) and PG(2,11). The game tree over subsets of 57/133 points is huge, and the
+  Wins predicate is noncomputable (Projectivization reps, well-founded recursion), so a kernel certificate is out of reach. SKIP.
+- oeis-a005164: no theorem main in the extracted text (refined TSASM identity, open). SKIP.
+- mo-419384 (explicit zeta approximation bound, analysis), mo-181158 (knot ambient equivalence), mo-292136 (fractal),
+  mo-413124 (convex bodies with equal invariants), mo-264844 / mo-355793 / mo-289309 / mo-488719 / mo-359563 /
+  arxiv-2403.10727 (representation theory, Gorenstein), mo-130866 (extremal convex body), mo-288986 (homology torsion
+  of free nilpotent groups), mo-346408 (quantum group embedding), mo-405111 / mo-496296 / mo-511833 (Lie theory),
+  arxiv-1807.03879 (random expanders), mo-261512 (tensor homogenization): research-level. SKIP.
+No desk leases taken; nothing staged.
