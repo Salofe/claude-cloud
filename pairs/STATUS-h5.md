@@ -176,3 +176,11 @@ Nothing staged.
   generate D_inf freely (ping-pong on CoprodI.Word); (2) decompose reduced words into
   palindromic involution blocks; (3) separate the blocks by homomorphisms H -> Z/2. Estimate: well beyond 2 h.
 - mo-372406: PROVED and staged (feasibility 10; doubling covering map). Early PR #124818 (29 Nov) predates the merge.
+- oeis-a399147: the crossing-point count of nested regular polygons for all n (no triple crossings, plus an exact formula).
+  Open combinatorial geometry (trigonometric coincidences). Feasibility 1. SKIP.
+- mo-168099: monotone binary-tree embedding into the (n+1)-cube for all d (an MO question). Research; a disproof would need
+  an exhaustive embedding search. Feasibility 1. SKIP.
+- mo-270091: commuting SOT-discrete operator groups with a dense orbit span in every separable infinite-dimensional TVS.
+  Research functional analysis. Feasibility 0. SKIP.
+- mo-486158: Mordell-Weil rank stabilization in the cyclotomic Z_p tower (Iwasawa theory), far beyond Mathlib.
+  Feasibility 0. SKIP.
