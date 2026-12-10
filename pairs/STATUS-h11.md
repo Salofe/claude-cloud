@@ -103,3 +103,16 @@ representation conjectures whose counts grow (no thin margin), so they were not 
   a387790, a389523, a390730, a390762, a398551, a360930 (rep counts grow like sqrt(n)/log^2 n).
 - Dropped for runtime: a354255 / a355895 (A090252/A354790 parity). The naive simulation is O(n^2) because small
   composites stay blocked; it reached 6e4 terms with no mismatch.
+- a366724 (first index of n in A366574 = (n-1)(n^3+3n^2-10n+72)/24): simulated 3e6 terms; the formula holds for n <= 91.
+- a367857: complete for n <= 30 (every base b < C(n, n/2)+1 tried); no smaller palindrome base.
+- a363295 (every unitary weird number is 10 mod 20): sigma* sieve to 1e9; all 51.1M unitary-abundant n with another
+  residue were tested by exact subset-sum DFS (no timeouts) and all are unitary semiperfect. Holds to 1e9.
+- a352542 (89 trajectory: 9 a(n) < a(n+1) for n > 50): holds to n = 4000 (3,976-digit terms). Structure: terms start
+  with 10/11 and contain 0 and 9, so they stay odd and x + desc(x) > 9x; zero counts grow (~10% of the digits).
+- a356976 (least m separating k^3+3k, k <= n, is the least power of 3 >= 3n): holds for 15 <= n <= 6000.
+- a359337 (unique max coefficient of prod_k sum_{i<=k} X^p_i): ties only at n = 2, 5, 6 for n <= 120.
+- a355144 (real-rooted partition polynomials, blocks of size >= 3 marked): real-rooted for n <= 80 (Sturm counts);
+  the run to n = 300 is going.
+- a394782 / a396018 / a392672: not hunted. a394782: a failure needs ~0.6p consecutive non-primes among p#/d + d;
+  the chance per n is about p^-1.07, about 0.06 expected over n <= 300, at 2,800-bit primality tests. The other two
+  need exact minima far past the data.
