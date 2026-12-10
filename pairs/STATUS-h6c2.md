@@ -63,3 +63,8 @@
 - a249902: 2n-1,2n,2n+1 forces 3 | n (n >= 3), so n = 3^a; any witness is a huge prime: no Lean-checkable disproof.
 - a306431 (Giuga) / a268000 (Agoh-Giuga) / a282410 / a243050: famous open; skipped.
 - Most other ids are "for every prime p there is a small k" statements whose representation counts grow (no margin).
+
+## Counterexample hunt oe71-oe74 (280 ids; no hits)
+- Nearly all are Zhi-Wei Sun representation conjectures ("every n > N has x+y=n with ... prime") whose counts grow; not worth hunting.
+- Mersenne family a176547, a176549, a217494-a217501, a217620, a217621, a221902, a221903 ("f(n) prime => 2^f(n)-1 composite", f = 2n^2+bn+c): checked every known Mersenne exponent (51 + M136279841) against each quadratic: only hits are n=0 (excluded by 1 <= n in a221902/a221903) and n=2 for a221902 (31, explicitly excluded). No disproof.
+- a187785 (n = x + T(t), 6x-1 and 6x+1 prime): margin small (min count 1 near 3e5, 3 near 1e6, 4 near 2e6) but no zero beyond the listed 76106 up to n = 1e8.
