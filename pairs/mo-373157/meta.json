@@ -1,0 +1,9 @@
+{
+  "id": "mo-373157",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "161804",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Expand the triple group-algebra product; the inner sum over r' in R hits only r' = (rq)^-1 g. check.sh accepted against their file; overlap OK; no rival proof PR."
+}
