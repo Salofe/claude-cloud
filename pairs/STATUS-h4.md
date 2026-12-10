@@ -92,3 +92,11 @@ Skipped after reading (no lease held; all released at once):
 - mo-432432, mo-13444, mo-111422, mse-2045783 (Giuga), mo-476578 (Sun), mo-395035, mo-188826: open number theory.
 - mo-346877 (norm-attaining operators into l2^2 dense), mo-320069 (half-transitive polytope), mo-330321, mo-209894, mo-316921, mo-319944, mo-290274, mo-184814, mo-336983, mo-506044, mo-510614, mo-511411, mo-256498, mo-315225, mo-373348, mo-403370, mo-500675, mo-503733: research-level or missing Mathlib theory.
 - arxiv-1809.10355, arxiv-2004.08528, arxiv-2110.02175, arxiv-2312.08911, arxiv-2605.04792, arxiv-2608.16086, arxiv-2609.06822, arxiv-2611.29726: the papers' open conjectures.
+## Counterexample hunt (05:25 UTC), no leases held
+- mo-243917: desk proof_pending. mo-504015: desk reported_solved_elsewhere.
+- mo-131233: SKIP. A family of p-1 permutations with pairwise differences bijective is a complete set of MOLS of order p (a projective plane of prime order); "always from the multiplication table" is uniqueness of prime-order planes, a famous open problem. No small counterexample (planes of order <= 11 are unique).
+- mo-336352: SKIP. For all n = 3m it needs a divisor-type existence (with a = 1 it needs a divisor = 2 mod 3 of 27m^2+1), in the Erdős–Straus family; no parametric solution found. Not finite-testable as a disproof (existential for each n).
+- mo-243741: SKIP. Unbounded multiplicities and dimensions (rank <= 5 does not make the search finite); the bound is the classification theorem itself.
+- mo-332985: SKIP. Open hypergraph coloring (a uniform C for all hypergraphs).
+- mo-368675: SKIP. Would need a multiperfect number with every exponent >= 2; none in the known lists I checked (e.g. 120 = 2^3*3*5, 2178540 has exponent-1 primes); a proof is open.
+- mo-99770: SKIP. Even an n with all extremal girth >= 6 graphs nonbipartite would need a formal extremal-number proof (an exhaustive search over graphs with 20+ vertices): beyond the kernel.
