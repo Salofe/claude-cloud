@@ -1,0 +1,9 @@
+{
+ "id": "mo-260730",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "167806",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Statement is itself the negation; proved (polarity proof) with k = AlgebraicClosure (ZMod 3), f = X0*X1^3 + X2^3: pderiv 0 f = X1^3 is nonzero, yet all partials vanish on X1 = 0 whose image under f is all of k. check.sh accepted against the #167806 statement."
+}
