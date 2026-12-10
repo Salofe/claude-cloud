@@ -49,3 +49,17 @@
   - oeis-a217157.R1.H4: HasRepeatedDigit means ADJACENT equal digits, so no pigeonhole shortcut; open.
   - Green14.W_3_18.R2.H3: the W(3,18) upper bound itself (SAT-scale).
   - The rest: open tails, huge ranges (Goldbach to 4e18, n <= 250000 lcm-free sets, 2.2e12), or research-level.
+
+## closable/slice3 (i%4==2, 15 reductions) - none fully feasible
+- Each has at least one infeasible open step: itp-gaussian (information theory), a100351 (open tails), Green75 H2 (open), a063108 H1/H2 (1e19..9^20 ranges), a379298 (infinite), A237720 (infinite), Green14 W_3_15 (SAT-scale), Erdos647 R2.H3 (window up to 720720 t), mo-191889 H3 (huge box), a325480 H2/H3 (maximality for all m: Sylvester-Schur-type theory), Erdos141 eleven (11 consecutive primes in AP: unknown), a338423 (ray-edge counts to n=642), a273045 (open), a088647 H4 (9e13 values).
+
+## Counterexample hunt oe63/oe64 (margins recorded; no hits)
+- a246914 (Krizek), a254576: no counterexample for primes p < 5e6.
+- a309027: no non-prime prime power 12c^2+4c+3 for |c| <= 3e6.
+- a308324: no new collision m^k - m (odd primes m < 2e4, values < 1e40).
+- a265482: 16^k-4^k-1 is prime for odd k < 400 only at k = 1,5,9,19,25,177,317 (none 7 mod 8).
+- a297844: no counterexample for m < 3e5.
+- a302092: Bell primes n = 2,3,7,13,42,55: reversals prime only for n = 2,3.
+- a249902: 2n-1,2n,2n+1 forces 3 | n (n >= 3), so n = 3^a; any witness is a huge prime: no Lean-checkable disproof.
+- a306431 (Giuga) / a268000 (Agoh-Giuga) / a282410 / a243050: famous open; skipped.
+- Most other ids are "for every prime p there is a small k" statements whose representation counts grow (no margin).
