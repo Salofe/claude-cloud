@@ -1,5 +1,8 @@
-{"id": "oeis-a121254", "lease": "729f8163-3bbd-4917-b227-c95461e26058",
+{
+ "id": "oeis-a121254",
+ "lease": "729f8163-3bbd-4917-b227-c95461e26058",
  "verdict_statement": "accepted (compiles; needs human review)",
  "verdict_proof": "accepted (tools/check.sh 34 s; axioms propext, Classical.choice, Quot.sound); overlap_check OK",
  "minutes": 40,
- "notes": "Pair: statement + proof. Strip model definitions copied (with attribution in the doc) from the merged statement of the companion A121255 (statements/oeis-a121255.lean); only the circuit length changes 10 -> 6. Python brute force of circuits n 6 reproduces all 12 data terms. Proof: transfer operator + packed certificate tables (decide +kernel), annihilating polynomial x^2 (x-1)(x^2-3x+1)^2, closed form 4 n F(2n-1) = 4*A117202(n) via Sum C(n,k) F(k+r) = F(2n+r)."}
+ "notes": "Pair: statement + proof. Strip model definitions copied (with attribution in the doc) from the merged statement of the companion A121255 (statements/oeis-a121255.lean); only the circuit length changes 10 -> 6. Python brute force of circuits n 6 reproduces all 12 data terms. Proof: transfer operator + packed certificate tables (decide +kernel), annihilating polynomial x^2 (x-1)(x^2-3x+1)^2, closed form 4 n F(2n-1) = 4*A117202(n) via Sum C(n,k) F(k+r) = F(2n+r). Rival statement-only PR #192301 (camellia2026, batch of 5 statements, open) defines a by the conjectured g.f. itself (circular), so it should fail review; old #109733 (NOELOO6, title oeis-a121254) is open, not checked."
+}
