@@ -81,3 +81,4 @@ proof. No pairs from this slice.
 - mo-390702: Q1 doable (pairs a_m(z^r - z^(r+d)) with r,d -> 0, a_m=1/m, zero coeffs elsewhere), but Q2
   (convergence set exactly {|z|<1} ∪ {3}) has no construction in hand and the Lean side (cpow limits,
   path-disconnectedness, Lebesgue measure) is multi-hour; feasibility 2.
+- mo-163563 (prebuild, stmt PR #120513): PROOF staged, check.sh accepted; feasibility 9.
