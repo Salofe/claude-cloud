@@ -28,3 +28,14 @@ Checked 10 Dec 00:40 UTC.
   - oeis-a073117 (b(n+1) = b(n) + b(n) mod (n+a) eventually arithmetic): true on a in 0..59, b1 in -200..399,
     but transients run up to about 300k steps (a = 24, b1 = -197, slope 73191): open dynamics, no finite proof.
   - oeis-a103990 pending statement #102323: a nested rational recursion; heavy and unmerged.
+
+## Update 00:55 UTC: new slices (candidates_v2 58..85, candidates_v2b 34..67)
+
+* candidates_v2 58..85: 21 of 28 in /api/solved. The other 7 (a322043, a322051, a221471, a286429, a286430,
+  a267297, a070931) all have a merged statement upstream (statements/<id>.lean on upstream main, 9 Dec 23:52)
+  and open or closed rival PRs (a286429 #131477 and a286430 #166679 are open proof PRs).
+* candidates_v2b 34..67: 7 solved; all 27 others already have a merged statement (mostly Sun four-square
+  representation conjectures, plus a296179, a082447, a231366, a129817, a139772, a235703, a261878, a262136,
+  a397153).
+* So no pair can be made from either slice. Tip: test `statements/<id>.lean` in a fresh upstream clone; it is
+  faster and more reliable than the site API for the has-statement check.
