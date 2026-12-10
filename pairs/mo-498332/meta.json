@@ -1,0 +1,9 @@
+{
+  "id": "mo-498332",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "156546",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "isLeftAdjoint_iff_hasTerminal_costructuredArrow plus rightAdjointUniq and skeletality. Proves marcusbuffett #156546's file; later statement-only PR #226781 (Volkopat) exists."
+}
