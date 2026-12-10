@@ -1,0 +1,8 @@
+{
+ "id": "mo-313840",
+ "statement_pr": 168410,
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict": "DISPROOF accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound; overlap OK",
+ "notes": "Built against statement PR #168410 (AndrewG179). DISPROOF. The docstring stresses solvability including the initial corners; corner compatibility fails. At x = 1, t = 0: u(1,.) = 0 on I and P(.,0) = 0 on X force u_t(1,0) = P_x(1,0) = 0, so the PDE gives U(0) = 0; U = 1 (m = omega = 1, V0 = 0) refutes it. A genuine mathematical obstruction (the classical corner compatibility condition), not a typing artifact. Title search at staging: 168410 AndrewG179 mo-313840. Proof PR must wait for the statement to merge."
+}
