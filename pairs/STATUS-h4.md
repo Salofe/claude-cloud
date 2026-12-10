@@ -29,3 +29,14 @@ h6 list exhausted from the end: nothing provable in the time budget. Need more i
 - Erdos125.zero_lower_positive_upper_density: SKIP, open (lower = 0 is known, but positive upper density is unknown).
 - Erdos205.odd_counterexamples: SKIP, open (the catalog says so; the known constructions are divisible by large powers of 2).
 - mo-203989 (#243093): staged DISPROOF (class C1 gives A.D' = 1 = c1[A]), but rival proof PRs #243057 and #243067 already exist: file only if both fail.
+## Snipe job 2 (#243093, #243207), 03:05 UTC
+- mo-130339: SKIP, smooth proper schemes over Z_p and Kähler differentials of global sections (Hodge theory; not doable in Mathlib in 1.5 h).
+- mo-231953: SKIP, germs of smooth functions on manifolds (deep differential topology).
+- mo-248196: SKIP, supersingular reduction and Galois irreducibility of E[p] over number fields (deep).
+- mo-392414: SKIP, rival proof PRs already open (#243080 bigdegenenergy, #243263 Interne52105110).
+- mo-489897: SKIP, rival proof PRs already open (#243088 bigdegenenergy, #243232 Interne52105110).
+- mo-160992: SKIP, maximal Cohen-Macaulay lattices over k[[t^3,t^4]] with endomorphism rings (heavy commutative algebra).
+- mo-366259: SKIP, rival proof PRs already open (#157010, #243165, #243220).
+- mo-395384: SKIP, homeomorphism CP^{n+m+1} -> join-type quotient (point-set topology of projective spaces; multi-hour).
+- mo-474293: SKIP, rival proof PRs already open (#243164, #243176, #243190).
+- oeis-a353063: SKIP, rival proof PRs already open (#243156, #243161, #243178 + batches).
