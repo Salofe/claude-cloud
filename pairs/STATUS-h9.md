@@ -166,3 +166,4 @@ No proofs staged from this slice.
 - mo-403498 (PR #167996 AndrewG179): PROOF accepted locally, staged pairs/mo-403498 (07:27 UTC)
 - mo-323466 (PR #165849 AndrewG179): SKIPPED (curve through zero-cycle on smooth projective variety; needs Bertini-type theory absent from Mathlib)
 - mo-498316 (PR #167788 AndrewG179, even line): PROOF accepted locally, staged (07:33 UTC)
+- mo-473010 (PR #167693 AndrewG179, even line): PROOF accepted locally, staged (07:34 UTC)
