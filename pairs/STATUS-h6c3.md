@@ -56,3 +56,8 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
   mo-392985 (answer proves only a special case), mo-155179 (answer is a reference), mo-340273, mo-151756, mo-168885
   (answer is a table). None gives a crisp question plus a complete answer, so no statement/proof pairs and no desk
   probes were spent.
+
+## Rival [batch] PR watch (from 02:26 UTC, machine clock; the times written in earlier sections above were too late by ~1 h)
+- Scanner: diff each open [batch] PR, keep statements/<id>.lean without proofs/<id>.lean in the same PR.
+- Since 9 Dec 20:00: only #241085 mo-106971 (PL vs TOP homeomorphism groups) and #242137 wpc-weak-cosmic-censorship
+  (GR). Both research-level; skipped.
