@@ -1,0 +1,11 @@
+{
+  "id": "mo-328417",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "225585",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement from PR #225585, copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement from #225585; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 20,
+  "file_when": "ONLY after statements/mo-328417.lean merges (earlier = filed-early rejection). Single-file PR titled mo-328417. Re-check if the merged statement differs from #225585's.",
+  "notes": "Older rival PR #186120 (joaonevess, 3 Dec, open) also carries a statement and a proof of mo-328417, possibly a different statement; its proof was NOT read. Built only from #225585's statement. Part 1 by decide plus norm_num on the concrete counterexample; part 2 is a field_simp/linarith identity; part 3 uses the witness n = m = 1, delta = 1/2, I1 = {0}, J1 = {0, 1}."
+}
