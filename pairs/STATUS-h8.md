@@ -118,3 +118,13 @@ powerful triples, transcendence, sums of cubes, ...). The bounded-looking ones t
 - oe05 a077085: the orbits of f(x) = phi(sigma(x)+phi(x)) diverge (534 and 556 merge; past 7*10^18 after 300 steps, no cycle),
   so there is no finite certificate (open). a072218 needs a reverse-and-add delay check over all 9-digit numbers (infeasible).
 No formalization-gap or trivially-true statements noticed in these three batches.
+
+## Deep-formalization arXiv list (main-session message ~03:35 UTC)
+Desk gate: proof_pending for arxiv-2505.22556, 2507.08970, 2509.01602, 2510.00679, 2608.14910;
+reported_solved_elsewhere for arxiv-2606.01764; already_solved for arxiv-2610.01216. Leaseable and read:
+- arxiv-2509.02841: Conjecture 1.3 (strong-tableau lower bound for the e-coefficients of chromatic symmetric
+  functions of (3+1)-free posets). The statement is an open conjecture, not the paper's proved corollary; a proof needs
+  far more than Stanley-Stembridge, which itself is not in Mathlib. Not doable in 3 h. Released.
+- arxiv-2610.42125: the open question in Remark 1.2 (whether the log factor can be dropped in decay rates for fractional Burgers).
+  Open PDE problem. Released.
+Nothing built.
