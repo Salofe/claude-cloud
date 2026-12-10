@@ -57,3 +57,6 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
   file in PR (skip); mo-212296 #158129 infeasible (general greedy construction for all b); mo-273536 #160116 infeasible
   in 45 min (4-part canonical-correlation + subset-sum reduction theorem); mo-102188 #162363 infeasible (limit law in
   distribution for a random insertion/deletion process). Other 6 ids with h6c3.
+- 06:00 on-main list from main (45 ids, split 4 ways). Mine (12): mo-475748, mo-470827, mo-394457, mo-358002,
+  arxiv-2005.01272, arxiv-2408.10728, mo-513379, mo-273412, mo-424343, mo-385747, mo-315804, mo-289562: all research-level
+  (no leases taken). h6c3's 11: none feasible (see STATUS-h6c3). h6c1/h6c2 in progress.
