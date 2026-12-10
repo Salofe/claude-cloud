@@ -68,3 +68,9 @@ No leases held.
 - mo-339085 (#243919): STAGED proof, accepted. Early rivals #243932, #116223.
 - arxiv-1810.03178 (#243919): STAGED proof, accepted. Early rivals #243930, #114932. Not attempted: arxiv-1806.10184 (Hausdorff dimension of the mean-median limit graph, research), mo-368289 (operator restriction with C/K density, research).
 - CORRECTION 04:15 UTC: the statements of arxiv-1805.09126, arxiv-1810.03178 and mo-339085 are already on upstream main (rival PR #243919 duplicates them), and the desk shows rival proofs pending (#243923, #243930, #243932). Our staged proofs are fallbacks only (file one only if that rival proof is rejected).
+## Fresh-merge pool (04:15 UTC): all 5 research-level, no lease taken
+- arxiv-2502.19998: SKIP, feas 1. Ficarra-Moradi Conjectures A/B (symbolic powers of polymatroidal ideals; regularity via Koszul homology): open research.
+- arxiv-2602.04383: SKIP, feas 0. The AT-line conjecture for the SK model (replica symmetry iff AT condition): famous open problem.
+- oeis-a099119: SKIP, feas 1. IsGreatest for 20 offsets d needs S(k) != S(k-d) for ALL k beyond the estimate (finiteness of Kempner coincidences); only verified numerically (the OEIS says tested to 1e8).
+- mo-381751: SKIP, feas 1. Needs an explicit COMPUTABLE f equal to the exact minimum grid size for every n, with a correctness proof involving faces, colorings and areas. Collinear sets are trivially good (no transverse crossing), so f(n) <= n-1 and the polynomial bound is easy, but the exact minimum and the Computable proof are out of reach.
+- mo-515042: SKIP, feas 0. Zariski density of infinite torsion subsets of simple p-divisible formal groups: research (Lang-type statement), no Mathlib theory.
