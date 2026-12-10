@@ -182,3 +182,10 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
 - 06:15 #244875 mo-119066 (meat-daemon-404; equal 2x2 minors implies A = +-B): site API not_found for the id. Skipped.
 - 06:30 #244935 mo-358175 (Cauchy-type det != 0), #244945 mo-43298 (common eigenvector of commuting complex matrices): both ids not_found on the site, like meat-daemon-404's earlier ones. Skipped (mo-43298 would be easy if the id ever becomes valid).
 - 06:45 #245063 mo-301844, #245067 mo-18084, #245069 mo-65424, #245075 mo-403414 (meat-daemon-404): all ids not_found on the site. Skipped.
+
+## Old rival statement-only PRs, sub-window 2026-12-02 18:00-23:59 UTC (06:30-06:45 machine clock)
+- Counts: 191 open PRs in the window; 44 candidates (title is exactly one id, author allowed, not excluded);
+  statement-only and not on main: 1 (#185412 mo-97284, Kay0k1). Rated 7+: 0. Staged: 0.
+- The other 43: statement already on main with a proof in the same PR (35), or no statement file in the PR (8).
+- mo-97284: Moebius symmetries of {inf, 0, +-1, +-i} on OnePoint C (24 maps) plus "every triple lies in exactly 5
+  configurations": needs a full classification over the GL(2, C) action on OnePoint C. Rated 3/10. Skipped.
