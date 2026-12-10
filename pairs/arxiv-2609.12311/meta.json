@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-2609.12311",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "150146",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "If v, -v in A''R then r1 + r2 in ker A, the bounded cutoff set contains the ray s0 + t(r1+r2), so r1 + r2 = 0; the sign constraints then force coord r1 = 0; check.sh accepted against the #150146 statement."
+}
