@@ -4,5 +4,5 @@
  "statement_on_main": false,
  "polarity": "proof",
  "verdict": "accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound; overlap OK",
- "notes": "Built against statement PR #154083 (statement author). Restrict p to the line through x and y: the line polynomial evaluates to p(x + t(y-x)); nonnegative second derivative gives ConvexOn on R (convexOn_univ_of_deriv2_nonneg), so the value at a convex combination is at most the max of the endpoint values. Title search at staging: 226858 Volkopat mo-73538; 154083 marcusbuffett mo-73538. Proof PR must wait for the statement to merge."
+ "notes": "Built against statement PR #154083 (statement author). Restrict p to the line through x and y: the line polynomial evaluates to p(x + t(y-x)); nonnegative second derivative gives ConvexOn on R (convexOn_univ_of_deriv2_nonneg), so the value at a convex combination is at most the max of the endpoint values. Title search at staging: 226858 Volkopat mo-73538; 154083 marcusbuffett mo-73538. Proof PR must wait for the statement to merge. Note: #226858 (Volkopat, statement: mo-73538) is a later rival STATEMENT only (no proof file); our proof targets #154083."
 }
