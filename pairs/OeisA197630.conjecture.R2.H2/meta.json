@@ -1,0 +1,8 @@
+{
+ "id": "OeisA197630.conjecture.R2.H2",
+ "lease": "16bede42-d40d-48a0-989b-f0255fc991b1",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 9 s)",
+ "minutes": 15,
+ "notes": "STEP proof (Lerch formula + size bound): file as proofs/OeisA197630.conjecture.R2.H2.lean (single-file PR titled with the id). Reduction R2 merged ~06:00 UTC; no rival PR; desk lease held. Shares helper lemmas with R2.H1 (same author, our own code)."
+}
