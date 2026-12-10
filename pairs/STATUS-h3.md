@@ -288,3 +288,13 @@ No steps built; no leases taken.
   lb(i+1)+rb(i+1)+1 = la(i)+ra(i)+[i<first]+[i<last]) reproduces (n+1)! words. The first step
   would be an explicit bijection to permutations and mapping the four statistics to the 13-2,
   31-2, 2-13 and 2-31 adjacency counts of the paper.
+
+## Ids taken over from h11 (06:05 UTC): nothing buildable
+- mo-362487, mo-178695, mo-181336, mo-381139, mo-386516: already judged research above. Skip.
+- mo-370703 (#228955): recursive closure of reversible register permutations; a zero-test
+  construction plus impossibility for isometries. Research. Skip.
+- mo-418244 (#228955): plane topology of dense injective rays (indecomposability). Research. Skip.
+- mo-425441 (#228955): a log-truncated bilinear BV/L-infinity harmonic-analysis estimate. Research. Skip.
+- mo-431089 (#228955): L^2 boundedness of a twisted convolution with Tricomi U kernels. Research. Skip.
+- mo-160695 (#225914): point counts of spaces of rational maps to Fermat hypersurfaces over
+  finite fields, recursion plus a failed-asymptotic disproof. Research, far over 1 h. Skip.
