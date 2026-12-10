@@ -70,3 +70,17 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
 - 07:40 window 2026-12-02 00:00-06:00 (h6): 569 open PRs listed (4 of 12 half-hour slices lost to the shared search
   rate limit), 146 single-id candidates after exclude_ids, 0 statement-only (all were proof PRs for statements already on
   main or carried their own proof). Staged 0. Helpers: 06-12 h6c1, 12-18 h6c2, 18-24 h6c3.
+
+## AndrewG179 1-Dec slice (main 06:40) — h6 results, 06:43-07:01 UTC
+All checked with check.sh against the rival statement (copied locally), overlap OK, title search showed only the AG statement PR.
+- Proofs: mo-304746, mo-272126, mo-177671, mo-219929, mo-117083, mo-314276, mo-157728, mo-341709, mo-132401,
+  mo-85821, mo-246829, mo-220233, mo-470507, mo-396536, mo-446913.
+- Disproofs: mo-372983 (genuine), mo-466125 (POSSIBLE GAP: only det-1 right-invariance assumed; n=2,k=1, span{det}).
+- Not built: mo-304096 (3D Pascal closure; numerically true, heavy proof). mo-218026 (gap, h6c1 notes).
+- Duplicates with helper branches (both own proofs): mo-85821 (h6c3), mo-246829, mo-220233, mo-446913 (h6c2).
+
+## 1-Dec non-AG window (main 07:05)
+- h5 had already enumerated this window (17 statement-only, rated <7). Re-triage found h5's ratings too low:
+  mo-117472 (#164219 marcusbuffett) PROOF staged (homology of alternating row complexes, degree-0 iso).
+- mo-204232 (#171011) handed to h6c2 (true copairing duality). mo-497272: part 1 general component count, skipped.
+- mo-468032 (Bessel bound), mo-214358 (bad Laver liminf), mo-509688 (autoconvolution minimizer): research, skipped.
