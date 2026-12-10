@@ -116,3 +116,4 @@ Skipped after reading (no lease held; all released at once):
 - mo-486875 (#160821): STAGED proof (rated 8). Early rival #160849 (author's own proof, filed before merge).
 - mo-179214 (#160767): STAGED proof (rated 7). No rival proof PR.
 - mo-293640 (#158285): STAGED proof (rated 7). No rival proof PR.
+- mo-187194 (#160827): STAGED proof (rated 8). No rival proof PR.
