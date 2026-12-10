@@ -117,3 +117,18 @@ No proofs produced.
   infinite order is a BSD-type open problem. Skip.
 - arxiv-1804.01606 (#181666): asymptotic maximum of comparable pairs in fork-free families,
   extremal combinatorics paper. Skip.
+
+## Erdős catalog variants (6 ids), 02:45 UTC: all still open, no lease taken
+- Erdos418.odd_noncototient: every odd number is a cototient, a Goldbach-strength open problem
+  (the main problem, infinitely many noncototients, is the solved part). Skip.
+- Erdos418.density: positive lower density of the noncototients is open (the file says so; the
+  Browkin-Schinzel result only gives infinitely many). Skip.
+- Erdos457.one_sub: q(n, log n) < (1-eps) log^2 n for all large n. The counting bound (at most
+  k * log(n+k) / log k primes > k divide the product) only gives (2+o(1)) log^2 n. The main
+  problem's 2026 proof concerns the lower bound (2+eps) log n. Open. Skip.
+- Erdos490.limit: existence of lim max |A||B| log N / N^2 is open (Szemeredi only gives the
+  upper order of magnitude). Skip.
+- Erdos967.finite: Yip's 2025 disproof needs infinite sequences; the finite case is open (stated
+  so in the file). Skip.
+- Erdos967.two_three_five: 1 + 2^-s + 3^-s + 5^-s != 0 on Re s = 1 is the case Erdős-Ingham could
+  not decide (moduli 1, 1/2, 1/3, 1/5 can close a polygon, so no trivial obstruction). Open. Skip.
