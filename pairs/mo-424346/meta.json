@@ -1,0 +1,3 @@
+{"id": "mo-424346", "statement_pr": 170733, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (kernel; axioms propext, Quot.sound); overlap OK",
+ "notes": "Built against statement PR #170733 (AndrewG179). Sierpinski-topos internal logic: Heyting ops, ex/univ adjunctions, Beck-Chevalley (univ case via g.comm), diagonal, power-type classification (unique Hom via comm), constant-arrow adjunction equivalences. Pred/Hom ext helper lemmas. Proof PR must wait for the statement to merge."}
