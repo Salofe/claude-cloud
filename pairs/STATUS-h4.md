@@ -1,3 +1,4 @@
+CHOSEN IDS (hard-target job, 03:15 UTC): mo-268590, mo-446506, mo-303500
 # Helper h4 status (snipe job, keys from lefttosolve/push/snipe_assign.json)
 
 - oeis-a145819 (#238649): SKIP, open proof PR #115570 (marcusbuffett, title oeis-a145819).
