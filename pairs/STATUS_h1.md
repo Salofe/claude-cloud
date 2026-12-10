@@ -57,3 +57,13 @@ Result: no pairs pushed by h1. candidates_all.json needs regenerating from a fre
 296 of the 300 ids have no proof on main, but every elementary or finite one already has 5-14
 open rival proof PRs (e.g. mo-119611 13, mo-332885 14, mo-400612 12, mo-330509 12, mo-36738 8,
 mo-208147 8, mo-333764 10). The rest are research-level. Nothing staged; main session told.
+
+## 10 Dec ~02:00 UTC: MO slice redone with flagged list + desk rule
+- idx 0..299: 255 unflagged; elementary ones are flagged or proof_pending (mo-38044, mo-28358)
+  or reported solved elsewhere (mo-409340). Leases taken and released after witness searches:
+  mo-375295 (no c <= 4e5 with four couples satisfying both product relations),
+  mo-368284 (no odd n <= 2e7), mo-269278 skipped (othersWorking=1).
+- idx 1199..1050: 135 unflagged, no proof on main; all research-level (open Diophantine
+  equations, Latin cubes, monster group...). mo-514297 (x^4+3y^4=z^4+t^4) is open, searched
+  to 1e7 by others; lease released.
+No proofs staged.
