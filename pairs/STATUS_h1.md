@@ -101,3 +101,12 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-198692: Borel equivalence relation strictly between E1 and the Louveau jump of E0 (research).
 - mo-215068: closure of the convex hull of iterated incenters is a tetrahedron (needs limit analysis of
   incenter iterations in R^3; not a short proof).
+
+## Erdős variants (02:30 UTC), none provable; no leases taken
+- Erdos49.primes_maximal: open. Longest phi-strictly-increasing subset equals pi(N) for every N <= 2e5
+  (patience-sorting check), so no small disproof; a proof needs more than Tao's asymptotic result.
+- Erdos270.monotone: open (Crmaric-Kovac: possible values have measure zero; irrationality unknown).
+- Erdos542.one_add_little_o: open (Chen only gives the constant 1/3+1/4+1/5+1/7+1/11 for n > 172509).
+- Erdos542.only_two: open. Exhaustive branch-and-bound finds no third set with sum > 1 for n <= 60
+  (larger n running); a proof for all n is research (Chen's bound exceeds 1).
+- Erdos59.big_o: open (the Morris-Saxton conjecture).
