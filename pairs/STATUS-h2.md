@@ -1,3 +1,4 @@
+CHOSEN IDS (03:15 UTC): selecting from a desk scan of the 675 free arxiv-* statements on main; ids are added here before any work starts
 # Helper h2 status (slice 748..1207 of lefttosolve/push/candidates_all.json)
 
 Checked 10 Dec 00:40 UTC.
