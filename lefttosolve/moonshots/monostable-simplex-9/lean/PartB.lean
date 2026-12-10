@@ -41,15 +41,127 @@ def ms9B_upto (P : ℕ → Bool) : ℕ → Bool
   | 0 => P 0
   | m + 1 => ms9B_upto P m && P (m + 1)
 
-def ms9B_chk (n : ℕ) : Bool :=
-  (gen n).all (fun p =>
+def ms9B_chkL (n : ℕ) (l : List (List ℕ)) : Bool :=
+  l.all (fun p =>
     ms9B_upto (fun k => decide (k = 0) || decide (parentOf p k < k)) n &&
     ms9B_upto (fun q =>
       ms9B_isPat (ms9B_ins p q) && decide ((ms9B_ins p q).length = n + 1) &&
       ms9B_upto (fun k => decide (k = 0) ||
         decide (parentOf (ms9B_ins p q) k = ms9B_F p q k)) (n + 1)) n)
 
-theorem ms9B_chk_all : ms9B_upto ms9B_chk 8 = true := by decide +kernel
+theorem ms9B_step {n : ℕ} {l : List (List ℕ)} (a c : ℕ)
+    (h1 : ms9B_chkL n ((l.drop a).take c) = true) (h2 : ms9B_chkL n (l.drop (a + c)) = true) :
+    ms9B_chkL n (l.drop a) = true := by
+  rw [← List.take_append_drop c (l.drop a)]
+  unfold ms9B_chkL at *
+  rw [List.all_append, Bool.and_eq_true]
+  refine ⟨h1, ?_⟩
+  rwa [List.drop_drop]
+
+theorem ms9B_c0 : ms9B_chkL 0 (gen 0) = true := by decide +kernel
+
+theorem ms9B_c1 : ms9B_chkL 1 (gen 1) = true := by decide +kernel
+
+theorem ms9B_c2 : ms9B_chkL 2 (gen 2) = true := by decide +kernel
+
+theorem ms9B_c3 : ms9B_chkL 3 (gen 3) = true := by decide +kernel
+
+theorem ms9B_c4 : ms9B_chkL 4 (gen 4) = true := by decide +kernel
+
+theorem ms9B_c5 : ms9B_chkL 5 (gen 5) = true := by decide +kernel
+
+theorem ms9B_c6 : ms9B_chkL 6 (gen 6) = true := by decide +kernel
+
+theorem ms9B_c7_0 : ms9B_chkL 7 (((gen 7).drop 0).take 150) = true := by
+  decide +kernel
+
+theorem ms9B_c7_150 : ms9B_chkL 7 (((gen 7).drop 150).take 150) = true := by
+  decide +kernel
+
+theorem ms9B_c7_300 : ms9B_chkL 7 (((gen 7).drop 300).take 150) = true := by
+  decide +kernel
+
+theorem ms9B_c7_450 : ms9B_chkL 7 ((gen 7).drop 450) = true := by decide +kernel
+
+theorem ms9B_c7_from300 : ms9B_chkL 7 ((gen 7).drop 300) = true :=
+  ms9B_step 300 150 ms9B_c7_300 ms9B_c7_450
+
+theorem ms9B_c7_from150 : ms9B_chkL 7 ((gen 7).drop 150) = true :=
+  ms9B_step 150 150 ms9B_c7_150 ms9B_c7_from300
+
+theorem ms9B_c7_from0 : ms9B_chkL 7 ((gen 7).drop 0) = true :=
+  ms9B_step 0 150 ms9B_c7_0 ms9B_c7_from150
+
+theorem ms9B_c7 : ms9B_chkL 7 (gen 7) = true := by
+  have h := ms9B_c7_from0
+  rwa [List.drop_zero] at h
+
+theorem ms9B_c8_0 : ms9B_chkL 8 (((gen 8).drop 0).take 200) = true := by
+  decide +kernel
+
+theorem ms9B_c8_200 : ms9B_chkL 8 (((gen 8).drop 200).take 200) = true := by
+  decide +kernel
+
+theorem ms9B_c8_400 : ms9B_chkL 8 (((gen 8).drop 400).take 200) = true := by
+  decide +kernel
+
+theorem ms9B_c8_600 : ms9B_chkL 8 (((gen 8).drop 600).take 200) = true := by
+  decide +kernel
+
+theorem ms9B_c8_800 : ms9B_chkL 8 (((gen 8).drop 800).take 200) = true := by
+  decide +kernel
+
+theorem ms9B_c8_1000 : ms9B_chkL 8 (((gen 8).drop 1000).take 200) = true := by
+  decide +kernel
+
+theorem ms9B_c8_1200 : ms9B_chkL 8 (((gen 8).drop 1200).take 200) = true := by
+  decide +kernel
+
+theorem ms9B_c8_1400 : ms9B_chkL 8 (((gen 8).drop 1400).take 200) = true := by
+  decide +kernel
+
+theorem ms9B_c8_1600 : ms9B_chkL 8 ((gen 8).drop 1600) = true := by decide +kernel
+
+theorem ms9B_c8_from1400 : ms9B_chkL 8 ((gen 8).drop 1400) = true :=
+  ms9B_step 1400 200 ms9B_c8_1400 ms9B_c8_1600
+
+theorem ms9B_c8_from1200 : ms9B_chkL 8 ((gen 8).drop 1200) = true :=
+  ms9B_step 1200 200 ms9B_c8_1200 ms9B_c8_from1400
+
+theorem ms9B_c8_from1000 : ms9B_chkL 8 ((gen 8).drop 1000) = true :=
+  ms9B_step 1000 200 ms9B_c8_1000 ms9B_c8_from1200
+
+theorem ms9B_c8_from800 : ms9B_chkL 8 ((gen 8).drop 800) = true :=
+  ms9B_step 800 200 ms9B_c8_800 ms9B_c8_from1000
+
+theorem ms9B_c8_from600 : ms9B_chkL 8 ((gen 8).drop 600) = true :=
+  ms9B_step 600 200 ms9B_c8_600 ms9B_c8_from800
+
+theorem ms9B_c8_from400 : ms9B_chkL 8 ((gen 8).drop 400) = true :=
+  ms9B_step 400 200 ms9B_c8_400 ms9B_c8_from600
+
+theorem ms9B_c8_from200 : ms9B_chkL 8 ((gen 8).drop 200) = true :=
+  ms9B_step 200 200 ms9B_c8_200 ms9B_c8_from400
+
+theorem ms9B_c8_from0 : ms9B_chkL 8 ((gen 8).drop 0) = true :=
+  ms9B_step 0 200 ms9B_c8_0 ms9B_c8_from200
+
+theorem ms9B_c8 : ms9B_chkL 8 (gen 8) = true := by
+  have h := ms9B_c8_from0
+  rwa [List.drop_zero] at h
+
+theorem ms9B_chk_lev : ∀ n ≤ 8, ms9B_chkL n (gen n) = true := by
+  intro n hn
+  interval_cases n
+  · exact ms9B_c0
+  · exact ms9B_c1
+  · exact ms9B_c2
+  · exact ms9B_c3
+  · exact ms9B_c4
+  · exact ms9B_c5
+  · exact ms9B_c6
+  · exact ms9B_c7
+  · exact ms9B_c8
 
 theorem ms9B_upto_spec {P : ℕ → Bool} {m : ℕ} (h : ms9B_upto P m = true) :
     ∀ k ≤ m, P k = true := by
@@ -89,8 +201,8 @@ theorem ms9B_facts {n : ℕ} (hn : n ≤ 8) {p : List ℕ} (hp : p ∈ gen n) :
     (∀ k, 1 ≤ k → k ≤ n → parentOf p k < k) ∧
     ∀ q ≤ n, ms9B_ins p q ∈ gen (n + 1) ∧
       ∀ k, 1 ≤ k → k ≤ n + 1 → parentOf (ms9B_ins p q) k = ms9B_F p q k := by
-  have h1 := ms9B_upto_spec ms9B_chk_all n hn
-  simp only [ms9B_chk, List.all_eq_true] at h1
+  have h1 := ms9B_chk_lev n hn
+  simp only [ms9B_chkL, List.all_eq_true] at h1
   have h2 := h1 p hp
   simp only [Bool.and_eq_true] at h2
   obtain ⟨hA, hB⟩ := h2
@@ -164,7 +276,8 @@ theorem ms9B_build (G : ℕ → ℕ) : ∀ n, n ≤ 9 → (∀ x, 1 ≤ x → x 
       · subst hx
         rw [if_pos rfl, if_neg (by omega), if_pos le_rfl, hF _ (by omega) (by omega)]
         simp only [ms9B_F]
-        rw [if_neg (by omega), if_pos rfl]
+        rw [if_neg (by omega)]
+        simp
       · have hxn : x ≤ n := by omega
         have hGx : G x < x := hG x h1 (by omega)
         have hGx' : G x ≠ n + 1 := by omega
@@ -194,7 +307,7 @@ theorem exists_preorder (f : Fin 10 → Fin 10) (r : Fin 10) (ν : Fin 10 → �
   have key : ∀ x : Fin 10, σ x ≠ r → σ.symm (f (σ x)) < x := by
     intro x hx
     by_contra hcon
-    push_neg at hcon
+    push Not at hcon
     have h1 := hmono hcon
     simp only [Function.comp, Equiv.apply_symm_apply] at h1
     have := hf (σ x) hx

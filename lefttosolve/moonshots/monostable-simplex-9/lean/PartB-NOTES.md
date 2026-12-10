@@ -13,3 +13,11 @@ Structure:
 - `exists_preorder`: sorts by -nu, builds, inverts the position map with Equiv.ofBijective.
 
 Status: see bottom.
+
+## Status (10 Dec, ~02:23 UTC): DONE
+- PartB.lean compiles standalone against /root/oma/.oma/formal-conjectures with no errors or warnings:
+  251 s wall (one run), peak anonymous memory ~3.9 GB (under leanrun limit 5000).
+- print-axioms on exists_preorder (scratch_ms9_B_ax3.lean): propext, Classical.choice, Quot.sound.
+- No sorry/native_decide/hash commands/set_option/double quotes. Definitions parentOf, ancAux, anc, gen verbatim
+  from Interface.lean; theorem type unchanged.
+- Fixes vs the earlier draft: split kernel check (above); one rw in ms9B_build replaced by simp; push_neg -> push Not.
