@@ -1721,3 +1721,18 @@ steps). Upstream repo lefttosolve2/open-math-agents (moved from GuillaumeBAUD-co
   blob-less clone. GitHub search caps at 1,000 results: query in 30-min `created:` windows, sleep 2-2.5 s.
 - Every check-in: list new PRs; file stuck accepted results; re-file proofs whose statement merged; confirm queued items
   became PRs; reconcile journals with lefttosolve/README.md (merged/lost/waiting); read and update this file; commit+push.
+
+## 10 Dec 07:15 UTC additions
+- collect.sh enrollment gap (high confidence): helper metas with statement_pr but without statement_on_main:false or a
+  RIVAL kind were never enrolled in stmt_waits.txt, so the watcher would not file them. Fix: enroll whenever
+  statement_pr is set and the statement is not in the main tree listing (10 ids enrolled at 07:00, incl. mo-85821).
+- Disproof review (high): 5+ two-lens review workflows tonight. Cleared 20 (genuine falsity), held 13 as formalization
+  gaps (missing hypotheses such as nondegeneracy or torsor conditions, dropped exponents copied from the MO text,
+  m = 0 or empty-cover degenerate witnesses). A split vote caused by a degenerate witness (mo-408947: indiscrete
+  category, trivial OFS) was fixed by rebuilding on Fin 3 with a reflective OFS; both reviews then said genuine.
+- mo-355250 (high): a free on-main MO statement whose triage score was 3/10 fell to an explicit 4-dim counterexample
+  (Q<x,y>/(x^2,y^2,yx-2xy): local, weakly symmetric, not symmetric). Build took 8 min; filed #245436 after reviews.
+- MO answered pool (medium): of 2,585 unflagged unproved mo statements on main, 476 MO questions have answers (1
+  accepted). Desk: 263 free, 152 proof_pending, 46 reported_solved_elsewhere. The top-16 by answer score were all
+  famous open problems (answers are surveys): rank by refutation keywords instead (21 ids), not by score.
+- Fork Action latency (medium): mo-392985 dispatched ~07:04:21 but the Action opened #245441 at 07:06:06, 106 s later.

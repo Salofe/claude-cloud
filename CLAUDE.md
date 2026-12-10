@@ -24,9 +24,10 @@ none". Durable: `lefttosolve/` README.md (PR table), proofs `*.lean`, STRATEGY.m
   yet hard leftovers can win (mo-510784). /api/problems/<id>: taken = solution non-null or formalizedHere.
 - Push kit (scratchpad push/, durable copy prize_kit/push/): mon_collect.sh (Monitor: helper branches -> stage/);
   file_fast.sh <id> (proof-only: gates raw/site/title/desk during the fork push, dispatch only after all pass, ~8 s;
-  retries dispatches and failed Action runs, e.g. GitHub 502); stmt_watch4.sh (Monitor: ls-remote main every 1.5 s,
-  fires file_fast ~5 s after a merge; search lags 60-70 s); file_batch.sh; held.txt = needs user OK. Never pkill -f a
-  Monitor's pattern. Helpers must push pairs/<id>/proof.lean (disproofs too) to claude/oma-pairs-h<k> in this repo.
+  retries dispatches and failed Action runs, e.g. GitHub 502); stmt_watch5.sh (Monitor: ls-remote main every 1.5 s,
+  fires file_fast ~5 s after a merge; search lags 60-70 s; one instance only: chain successors with an until-pgrep
+  wait); mon_autofile.sh; held.txt = needs user OK. Never pkill -f a Monitor's pattern. The fork Action itself can
+  queue 1-2 min (mo-392985 lost that way). Helpers must push pairs/<id>/proof.lean (disproofs too) to claude/oma-pairs-h<k> in this repo.
 - LIVE POOL: rival statement-only PRs, mainly OLD ones (29 Nov-8 Dec; push/batchfiles2.sh lists those in [batch] PRs)
   that maintainers merge in sweeps by PR number (10 Dec: 272 in 75 min): prebuild the lowest numbers above the sweep
   (fresh ones are prebuilt). Skip PRs in /api/pending?handle=<author>&view=open-rejections (185 of 197 old ones dead)
@@ -39,6 +40,10 @@ none". Durable: `lefttosolve/` README.md (PR table), proofs `*.lean`, STRATEGY.m
 - Claim check before ANY research target (3 Fable targets were taken): title-search PRs for the id AND grep upstream
   main for the CLAIM (def H lines, proofs/ names); an API saying unsolved or `results: []` is not evidence. Variants of
   solved MAIN problems (teorth) are usually open even with a free lease: grep FC for `@[category research open]`.
+- Disproofs: file only after two skeptical reviews (INTENT + MATHEMATICIAN lens) both say genuine (push/apply_reviews.py
+  -> REVIEWED-OK in meta; file_fast refuses disproofs without it). 10 Dec: 20 cleared, 13 held as gaps; a degenerate
+  witness draws a gap vote: rebuild with a non-degenerate one (mo-408947). Free on-main MO statements can still fall to
+  a small explicit counterexample (mo-355250, 4-dim algebra, ~8 min build) even when triage rates them 3/10.
 - Physics (/api/physics, 68): ~411 open PRs, none merged (10 Dec), points unconfirmed; title-search the id first.
 
 ## Scoring and merger facts
