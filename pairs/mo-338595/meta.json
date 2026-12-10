@@ -1,0 +1,9 @@
+{
+ "id": "mo-338595",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "169344",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Fix paths c y : o -> y; parametrise each fibre by g -> move (c y) (act p g); e y = phi_Q o phi_P^-1. Base point, equivariance and transport compatibility reduce to the loop c x >> a >> inv (c y) via the holonomy hypothesis; uniqueness by transporting from o. check.sh accepted against the #169344 statement."
+}
