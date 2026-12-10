@@ -57,6 +57,10 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   desk miss them (mo-358571, 10 Dec: desk leased it, rival batch proof merged 05:57 while ours was 30 s from filing).
 - Hard leftovers of today's merges are winnable: mo-510784 (Penrose-inverse bound) sat unproved 1h45 after its statement
   merged; own proof filed #245104 (10 Dec). Triage "merged today, no proof on main" (405 ids at 06:30) with workflows.
+- Desk-gate a fresh pool BEFORE triage: of 388 statements merged today and unproved on main, 281 were proof_pending
+  and 30 reported_solved_elsewhere; only 75 free, all research-level (10 Dec 06:45). Easy fresh ones go to prebuilt rivals in <10 s.
+- Old statement PRs merge in maintainer sweeps by PR number (10 Dec 05:30-06:45: 272 merged, 132 in #145k-150k): prebuild
+  the lowest-numbered statement-only PRs above the sweep first. file_fast now pushes the fork branch during its gates (+5 s).
 - Blob-less/shallow clones: `git log -- path` dates at a shallow boundary are fake (check the shallow file); `git show
   --stat` fetches blobs and hangs. Use search merged_at for merge times.
 - "Filed early" claims need merged_at of EVERY PR titled with the id (is:pr in:title <id>): statements often land via an
