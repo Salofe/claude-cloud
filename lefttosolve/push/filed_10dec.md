@@ -62,3 +62,5 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 - #245104 mo-510784 (main session, own proof after Fable ran out: Penrose-inverse estimates, sharp constant (1+sqrt n)/2,
   official check accepted in 56 s; xor2k #143362 filed 30 Nov before statement #127313 merged 10 Dec 04:36 = filed early)
 - skipped: oeis-a268913.R1.H1 (proof already on main)
+| #245118 | oeis-a237253.R1.H1 | autofile 06:24 |
+| #245144 | oeis-a236138.R1.H1 | autofile 06:28 |
