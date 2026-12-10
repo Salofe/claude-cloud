@@ -1,0 +1,9 @@
+{
+  "id": "mo-237409",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "161814",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Explicit Rack instance on X x R plus semidirect-product conjugation computations. check.sh accepted against their file; overlap OK; no rival proof PR."
+}
