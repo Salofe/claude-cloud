@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a062518.R1.H1",
+ "lease": "8c680bca-8f25-4c93-902b-040452df4b3b",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 372 s)",
+ "minutes": 35,
+ "notes": "STEP proof: file as proofs/oeis-a062518.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main; no rival proof PR found; desk lease held. Slow-ish file (6 min kernel)."
+}
