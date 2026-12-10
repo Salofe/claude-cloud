@@ -206,3 +206,13 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 ## 04:40 UTC list
 - mo-447083, mo-345963: proofs already on upstream main; skipped (lease released).
 - mo-339758 #161100: PROOF STAGED (accepted, 15 s), pairs/mo-339758. Feasibility was 6.
+- arxiv-2609.38489 #109937: feasibility 1 (IsGreatest 328 for 11 adaptive ternary tests: huge search).
+- arxiv-1910.00109 #111058: feasibility 0 (Ulam sequence in Z[X], paper conjecture with numeric cutoffs).
+- arxiv-2611.29300 #113278, mo-370969 #122023, mo-392503 #147240: no statements/<id>.lean in the PR head.
+- mo-371302 #127719: feasibility 3 (needs existence of a K-subspace of dim n - n/p avoiding all maximal
+  subfields of a finite field extension, plus intermediate fields of each degree; no short route).
+- mo-494933 #146340: feasibility 3 (Computable2 proof for a filter by a decidable hypergraph predicate;
+  Mathlib Primrec plumbing for SpecialCycle is long).
+- mo-142629 #155028: identity is CORRECT (left-right = -4 eta(s-1)); proving needs the alternating
+  Dirichlet series for eta on 0 < Re w <= 1 and absolute-convergence iff; feasibility 3.
+- mo-378894 #158178: feasibility 2 (orthogonal completions, limit of a grid estimate).
