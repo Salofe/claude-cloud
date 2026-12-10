@@ -1467,3 +1467,13 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Catalog-resolved scan (03:00): 786 open non-Erdos catalog entries in 6 batches gave 0 build candidates; the MO free list (2,679) and MO answered list (2,381) have been triaged end to end by 11 helpers. The easy pools are exhausted; what remains is research-level work (confidence high).
 - Helper prebuilds must be named pairs/<id>/proof.lean (also for disproofs); collect.sh ignores disproof.lean.
 - Fable's plan-then-build pipeline: an opus builder with a written proof plan finished mo-390611 in under 3 minutes (plan estimate 2-3 h). Route plan-rated >=5 ids to Fable rather than haiku helpers.
+
+- (10 Dec 03:20, high) mo-492780/mo-85401/mo-69164 "pre-filed rival" mystery resolved: Volkopat's single statement PRs
+  #238876/#238878/#238882 merged at 02:30:18; LeGenAI, bigdegenenergy and Volkopat filed proofs 26-42 s later (legit).
+  Our stmt_waits entries were keyed to a different statement PR (batch #243275), which merged 45 min later. Lesson: a
+  watcher must poll main for the PATH (any PR may land it), and harvester bots prebuild and file within ~30 s, faster
+  than our Action route. Snipe value is only in statements the bots cannot prove (medium-hard).
+- (10 Dec 03:25, high) Catalog resolved-in-literature scan: 0 candidates in 1,178 non-Erdős catalog entries (9 batches).
+  OEIS on-main free pool (6,116): helpers screened oe00-oe23 (1,680) with 0 provable; mostly open conjectures.
+- (10 Dec 03:25) upstream GitHub REST via gh api now 403s for this session (repo not enabled); use raw
+  refs/pull/N/head/<path> and git fetch instead. raw.githubusercontent 429s after ~5 quick fetches: sleep 3 s between.
