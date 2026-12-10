@@ -271,3 +271,15 @@ Rated below 7 (not built): arxiv-2309.16582 (5, t-structure orthogonality not in
 mo-79605 (5), mo-176061 (4), arxiv-1810.01526 (4), arxiv-2108.13566 (4), mo-309644 (4), mo-454973 (3, n=3 part needs all 9! perms),
 mo-387430 (3; part 2 numerically true to n=18), mo-275935 (3), mo-254941 (3), mo-390572 (3), mo-462309 (2, Cech H^2 refinement),
 mo-215750 (2), oeis-a331020 (1, needs explicit pi(n) bounds), oeis-a219963 (1), the rest (analysis/probability/research) 0-2.
+
+## AndrewG179 1 Dec slice (ag_slice_h5.txt even lines 4..40, bottom-up; 07:00-07:15 UTC)
+19 ids, no desk calls, no rival proof PRs found. Staged 13 (all accepted by check.sh against the AG statement files, overlap OK):
+- mo-362481 #165775 DISPROOF 5e00f48 | mo-316932 #166282 d0bc9b9 | mo-247474 #167712 b8b4f63 | mo-260730 #167806 71aa841 (main is a negation; proof)
+- mo-415175 #167979 0d95e9c (negation; proof) | mo-408947 #168023 DISPROOF d496f8f | mo-160646 #168117 DISPROOF 12bece1
+- mo-437816 #168188 d926e70 | mo-365958 #168383 a259ffb | mo-209414 #169091 192ca6f | mo-261512 #169239 DISPROOF 947945f
+- mo-338595 #169344 3701d15 | mo-220498 #169956 e2eb7c0
+Not staged: mo-195664 #165420 (false ONLY via a formalization gap: m = 1 makes the cell a single point, so p = 2 is impossible; the
+docstring does not signal refutation; reported, not staged), mo-182953 #165961 (research), mo-458640 #167905 (PDE uniqueness, research),
+mo-416366 #168440 (5: needs a retract-of-dualizable argument not available in the interface), mo-51343 #169518 (4: asymptotic kernel
+estimate on an unbounded strip), mo-138698 #169687 (3: continuous logic).
+Note: mo-261512 also has a competing STATEMENT PR #181348 (Jingbei-Bai), not a proof.
