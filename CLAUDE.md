@@ -27,6 +27,8 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   non-null or formalizedHere. Leader faddat 116k pts; we were #27 (10,851) on 9 Dec.
 - Push kit (scratchpad push/, durable copy lefttosolve/prize_kit/push/): collect.sh (helper branches -> stage/, prints
   pair ids and S:<id> proof-only ids), file_batch.sh <tag> <ids> (pairs), file_single.sh <ids> (proof-only, title = id).
+- Unproved-on-main is not free (10 Dec): easy statements without a proof are flagged (desk 409 statement_under_review) or have a
+  proof pending (409 proof_pending; verdict queue >8 h). Desk-check an id before any work. Catalog triage: 0 of 547 feasible.
 - Updated checker: oma-check uses upstream's new tools/lint.py with fresh data/{catalog,extra,extra2,extra3}.json; push kit in
   scratchpad push/ (collect.sh, file_batch.sh); helper sessions push pairs to claude/oma-pairs-h<k> in this repo.
 

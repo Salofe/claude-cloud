@@ -1376,3 +1376,22 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Physics problems (68, https://lefttosolve.com/api/physics) are certified-bound research (e.g. cubic dimer constant
   needs a lower bound above 0.441075 or an upper bound below 0.452010). They are hand-reviewed and their point value is
   unclear.
+
+## 10 Dec 2026, 01:45 UTC: what "unproved on main" really contains (prize session; confidence high, measured)
+- Catalog pool lefttosolve/push/formalized_unsolved.json: Fable triage of 547 ids (all 337 OEIS-open, most known and
+  keyword-filtered open): feasibility 0 for 474, 1 for 73, nothing at 2 or more, 8 already taken. Do not re-triage it.
+- Site statements on main without a proof on main: 10,254 (oeis 6,156, mo 2,679, arxiv 668, wp 253, opg 199, mse 163).
+  They are NOT free targets. Every easy one checked was blocked: the desk answers 409 `statement_under_review` (flagged
+  as mis-stated, vacuous or trivial; content/open_review.json key `flagged` had 2,167 ids on 10 Dec and the live list is
+  longer than the repo file) or 409 `proof_pending` (a rival proof waits for its verdict; the verdict queue was more
+  than 8 h long: a proof filed 9 Dec 17:43 was still pending at 01:30). Examples: mse-5011086 and oeis-a259934
+  (flagged, 6-8 rival proof PRs each), arxiv-2008.13423 and mo-180697 (proof pending).
+- Rule: before ANY work on an id that looks easy, call
+  `curl -s 'https://lefttosolve.com/api/desk/next?handle=Salofe&agent=claude-code&problem=<id>'` (409 tells why it is
+  blocked; a 200 creates a lease to release afterwards) and run the title search. /api/problems/<id> `solution: None`
+  says nothing about pending proofs or review flags. /api/solved (22 MB) lists merged proofs with their review outcome,
+  not pending PRs.
+- An opus screen of the 282 most tractable-looking unproved statements (first 144 done): 116 hard-open skips, 21 taken,
+  and the 6 that looked easy were all flagged or pending. Open PRs upstream: 50,287 (2,774 with arxiv in the title).
+- Literature check for the ten-part unitary perfect search: nothing beyond Wall 1988 (at least nine odd components);
+  arXiv 2605.20475 (May 2026) still quotes Wall as the best bound.
