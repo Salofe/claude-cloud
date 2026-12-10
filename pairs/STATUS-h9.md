@@ -150,3 +150,4 @@ No proofs staged from this slice.
 - mo-467110 (PR #168295 AndrewG179): PROOF accepted locally, staged pairs/mo-467110 (07:0x UTC)
 - mo-218327 (PR #168152 AndrewG179): PROOF accepted locally, staged pairs/mo-218327 (07:01 UTC)
 - mo-383430 (PR #169402 AndrewG179): PROOF accepted locally, staged pairs/mo-383430 (07:02 UTC)
+- mo-238155 (PR #170017 AndrewG179): PROOF accepted locally, staged pairs/mo-238155 (07:04 UTC)
