@@ -1,0 +1,4 @@
+{"id": "mo-255029", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "170050",
+ "lease": "none (statement not on main yet)", "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (check.sh 16 s)",
+ "notes": "AndrewG179 statement-only PR #170050 (1 Dec). Endpoint maps come from the kernel/cokernel lifting properties; they are isos by mono/epi cancellation."}
