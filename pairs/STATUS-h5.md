@@ -347,3 +347,4 @@ Nothing staged.
 - mo-76857 (AG #168419): proof accepted, staged. Chebyshev + variance_sum_pi + Popoviciu. Title search rate-limited at staging; recheck before filing
 - mo-270682 (AG #170113): proof accepted, staged. ultrametric sum bound: |b|^n <= M|b|^2n impossible. Title search rate-limited at staging; recheck before filing
 - mo-437816 (AG #168188): proof accepted, staged. Ana has a non-iso arrow; discrete categories are groupoids; equivalences reflect isos
+- recheck 07:20: title searches for mo-270682, mo-76857, mo-338595 now done: only the AndrewG179 statement PR each (no rivals)
