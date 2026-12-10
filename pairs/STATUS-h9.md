@@ -66,3 +66,10 @@ Triaged all 200 by title/tags; read question+answers for the only elementary-loo
 - mo-223289 (distance density): empirical answer.
 The rest are algebraic geometry / topology / PDE / category theory without a complete elementary
 proof. No pairs from this slice.
+
+## Task 3 (from main, 04:10): fresh merged statements
+- arxiv-2603.08378: research (σ-Brjuno minimizer switch conjecture); feasibility 0; no quirk (rationals/0 give ⊤).
+- oeis-a370305: research (infinitude + density 1/2 of floor/ceil prime midpoints near e^k); feasibility 0.
+- mo-283476: research (Burns-Knieper; only answer is a heuristic + partial literature); feasibility 0.
+- mo-292652: research (asker's conjecture, 0 answers on MO); feasibility 1 (needs a coarser Hausdorff
+  semitopological group topology on every countable Boolean semitop group; no known construction).
