@@ -30,3 +30,8 @@
 - arxiv-2611.31067: holds at L=2 trivially; general L open.
 - All others: open conjectures / deep theorems (2401.00270, 2402.17255, 2404.04085, 2406.19715, 2407.20217, 2409.16778, 2501.02639, 2502.10147, 2503.20550, 2504.12293, 2505.13639, 2507.05243, 2509.02841, 2510.00020, 2511.05603, 2601.10584, 2603.00007, 2604.00822, 2605.04792, 2607.26687, 2608.17378, 2609.06822, 2609.17879, 2609.36377, 2610.22875, 2610.37334, 2611.04690, 2611.17706).
 - No formalization-gap falsities or trivially-true-as-formalized ids found.
+
+## OEIS batch oe07 (70 ids)
+- Desk: 64 free, 1 othersWorking (a108069), 1 proof_pending, 1 already_solved, 3 reported_solved_elsewhere.
+- No id provable as written within ~2 h: all are open conjectures over infinite ranges (digit-of-3^k / 2^k families a131613-a131629, a102483, a117971, a120275; greedy-sequence permutation claims a109890, a110434, a110772, a118201, a118202, a119018, a121861, a123483, a128280, a131389, a131393, a131394; Goldbach/semiprime/twin-prime type a100593, a107926, a116997, a126193; finiteness claims a114887, a114888, a116086, a117896, a121716, a124648; deep results a110312, a120221, a121510, a124003, a127081, a128378-a128380, a105887, a122535, a109089, a111181).
+- No formalization-gap falsities spotted. Note: a100593 uses sSup of {m | ways m = 0}; if that set were infinite sSup = 0, so the statement is equivalent to the open claim that every m > 33 is a sum of two semiprimes.
