@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-2604.06981",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "146492",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Inversion x -> x/|x|^2 on the exterior: continuous (|x| >= eps > 0), decays like 1/|x| (bounded part of the exterior is compact), injective (equal images force equal norms), and some coordinate is nonzero. n = 0 is vacuous. check.sh accepted against the #146492 statement."
+}
