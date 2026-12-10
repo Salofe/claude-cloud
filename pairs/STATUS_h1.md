@@ -84,3 +84,9 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-50922#157315: PROOF STAGED (accepted, 21 s check), pairs/mo-50922.
 - mo-328417#225585: skipped, rival proof in [batch] PR #186120 (contains proofs/mo-328417.lean).
 - mo-249137#149669: PROOF STAGED (accepted, 15 s check), pairs/mo-249137.
+- mo-499646#149679: skipped (finitely additive charges, CLT with Gaussian CDF integrals; heavy analysis).
+- mo-390160#225914: skipped (Robba ring over Witt vectors; research).
+- mo-390611#225914: skipped (functors CommRingCat to Type, smallness of global sections; research).
+- mo-288563#181666: skipped (Gaussian half-space optimality in W2; open).
+- mo-402126#181666: skipped (guardian reunion speed; research).
+- oeis-a222066#181666: skipped (densest 5-dim sphere packing; open).
