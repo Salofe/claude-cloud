@@ -208,3 +208,17 @@ No proofs produced; no leases held.
   P-recursive recurrences of order 16-28 (a271670-a271674, very large certificates), and
   open "finite list" statements. Nothing provable in 2 h.
 - No formalization-gap or trivially-true entries noticed in these three batches.
+
+## Deep-formalization arXiv list (9 ids), 04:40 UTC
+- arxiv-2203.12077 (weight enumerators on AG(4,2), finite identity, feasible): desk proof_pending
+  (rival #241821, also #241857). Skip.
+- arxiv-2307.00440 (frieze / sqrt 2 recurrence lemma, feasible by induction with Ptolemy):
+  desk proof_pending (rival #239561, also #97715). Skip.
+- arxiv-2107.09272 (dynamical realization of countable left-ordered groups, about 3 h):
+  desk proof_pending (rival #241819). Skip.
+- arxiv-2303.07691: proof already on main.
+- arxiv-2111.10976 (rational planes in hypersurfaces over C1 fields), arxiv-2112.01385 (uniform
+  Turan density of tight cycles), arxiv-2302.12224 (arboreal gas / percolation, d >= 5),
+  arxiv-2306.17377 (water waves), arxiv-2307.10325 (Wasserstein asymptotics of Brownian
+  motion): deep research proofs, far over 3 h in Lean/Mathlib. Not gated, to save leases.
+No proofs; no leases held.
