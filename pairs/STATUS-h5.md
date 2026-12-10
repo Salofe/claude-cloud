@@ -139,3 +139,19 @@ All 21 reductions skipped: each open step is the open core of its problem, not a
 - PartitionParity...R2.H1 (prime pairs for all t >= 25), Green93...R1.H2 (asymptotic over M <= 33), Erdos559...R1.H2
   (random graph construction): research-level.
 No leases held; nothing staged.
+
+## Counterexample hunt, oe31-oe40 (10 Dec ~04:40-05:30 UTC)
+Picked three Sun representation conjectures with sparse quartic/cubic terms, whose exceptional
+"a(n) = 1" lists end at a small n. Exact counts were computed by FFT convolution of indicator
+arrays (script pairs/h5_fft_hunt.py, nice 15, about 1 core). Each run reproduces the entry's listed
+exceptions exactly.
+- oeis-a270488 (x^2 + y(y+1) + z(z^2+1)), n < 1e6: a(n) <= 1 only at the listed 15 values;
+  min a(n) on [5e5, 1e6) = 13. Margin grows. No hit.
+- oeis-a270516 (x^3(x+1) + y(y+1)/2 + z(3z+2)), n < 2^26 = 6.7e7: a(n) <= 1 for n > 1428 only at the
+  listed 12 values; min a(n) on [N/2, N) = 5 at N = 1e6 and 20 at N = 6.7e7. No hit.
+- oeis-a260418 (12n+5 = 4x^4 + 4y^2 + z^2), 12n+5 < 2^26 (n < 5.6e6): a(n) <= 1 only at the listed
+  10 values; min on the top half = 3 at N = 1e6 and 10 at N = 6.7e7. No hit.
+Margins grow with N in all three, so a counterexample is very unlikely; I stopped the hunt.
+No leases taken, nothing to file. If someone resumes: the same script handles any
+"sparse term + two quadratic forms" count. Thin margins (min stuck at 0-2) were not seen in this batch's
+quartic/cubic Sun conjectures.
