@@ -7,5 +7,5 @@
   "verdict_proof": "accepted (check.sh with the rival statement; DISPROOF OMA.disproof; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: OK",
   "minutes": 10,
   "file_when": "ONLY after statements/mo-203989.lean merges. Single-file PR titled mo-203989. Re-check if the merged statement differs.",
-  "notes": "Genuine counterexample, not a formalization gap: the question asks about all classes A in H_2(X'), and the class C1 (total exceptional class over the cusp, an honest homology class) has A.D' = 1 > 0 and c1[A] = 1, so A.D' > c1[A] fails. The rival's own docstring control lists (A.D', c1[A]) = (1, 1) for C1. The rival stated the affirmative answer, which is false."
+  "notes": "Genuine counterexample, not a formalization gap: the question asks about all classes A in H_2(X'), and the class C1 (total exceptional class over the cusp, an honest homology class) has A.D' = 1 > 0 and c1[A] = 1, so A.D' > c1[A] fails. The rival's own docstring control lists (A.D', c1[A]) = (1, 1) for C1. The rival stated the affirmative answer, which is false. WARNING: rival proof PRs already open with title mo-203989: #243057 (evnsnclr) and #243067 (bigdegenenergy), filed before the statement merged. Per the skip rule this id is probably lost unless both fail; file only if both are rejected."
 }
