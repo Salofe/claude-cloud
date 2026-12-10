@@ -1,0 +1,9 @@
+{
+ "id": "mo-316932",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "166282",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Part 1: straight-line homotopy to g = 0. Part 2: f = Re; any holomorphic g with g(strip) = real axis is constant or an open map (open mapping theorem), both impossible. check.sh accepted against the #166282 statement."
+}
