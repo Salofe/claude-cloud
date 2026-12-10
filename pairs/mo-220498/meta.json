@@ -1,0 +1,8 @@
+{
+ "id": "mo-220498",
+ "statement_pr": 169956,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "FTC on the Steklov average + integrated equation + CLM/integral commute"
+}
