@@ -257,3 +257,17 @@ All skipped, nothing staged. Feasibility 0-1 each:
 - mo-111088 (#227427): differentiability of the space-time Brownian exit functional at the center. True via interior regularity of the backward heat equation (n=0 trivially), but no Mathlib support, feas 1.
 - arxiv-2610.27967 (#220996): biradial Fourier restriction estimates iff region. Harmonic analysis research, feas 0.
 No rival proof PRs found for these ids.
+
+## Window 2026-11-30 00:00-12:00 UTC prebuilds (06:30-07:00 UTC)
+Listing: 3,204 open PRs in 24 half-hour windows (some windows hit the search rate limit, so the list is partial); 1,812 single-id titles
+by other authors not in exclude_ids.txt (1,706 ids). Statement-only (adds statements/ID.lean, no proofs/ID.lean, not on main, not flagged,
+no proof PR in the window): 52 candidates. Rated 7+: 11. All 11 staged, each accepted by check.sh against the rival's exact file, overlap OK:
+- arxiv-1912.05363 (#149418) eb26244 | arxiv-2302.10044 (#149649) c361f38 | arxiv-2407.09881 (#150508) 7d4b928
+- arxiv-2006.03013 (#149047) 12cbd1b | arxiv-1902.06560 (#150737) 58a306f | mo-218258 (#151150) cf4c730
+- mo-381633 (#150781) b545c8c | mo-469142 (#151375) a8ebd29 | mo-368287 (#150733) c8a1af9
+- mo-208746 (#151939) a800b80 | arxiv-2609.12311 (#150146) b72c7ef
+Skipped, rival proof PRs (HomelessNoodles): arxiv-1804.01480, 2306.07039, 2512.02570, 2609.17321, 2103.10117.
+Rated below 7 (not built): arxiv-2309.16582 (5, t-structure orthogonality not in Mathlib), mo-501512 (5), mo-129069 (5), mo-173139 (5),
+mo-79605 (5), mo-176061 (4), arxiv-1810.01526 (4), arxiv-2108.13566 (4), mo-309644 (4), mo-454973 (3, n=3 part needs all 9! perms),
+mo-387430 (3; part 2 numerically true to n=18), mo-275935 (3), mo-254941 (3), mo-390572 (3), mo-462309 (2, Cech H^2 refinement),
+mo-215750 (2), oeis-a331020 (1, needs explicit pi(n) bounds), oeis-a219963 (1), the rest (analysis/probability/research) 0-2.
