@@ -1,0 +1,10 @@
+{
+  "id": "arxiv-1810.03178",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "243919",
+  "lease": "none (statement not on main yet)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement from #243919; theorem OMA.solution; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: OK",
+  "early_rivals": ["#243930 bigdegenenergy 2026-12-10T03:45Z", "#114932 ceejcake 2026-11-29T19:40Z"],
+  "file_when": "ONLY after statements/arxiv-1810.03178.lean merges. Single-file PR titled arxiv-1810.03178. Re-check if the merged statement differs.",
+  "notes": "Counting proof: sorting preserves value-property counts; order statistics are monotone; agreements of the sorted tuples are bounded value by value by agreements of the originals; the trimmed mean follows."
+}

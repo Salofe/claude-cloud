@@ -66,3 +66,4 @@ Triage of every open step: in each reduction at least one step is the open conje
 No leases held.
 - arxiv-1805.09126 (#243919): STAGED proof, accepted. Early rivals #243923, #114374.
 - mo-339085 (#243919): STAGED proof, accepted. Early rivals #243932, #116223.
+- arxiv-1810.03178 (#243919): STAGED proof, accepted. Early rivals #243930, #114932. Not attempted: arxiv-1806.10184 (Hausdorff dimension of the mean-median limit graph, research), mo-368289 (operator restriction with C/K density, research).
