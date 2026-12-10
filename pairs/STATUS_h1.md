@@ -175,3 +175,17 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
     Thue-type bounds (a245621, a198443), GRH-type (Erdos770), infinite tails (a336585, a393029,
     a354499, a373634, a360929, a357741, mse-1426354), digit statements on 3^k (a238939),
     LebesgueNagell, Erdos159/1052/128, Constant14 (ZFC independence), mo-200568 (analysis).
+
+## Early-rival pool (04:05 UTC list, 27 ids): nothing staged
+- Statement fails upstream lint ("not a problem waiting for a statement"), so it can never merge:
+  mo-136671 (#236235), mo-139401 (#236265), mo-162695 (#236234), mo-137395 (#236299). The first three
+  are elementary (2x2 PD/copositive facts, k-partite degree sums); a proof for mo-136671 was written
+  and is kept locally only, not staged.
+- mo-191539 (#147265): PR head has no statements/mo-191539.lean.
+- Already triaged as research earlier: mo-504074, mo-499646, mo-390160, mo-288563, mo-402126, oeis-a222066.
+- Lint OK but research-level: mo-346534 (operator square roots/kernels), mo-500747 (functor of points
+  on smooth varieties), mo-477241 (Brownian filtering), mo-316562 (metrics on [0,1]), mo-308218
+  (cardinal of group classes), mo-90076 (H_2 of free nilpotent p-groups), mo-138111, mo-273196,
+  mo-223687 (Schubert expansions), mo-365464, oeis-a176898 (Sun-type congruence mod p).
+- On main already: mo-245644 (Godel class comprehension; large), mo-415664, mo-13538, oeis-a145819,
+  mo-381751: research-level.
