@@ -1,0 +1,10 @@
+{
+ "id": "mo-261512",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "169239",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict_proof": "accepted (OMA.disproof)",
+ "notes": "DISPROOF of the dimension-one instance the docstring sets up: with a = 1, b = 4 the a.e. equation forces g = 2 on E and 1/2 off E, so the integral of g over the unit cell is 1/2 + (3/2)(1/2) = 5/4, not 1 (the 1D effective coefficient is the harmonic mean, not sqrt(ab)). Genuine, not an edge case."
+}
