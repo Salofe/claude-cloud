@@ -13,3 +13,18 @@ Checked 10 Dec 00:40 UTC.
     disproof PRs already (#157068, #229186). Ours compiled too but was not kept (duplicate).
 * Lesson: /api/problems listing fields solved/pending are stale; use /api/solved plus a title search of
   open PRs before any work.
+
+## Update 01:55 UTC (h2 stops here)
+
+* No pair produced: nothing in the slice is open, and no uncontested, provable OEIS target was found elsewhere.
+* Of 18435 OEIS problems, 152 have no merged statement. `h2_unstated_open_prs.json` lists, for each of them, the
+  PRs whose title contains the id (number, state, title, author, created). Most have a pending statement PR
+  from another account (possible snipe pool once those statements merge), and several already have proofs
+  filed against those pending statements (e.g. oeis-a131649: statement #110247, proof #111193).
+* A rival-PR title search over 265 of the stated-but-unsolved ids: 264 already have proof PRs.
+* Ideas checked and dropped (with reason):
+  - oeis-a394752 (octal game .404, last P-position 286): Grundy values keep growing (max 210 by n = 6000),
+    so it is not periodic and the Guy-Smith periodicity theorem cannot give a finite proof.
+  - oeis-a073117 (b(n+1) = b(n) + b(n) mod (n+a) eventually arithmetic): true on a in 0..59, b1 in -200..399,
+    but transients run up to about 300k steps (a = 24, b1 = -197, slope 73191): open dynamics, no finite proof.
+  - oeis-a103990 pending statement #102323: a nested rational recursion; heavy and unmerged.
