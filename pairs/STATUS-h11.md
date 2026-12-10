@@ -143,7 +143,7 @@ representation conjectures whose counts grow (no thin margin), so they were not 
   Released.
 - arxiv-2302.05784 (cyclic subgroup graph: even order, Z_n minimal): edgeCount(G) = sum over cyclic subgroups of
   omega(|C|) = sum_g omega(ord g)/phi(ord g). GAP SmallGroups: every non-nilpotent group of even order <= 300 (orders
-  with <= 300 groups) satisfies it. Extension to 600 plus orders 192 and 288 is running.
+  with <= 300 groups) satisfies it. Extended to even orders 302..600 (<= 300 groups; 512 not in the library) and orders 192 and 288 in full: the minimum ratio E(G)/E(Z_n) is exactly 1 (ties: S3, SmallGroup(192,1) = C3 x| C64). Families C_q x| C_{2^a t} (x C_m) for q <= 13, a <= 9 never go below 1. Tight but holds.
 - mo-120814, mo-468145: not finitely testable in a fileable way (a Polyhedral proof in Lean; existence of a polynomial).
 - arxiv-1908.03801 (equal word measures imply Aut-equivalent; Amit-Vishne / Shalev type): open, no finite witness.
 - arxiv-2503.11734 (DFA for records of quadratic-irrational walks): not testable.
