@@ -1,0 +1,1 @@
+{"id": "mo-296700", "lease": "8bd86b81-a27d-4b4f-bc7c-74c823e75d14", "statement_on_main": true, "verdict_proof": "accepted (check.sh 16 s, axioms propext/Classical.choice/Quot.sound)", "minutes": 15, "notes": "READY TO FILE NOW as a single proof PR titled mo-296700. Desk gave a lease with othersWorking 0 at 02:15 UTC; only old rival PRs (#114458, 29 Nov) exist. Overlap OK."}
