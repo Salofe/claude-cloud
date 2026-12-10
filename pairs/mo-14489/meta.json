@@ -1,0 +1,1 @@
+{"id":"mo-14489","kind":"open","statement_pr":168463,"lease":"none (statement not on main yet)","statement_on_main":false,"polarity":"proof","verdict_proof":"accepted (local check.sh, axioms propext/Classical.choice/Quot.sound)","notes":"y^N in (x,y)^m for N>=m; jet equality = equality mod (x,y)^m, passes to I . top via sup_smul."}
