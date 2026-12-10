@@ -3,8 +3,10 @@
  "kind": "onmain",
  "statement_on_main": true,
  "polarity": "disproof",
- "lease": "50315026-08ff-40e6-b7a4-e51e11a44df2",
+ "lease": "37dac5b7-bcf0-4834-83f3-973d9a7c21c2",
  "points_hint": 48,
  "check": "official lint ok (polarity disproof) + check.sh accepted (kernel accepted; axioms within propext, Classical.choice, Quot.sound), 24 s; overlap_check OK (0 of 554 lines); statement byte-identical to upstream main at 05:1x UTC; re-verified by the prize session",
- "notes": "GENUINE counterexample, not a formalization gap: n = 4, w = a b a b c d b a d c d c has no list of involutions with product w that are pairwise non-conjugate in the subgroup they generate. Negative answer to MathOverflow 440876. Two skeptical reviews running (math + Lean audit)."
+ "notes": "GENUINE counterexample, not a formalization gap: n = 4, w = a b a b c d b a d c d c has no list of involutions with product w that are pairwise non-conjugate in the subgroup they generate. Negative answer to MathOverflow 440876. Two skeptical reviews running (math + Lean audit).",
+ "lease_note": "taken 05:04 UTC by the prize session (othersWorking 0); the earlier lease 50315026-08ff-40e6-b7a4-e51e11a44df2 was also ours",
+ "claim_check": "05:04:51 UTC: no proof PR for the id after the statement merge (03:42 UTC, #114928); proofs/mo-440876.lean not on main; desk gave a lease"
 }
