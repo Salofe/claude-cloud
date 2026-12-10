@@ -136,3 +136,13 @@ Desk: 65 free, 2 proof_pending, 3 solved elsewhere (oe_desk.txt in scratchpad).
   mo-145804 LSeries moebius = 1/zeta), but each has a rival PROOF PR by the same author (#181617, #181517, #182311): skipped.
 - Others (arxiv-2508.09609 Navier-Stokes, arxiv-2001.09137, arxiv-1903.10072, mo-366757 sqrt(p) equidistribution,
   mo-92437 class numbers, mo-178643): research. Staged: 0.
+
+## Task 10 (main 06:40): AndrewG179's 1 Dec statement-only PRs (statements NOT on main): 6 staged of 10
+- STAGED (check.sh accepted, overlap OK, no rival proof PR):
+  mo-333751 (#169337) proof; mo-125266 (#169648) proof; mo-353186 (#168099) proof (statement = 'no dual' negative form);
+  mo-255029 (#170050) proof; mo-308539 (#167965) proof; mo-77153 (#165764) DISPROOF (docstring: false for A = B = Z/4).
+- mo-218026 (#167776): FALSE AS WRITTEN via strictness (formalization gap, not built). GCF asks s ⋙ p = b strictly.
+  Counterexample: E = indiscrete groupoid on {0,1}, D = 1, p : E -> 1, q : D -> E picks 0. p and q ⋙ p are GCF
+  (groupoids over 1), but q is not: lifting alpha : 1 = q(*) needs s with q(s) = 1. Report to the user only.
+- mo-304096 (#168481, 3D Pascal configuration), mo-396536 (#168339, no Meyer constant on Gaussian Lp: needs explicit
+  Lp-norm blow-up family), mo-470507 (#166253, homotopy testing with compact Hausdorff spaces): beyond 20 min each, not built.
