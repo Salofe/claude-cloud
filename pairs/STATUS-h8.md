@@ -128,3 +128,17 @@ reported_solved_elsewhere for arxiv-2606.01764; already_solved for arxiv-2610.01
 - arxiv-2610.42125: the open question in Remark 1.2 (whether the log factor can be dropped in decay rates for fractional Burgers).
   Open PDE problem. Released.
 Nothing built.
+
+## Margin-guided counterexample hunt, OEIS batches oe51-oe60 (main-session message ~03:45 UTC): no hits
+Filtered the 700 statements to the 211 with a finite-witness or exception-list shape, then judged margins:
+- Growing margins (no hunt): Goldbach-type and short-interval prime statements (a307818, a088018, a087952,
+  a208249, a223893, a218007/a218469, a258139-a258168, a275001, a283875, a399669, a360821, a071636, a100570, ...).
+  Representation counts grow like sqrt(n)/log^2 n or faster.
+- Not finite-witness: every '.Finite' / '.Infinite' claim, a090483 (an exception needs non-representability over all p),
+  a250204 (base-6 Sierpinski: a disproof needs a covering set; the open n are known hard cases), and a335653 (the second
+  conjunct alone needs about 1e6 primality witnesses).
+- a397789 (no prime cube q^3 in ((p1+p2)^2/4, (p1^2+p2^2)/2) for consecutive primes p1 < p2): a hit needs
+  q^3 - m^2 < g^2/4 with m the gap midpoint just below q^(3/2). Margin q^3 - floor(q^(3/2))^2 is at least 4
+  (smallest values 4, 13, 19, 28, 35 at q = 5, 17, 7, 37, 11) and grows (Hall). Searched all primes q < 10^6: no hit.
+- a064708/a064709 (no 9 consecutive integers with omega = 2): known searches go far beyond our reach; no new margin data.
+No formalization gaps noticed. No leases taken.
