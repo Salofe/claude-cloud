@@ -217,3 +217,15 @@ mo-74932 (w^4+5x^4+25y^4+125z^4 universality), mo-333509 (Luzin N map with uncou
 - mo-110710 (#227427): H^1_0 weak Laplacian vanishes a.e. where the gradient vanishes; Sobolev theory. Feasibility 1.
 - mo-284408 (#222021 zggf-zggf): rational extremal rotation numbers of words (Calegari-Walker). Feasibility 0.
 No rival proof PRs found for any of the six.
+
+## Window 2026-12-03..12-04 old rival statement-only PRs (main-session message 06:28 UTC): 0 staged
+Counts: 3396 open PRs created in the window; 723 titled with a single id, author allowed, not in exclude_ids.txt;
+8 left after dropping ids whose statement or proof is already on main or that are flagged in content/open_review.json.
+4 statement-only (PR head has statements/<id>.lean, no proof):
+- mo-224081 (#187776 mucoucah): additive-torsion-free finite-rank ring = subring + nilradical up to index; rated 1.
+- oeis-a245713 (#187828 gabriellignelli): rated 7 (planned (b^p)^2 + p coding with orderIsoOfNat), but SKIPPED:
+  batch PR #200370 (PythonProgrammer77) contains proofs/oeis-a245713.lean (a rival proof).
+- mo-419965 (#191591 APRO16202): q-series density positivity and summing to 1; rated 2.
+- mo-226124 (#191837 z7Bri): first player wins 3x3xω ordinal Chomp (inductive Wins); infinite game tree; rated 2.
+The other 4 (mo-264567 #189609, oeis-a084618 #189837, oeis-a378125 #190155, oeis-a389638 #190499) have no fetchable
+pull/<N>/head ref.
