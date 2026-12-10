@@ -1,0 +1,8 @@
+{
+  "id": "mo-181683.R2.H1",
+  "lease": "b7a8aeea-59c0-4fbd-b9b5-5301a636af0b",
+  "statement_on_main": true,
+  "verdict_proof": "accepted (official check.sh, lean 639 s of 1800 s; axioms propext, Classical.choice, Quot.sound)",
+  "minutes": 75,
+  "notes": "STEP proof (not a statement): file as proofs/mo-181683.R2.H1.lean, single-file PR titled mo-181683.R2.H1. Reduction reductions/mo-181683.R2.lean is on main; root mo-181683 and this step had no proof and no pending PR at 04:15 UTC (desk granted a lease, 25 pts). Kernel certificate in 16 chunks (~40 s each); heavy but within the limit. Overlap check OK."
+}
