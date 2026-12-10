@@ -57,3 +57,20 @@ here (gh pulls API 403 for that repo). All six statements are read; none is prov
 - mo-337798 #239280: q-Grassmannian twisted cyclic shift: fixed-point counts, Möbius orbit
   counts, cyclic sieving and a no-bivariate-CSP claim; research-level. SKIP.
 - mo-284408 (rival #222021): Calegari-Walker conjectures 4.4/4.5 (rationality of extremal rotation numbers for all words); open research. SKIP.
+
+## Erdős catalog variants (10 Dec ~03:40 UTC)
+- Erdos358.prime_set: limsup of the number of consecutive-prime-sum representations = top. Open (Erdős conjecture). SKIP.
+- Erdos358.prime_set_density_representation: positive upper density of sums of consecutive primes
+  (indices u,v >= 1, so the sums start from 3). Open: a naive count gives about x loglog x representations up to x,
+  but distinctness is the unknown part. SKIP.
+- Erdos897.parts.i / parts.ii (negations): need Wirsing's construction of an additive f. The filter
+  atTop ⊓ principal{p prime} on ℕ×ℕ forces p and k both to infinity, so a cheap example concentrated on p = 2 fails.
+  For parts.ii, EReal x/0 = 0 does not save an f concentrated on p = 2, for the same reason.
+  Wirsing's construction is a multi-hour formalization. SKIP. (The variants with f(p^k) = f(p) for all k
+  include k = 0, which forces f(p) = f(1) = 0; that branch makes the hypotheses contradictory, but the
+  k*f(p) branch is genuinely open.)
+- Erdos94.regular_ngon: open conjecture (regular n-gon maximizes sum f(u)^2). Reductions R1 and R2 with steps
+  are already on main. SKIP.
+- Erdos147.janzer_conjecture: open in general (only even r and r = 3 cases are known); extremal-number bounds
+  are far beyond Mathlib. SKIP.
+No leases taken.
