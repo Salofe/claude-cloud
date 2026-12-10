@@ -222,3 +222,24 @@ No proofs produced; no leases held.
   arxiv-2306.17377 (water waves), arxiv-2307.10325 (Wasserstein asymptotics of Brownian
   motion): deep research proofs, far over 3 h in Lean/Mathlib. Not gated, to save leases.
 No proofs; no leases held.
+
+## Closable reductions, slice0 lines 21-40 (05:00 UTC): none closable
+- oeis-a217157.R2 (H1, H2): checked whether the tests make the steps vacuous. Python finds 1647
+  five-digit prefixes with prefixTest false and 16859 residues mod 10^6 with sixDigitTest false
+  (606 even). Failing prefix and suffix combine for arbitrarily long n, so the steps are the
+  conjecture's unbounded remainder. Infeasible.
+- Erdos835.erdos_835.R1.H2: needs a coloring of all 16-subsets of Fin 32 (about 6*10^8 sets),
+  far past the kernel budget, and it is the construction itself. Infeasible.
+- oeis-a352991.R1 (H1, H2): Kashihara's problem (no rotation of 1..m concatenated is a perfect
+  power) in the remaining residue classes, i.e. the open conjecture. Infeasible.
+- oeis-a305934.R1 (H1, H2): zero digits of powers of 3 for all large windows; open. Infeasible.
+- oeis-a257534.R2: digit-structure remainder of an open digit problem. Infeasible.
+- Green14.W_3_18.R1, W_3_20.R1, W_3_25_eq.R1.H2: van der Waerden-type bounds, SAT-scale searches
+  over 2-colorings of [311]/[389]/[656], far past the kernel budget.
+- OeisA217785.conjecture_2.R1.H2 (a prime in a polynomial range), Erdos1109.R3.H2 (an
+  asymptotic bound), Arxiv.2501.03234 R2.H2 (an exponential-sum sign for all p), oeis-a145376.R2
+  (a prime in a short interval), oeis-a216496/a084673/a216539/a373646/a373443 (finiteness of
+  exceptional sets), oeis-a259783.R1.H2 (no recurrence of order < 92890, a huge linear-algebra
+  certificate), mo-462360.R1.H2 (real-rootedness for all n, j) and oeis-a253647.R1 (finiteness
+  of digit sets): open or research. Infeasible.
+No steps built; no leases taken.
