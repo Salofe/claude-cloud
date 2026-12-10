@@ -19,6 +19,11 @@ say() { echo "$1 $id $2 (+$(( $(date +%s) - t0 ))s)"; }
 [ -f $S/proof.lean ] || { say SKIP "no proof file"; exit 0; }
 exec 9>$PUSH/.lock_$id; flock -n 9 || { say SKIP "already running"; exit 0; }
 grep -qx "$id" $PUSH/filed.txt && { say SKIP "already filed"; exit 0; }
+grep -qx "$id" $PUSH/held.txt 2>/dev/null && { say SKIP "held: needs the user's OK"; exit 0; }
+# a disproof files only after two skeptical reviews marked REVIEWED-OK in meta.json (genuine falsity, not a formalization gap)
+if grep -q "OMA.disproof" $S/proof.lean && ! grep -q "REVIEWED-OK" $S/meta.json 2>/dev/null; then
+  grep -qx "$id" $PUSH/reviewreq.txt 2>/dev/null || echo "$id" >> $PUSH/reviewreq.txt
+  say SKIP "disproof not reviewed (REVIEWED-OK missing)"; exit 0; fi
 T=$(mktemp -d)
 WC=/tmp/claude-0/-home-user/bd3d433e-a40c-5862-83a1-d99ab03e0074/scratchpad/wclone.git
 raw() { local i c; for i in 1 2 3; do c=$(curl -s -o "${2:-/dev/null}" --max-time 20 -w '%{http_code}' "$RAW/$1?t=$(date +%s%N)"); [ "$c" = 429 ] || break; sleep 2; done
