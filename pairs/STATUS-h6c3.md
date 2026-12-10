@@ -131,3 +131,13 @@ plausible). Searches with small or structural margins, all negative:
   reason: the gcd strips every prime q having some p_i = -1 (mod q), so the remaining factors are > ~p_n.
 - a087318 (n = 55 needs (55^(2^j)+1)/2 prime): composite for j <= 14; the other zeros need square factors.
 No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
+
+## Prebuilds for old rival statement PRs (04:35-05:05 UTC machine clock; no desk leases)
+- arxiv-2309.00799 (#112322): STAGED proof, accepted 15 s against their exact file (algebraic identities with an
+  explicit linear_combination certificate). harryxo also has early proof PR #112481.
+- mo-176867 (#130805): STAGED proof, accepted 19 s. The statement merged on main 04:37 (identical file) and
+  bigdegenenergy filed proof #244205 at 04:38, so we probably lost the race (older #131609, #226477 were filed early).
+- oeis-a399819 (#114777), mo-81219 (#125186): these PRs contain proofs/ only, no statement. Skipped.
+- mo-364660 (#107727): research-level (for every large prime p, a low-weight multiple of a cyclotomic factor mod q).
+  Skipped.
+- arxiv-2009.10774 (#110815): dimension conjecture for real T-value spaces (open). Skipped.
