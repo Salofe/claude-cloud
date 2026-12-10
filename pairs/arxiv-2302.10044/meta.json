@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-2302.10044",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "149649",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Swap the two finite sums and push the scalar through single via map_sum of singleAddHom; check.sh accepted against the #149649 statement. No rival proof PR found."
+}
