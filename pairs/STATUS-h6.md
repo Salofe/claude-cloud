@@ -27,3 +27,14 @@
   content/open_review.json flags leaves ~1,600 MO statements on main with no proof PR at all
   (bigdegenenergy/faddat are sweeping mo-* statements on main right now, ~47 pts each).
 - Flagged statements (desk: statement_under_review) look free but are not: always desk-check first.
+
+## Update ~02:55 UTC 10 Dec (user asked for more agents)
+- Staged: mo-296700 (statement on main, READY TO FILE), mo-55423 (#237698), oeis-a171110 (#226863),
+  oeis-a324249 (#241160); quirk disproofs needing approval: oeis-a147638 (#241191), mo-154533 (#225914).
+- Swept with 21 read-only triage agents: all 1,603 unflagged MO-on-main ids w/o proof, 3,160 OEIS-on-main
+  ids w/o proof, 49 unproved unassigned rival statements from 585 open PRs (7-10 Dec), all 715 easy_tags
+  entries of mo_unformalized_answered.json (question + top answer via the StackExchange API). Yield: only
+  the staged items above; everything else research-level, flagged (desk is authoritative: open_review.json
+  misses many flags), proof_pending, or staged by another helper.
+- Helpers h6c1..h6c3 (branches claude/oma-pairs-h6c1..3): slices exhausted; now watching NEW rival
+  statement PRs (h6c1 single, h6c3 [batch]) and prebuilding proofs; h6c2 witness searches.
