@@ -84,3 +84,24 @@ No pairs produced.
 - mo-362487 (#228955): Borel maps preserving almost disjointness are bitwise on a dense set,
   a research proof. Skip.
 No proofs produced.
+
+## Second snipe batch (14 ids), 02:30 UTC
+- mo-328417 (#225585): tractable (concrete counterexample + one algebraic implication + explicit
+  witness, all checked by hand to be true), BUT rival PR #186120 (joaonevess, 3 Dec, open) carries
+  statements/mo-328417.lean AND proofs/mo-328417.lean, so it is skipped per the rules.
+- mo-390160 (#225914): Robba ring over Witt vectors, p-adic analysis. Research. Skip.
+- mo-390611 (#225914): pro-representability of functors CommRing -> Type, categorical. Research. Skip.
+- mo-288563 (#181666): Gaussian Wasserstein optimality of the half-space. Research. Skip.
+- mo-402126 (#181666): continuous-time guardian reuniting stars, speed bound n-1. Research. Skip.
+- oeis-a222066 (#181666): optimal sphere packing density in R^5 is an open problem. Skip.
+- oeis-a342559 (#181666): needs exact Tammes-type optimal radii for n <= 120, which are open. Skip.
+- oeis-a379732 (#181666): optimal packing of truncated tetrahedra is open. Skip.
+- oeis-a399147 (#181666): crossing counts of nested regular polygons for all n, heavy geometry. Skip.
+- oeis-a399821 (#181666): infinitely many maximal prime clusters (prime k-tuples) is open. Skip.
+- mo-386516 (#225914): complete Boolean algebra embedding with rigidity, research (rival batch
+  #187164 too). Skip.
+- mo-381139 (#225914): covering of a CW complex without CW homotopy type, research (rival batch
+  #186718). Skip.
+- mo-181336 (#225914): spectral gap of iterated zig-zag products, research (rival batch #188094). Skip.
+- mo-178695 (#225914): Hilbert C*-module correspondences, functional analysis. Research. Skip.
+No proofs produced.
