@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-1902.06560",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "150737",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Forward: A = F mu. Backward: F = rho on H and rho(g mu^-1) A off H, multiplicativity by the four coset cases; check.sh accepted against the #150737 statement. No rival proof PR found."
+}
