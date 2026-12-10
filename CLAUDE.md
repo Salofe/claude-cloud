@@ -25,8 +25,17 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
   arxiv 664). Live pool: statements/mo-<n>.lean on main without a proof (2,679 free, kind open d55, ~61 pts, single PR
   titled with the id; kent234535 & co. merge ~200/h). /api/problems/<id> has no solved/pending keys: taken = solution
   non-null or formalizedHere. Leader faddat 116k pts; we were #27 (10,851) on 9 Dec.
-- Push kit (scratchpad push/, durable copy lefttosolve/prize_kit/push/): collect.sh (helper branches -> stage/, prints
-  pair ids and S:<id> proof-only ids), file_batch.sh <tag> <ids> (pairs), file_single.sh <ids> (proof-only, title = id).
+- FLAGGED statements (upstream content/open_review.json "flagged", 2,167 ids; 297/2,679 of our MO pool): proofs are never
+  merged or credited; they carry 5-14 dead rival PRs. Desk with problem=<id> is the authoritative gate: 409
+  statement_under_review (flagged) or proof_pending (live rival) -> skip; a lease -> old open rival PRs are dead, go.
+  Call the desk BEFORE triage (h5 wasted 28 proofs on flagged ids, 10 Dec). Open-PR counts by title mislead.
+- MO unformalized: 15,580 questions, only 5 with accepted answers (rivals took those); unflagged MO statements left are
+  mostly research-level. Expect low yield; the remaining wins are harder problems.
+- Push kit (scratchpad push/, durable copy lefttosolve/prize_kit/push/): mon_collect.sh (Monitor: helper branches ->
+  stage/, READY lines), file_batch.sh <tag> <ids> (pairs), file_single.sh <ids> (proof-only, title = id; desk-gated),
+  stmt_watch.sh (Monitor: files staged proofs the moment a pending statement in stmt_waits.txt merges), held.txt (needs
+  user OK or a rival fix PR). In blob-less clones never `git cat-file -e rev:path` (lazy blob fetch, minutes per call):
+  use `git ls-tree` / raw.githubusercontent.com. Never pkill -f a pattern that appears in a Monitor command.
 - Updated checker: oma-check uses upstream's new tools/lint.py with fresh data/{catalog,extra,extra2,extra3}.json; push kit in
   scratchpad push/ (collect.sh, file_batch.sh); helper sessions push pairs to claude/oma-pairs-h<k> in this repo.
 

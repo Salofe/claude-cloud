@@ -13,8 +13,8 @@ for id in "$@"; do
   S=$PUSH/stage/$id
   [ -f $S/proof.lean ] || { echo "SKIP $id no proof file"; continue; }
   grep -qx "$id" $PUSH/filed.txt && { echo "SKIP $id already filed"; continue; }
-  if git -C $PR cat-file -e refs/mon/head:proofs/$id.lean 2>/dev/null; then echo "SKIP $id proof already on main"; echo "$id" >> $PUSH/lost.txt; continue; fi
-  git -C $PR cat-file -e refs/mon/head:statements/$id.lean 2>/dev/null || git -C $PR cat-file -e refs/mon/head:reductions/${id%.H*}.lean 2>/dev/null || echo "WARN $id target file not found on main (catalog decl?)"
+  if git -C $PR ls-tree --name-only refs/mon/head proofs/$id.lean 2>/dev/null | grep -q .; then echo "SKIP $id proof already on main"; echo "$id" >> $PUSH/lost.txt; continue; fi
+  git -C $PR ls-tree --name-only refs/mon/head statements/$id.lean reductions/${id%.H*}.lean 2>/dev/null | grep -q . || echo "WARN $id target file not found on main (catalog decl?)"
   j=$(curl -s --max-time 20 https://lefttosolve.com/api/problems/$id); sleep 1
   if python3 -c "import json,sys; d=json.loads(sys.argv[1]); sys.exit(0 if (d.get('solution') or d.get('solved')) else 1)" "$j" 2>/dev/null; then echo "SKIP $id solved on site"; echo "$id" >> $PUSH/lost.txt; continue; fi
   # The desk is authoritative: 409 proof_pending = a rival proof awaits its verdict; statement_under_review = flagged.
@@ -30,7 +30,9 @@ for id in "$@"; do
     continue
   fi
   cp $S/proof.lean $OC/proofs/$id.lean
-  git -C $PR show refs/mon/head:statements/$id.lean > $OC/statements/$id.lean 2>/dev/null
+  if git -C $PR ls-tree --name-only refs/mon/head statements/$id.lean | grep -q .; then
+    curl -s --max-time 30 -f -o $OC/statements/$id.lean "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/statements/$id.lean?t=$(date +%s)" || timeout 120 git -C $PR show refs/mon/head:statements/$id.lean > $OC/statements/$id.lean 2>/dev/null
+  fi
   l=$(cd $OC && timeout 120 python3 -I tools/lint.py proofs/$id.lean data/catalog.json | python3 -c "import json,sys; d=json.load(sys.stdin); print('ok' if d.get('ok') else 'BAD '+str(d.get('errors'))[:300])")
   [ "$l" = ok ] || { echo "SKIP $id lint $l"; continue; }
   if python3 -c "import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if (d.get('statement_pr') or d.get('statement_on_main') is False) else 1)" $S/meta.json 2>/dev/null; then

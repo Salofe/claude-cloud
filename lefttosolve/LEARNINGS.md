@@ -1376,3 +1376,15 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
 - Physics problems (68, https://lefttosolve.com/api/physics) are certified-bound research (e.g. cubic dimer constant
   needs a lower bound above 0.441075 or an upper bound below 0.452010). They are hand-reviewed and their point value is
   unclear.
+
+## 10 Dec 2026, 01:50 UTC: flagged statements and the desk gate
+- Evidence: h1 found 5-14 open rival PRs on every elementary MO id of its slice. Desk with problem=<id> answered 409
+  statement_under_review for 20 of 21 (content/open_review.json "flagged": 2,167 ids, 968 mo, 868 oeis); the 21st had
+  409 proof_pending. Flagged statements' proofs are never merged or credited. h5 staged 28 MO proofs before the
+  correction: 27 flagged, 1 proof_pending; none filed. Confidence: high (desk responses + open_review.json).
+- Rule: desk first, before reading the statement. A lease means no live rival; old open PRs are dead.
+- file_single.sh now gates on the desk instead of GitHub title search (which counts dead PRs).
+- Blob-less clone pitfall: `git cat-file -e refs/mon/head:statements/x.lean` lazily fetches the blob; one call hung
+  4m45s under load and stalled a 14-id filing run. Use git ls-tree for existence and raw.githubusercontent.com for content.
+- MO unformalized pool: 15,578 questions (StackExchange API, 156 calls): 5 have accepted answers, 2,381 have an upvoted
+  answer (list: lefttosolve/push/mo_unformalized_answered.json). Rivals formalized the tractable ones already.
