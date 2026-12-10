@@ -61,3 +61,4 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
 - Scanner: diff each open [batch] PR, keep statements/<id>.lean without proofs/<id>.lean in the same PR.
 - Since 9 Dec 20:00: only #241085 mo-106971 (PL vs TOP homeomorphism groups) and #242137 wpc-weak-cosmic-censorship
   (GR). Both research-level; skipped.
+- Main: stage every file as pairs/<id>/proof.lean (disproofs too); skip rival PRs #243093, #243206, #243207 (assigned to h2-h5).
