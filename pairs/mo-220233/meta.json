@@ -1,0 +1,1 @@
+{"id": "mo-220233", "kind": "proof", "statement_pr": 166067, "statement_author": "AndrewG179", "check": "accepted (check.sh)", "overlap": "OK", "notes": "H = image of A in GL n k (finite, injective map); E = products of linear factors X_sigma(a) - a_sigma(a) over choice functions sigma."}
