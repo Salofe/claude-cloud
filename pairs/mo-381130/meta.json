@@ -1,0 +1,8 @@
+{
+ "id": "mo-381130",
+ "statement_pr": 168299,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "Mathlib open quotient map + proper-action T2 instance"
+}

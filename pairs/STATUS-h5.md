@@ -325,3 +325,4 @@ Nothing staged.
 - mo-195892 (AG #169174): proof accepted, staged. indicator of singletons; sup = indicator of V
 - mo-182268 (AG #169869): proof accepted, staged. explicit reduction witness M+w; first coordinate forces n=1
 - mo-307035 (AG #169308): proof accepted, staged. orbits disjoint; c p = w at a point of p
+- mo-381130 (AG #168299): proof accepted, staged. Mathlib open quotient map + proper-action T2 instance
