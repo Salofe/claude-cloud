@@ -1,0 +1,25 @@
+{
+  "batch": "snipe02",
+  "results": [
+    {"id": "mo-273196", "verdict": "skip", "feasibility": 0, "confidence": 5, "flag_risk": "medium",
+     "plan": "Skip: 936-line statement on Chevalley-Eilenberg homology of E(U) tensor free Lie algebra (H_p=0 for p>=2 for free Lie algebras, Hochschild-Serre splitting, PBW shift isos, Euler characteristics). Needs homological algebra of free Lie algebras absent from Mathlib; months of work."},
+    {"id": "mo-223687", "verdict": "skip", "feasibility": 0, "confidence": 6, "flag_risk": "low",
+     "plan": "Skip: true known theorem (Cauchy identity for Schubert polynomials: sum_w S_w(x)S_{w w0}(y)=prod(x_i+y_j), plus nonnegativity of Schubert expansion of standard elementary monomials) for all n. Checked n=0,1 by hand (consistent). Needs Schubert calculus (basis, Monk/Pieri positivity) that Mathlib lacks."},
+    {"id": "mo-365464", "verdict": "prove", "feasibility": 2, "confidence": 7, "flag_risk": "low",
+     "plan": "All 7 parts checked true incl. edge cases (V empty, n=0/1, K_m formula = Turan cut/(m(m-1))). But ~1000+ Lean lines: attainment via compactness of stdSimplex; n-monotonicity by pushforward; minimax (Mathlib/Topology/Sion.lean minimax exists, or geometric_hahn_banach_open); uniform colouring gives 1-1/n; Turan sum-of-squares bound + S_m symmetrisation; odd cycle has a monochromatic edge + rotation average. Not a 2 h job; park unless nothing else."},
+    {"id": "mo-86653", "verdict": "skip", "feasibility": 0, "confidence": 5, "flag_risk": "low",
+     "plan": "Skip: open research question (Kallus: is the ball a local minimum of V^(1/3)/inf_rot integral of support function in Hausdorff metric). Convex-geometry/spherical-harmonics analysis far beyond Mathlib; no junk-value shortcut found (f(B) well defined, hypotheses satisfiable)."},
+    {"id": "mo-337798", "verdict": "skip", "feasibility": 0, "confidence": 7, "flag_risk": "low",
+     "plan": "Skip: statement looks TRUE (brute force of fixed-point formula over F_2,F_3,F_5, n<=4, all k, r, twisted/untwisted: 274 cases, 0 mismatches; structure F[x]/(x^n-eps) free over F[y]/(y^m-eps), Birkhoff submodule counts). Proof needs Hall/Birkhoff counting of submodules over F_Q[u]/(u^a), cyclotomic factorisation over finite fields, Dirichlet-type infinitude for part 4: far too heavy."},
+    {"id": "oeis-a145819", "verdict": "quirk", "feasibility": 10, "confidence": 10, "flag_risk": "high",
+     "plan": "Trivially true: conclusion is EXISTS N even not a sum of two elements of S; N=0 works since all s in S are >0 (hypothesis), counting hypotheses unused. Proof: intro S hpos _ _; refine <0, even_zero, ?_>; rintro <s,hs,t,ht,h>; have := hpos s hs; omega. Intended conjecture needs 2<=N; reviewers will likely flag. Plan file written."},
+    {"id": "mo-137395", "verdict": "prove", "feasibility": 9, "confidence": 9, "flag_risk": "medium",
+     "plan": "T=tensorPowDim, e=redTensorDim degOneDim. L1: T degOneDim k n = [n=k] (induction k; sum_eq_single 1) => part 1 by sum_ite_eq; e 0=0, e(i+1)=1. A: T e (k+1) m = sum_{j<m} T e k j (sum_range_succ', sum_range_reflect) => Pascal T e (k+1)(m+1)=T e (k+1) m + T e k m => T e (k+1)(n+1)=choose n k (induction n). Part 2: reindex Icc 1 (m+1) to range, Nat.sum_range_choose. Part 3: congrFun at 2, 2 != 1. ~90 lines. Numerics n<=9 ok."},
+    {"id": "mo-139401", "verdict": "prove", "feasibility": 9, "confidence": 9, "flag_risk": "high",
+     "plan": "(A) => : test points (1,0),(0,1); if b+sqrt(ad)<0: a=0 use (d+1,-2b) value -4b^2; d=0 use (-2b,a+1); a,d>0 use (sqrt d, sqrt a) value 2 sqrt(ad)(b+sqrt(ad))<0. <= : Q=(sqrt a x - sqrt d y)^2+2(b+sqrt a sqrt d)xy via Real.sq_sqrt, Real.sqrt_mul. (B) linear combination/mul_nonneg. (C) positivity; Matrix.diagonal_mul_diagonal twice, fin_cases, Real.mul_self_sqrt + field_simp. ~110 lines. Random test of (A) 20k triples ok. Textbook facts: flag risk."},
+    {"id": "mo-136671", "verdict": "prove", "feasibility": 10, "confidence": 10, "flag_risk": "high",
+     "plan": "(A) => : (x,y)=(1,0) gives a>0; (x,y)=(-b,a) gives a(ad-b^2)>0. <= : a*Q=(ax+by)^2+(ad-b^2)y^2 (ring); case y!=0 positive, case y=0 Q=a x^2>0. (B): from (A) a>0, ad>b^2>=0 so d>0; a^2 d^2-(b^2)^2=(ad-b^2)(ad+b^2)>0, apply (A) <= ; nonnegativities by sq_nonneg. ring/nlinarith/positivity only, ~50 lines. Textbook 2x2 Sylvester: reviewers may flag as trivial."},
+    {"id": "mo-162695", "verdict": "prove", "feasibility": 9, "confidence": 9, "flag_risk": "medium",
+     "plan": "deg v = sum_u [Adj v u] (card_neighborFinset_eq_degree, neighborFinset_eq_filter, Finset.card_filter). Helper PS (any k, proper c, p): sum_{c=p} deg <= sum_{c!=p} deg via sum_filter, Finset.sum_comm and termwise indicator inequality (Adj v u, c v=p => Adj u v, c u != p). P1: neighborFinset subset filter (c u != c v), card_filter_add_card_filter_not, omega. P2 = PS. P3: le_antisymm of PS at p=0 and p=1 with Fin 2 facts (a!=0 iff a=1) by decide + filter_congr. ~90 lines."}
+  ]
+}
