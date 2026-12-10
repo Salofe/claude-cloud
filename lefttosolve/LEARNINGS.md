@@ -1558,3 +1558,16 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   candidates went to helpers (13 prebuilt within 15 min).
 - Desk returns task "formalize" (points 0) for a statement merged seconds ago (site DB lags); the lease still works as the
   gate. Git push --delete to the fork is refused (403): never pre-push branches we might need to retract.
+
+## 10 Dec 05:10-05:30 UTC: mo-440876, a false statement found by search (confidence high; PR #244572 pending verdict)
+- Statement merged 03:42 UTC (old rival statement PR), nobody proved it in 80 min: the fast rivals prebuild only what they
+  can prove, so a statement that stays free after a bulk merge is either research-level or FALSE. Test falsity first.
+- Method that worked in ~50 min wall time: (1) Fable reads the statement and writes the exact finite object a
+  counterexample would be (here: a word in the universal Coxeter group on 4 letters with no valid list of 12 distinct
+  reflections); (2) exhaustive Python search over small parameters (n=3 clean to length 17, n=4 fails at length 12);
+  (3) math agent writes lemmas A-D while a Lean builder formalizes the two phases in parallel; (4) two skeptical reviews
+  (one re-derives the lemmas and re-runs an independent search, one audits the Lean file for definitional tricks).
+- Open side question (not needed for the disproof): the statement for n=3. MathOverflow 440876 is unanswered and the asker
+  expected yes; whether to post the counterexample there is the user's call.
+- Fresh-free scan at 05:16: of 88 plain statements merged 03:55-05:05, 35 had no PR mentioning the id after the merge.
+  One (mo-381990) had a proof opened in the same second as the merge: always desk-gate, the scan cannot see those.
