@@ -216,3 +216,15 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-142629 #155028: identity is CORRECT (left-right = -4 eta(s-1)); proving needs the alternating
   Dirichlet series for eta on 0 < Re w <= 1 and absolute-convergence iff; feasibility 3.
 - mo-378894 #158178: feasibility 2 (orthogonal completions, limit of a grid estimate).
+
+## 04:55 UTC on-main pool (45 ids): nothing staged, no leases held
+- arxiv-1909.11247: elementary ring identity, but desk 409 proof_pending (bigdegenenergy #243998 03:57).
+- mo-249345: finite 729-assignment check, but desk 409 statement_under_review (bigdegenenergy #242930).
+- All other ids research-level or open (Collatz mo-226001, Euclid primes mo-45742, Bombieri-Lang
+  mo-484861, Goldbach-type mse-5150791, mo-297601, mo-495190 least prime primitive roots,
+  mo-214595, mo-461219, scheme/category/analysis statements: mo-160336, mo-18882, mo-297662,
+  mo-372743, mo-385724, mo-109537, mo-511105, mo-296482, arxiv-2003.09584, arxiv-2506.22759,
+  mo-455752, mo-260524, mo-336798, mo-442083, mo-508068, mo-386465, mo-48187, arxiv-2509.21253,
+  mo-210098, mo-224253, mo-130339, mo-39048, mo-245516, arxiv-2206.08606, arxiv-2302.03539,
+  arxiv-2611.34528, mse-453864, mo-461637, arxiv-2409.16778, mo-151131, mo-390055, arxiv-2310.04609,
+  mo-389817, mo-469330, arxiv-2611.24563).
