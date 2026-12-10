@@ -1,0 +1,9 @@
+{
+  "id": "mo-486875",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "160821",
+  "lease": "none (statement not on main yet)",
+  "statement_on_main": false,
+  "verdict_proof": "accepted",
+  "notes": "Chain rule for exp(u): v v'' - v'^2 = e^{2u} u''; the linear case has u'' = 0. Check.sh accepted against their file (axioms propext, Classical.choice, Quot.sound); overlap OK. Early rival: #160849 (same author, proof filed before the statement merged)."
+}
