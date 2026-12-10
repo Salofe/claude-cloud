@@ -110,3 +110,14 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - Erdos542.only_two: open. Exhaustive branch-and-bound finds no third set with sum > 1 for n <= 60
   (larger n running); a proof for all n is research (Chen's bound exceeds 1).
 - Erdos59.big_o: open (the Morris-Saxton conjecture).
+
+## Batch #243275 ids (03:00 UTC)
+- mo-219064: skipped, 4 rival PRs titled exactly mo-219064 already open (243236, 243249, 243256, 243271).
+  (Elementary: scale A by a (n+1)-th root of det; scalars act by z^d on degree-d forms.)
+- mo-352457: skipped (good reduction of finite etale covers of abelian varieties; schemes, research).
+- mo-352985: skipped (currents/test forms on manifolds; heavy analysis).
+- mo-356036: skipped (Euler class of foliated circle bundles; research).
+- mo-358002: skipped (differential operators on Riemannian manifolds; research).
+- mo-38034: skipped (scheme counterexample: pullback of reduced schemes along proper flat maps; heavy AG).
+- mo-420653: skipped (big-cell map U x U' into GL_n as a closed immersion; heavy AG).
+- mo-460442: skipped (forms/exterior derivative on manifolds; research).
