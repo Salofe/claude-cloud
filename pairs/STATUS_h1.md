@@ -237,3 +237,12 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
   liftSet minor identity need Schur-complement theory for all principal minors of a 2n x 2n block
   matrix. Feasibility 3 (over the 45-min box).
 - mo-311641 #203812: counting realizable line-arrangement sign tables (counts not computable in Lean). Feasibility 1.
+
+## Counterexample hunt (05:25 UTC), nothing staged, no leases held
+- mo-131973: no prime p <= 3e5 other than 17, 19 divides sum_{k<p} k^k (C search). Open; no proof.
+- mo-503999: no palindromic product of three consecutive primes with primes <= 1e8 except 7*11*13.
+- mse-3271457: both prime-sum claims hold for n <= 200 (Miller-Rabin); no small counterexample.
+- mo-446494: no counterexample among 4-tuples of degree-2 integer-valued polys (binomial coefficients
+  in [-3,3]); the asker proves it only up to degree 27. Open.
+- mo-379789, mo-440527, mo-206188, mo-368401: not finitely testable here (all n; classification of
+  simple groups; arbitrary finite groups without GAP; rational Cauchy orthogonality for every n).
