@@ -66,3 +66,5 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 | #245144 | oeis-a236138.R1.H1 | autofile 06:28 |
 | #245248 | oeis-a242277.R1.H1 | autofile 06:41 |
 | #245283 | oeis-a342065.R1.H2 | autofile 06:45 |
+| #245365 | mo-219360 | watcher 06:58:40 (statement #151597 merged 06:58:39; bigdegenenergy #245367 one number later) |
+| #245368 | mo-161940 | watcher 06:58:43 (statement #151263 merged 06:58:38; bigdegenenergy #245366 filed 2 s earlier: likely lost) |
