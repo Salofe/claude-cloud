@@ -121,3 +121,21 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-38034: skipped (scheme counterexample: pullback of reduced schemes along proper flat maps; heavy AG).
 - mo-420653: skipped (big-cell map U x U' into GL_n as a closed immersion; heavy AG).
 - mo-460442: skipped (forms/exterior derivative on manifolds; research).
+
+## Harder targets (03:10-03:55 UTC): no id chosen, nothing staged
+- MO finite-search targets I knew (mo-375295, mo-368284, mo-269278) are already searched further by
+  h6c1/h6c2/h6c3/h8/h9 (no solutions), so I did not take them.
+- arXiv statements on main without proof: 675; 141 avoid heavy Mathlib (no analysis/topology/schemes).
+  Desk probe of all 141 (lease taken and released at once): 107 free, 14 proof_pending,
+  14 reported_solved_elsewhere, 3 already_solved, 3 statement_under_review.
+- The paper-proved elementary ones are all proof_pending already: arxiv-2401.00066 (Stirling identity),
+  arxiv-2504.09429 (Lucas property of C(2n,n)), arxiv-2307.03037 (Legendre valuations).
+- Free ones checked and dropped as open conjectures: arxiv-1906.05798 (no odd n <= 1e8 with
+  sigma(n)/n = a1/a2, max(a1,a2) <= omega(n); implies no odd perfect numbers), arxiv-2304.14167
+  (sum-intersecting families, paper proves only 0.32*2^n), arxiv-2609.06717 (Claesson-Jelinek-
+  Steingrimsson), arxiv-2012.06160 (open for odd d >= 7), arxiv-2303.02832 (2-adic argument fails:
+  many terms share the minimal valuation), arxiv-2603.17434, arxiv-2512.22413, arxiv-2511.05603,
+  arxiv-2510.00020 (Cauchy-Mirimanoff), arxiv-2503.10504 (3 MOLS of order 10).
+- If someone resumes: the free list is /tmp probe output (not durable); regenerate with a desk probe
+  of arXiv statements on main lacking proofs/<id>.lean. Look for "Lemma"/"Theorem" (not
+  "Conjecture") in the statement docstrings: those are the paper-proved ones.
