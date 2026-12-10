@@ -244,3 +244,13 @@ Desk-screened every id; each lease was released at once. None is feasible in abo
 - mo-183108: LEASE (notes=10)
 Every LEASE id above is research-level as stated: open conjectures, asymptotics, the Bartlett decomposition (mo-338156), etc.
 mo-406938: searched by earlier agents to a,b,c <= 580, no witness. mo-183108: searched to 1e6, open. Nothing staged.
+
+## Prebuild list 2 (batch statement files), 10 Dec ~05:25 UTC
+- mo-445277 (#211756): cube-sum criterion via numerically certified twisted L-series sums (infinite tsums of
+  exponentials, 4 prime cases). Far beyond 30 min. SKIP.
+- mo-495980 (#211640): modular-symbol periods of a CM primitive at level 189 (tsums plus boundary limits). SKIP.
+- mo-307478 (#204750): Mordell-Weil generators of quadratic twists over C(t), with a negative uniformity claim.
+  Research. SKIP.
+- mo-372270 (#205036): Hochschild cohomology of ADE path algebras via derived/enveloping-algebra machinery. SKIP.
+- mo-332490 (#201661): a polynomial-hierarchy decision procedure for integer-polytope volume (complexity, open). SKIP.
+Nothing staged; no leases taken.
