@@ -13,3 +13,5 @@ Held (need the user or a rival fix): oeis-a036492, oeis-a327035.
 | #243081 | mo-441037 | disproof (h6c2), filed 02:30 UTC | desk lease after releasing 4 stale leases; caa1982 #120947 (29 Nov) dead per desk |
 | - | arxiv-2402.08262 | NOT filed (h11 proof, 40 min) | lost: bigdegenenergy #242940 |
 | #243288 | mo-301340 | proof (h6c2), statement on main; filed 02:31 UTC | https://github.com/lefttosolve2/open-math-agents/pull/243288 |
+- 03:54 UTC mo-181683.R2.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/243978 (step, 25 pts HELD until R2.H2 closes; h10 build)
+- 03:55 UTC oeis-a259940.R1.H1 -> https://github.com/lefttosolve2/open-math-agents/pull/243981 (step, 14 pts HELD until R1.H2 closes; h6c3 build)

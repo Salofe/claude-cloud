@@ -26,6 +26,7 @@ for id in "$@"; do
   if git -C $PR ls-tree --name-only refs/mon/head statements/$id.lean | grep -q .; then
     curl -s --max-time 30 -f -o $OC/statements/$id.lean "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/statements/$id.lean?t=$(date +%s)" || timeout 120 git -C $PR show refs/mon/head:statements/$id.lean > $OC/statements/$id.lean 2>/dev/null
   fi
+  case "$id" in *.R[0-9]*.H[0-9]*) rd=${id%.H*}; [ -f $OC/reductions/$rd.lean ] || curl -s --max-time 30 -f -o $OC/reductions/$rd.lean "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/reductions/$rd.lean?t=$(date +%s)" || { sleep 5; curl -s --max-time 30 -f -o $OC/reductions/$rd.lean "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/reductions/$rd.lean?t=$(date +%s)"; };; esac
   l=$(cd $OC && timeout 120 python3 -I tools/lint.py proofs/$id.lean data/catalog.json | python3 -c "import json,sys; d=json.load(sys.stdin); print('ok' if d.get('ok') else 'BAD '+str(d.get('errors'))[:300])")
   [ "$l" = ok ] || { echo "SKIP $id lint $l"; continue; }
   if python3 -c "import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if (d.get('statement_pr') or d.get('statement_on_main') is False) else 1)" $S/meta.json 2>/dev/null; then
