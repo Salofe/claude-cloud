@@ -1,0 +1,1 @@
+{"id": "mo-446913", "kind": "proof", "statement_pr": 167734, "statement_author": "AndrewG179", "check": "accepted (check.sh)", "overlap": "OK", "notes": "Equal induced maps on the class of q give a rel-boundary homotopy f.q ~ g.q, which descends through the quotient map (continuous_lift_prod_right; fibres only collapse on the boundary)."}
