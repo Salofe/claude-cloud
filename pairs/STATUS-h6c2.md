@@ -85,3 +85,16 @@
 - a187785 segmented search n in [1e8, 3e9] (already clean to 1e8).
 - a253628 segmented search n in [1.5e9, 2e10] (already clean to 1.5e9).
 - a392775 n <= 8000 for 10 values of c.
+
+## On-main batch (main 04:55): 11 ids, none feasible in ~30 min (all leases released at once)
+- mo-286136: free; open cardinal-function question (cellular-Lindelof first-countable T2 => |X| <= c). Skip.
+- mo-320326: proof_pending. Skip.
+- mo-433746: already_solved. Skip.
+- mo-392059: free; needs a reflexive closed operator algebra with no finite-codim closed maximal left ideals (research; finite-dim witnesses fail, B(H) not reflexive). Skip.
+- mo-407685: free; mean of arg zeta(1/2+it) -> 0 needs Littlewood's S1(T) bound (no Mathlib support). Skip.
+- mo-378752: proof_pending. Skip.
+- mo-441151: reported_solved_elsewhere. Skip.
+- mo-515627: free; requires constructing polynomial-time register programs for TSP recovery (very long). Skip.
+- arxiv-2210.06768: free; irrationality of the Euler-Gompertz constant (famous open). Skip.
+- mo-449019: free; Liouville rigidity for locally Lipschitz Lorentz maps (research). Skip.
+- mo-184209: free; Erdos-Ulam rational distance density (famous open). Skip.
