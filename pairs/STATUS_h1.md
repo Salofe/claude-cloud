@@ -261,3 +261,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - STAGED mo-159342 (rival PR #110745): Burnside lemma, check accepted; only open PR with this title.
 - STAGED mo-360554 (rival PR #110898): Poisson scan measure decomposition, check accepted; only open PR with this title.
 - STAGED mo-106359 (rival PR #108965): finite Legendre-sum/class-number table, check accepted; only open PR with this title.
+- STAGED mo-307106 (rival PR #108664): Jarlskog invariant symmetries, check accepted. Competing statement-only PR #226268 (Volkopat): adapt if that merges instead.
