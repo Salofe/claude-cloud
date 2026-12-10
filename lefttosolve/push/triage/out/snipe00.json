@@ -1,0 +1,85 @@
+{
+ "batch": "snipe00",
+ "results": [
+  {
+   "id": "mo-346534",
+   "verdict": "disprove",
+   "feasibility": 3,
+   "confidence": 8,
+   "flag_risk": "low",
+   "plan": "FALSE (Mercer: sqrt need not have continuous kernel). Cheapest counterexample: X={0}u{1/(n+1)} in R, mu=sum 2^-n dirac(x_n) (open-positive, finite), K(x_n,x_n)=2^-n, K=0 elsewhere (continuous, ->0 at (0,0)). T=mult by 4^-n (compact: norm limit of finite rank; positive), S=mult by 2^-n. Any kernel K' of S has K'(x_n,x_n)=2^-n/w_n=1 and K'(x_n,x_{n+1})=0, so not continuous at (0,0). Lean: Lp operators on atomic measure, compactness, a.e. kernel identity: 6-10 h, no plan file."
+  },
+  {
+   "id": "mo-245644",
+   "verdict": "prove",
+   "feasibility": 6,
+   "confidence": 9,
+   "flag_risk": "low",
+   "plan": "True (Mendelson class existence thm, Regularity unused). op via choice; conv=dom(cyc(swp(cyl X))). Left-nested tuples with var 0 last, Rep n R := exists Z representing R on (n+1)-tuples; closure under not/and (B2,B3), exists on var 0 (B4), weakening (B5). Base atoms x_i in A, x_i in x_j (i≠j) by induction with cyc/swp. Then eq := forall z (z in s <-> z in t) (ext), and s in t := exists u (u = s and u in t), which handles X in X, x in x uniformly. Induction on phi with env app n x rho. 300-400 lines. See plan-mo-245644.md."
+  },
+  {
+   "id": "mo-214610",
+   "verdict": "disprove",
+   "feasibility": 5,
+   "confidence": 8,
+   "flag_risk": "medium",
+   "plan": "FALSE: integer-valued roof makes fract(t) invariant under timeOne, so {fract t<1/2} is an invariant set of intermediate measure. Take k=2, mu = pushforward of Haar on AddCircle 1 under the Sturmian coding of rotation by alpha=sqrt2-1 (ergodic: AddCircle.ergodic_add_right + ergodic_of_ergodic_semiconj), f=1+a_0. f∘pi = 1+alpha+V-V∘R (V = representative in [0,1)), so a rational c would give W∘R-W = const≠0 a.e., impossible (integrate arctan∘W). See plan-mo-214610.md; 250-350 lines."
+  },
+  {
+   "id": "mo-62068",
+   "verdict": "disprove",
+   "feasibility": 10,
+   "confidence": 10,
+   "flag_risk": "high",
+   "plan": "FALSE: a group has a zero z; u+z=u forces u.a = min u.a z.a, i.e. u.a <= z.a for all u, but u := zero function on [z.a+1, z.a+2] (contDiffOn_const) is a VarFun. ~20 lines. See plan-mo-62068.md. Statement may be flagged as trivially false."
+  },
+  {
+   "id": "oeis-a373317",
+   "verdict": "prove",
+   "feasibility": 7,
+   "confidence": 9,
+   "flag_risk": "low",
+   "plan": "True (Python replica: exact match for n<1000; max triple weight 314, thousand=102, max scale 216). n<1000: spell = triple n, finite check by decide +kernel (Bool checker if slow). n>=1000: lemma sum(spell f i m) <= 530*m by induction on fuel; unfold two groups: weight <= 530*(n/10^6)+730 < n, and Nat.dist of a cut <= total weight < n; n not in terms. 150-200 lines. See plan-oeis-a373317.md."
+  },
+  {
+   "id": "mo-500747",
+   "verdict": "disprove",
+   "feasibility": 2,
+   "confidence": 8,
+   "flag_risk": "low",
+   "plan": "FALSE: X=Y=A^1_k, phi_L(x)=x if x in the image of k, else 0 (natural under field embeddings). A morphism inducing it is a polynomial g with g(a)=a on infinite k, so g=t, but phi(t)=0≠t at L=k(t). Lean needs Spec k[t] as smooth integral separated finite-type Over-object and L-points = algebra homs: heavy scheme glue, skip."
+  },
+  {
+   "id": "oeis-a293858",
+   "verdict": "prove",
+   "feasibility": 8,
+   "confidence": 9,
+   "flag_risk": "high",
+   "plan": "True by unpacking: p := nearest n = max of nonempty goodPrimes (Finset.exists_mem_eq_sup, le_sup), P := (failedPrimes n).sort (>=) (sortedGT_sort, mem_sort, length_sort); n/2 prime and n even puts n/2 in goodPrimes so P=[]. recordPrefix 148=[16,44,92,148], failureCount 16=1, 44=2 confirmed in Python; decide +kernel (fallback: own Bool prime test). 90-130 lines. See plan-oeis-a293858.md. Statement is only a worked example: likely flagged."
+  },
+  {
+   "id": "mo-477241",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "flag_risk": "low",
+   "plan": "Probably true (Levy upward theorem + X is a.s. recoverable from the path via LLN for Brownian increments), but needs strong law for Brownian increments, parametric measurability and completion arguments on Mathlib's new IsBrownianReal API: far beyond 2 h."
+  },
+  {
+   "id": "mo-473058",
+   "verdict": "prove",
+   "feasibility": 9,
+   "confidence": 10,
+   "flag_risk": "medium",
+   "plan": "F(x,y)=(y,T x), T t=min 1 (min (3t) (3-3t)). J0={x<=1/3}, J1={x>=2/3}: disjoint closed sets with interior, F(J_i)=univ (preimages x=b/3 and 1-b/3). Not triangular: F=G on K forces y=f(x) on K; the open slice {y | (p.1,y) in interior K} would be the singleton {p.2}, clopen in connected I, contradiction (isClopen_iff). 70-90 lines. See plan-mo-473058.md. Example is triangular after swapping coordinates: reviewers may find the formalization weak."
+  },
+  {
+   "id": "mo-316562",
+   "verdict": "disprove",
+   "feasibility": 1,
+   "confidence": 7,
+   "flag_risk": "low",
+   "plan": "Believed FALSE: h exists only if covers of I by intervals [a_i,b_i] have sum d(a_i,b_i) bounded below (1 <= C*sum). A planar arc pleated at every scale (Z-folds: forward 2, back 1, thickness delta_k chosen after pleat length so N_k*delta_k -> 0, built as a uniform limit kept injective) has covers of cost -> 0. Counterexample is an infinite hierarchical construction: not formalizable in reasonable time."
+  }
+ ]
+}
