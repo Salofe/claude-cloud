@@ -144,3 +144,4 @@ No proofs staged from this slice.
   discrepancies, ...). None rated 7+; nothing staged.
 - mo-278223 (AG #169276): PROOF staged, check.sh accepted.
 - mo-181695 (AG #169867): PROOF staged, check.sh accepted.
+- mo-139549 (AG #169130): PROOF staged, check.sh accepted.
