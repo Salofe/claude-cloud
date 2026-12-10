@@ -44,4 +44,4 @@ Triage done for all 150 (15 flagged by review; ~65 have open rival PRs; the rest
   n=9 does not (needs zero-cancellation). Evidence the n=9 answer is NO; a Lean disproof would need an
   exhaustive search tree of >1e8 nodes. Stopped.
 - n=7 pattern saved in pairs/_work151173/sol7.txt (for the record; the statement is n=9 only).
-- mo-406938 (a^b+b^c+c^a=d^e): none with a,b,c < 120 (running). mo-368284: none with odd n <= 5e6.
+- mo-406938 (a^b+b^c+c^a=d^e, distinct): none with a,b,c < 250 (near miss 2^6+6^3+3^2=17^2, e=a). mo-368284: none with odd n <= 5e6. mo-26720: none with b,c < 3000, c^n < 1e60.
