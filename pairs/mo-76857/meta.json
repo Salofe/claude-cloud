@@ -1,0 +1,8 @@
+{
+ "id": "mo-76857",
+ "statement_pr": 168419,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "Chebyshev + variance_sum_pi + Popoviciu. Title search rate-limited at staging; recheck before filing"
+}
