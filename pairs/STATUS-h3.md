@@ -350,3 +350,20 @@ Triaged every statement text locally on main (no lease taken, to spare the share
   Feasibility 0.
 - mo-396712 (#193589): a ZK / P-vs-NP style statement over a custom machine model. Research.
   Feasibility 0.
+
+## Counterexample hunt list (11 ids), 06:30 UTC: no hits, nothing staged
+- mo-28358: PROVABLE (mod 2 the matrix is 1 + J, so det = 1 + n = 1 for even n), but the desk says
+  proof_pending (rival #240516). Skip.
+- mo-498971 (Wagstaff criterion): no mismatch for any prime p < 1200 (Chebyshev doubling mod W).
+  A Lean disproof would need a huge-index T_n(3) anyway. Skip.
+- mo-275852 (E: y^2 = x^3 - x, p = a^2 + 1 = 1 mod 8): #E(F_p) = a^2 for every such p up to 24337
+  (12 primes), consistent with (Z/a)^2. The general group-structure proof is infeasible in Lean. Skip.
+- mo-491521 (constant y maximizes the jump-bounded Hamming ball): exhaustive for n <= 12, all
+  k <= n-1 and 2d < n, no counterexample. A general proof is research. Skip.
+- mo-330350: the Erdos-Faber-Lovasz conjecture in full (only known for large k). Skip.
+- mo-472452: an existential over primes with small multiplicative order, open (no finite witness). Skip.
+- mo-447183: a disproof needs infinitely many simple groups, so no finite witness. Open. Skip.
+- arxiv-2311.15334: independent-set counts of trees cover all large m. Research. Skip.
+- arxiv-2509.22648: LR-coefficient log-concavity along rays, a universal statement. Research. Skip.
+- mo-185143 (a model of a weak set theory), mo-428659 (invariant subspaces of X_k): research. Skip.
+No leases held.
