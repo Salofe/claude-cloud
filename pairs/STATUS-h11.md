@@ -128,3 +128,30 @@ representation conjectures whose counts grow (no thin margin), so they were not 
 - mo-494933 (Computable₂ generator of totally balanced hypergraphs) is true by filtering a decidable predicate, but a
   Computable₂ proof through bounded quantifiers over embeddings is heavy engineering. Not attempted.
 - mo-347062 and mo-353871 (statement PR 228955) are next.
+
+## Counterexample-hunt packs 4 and 5 (main, 05:23 and 05:39 UTC)
+- arxiv-2607.23004 (exact t(N) for AP-intersection families): the authors checked N = 3..12 exhaustively; N = 1, 2 also
+  match the formula (checked by hand). Open for N >= 13. Released.
+- mo-508996 (a rigid generating triple of involutions exists): A5 has 2,280 generating involution triples, 38 orbits
+  under conjugation. Orbit counts grow with |G|, so an example is implausible, and proving none exists would need CFSG.
+  Released.
+- mo-91350 (Wagstaff primality test via S_i = 8S^4-8S^2+1): matches isprime(W_p) for every p = 1 mod 4 below 1200.
+  Released.
+- mo-491655 (Sun congruences for sum a_n(2) mod p^2): all four parts hold for every odd prime < 140 (all
+  representations x^2+5y^2 checked). Released.
+- mse-3257373 (floor zeta(-n) prime only at n = 23): checked n <= 1200 via -B_{n+1}/(n+1) and BPSW; only n = 23.
+  Released.
+- arxiv-2302.05784 (cyclic subgroup graph: even order, Z_n minimal): edgeCount(G) = sum over cyclic subgroups of
+  omega(|C|) = sum_g omega(ord g)/phi(ord g). GAP SmallGroups: every non-nilpotent group of even order <= 300 (orders
+  with <= 300 groups) satisfies it. Extension to 600 plus orders 192 and 288 is running.
+- mo-120814, mo-468145: not finitely testable in a fileable way (a Polyhedral proof in Lean; existence of a polynomial).
+- arxiv-1908.03801 (equal word measures imply Aut-equivalent; Amit-Vishne / Shalev type): open, no finite witness.
+- arxiv-2503.11734 (DFA for records of quadratic-irrational walks): not testable.
+- mo-457890 (necklace cut-and-permute; the formalization fixes the permutation BEFORE the data): no counterexample for
+  k=2, n<=8 or k=3, n=6. Swapping two pieces (e.g. perm (1,0,2)) always works in those ranges.
+- mo-153208 (the subgraph poset of n-vertex graphs has no nontrivial automorphism): Hasse diagram built for n = 5, 6, 7
+  (34 / 156 / 1,044 classes); only the identity automorphism (VF2 with rank labels).
+- arxiv-2310.05248 (left side covered by <= deficiency disjoint paths): every bipartite graph with (m,n) up to (4,4) and
+  (5,3) satisfies it.
+- oe41-50 extra: a370394 (5x+1 / x/3 map) has no cycle and no divergence for starts below 1e11; a355144 is real-rooted
+  for n <= 250.
