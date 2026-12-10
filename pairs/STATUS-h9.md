@@ -29,3 +29,11 @@ Triage done for all 150 (15 flagged by review; ~65 have open rival PRs; the rest
 ## Extension: MO idx 449..300 (beyond the assignment, nothing else to do)
 - Easy ones pending already: mo-438697 (PR 239034), mo-229030 (PR 241776).
 - mo-198749 ((2,3,7;10) alternating quotients): GAP low-index search, none of index <= 50.
+
+## Current attack (03:00 UTC): mo-151173 (open since 2013: signed partition product, largest part 9)
+- Method: each factor's signs eventually periodic (e_k(0)=1, e_k(j) periodic for j>=1); degree-ordered DFS
+  with period constraints (C, qdfs.c). Reproduces n=5 and n=6 solutions in seconds (n=6: F1 period 60).
+- Lean pipeline done and tested on the n=6 analogue (35 s compile): list model of power series,
+  periodic factor * (1 - X^(kL)) = truncation, kernel-checked identity (1-X^T) N = R D, coefficient
+  recurrence, finite check. Only an n=9 sign pattern is missing.
+- 0 rival PRs (GitHub search). Desk lease refused (account at 10-lease limit).
