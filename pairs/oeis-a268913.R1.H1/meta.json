@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a268913.R1.H1",
+ "lease": "cbd0af24-f605-4d23-a276-52846c787cf0",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 19 s)",
+ "minutes": 10,
+ "notes": "STEP proof: file as proofs/oeis-a268913.R1.H1.lean (single-file PR titled with the id). Reduction R1 merged ~06:10 UTC; no rival step PR at 06:20 UTC; desk lease held. Root open."
+}
