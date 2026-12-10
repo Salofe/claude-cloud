@@ -1,0 +1,12 @@
+{
+ "id": "mo-219810",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "169201",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict_proof": "accepted",
+ "minutes": 8,
+ "notes": "DISPROOF: a one-point probability space (dirac on Unit) admits no measure-preserving map onto Lebesgue measure restricted to (0,1), since a singleton has volume 0. The docstring frames this as the proposed factorization from an arbitrary probability space; the known polar factorization needs a nonatomic measure. Check accepted.",
+ "verdict": "DISPROOF"
+}
