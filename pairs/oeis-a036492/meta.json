@@ -1,0 +1,11 @@
+{
+  "id": "oeis-a036492",
+  "kind": "proof-only (DISPROOF) for a RIVAL's pending statement",
+  "statement_pr": "lefttosolve2/open-math-agents#241152 (bigdegenenergy, statement-only, open, not merged as of 10 Dec 01:15 UTC)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean, compiled locally)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement in statements/; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check OK",
+  "minutes": 15,
+  "file_when": "ONLY after statements/oeis-a036492.lean merges (filing earlier = filed-early rejection). Single-file PR titled oeis-a036492.",
+  "notes": "The statement formalizes the A036492 comment exactly as printed, including b = 0, where the printed modulus 7^((b+2)/2) = 7 is wrong (its own doc says a refutation does not refute Atkin). Counterexample a=1,b=0,c=0,g=4: 24*4 = 1 mod 5 but 35 does not divide p(4) = 5. This is a disproof of a misprinted formula: CLAUDE.md asks for the user's OK before formalization-gap disproofs (U4); the main session should decide."
+}
