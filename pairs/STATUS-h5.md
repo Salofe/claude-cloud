@@ -167,3 +167,11 @@ quartic/cubic Sun conjectures.
   generating an infinite dihedral group. The general case needs a decomposition of arbitrary reduced words
   (a1 a2 a3 is not strongly real), and conjugacy arguments in Monoid.CoprodI normal forms. Far over 1 h. SKIP.
 Nothing staged.
+- mo-440876, follow-up (main asked for a 2 h timebox): stopped at the design stage (~10 min), with no closing lemma in sight.
+  The easy invariant is the abelianization W -> (Z/2)^n. It separates involutions conjugate to different generators, but
+  fails on g = (a1 a2)^2: a1 * (a2 a1 a2) uses two conjugates of a1, which are non-conjugate only inside
+  H = <s, t> ≅ D_inf. So every non-trivial case needs a homomorphism defined on the subgroup H, which means proving
+  that H is itself a free product of C2's (a Kurosh-type statement about subgroups of CoprodI). Mathlib has no
+  such tool for Monoid.CoprodI. If someone resumes: (1) prove that two involutions with an infinite-order product
+  generate D_inf freely (ping-pong on CoprodI.Word); (2) decompose reduced words into
+  palindromic involution blocks; (3) separate the blocks by homomorphisms H -> Z/2. Estimate: well beyond 2 h.
