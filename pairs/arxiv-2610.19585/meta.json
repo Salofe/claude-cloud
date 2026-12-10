@@ -1,0 +1,10 @@
+{
+  "id": "arxiv-2610.19585",
+  "statement_pr": 127947,
+  "statement_on_main": false,
+  "polarity": "proof",
+  "verdict_proof": "accepted (local tools/check.sh against the statement file of PR #127947; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 15,
+  "early_rivals": "#127973 (ignaciobernardo, opened 30 Nov before the statement merged; filed early)",
+  "notes": "Numeric core: sqrt(4a^2-1) in (1.148275276, 1.148275277) and sqrt 2 in (1.4142135623, 1.4142135624), both certified by squaring; t in (0.6066480868, 0.6066480875); the final bounds are linear. Margin on the tightest bound is about 4e-8."
+}
