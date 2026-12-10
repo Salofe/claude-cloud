@@ -116,3 +116,15 @@ representation conjectures whose counts grow (no thin margin), so they were not 
 - a394782 / a396018 / a392672: not hunted. a394782: a failure needs ~0.6p consecutive non-primes among p#/d + d;
   the chance per n is about p^-1.07, about 0.06 expected over n <= 300, at 2,800-bit primality tests. The other two
   need exact minima far past the data.
+
+## Pack 3 (main, 03:50 UTC; corrected 03:57 and 04:10) — re-filtered 05:10 UTC
+- On main already: mo-381990 (proved), oeis-a379732, a399147, a099119, a360917. Skipped (not prebuild candidates).
+- h3 took mo-362487 mo-370703 mo-418244 mo-425441 mo-431089 mo-160695 mo-178695 mo-181336 mo-381139 mo-386516.
+- STAGED: mo-83962 (statement #106702), accepted. Early rivals #106710 and #226114.
+- Skipped as research or open: a387201 (twin primes 32*3^k +- 1 only at k = 4), a227281 (primorial AP differences), a235453
+  (no-three-in-line < 2n), a363059 (Infinite), a399821 (prime k-tuple clusters), a261918 (three base-5 palindromes,
+  Cilleruelo-Luca-Baxter, heavy), a390367 (prime-neighbour walk terminates for every base), a342559 (sphere-packing
+  records, needs exact optimal radii), a104772 (needs Goldbach for every 2k: goldbachLo = 0 breaks the decoding).
+- mo-494933 (Computable₂ generator of totally balanced hypergraphs) is true by filtering a decidable predicate, but a
+  Computable₂ proof through bounded quantifiers over embeddings is heavy engineering. Not attempted.
+- mo-347062 and mo-353871 (statement PR 228955) are next.
