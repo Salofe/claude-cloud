@@ -1,0 +1,24 @@
+# Helper h3: slice 1208..1667 of lefttosolve/push/candidates_all.json
+
+Checked 10 Dec 00:00-01:00 UTC against upstream main 7ebe19f (9 Dec 23:52 UTC).
+
+- 459 of the 460 slice ids already have statements/<id>.lean upstream, and 453 also have proofs.
+  candidates_all.json is stale for this range.
+- The one id without a statement, oeis-a007780 (2-hole Tchuka Ruma), conjectures that no sporadic
+  losing value exceeds 168. That is open, so no pair is possible.
+- Site list (api/problems, source OEIS, 18435 items): only 153 lack a statement, and nearly all
+  of those are research-level (primes, packings, constants) or vaguely defined.
+- Stated but unproved OEIS items (about 6150): what remains is hard (Sun representation
+  conjectures, prime and digit problems) or vacuous. The vacuous ones (a389614, a396354, a341920)
+  already have 3 to 12 open rival proof PRs each and are not being merged.
+
+Two pending rival statement PRs that the main session may want to look at:
+- PR 241514 (statement oeis-a191996): `partialProduct` has the factor 2, but `twinPrimeConstant`
+  uses factor 1 at p = 2. So the limit is 2*C2 (about 1.32), not C2 (about 0.66), and the Tendsto
+  conjunct is false. A disproof is possible once it merges, but it is a formalization-gap disproof,
+  so it needs the user's OK first (CLAUDE.md, U4).
+- PR 238649 (statement oeis-a145819): the conclusion is satisfied by N = 0 (even, and never a sum
+  of two positive terms), so the statement is vacuous. Proofs of vacuous statements are not being
+  merged.
+
+No pairs were produced by this helper.
