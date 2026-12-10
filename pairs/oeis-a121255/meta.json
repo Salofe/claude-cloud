@@ -1,0 +1,6 @@
+{"id": "oeis-a121255", "lease": "c753a25d-b1ea-45dc-8ffa-16895b27938c",
+ "statement_on_main": true, "file_only": "proofs/oeis-a121255.lean (single-file PR, title = id; statement already merged 29 Nov)",
+ "verdict_statement": "n/a (statements/oeis-a121255.lean already on upstream main)",
+ "verdict_proof": "accepted (tools/check.sh, 45 s; axioms propext, Classical.choice, Quot.sound); overlap_check OK 0.0%",
+ "minutes": 55,
+ "notes": "Desk lease granted (no proof_pending). Rival open PRs #140331 (30 Nov), #164686, #195174 also check accepted locally but have state 'sent' with no verdict for 5-10 days (probably lost CI runs); a fresh PR may be the first merged. 26 pts."}
