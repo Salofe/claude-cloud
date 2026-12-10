@@ -87,3 +87,16 @@ Checked 10 Dec 00:40 UTC.
 | oeis-a379732 | #181666 | skip: densest packing of truncated tetrahedra = 207/208 (open), and rival PRs #112706, #200286 |
 | oeis-a399147 | #181666 | skip: no three sides of polygons P3..Pn concurrent, plus an exact crossing count, for all n: research-level; rival PR #115106 |
 | oeis-a399821 | #181666 | skip: infinitely many maximal prime clusters (Hardy-Littlewood type, open) |
+
+## Update 02:20 UTC: snipe batch from rival statement PR #221011
+No open PR titled with any of these ids; all skipped as research-level (no hour-sized proof):
+| id | content |
+|---|---|
+| mo-287711 | minimum character of sequential non-Frechet-Urysohn spaces equals a (compact case) and b: cardinal characteristics, research-level |
+| mo-294676 | union of a continuous chain of sigma-centered complete suborders is sigma-centered: forcing, open |
+| mo-323306 | Carnot groups with Carnot-Caratheodory distance (statement cut off at 45 lines): sub-Riemannian geometry, research-level |
+| mo-331892 | Maass cusp form eigenvalues lie in the field of Kontsevich-Zagier periods: open |
+| mo-374627 | SC property of C*-algebra spatial tensor products: research-level |
+| mo-456572 | computable presentations / effective model theory statement: research-level |
+| mo-457452 | Cheeger constant of metric 2-spheres <= 2 sqrt(pi/Area) under equal-area minimizer hypothesis: open conjecture |
+| mo-473127 | regularity of weak solutions of divergence-form elliptic equations, d > 2: research-level |
