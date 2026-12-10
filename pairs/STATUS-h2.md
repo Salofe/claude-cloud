@@ -100,3 +100,13 @@ No open PR titled with any of these ids; all skipped as research-level (no hour-
 | mo-456572 | computable presentations / effective model theory statement: research-level |
 | mo-457452 | Cheeger constant of metric 2-spheres <= 2 sqrt(pi/Area) under equal-area minimizer hypothesis: open conjecture |
 | mo-473127 | regularity of weak solutions of divergence-form elliptic equations, d > 2: research-level |
+
+## Update 02:35 UTC: Erdős variants (all tagged `category research open` at the pinned commit)
+| id | result |
+|---|---|
+| Erdos649.tong_question | skip: Tong's question (for each odd prime q, infinitely many p with no n having P(n)=p, P(n+1)=q) is open; Tong's quadratic-residue argument only works with p and q swapped |
+| Erdos733.limit_exists | skip: existence of lim log f(n)/sqrt(n) for line-incidence sequences is open (only Szemeredi-Trotter bounds known) |
+| Erdos977.factorial | skip: P(n!+1)/n -> infinity is open (known only under abc, Murty-Wong; best unconditional Lai's limsup >= 7.24) |
+| Erdos1050.transcendental | skip: transcendence of sum 1/(2^n+t) is open (only Borwein's irrationality) |
+| Erdos1044.fixed_degree | skip: Tang's conjecture that z^n - 1 minimizes the boundary length for every fixed degree n is open (proved only for n <= 2, which is the separate variant fixed_degree_of_le_two) |
+No leases taken.
