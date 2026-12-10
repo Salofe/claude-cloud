@@ -254,3 +254,16 @@ mo-406938: searched by earlier agents to a,b,c <= 580, no witness. mo-183108: se
 - mo-372270 (#205036): Hochschild cohomology of ADE path algebras via derived/enveloping-algebra machinery. SKIP.
 - mo-332490 (#201661): a polynomial-hierarchy decision procedure for integer-polytope volume (complexity, open). SKIP.
 Nothing staged; no leases taken.
+
+## Counterexample hunt 2 (11 ids), 10 Dec ~05:25 UTC
+- mo-120211, arxiv-2109.14488: reported_solved_elsewhere. mo-94992, arxiv-2307.03037: proof_pending. SKIP.
+- arxiv-2203.16439 (self-dual bent Hadamard, all m): an infinite family; reductions are on main. SKIP.
+- mo-42187: earlier notes say spanning-tree minimizers among 3-connected graphs are planar up to n = 40. No room for
+  a counterexample search in 20 min. SKIP.
+- mo-332147: my earlier search found no counterexample to n < 1e5; open. SKIP.
+- arxiv-1801.04770 ((a^n-2)(b^n-2) = x^2 implies n <= 6): open, with R1/R2 trees on main. SKIP.
+- arxiv-2407.05827 (digraph Reed bound): faithful and open; R1 on main. SKIP.
+- mo-314037: an older proof PR #166738 is open. SKIP.
+- mo-391774: the second conjunct asks whether the nonnegative integers are a bounded-fold Diophantine set, and the first
+  asks whether bounded-fold equals single-fold. Matiyasevich-type open questions. SKIP.
+All leases released; nothing staged.
