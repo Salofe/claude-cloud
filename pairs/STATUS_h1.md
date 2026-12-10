@@ -253,3 +253,7 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - mo-490051: no counterexample. Exhaustive over union-closed families with n at most 4, plus 300k random families and hill-climbing for n=5..9. The power set gives equality.
 - mo-143656: no counterexample. 2.75M random injective 3-layer instances with k=3..8 were all 6-colorable (DSatur backtracking); k=2 is K8 minus a perfect matching (chi 4); k=1 is vacuous.
 - mo-403860: needs a poly-time TM2 construction; not computer-testable, and a proof is too large. Skipped.
+
+## Old rival statement-only PRs, window 29 Nov (06:28 UTC slice)
+- Candidates: 2,794 single-id titles; 2,610 not excluded; 218 not on main or flagged; 121 single-PR; 55 statement-only; 51 pass lint.
+- STAGED mo-392985 (rival PR #110432): Kummer descent identity, check accepted.
