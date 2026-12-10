@@ -191,6 +191,6 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
   configurations": needs a full classification over the GL(2, C) action on OnePoint C. Rated 3/10. Skipped.
 - 06:55 #245155 mo-13322, #245157 mo-118626, #245159 mo-457785 (meat-daemon-404): ids not_found. #245171 mo-311911 (nlhoahiep; zigzags of DGA quasi-isomorphisms vs commutative models): research-level. All skipped.
 
-- 06:58 mo-219810 (#169201): DISPROOF staged (Dirac measure on Unit cannot push forward to Lebesgue on (0,1)). Accepted locally; overlap OK; no rival.
-- 07:05 mo-85821 (#165394): proof staged (split via section from lifting hypothesis). Accepted; overlap OK; no rival.
+- 06:52 mo-219810 (#169201): DISPROOF staged (Dirac measure on Unit cannot push forward to Lebesgue on (0,1)). Accepted locally; overlap OK; no rival.
+- 06:53 mo-85821 (#165394): proof staged (split via section from lifting hypothesis). Accepted; overlap OK; no rival.
 - AndrewG179 list finished: 10 of 10 staged (mo-219810 is a DISPROOF).
