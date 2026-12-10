@@ -140,3 +140,18 @@ No leases taken.
   arxiv-2309.13370 and arxiv-2006.10209; statement_under_review for arxiv-2109.07985; proof_pending for
   arxiv-2106.11568.
 * No lease held; no attack started, so nothing to resume.
+
+## Update 04:20 UTC: arxiv batch1 (67 ids, all read)
+* Provable as written: arxiv-2606.15086 (telescoping ledger inequality). Desk: proof_pending, which is OUR OWN
+  PR #242890 (plus rival #242800 bigdegenenergy): nothing to do.
+* Checked and dropped:
+  - arxiv-2603.17434 (|{a<n : n | a^2-1, a | n^2-1}| <= 3): true for all n < 200000 (544 n with exactly 3).
+    By Vieta jumping, an | a^2+n^2-1 gives x^2 - kxy + y^2 = 1, so A(n) = {1, n-1} plus the pairs of
+    consecutive terms of U(k): 0, 1, k, k^2-1, ... ending in n. The bound says n is at most one value U_m(k)
+    with m >= 3, k >= 3: a Bilu-Tichy-type equal-values problem, open. The desk lease was taken and released.
+  - arxiv-2602.08286 (Sun's x^2+ny^2 conjecture), arxiv-2307.09736 (symmetric bracket-Hadamard matrices of all
+    orders), arxiv-2604.17847 (Fibonacci totient converse), arxiv-2609.28509 (rank-two Nahm-sum identity, a
+    conjecture): open.
+  - The other 59 are research-level analysis, topology, PDE, probability, algebraic geometry or asymptotic
+    statements, and no finite or kernel-checkable range was found.
+* Formalization gaps / trivially true as formalized: none spotted in this batch.
