@@ -127,3 +127,12 @@ Desk: 65 free, 2 proof_pending, 3 solved elsewhere (oe_desk.txt in scratchpad).
 - 06:00 old-PR prebuilds: mo-151545 (#228490, flatness iff relation lifting) and mo-149138 (#228274, bundle metrics imply
   paracompact; long-line counterexample likely but needs bundle theory): both too hard, not built.
 - oeis-a387760 search (64*3^k +- 1): no hit for k < 4000; the run toward 30000 hit the 2 h limit with no hit printed.
+
+## Task 9 (main 06:28): old statement-only rival PRs, sub-window 2026-12-02 06:00-11:59 UTC
+- Open PRs in window: 583 total; 344 single-id titles after author/exclude filters.
+- Statement-only test: 224 have a proof in the same PR, 97 have no statement file (proof PRs), 14 already on main,
+  9 statement-only.
+- Rated 7+: 3 (mo-128756 Ellis-Numakura = Mathlib exists_idempotent_of_compact_t2_of_continuous_mul_left; mo-65029 Egorov;
+  mo-145804 LSeries moebius = 1/zeta), but each has a rival PROOF PR by the same author (#181617, #181517, #182311): skipped.
+- Others (arxiv-2508.09609 Navier-Stokes, arxiv-2001.09137, arxiv-1903.10072, mo-366757 sqrt(p) equidistribution,
+  mo-92437 class numbers, mo-178643): research. Staged: 0.
