@@ -1,0 +1,4 @@
+{"id": "mo-353186", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "168099",
+ "lease": "none (statement not on main yet)", "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (check.sh 15 s)",
+ "notes": "AndrewG179 statement-only PR #168099 (1 Dec); the statement itself is the negative answer (a 'no dual' theorem), proved directly. coev 1 is a finite sum of pure tensors, so C(coev 1) has FG range; = id would make (N ->0 Q) finite."}
