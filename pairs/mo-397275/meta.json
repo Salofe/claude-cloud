@@ -1,0 +1,1 @@
+{"id": "mo-397275", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "226751", "lease": "none (statement not on main yet)", "statement_on_main": false, "verdict_proof": "accepted", "notes": "Own proof: induction on n via iterate_succ_apply, Fin.snocEquiv splits a path of length n+1, pos_snoc/pos_succ lemmas. #159665 (older PR with the id) is closed."}
