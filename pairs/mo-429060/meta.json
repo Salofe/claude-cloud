@@ -1,0 +1,3 @@
+{"id": "mo-429060", "statement_pr": 170756, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (kernel; axioms propext, Classical.choice, Quot.sound); overlap OK",
+ "notes": "Built against statement PR #170756 (AndrewG179). dual <= primal since block inclusions carry the induced primal topology. primal <= dual: each simplex is covered by the finitely many closed sets where vertex v has a maximal coordinate (v in the simplex), each mapping into block {v}; LocallyFinite.continuous. Proof PR must wait for the statement to merge."}
