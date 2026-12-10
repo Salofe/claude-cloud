@@ -1529,3 +1529,19 @@ Contradictions were resolved in favour of more recent, high-confidence evidence.
   within about a minute. A second "Statement: <id>" PR left open after the first one merged is a dead entry.
 - The deep git history of upstream main cannot be fetched here in reasonable time (a --depth 1500 blob-less fetch timed
   out after 280 s); use the search API for timing questions.
+
+## 10 Dec 04:00-04:20 UTC: bulk merges of old statement PRs (high confidence, measured)
+- Maintainers merge old 29 Nov-1 Dec PRs in bursts of 13-43 every ~3.5 min (03:35-04:00: 300 merged, number range moving
+  ~102k -> 159k but not strictly ordered; 3,453 open non-proof PRs from 30 Nov 00-15 h are still open).
+- bigdegenenergy (and Robertboy18, jonradoff) file prebuilt proofs 2 s - 2 min after each statement merge
+  (mo-236244 merged 03:56:38, proof 03:56:40). 50 of 141 id-titled merges since 02:17 got such a proof within minutes.
+- The other 91 had no proof filed after the merge: 39 unflagged statements on main with no proof. Helper triage of the first
+  25 found all research-level (Legendre, Kalinin-Shkolnikov, SK model, ...). The fast rivals' gaps are the hard ones.
+- Our old pipeline (2-4 min watcher cycle + 200 s blob-less fetch + check.sh re-run + 40 s Action) lost every race.
+  New file_fast.sh + stmt_watch2.sh: merge detection by one search every ~20 s (plus raw rotation), raw-main gates,
+  no check.sh re-run when the merged statement is byte-identical to the prebuilt one (rival_statement.lean), flock'd git
+  pushes so a burst files in parallel, desk lease released (reason=submitted) after dispatch. Gate path measured at 3 s.
+- Desk lease cap is 10 per account (too_many_leases). file_single.sh never released leases after filing; checking 33 ids
+  at the desk hit the cap after 9. Release leases you are not working on; file_fast.sh releases after filing.
+- ~80 staged proofs wait on rival statement PRs #128k-#241k (h7 built most); those inside the bulk-merge range race
+  bigdegenenergy, so filing latency now decides them.
