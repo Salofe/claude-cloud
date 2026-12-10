@@ -1,0 +1,8 @@
+{
+ "id": "mo-444152",
+ "statement_pr": 154026,
+ "statement_on_main": false,
+ "polarity": "proof",
+ "verdict": "accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound; overlap OK",
+ "notes": "Built against statement PR #154026 (statement author). The cone over an initial apex (legs = initial maps) is initial in Cone F (morphisms are forced by apex initiality); an initial cone is isomorphic to it, so its apex is initial via Cone.forget. Dual for cocones/terminal. Title search at staging: 154026 marcusbuffett mo-444152. Proof PR must wait for the statement to merge."
+}
