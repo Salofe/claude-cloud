@@ -175,3 +175,4 @@ Nothing staged.
   such tool for Monoid.CoprodI. If someone resumes: (1) prove that two involutions with an infinite-order product
   generate D_inf freely (ping-pong on CoprodI.Word); (2) decompose reduced words into
   palindromic involution blocks; (3) separate the blocks by homomorphisms H -> Z/2. Estimate: well beyond 2 h.
+- mo-372406: PROVED and staged (feasibility 10; doubling covering map). Early PR #124818 (29 Nov) predates the merge.

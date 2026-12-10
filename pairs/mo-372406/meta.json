@@ -1,0 +1,8 @@
+{
+ "id": "mo-372406",
+ "statement_on_main": true,
+ "lease": "706159b7-01f3-47bc-8785-e55e1350dcb7",
+ "verdict_proof": "accepted (official tools/check.sh: kernel accepted; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check VERDICT: OK",
+ "minutes": 25,
+ "notes": "Doubling map on AddCircle 1 (Mathlib nsmul covering); norms of |d| <= 1/2 are absolute values; lift uniqueness via IsCoveringMap.const_of_comp applied to t -> gamma t - t/2. PR #124818 (marcusbuffett, 29 Nov) predates the statement merge (filed early per main)."
+}
