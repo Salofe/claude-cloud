@@ -21,3 +21,8 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
   easy), mo-385747 (the MO proof only covers n <= 10^11111), mo-326138 (MO evidence says the statement is false;
   proving unboundedness looks infeasible), mo-179168 (the dimension-n case is the Alon-Tarsi/Jaeger problem).
 - Formalization-quirk falsities found: none.
+
+## Parent priority ids (desk probe 03:15 UTC, no leases taken)
+- oeis-a341920: 409 proof_pending (PR #240221, since 9 Dec 17:08).
+- oeis-a216714: 409 statement_under_review (flagged in open_review.json).
+- oeis-a006415: 409 reported_solved_elsewhere (and trivial as stated: main is `a n = <its own definition>`).
