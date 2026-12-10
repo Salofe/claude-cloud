@@ -1,0 +1,130 @@
+[
+{
+"id": "PartitionParity.ono_swaminathan.quadratic",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Parities of partition numbers — quadratic",
+"excerpt": "For square-free D > 1 with D ≡ 23 (mod 24), both parities occur infinitely often among p((D m² + 1) / 24) as m ranges over the positive integers coprime to 6. Note that 24 ∣ D m² + 1 for such m. Conje"
+},
+{
+"id": "PartitionParity.subbarao.odd",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Parities of partition numbers — odd",
+"excerpt": "Every arithmetic progression contains infinitely many n where p(n) is odd. Conjectured by Subbarao; Ono proved it for every progression containing at least one n with p(n) odd, and Radu showed that ev"
+},
+{
+"id": "PartitionParity.zheng.odd",
+"kind": "known",
+"source": "Papers",
+"difficulty": 43,
+"title": "Parities of partition numbers — odd",
+"excerpt": "The number of n ≤ X with p(n) odd is ≫ √X."
+},
+{
+"id": "AlgebraicGeometry.resolution_of_singularities_of_charZero",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Hironaka's theorem.",
+"excerpt": "Hironaka's theorem. Every integral scheme that is separated and of finite type over a field of characteristic zero admits a resolution of singularities. This is the main theorem of [Hir1964]; see [Kol"
+},
+{
+"id": "Andrica.andrica_conjecture.ferreira_large_n",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Andrica's conjecture — ferreira large n",
+"excerpt": "Ferreira proved that Andrica's conjecture is true for sufficiently large n."
+},
+{
+"id": "BoundedBurnsideProblem.bounded_burnside_problem",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Bounded Burnside problem",
+"excerpt": "Let G be a finitely generated group, and assume there exists n such that for every g in G, gⁿ = 1. Must G be finite? The answer is negative. Novikov and Adian proved that for every odd n > 4381 there "
+},
+{
+"id": "Brocard.brocard_conjecture.ferreira_large_n",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Brocard's Conjecture — ferreira large n",
+"excerpt": "Ferreira proved that Brocard's conjecture is true for sufficiently large n."
+},
+{
+"id": "Bugeaud32.adamczewski_faverjon",
+"kind": "known",
+"source": "Books",
+"difficulty": 43,
+"title": "Adamczewski–Faverjon",
+"excerpt": "Adamczewski–Faverjon [AF20, Conjecture A.3], proved there from Part (i) of Theorem 1.1. Let b₁, …, bᵣ be multiplicatively independent positive integers, and for every i let ξᵢ be a real number that is"
+},
+{
+"id": "CarmichaelTotient.carchimaelTotient_bound",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Carmichael's totient function conjecture — carchimaelTotient bound",
+"excerpt": "In Theorem 6 in [F1998], Kevin Ford proves that the smallest counterexample to Carmichael's totient function conjecture must be ≥ 10 ^ (10 ¹0)"
+},
+{
+"id": "CongruentNumber.Tunnell_odd",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Congruent Number — Tunnell odd",
+"excerpt": "Tunnell's theorem (necessary condition) for odd squarefree congruent numbers."
+},
+{
+"id": "DensityHypothesis.guth_maynard_zero_density",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Density hypothesis for Riemann zeta zeros — guth maynard zero density",
+"excerpt": "Guth–Maynard zero-density bound (2024): for every ε > 0, there exists C > 0 such that N(σ, T) ≤ C T^(30/13(1 - σ) + ε) for all 1/2 ≤ σ ≤ 1 and T ≥ 2."
+},
+{
+"id": "EllipticCurveRank.RatEllipticCurve._02062_le_density_rank_zero",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Some conjectures about ranks of elliptic curves over ℚ — 02062 le density rank zero",
+"excerpt": "Theorem 5 of [BS2013]: when elliptic curves over ℚ are ordered by height, a density of at least 20.62% have rank 0."
+},
+{
+"id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Some conjectures about ranks of elliptic curves over ℚ — 08375 le density rank zero one",
+"excerpt": "Theorem 4 of [BS2013]: when elliptic curves over ℚ are ordered by height, a density of at least 83.75% have rank 0 or 1."
+},
+{
+"id": "EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Some conjectures about ranks of elliptic curves over ℚ — avg rank lt 0885",
+"excerpt": "Theorem 3 of [BS2013]: when elliptic curves over ℚ are ordered by height, their average rank is <.885."
+},
+{
+"id": "Erdos1119.erdos_1119",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 43,
+"title": "Erdős Problem 1119",
+"excerpt": "Let m be an infinite cardinal with ℵ₀ < m < c = 2^(ℵ₀). Let {f_α} be a family of entire functions such that, for every z₀ ∈ ℂ, there are at most m distinct values of f_α(z₀). Must {f_α} have cardinali"
+},
+{
+"id": "PerfectNumbers.odd_perfect_number.lower_bound",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Perfect numbers — lower bound",
+"excerpt": "A known result: If an odd perfect number exists, it must be greater than 10¹⁵⁰⁰ and must have at least 101 prime factors (including multiplicities). Reference: Pascal Ochem, Michaël Rao (2012). \"Odd p"
+}
+]

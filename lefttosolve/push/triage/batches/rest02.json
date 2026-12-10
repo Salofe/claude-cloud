@@ -1,0 +1,114 @@
+[
+{
+"id": "Erdos357.erdos_357.parts.ii.bigTheta_version",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 61,
+"title": "Erdős Problem 357 — bigTheta version",
+"excerpt": "Let f(n) be the maximal k such that there exist integers 1 ≤ a₁ < dotsc < aₖ ≤ n such that all sums of the shape ∑_(u ≤ i ≤ v) aᵢ are distinct. How does f(n) grow? Can we find a (good) explicit functi"
+},
+{
+"id": "Erdos357.erdos_357.parts.ii.littleO_version_symm",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 61,
+"title": "Erdős Problem 357 — littleO version symm",
+"excerpt": "Let f(n) be the maximal k such that there exist integers 1 ≤ a₁ < dotsc < aₖ ≤ n such that all sums of the shape ∑_(u ≤ i ≤ v) aᵢ are distinct. How does f(n) grow? Can we find a (good) explicit functi"
+},
+{
+"id": "Erdos856.erdos_856",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 61,
+"title": "Erdős Problem 856",
+"excerpt": "Let k≥ 3 and fₖ(N) be the maximum value of ∑_(n∈ A)1/n, where A ranges over all subsets of {1,…,N} which contain no subset of size k with the same pairwise least common multiple. Estimate fₖ(N). This "
+},
+{
+"id": "Erdos461.erdos_461",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 461",
+"excerpt": "Let sₜ(n) be the t-smooth component of n - that is, the product of all primes p (with multiplicity) dividing n such that p<t. Let f(n,t) count the number of distinct possible values for sₜ(m) for m∈ ["
+},
+{
+"id": "Erdos535.erdos_535",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 535",
+"excerpt": "Let r ≥ 3, and let fᵣ(N) denote the size of the largest subset of {1,…,N} such that no subset of size r has the same pairwise greatest common divisor between all elements. Erdős [Er64] proved that f₃("
+},
+{
+"id": "Erdos679.erdos_679.parts.i",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 679 — i",
+"excerpt": "Let ε>0 and ω(n) count the number of distinct prime factors of n. Are there infinitely many values of n such that ω(n-k) < (1+ε)(log k)/(loglog k) for all k<n which are sufficiently large depending on"
+},
+{
+"id": "Erdos734.erdos_734",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 734",
+"excerpt": "Find, for all large n, a non-trivial pairwise balanced block design A₁,…,Aₘ⊆ {1,…,n} such that, for all t, there are O(n^(1/2)) many i such that | Aᵢ|=t."
+},
+{
+"id": "Erdos875.erdos_875",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 875",
+"excerpt": "Let A={a₁<a₂<…}⊂ ℕ be an infinite set such that the sets Sᵣ = { a₁+… +aᵣ: a₁<…<aᵣ∈ A} are disjoint for distinct r≥ 1. How fast can such a sequence grow? How small can aₙ₊₁-aₙ be? In particular, for wh"
+},
+{
+"id": "Erdos971.erdos_971",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 971",
+"excerpt": "Let p(a, d) be the least prime congruent to a (mod d). Does there exist a constant c > 0 such that for all large d, p(a, d) > (1 + c) φ(d) log d for ≫ φ(d) many values of a?"
+},
+{
+"id": "Green25.green_25.lower",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 60,
+"title": "Green's Open Problem 25 — lower",
+"excerpt": "We conjecture that the best-known lower bound can be raised."
+},
+{
+"id": "AgrawalConjecture.agrawal_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 60,
+"title": "Agrawal's Primality Conjecture.",
+"excerpt": "Agrawal's Primality Conjecture. Does the congruence (X-1)ⁿ ≡ Xⁿ - 1 (mod n, X^r-1) imply n is prime (with a specific exception for n² ≡ 1 (mod r))? While the \"if\" direction is a known theorem, the \"on"
+},
+{
+"id": "BatemanHornConjecture.bateman_horn_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 60,
+"title": "The Bateman-Horn Conjecture",
+"excerpt": "The Bateman-Horn Conjecture Given a finite collection of distinct irreducible polynomials non-constant f₁, f₂, …, fₖ ∈ ℤ[x] with positive leading coefficients that satisfy the Schinzel condition, the "
+},
+{
+"id": "CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 60,
+"title": "Cohen–Lenstra Heuristic (Imaginary Quadratic Case, u = 0)",
+"excerpt": "Cohen–Lenstra Heuristic (Imaginary Quadratic Case, u = 0) [CL84; Co93, §5.10]: given an odd prime p and finite abelian p-group G, the fraction of imaginary quadratic discriminants |D(d)| ≤ X whose p-S"
+},
+{
+"id": "CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 60,
+"title": "Cohen–Lenstra Heuristic (Real Quadratic Case, u = 1)",
+"excerpt": "Cohen–Lenstra Heuristic (Real Quadratic Case, u = 1) [CL84; Co93, §5.10]: given an odd prime p and finite abelian p-group G, the fraction of real quadratic discriminants 0 < D(d) ≤ X whose p-Sylow cla"
+}
+]

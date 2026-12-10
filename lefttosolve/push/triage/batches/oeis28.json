@@ -1,0 +1,10 @@
+[
+{
+"id": "OeisA103662.conjecture.variants.a_40",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 40,
+"title": "Smallest power with base>1 and exponent n without digit 0 — a 40",
+"excerpt": "a(40), if it exists, is not known. This claim is rooted in the finiteness conjecture. The most direct mathematical expression of the open problem concerning a(40) is the negation of the existence of a"
+}
+]

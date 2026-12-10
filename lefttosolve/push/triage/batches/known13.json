@@ -1,0 +1,26 @@
+[
+{
+"id": "opg-seymours-r-graph-conjecture",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 78,
+"title": "Seymour's r-graph conjecture",
+"excerpt": ""
+},
+{
+"id": "opg-seymours-self-minor-conjecture",
+"kind": "known",
+"source": "Open Problem Garden",
+"difficulty": 78,
+"title": "Seymour's self-minor conjecture",
+"excerpt": ""
+},
+{
+"id": "PoincareConjecture.poincare_conjecture",
+"kind": "known",
+"source": "Millennium Prize",
+"difficulty": 84,
+"title": "PoincareConjecture",
+"excerpt": "The Millennium Problem, solved by Grigori Perelman in 2003: the Poincaré Conjecture holds."
+}
+]

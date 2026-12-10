@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA113609.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of prime powers q<=n such that also q+2 is a prime power",
+"excerpt": "(25,27) is the smallest pair of prime powers (q,q+2) such that both q and q+2 are not primes, conjecture: there are more (but not < 10⁶)."
+},
+{
+"id": "OeisA114362.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Numerator of ζ(4n)/ζ(2n)² (with a(0)=2 instead of -2)",
+"excerpt": "Conjecture: if an integer n > 1 is odd, then ζ(2n)/ζ(n)² is irrational. Cf. W. Kohnen (link) and my conjecture in A348829. - Thomas Ordowski, Jan 05 2022"
+},
+{
+"id": "OeisA1146.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "a(n) = 2^(2ⁿ)",
+"excerpt": "I conjecture that a(n); n>1 are the numbers such that n⁴-1 divides 2ⁿ-1, intersection of A247219 and A247165. - M. F. Hasler, Jul 25 2015 This formalizes the reverse direction."
+},
+{
+"id": "OeisA115366.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "a(n) = the number of values of k <= 10ⁿ such that √(k(k+1)(k+2)(k+3)+1) is prime",
+"excerpt": "Conjecture: a(n)/A006880(n) → 1.77... where A006880(n) is the number of primes ≤ 10ⁿ."
+},
+{
+"id": "OeisA11545.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "a(n) is the integer whose decimal digits are the first n+1 decimal digits of π — conjecture2",
+"excerpt": "Number of collisions occurring in a system consisting of an infinitely massive, rigid wall at the origin, a ball with mass m stationary at position x₁ > 0, and a ball with mass (10²n)m at position x₂ "
+},
+{
+"id": "OeisA1157.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Sum of squares of divisors of n",
+"excerpt": "Conjecture: For each k = 2,3,..., all the rational numbers (σₖ(n))/(nᵏ) = ∑_(d|n) (1)/(dᵏ) (n = 1,2,3,...) have pairwise distinct fractional parts. - Zhi-Wei Sun, Oct 15 2015"
+},
+{
+"id": "OeisA117545.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Least k such that cyclotomic polynomial Φₖ(n) is prime",
+"excerpt": "Is a(n) defined for all n ≥ 1? That is, for every n ≥ 1, does there exist k > 0 such that |Φₖ(n)| is prime?"
+},
+{
+"id": "OeisA120424.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Half-Fibonacci sequence — conjecture1",
+"excerpt": "Conjecture (1): The natural density of even terms in the sequence is 1/2."
+},
+{
+"id": "OeisA153330.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Collatz step differences — conjecture1",
+"excerpt": "Conjecture 1: More than half of the terms are 0. - _Ya-Ping Lu_, May 04 2024"
+},
+{
+"id": "OeisA153330.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Collatz step differences — conjecture2",
+"excerpt": "Conjecture 2: 1, 6 and 16 appear only once and 3 appears twice in the sequence, i.e., a(1) = 1, a(2) = 6, a(4) = a(5) = 3, and a(8) = 16. - _Ya-Ping Lu_, May 04 2024"
+},
+{
+"id": "OeisA153330.conjecture3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Collatz step differences — conjecture3",
+"excerpt": "Conjecture 3 (Ya-Ping Lu, 2024): Except 1, 3 and 6, the absolute value of all terms can be written as 5x + 8y for x, y ∈ ℕ. (Note: in the OEIS comment, \"x and y are integers\" means x and y have the sa"
+},
+{
+"id": "OeisA159829.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest m such that n³ + m³ + 1 is prime",
+"excerpt": "Conjecture 2: For any k ≥ 3, there are infinitely many primes of the form nᵏ + mᵏ + 1 for n, m ≥ 1. - _Ulrich Krug_, 2009"
+}
+]

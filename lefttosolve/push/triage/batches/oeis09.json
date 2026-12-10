@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA238585.conjecture_5",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of primes p < n with prime(p)² + (prime(n) - 1)² prime — conjecture 5",
+"excerpt": "Conjecture (iii), part 2: If n > 9 is not equal to 18, then prime(p)² + prime(n)² - 1 is prime for some prime p < n."
+},
+{
+"id": "OeisA238902.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of integers 0 < k ≤ n such that π(π(k n)) is a square — conjecture 2",
+"excerpt": "Conjecture (ii): For every n = 1, 2, 3, …, there exists a positive integer k ≤ (n + 1) / 2 such that π(π(k n)) is a triangular number."
+},
+{
+"id": "OeisA242174.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Least primitive prime divisor of the Franel numbers of order 4 — conjecture 2",
+"excerpt": "\"In general, for any r > 2, if n is large enough then fᵣ(n) = ∑_(k=0)ⁿ C(n, k)^r has a prime divisor which does not divide any previous terms fᵣ(k) with k < n.\""
+},
+{
+"id": "OeisA247824.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Least m such that m + n divides prime(m) + prime(n) — conjecture 1",
+"excerpt": "Conjecture: a(n) exists for any n > 0. The existence of a(n) for n > 0 is formalized by requiring that the defining set is nonempty (equivalently, 0 < a(n)). - _Zhi-Wei Sun_, Sep 25 2014"
+},
+{
+"id": "OeisA253187.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations of n as the sum of two pentagonal and a generalized decagonal number — conjecture 2",
+"excerpt": "Conjecture: For any ordered pair (k, m) among (5,7), (5,9), (5,13), (6,5), (6,7), (7,5), each nonnegative integer n can be written as the sum of a k-gonal number, a second k-gonal number, and a genera"
+},
+{
+"id": "OeisA255916.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations of n as a sum of generalized heptagonal, octagonal, and nonagonal numbers — conjecture 2",
+"excerpt": "Conjecture (i): For k ≥ j ≥ 3, every nonnegative integer can be written as the sum of a generalized heptagonal number, a j-gonal number and a k-gonal number, if and only if (j, k) is among the followi"
+},
+{
+"id": "OeisA255916.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations of n as a sum of generalized heptagonal, octagonal, and nonagonal numbers — conjecture 3",
+"excerpt": "Conjecture (ii): For k ≥ j ≥ 3, every nonnegative integer can be written as the sum of a generalized pentagonal number, a j-gonal number and a k-gonal number, if and only if (j, k) is among the follow"
+},
+{
+"id": "OeisA256544.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ways to write n as the sum of three elements of {⌊ T(x)/3 ⌋: x ≥ 1}",
+"excerpt": "Conjecture: For any positive integer m, every nonnegative integer n can be written as ⌊ T(x)/m ⌋ + ⌊ T(y)/m ⌋ + ⌊ T(z)/m ⌋ with x, y, z nonnegative integers."
+},
+{
+"id": "OeisA262403.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Additive decompositions of π(T(n)) — conjecture 3",
+"excerpt": "Conjecture (ii), first assertion: All numbers π(T(n)) (n = 1, 2, 3, …) are pairwise distinct."
+},
+{
+"id": "OeisA262781.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations of n as x² + φ(y²) + φ(z²) — conjecture 3",
+"excerpt": "Conjecture (ii): For any integer n > 4, we can write 2n as φ(p²) + φ(x²) + φ(y²) with p prime and p ≤ x ≤ y."
+},
+{
+"id": "OeisA262824.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Sums of a square and three weighted cubes — conjecture 1",
+"excerpt": "Conjecture (i): For any m ∈ {3, 4, 5, 6} and n ≥ 0, there are nonnegative integers w, x, y, z such that n = w² + x³ + 2y³ + mz³."
+},
+{
+"id": "OeisA262824.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Sums of a square and three weighted cubes — conjecture 3",
+"excerpt": "Conjecture (ii): Every nonnegative integer n can be written as w² + x³ + 2y³ + 3z⁴ for some nonnegative integers w, x, y, z."
+}
+]

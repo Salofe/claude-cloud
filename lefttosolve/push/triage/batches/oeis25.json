@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA160324.conjecture3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of ways to express n as sum of square, pentagonal, and hexagonal numbers — conjecture3",
+"excerpt": "The sequence contains every positive integer. - _Zhi-Wei Sun_, Sep 04 2009"
+},
+{
+"id": "OeisA167604.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Chua's Euclidean prime sequence",
+"excerpt": "Does Chua's sequence contain every prime?"
+},
+{
+"id": "OeisA167918.conjecture_infinite",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest index k > n such that (pₖ+pₖ₊₁)/(pₙ+pₙ₊₁) is an integer ≥ 2 — conjecture infinite",
+"excerpt": "Conjecture: the sequence is infinite, that is, for every n ≥ 1 there is some k > n with S(n) | S(k), so that a(n) is defined."
+},
+{
+"id": "OeisA167918.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest index k > n such that (pₖ+pₖ₊₁)/(pₙ+pₙ₊₁) is an integer ≥ 2 — conjecture1",
+"excerpt": "Conjecture: f(n, k) = 2 for infinitely many cases, where k = a(n). No hypothesis on the existence of a(n) is needed: if no suitable k > n exists then a(n) = 0 and S(0) = 4 < 2 S(n), so such n cannot b"
+},
+{
+"id": "OeisA167918.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest index k > n such that (pₖ+pₖ₊₁)/(pₙ+pₙ₊₁) is an integer ≥ 2 — conjecture2",
+"excerpt": "Open problem: is the ratio f(n, k) bounded, where k = a(n)? No hypothesis on the existence of a(n) is needed: if no suitable k > n exists then a(n) = 0 and S(0) / S(n) = 4 / S(n) = 0 for n > 0, so suc"
+},
+{
+"id": "OeisA17666.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Denominator of sum of reciprocals of divisors",
+"excerpt": "If a(n) is in A005153, then n is in A005153. - Jaycob Coleman, Sep 27 2014 We require 0 < n because a(0) = 1 is in A005153 (practical numbers), but 0 is not."
+},
+{
+"id": "OeisA181391.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Van Eck's sequence (OEIS A181391)",
+"excerpt": "[OEIS A181391](https://oeis.org/A181391) conjectures: \"every number eventually appears.\""
+},
+{
+"id": "OeisA182510.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Recurrence with bitwise XOR — conjecture1",
+"excerpt": "Conjecture: the sequence contains 8 zeros."
+},
+{
+"id": "OeisA185150.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of odd primes between n² and (n+1)² with (n/p) = 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 0. - _Zhi-Wei Sun_, Dec 29 2012"
+},
+{
+"id": "OeisA189409.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Primorial squared plus one — conjecture 2",
+"excerpt": "It is unknown whether or not there exist infinitely many primes in this sequence. - _John M. Campbell_, Apr 21 2011"
+},
+{
+"id": "OeisA191004.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Representations of n = p + q + (n mod 2)q with Jacobi symbol constraints — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 5. - _Zhi-Wei Sun_, Dec 30 2012"
+},
+{
+"id": "OeisA196697.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of primes of the form 2ⁿ ± 2ᵏ ± 1 with 0 ≤ k < n — conjecture 1",
+"excerpt": "Conjecture: all terms of this sequence are greater than 0. - _Lei Zhou_, Oct 05 2011"
+}
+]

@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA51903.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Maximum exponent in the prime factorization of n",
+"excerpt": "Are there composite numbers n > 4 such that n ≡ a(n) (mod φ(n))? - Thomas Ordowski, Dec 02 2019 This question is equivalent to Lehmer's totient problem LehmerTotient.lehmer_totient; a positive answer "
+},
+{
+"id": "OeisA5258.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Apéry numbers",
+"excerpt": "For each n = 1, 2, 3, … the polynomial aₙ(x) = ∑_(k=0)ⁿ C(n, k)² C(n+k, k) xᵏ is irreducible over the field of rational numbers. - Zhi-Wei Sun, Mar 21 2013"
+},
+{
+"id": "OeisA53000.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "a(n) = (smallest prime > n²) - n²",
+"excerpt": "Conjecture: a(n) ≤ 1 + φ(n) for n > 0. This improves on Oppermann's conjecture, which says a(n) < n. - Thomas Ordowski, Dec 17 2014"
+},
+{
+"id": "OeisA56777.comesFromPrimeQuadruple_of_a",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Divisibility of 2ⁿ + 1 by n",
+"excerpt": "All members of the sequence A56777 come from prime quadruples."
+},
+{
+"id": "OeisA63880.mod_216_of_a",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A063880 — mod 216 of a",
+"excerpt": "All members of the sequence satisfy n ≡ 108 (mod 216)."
+},
+{
+"id": "OeisA63880.unique_primitive_108",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A063880 — unique primitive 108",
+"excerpt": "108 is the only primitive term."
+},
+{
+"id": "OeisA67599.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Decimal encoding of the prime factorization of n",
+"excerpt": "\"a(31) = a(177147) = 311. Is there any solution to a(n) = n? - _Franklin T. Adams-Watters_, Dec 18 2006\""
+},
+{
+"id": "OeisA67720.prime_add_one_of_a",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjectures associated with A067720",
+"excerpt": "For members of the sequence other than 8, we have k + 1 is prime."
+},
+{
+"id": "OeisA67836.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Euclid–Fortunate prime coverage",
+"excerpt": "[OEIS A067836](https://oeis.org/A067836) asks: \"Do all primes occur in the sequence?\""
+},
+{
+"id": "OeisA69004.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of times n² + s² is prime for positive integers s < n",
+"excerpt": "Conjecture: a(n) > 0 for all n > 1."
+},
+{
+"id": "OeisA69191.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinant of prime sum indicator matrix — conjecture 1",
+"excerpt": "Conjecture: Let M(n) be the n × n matrix with (i,j)-entry equal to 1 or 0 according as i + j is prime or not. For each n = 24, 25, …, the characteristic polynomial of M(n) is irreducible over the fiel"
+},
+{
+"id": "OeisA69922.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of primes p such that nⁿ ≤ p ≤ nⁿ + n²",
+"excerpt": "Question: for any n > 0, is there at least one prime p such that nⁿ ≤ p ≤ nⁿ + n²? In this case, that would be stronger than the Schinzel conjecture: \"for m > 1 there's at least one prime p such that "
+}
+]

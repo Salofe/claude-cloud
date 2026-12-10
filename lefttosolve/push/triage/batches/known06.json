@@ -1,0 +1,130 @@
+[
+{
+"id": "Constant14.c14_le_7910",
+"kind": "known",
+"source": "Optimization Constants",
+"difficulty": 42,
+"title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 7910",
+"excerpt": "The first known upper bound, proved by Yedidia and Aaronson in [YS2016]. Their construction reduces the independence problem to a graph-theoretic setting."
+},
+{
+"id": "Constant14.c14_lower_bound",
+"kind": "known",
+"source": "Optimization Constants",
+"difficulty": 42,
+"title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 lower bound",
+"excerpt": "The current best known lower bound, proved by Blanchard et al. in [BB2025] by explcitily computing BB(5) = 47176870. Note BB(5) = 47176870 (as well as the values below) has been formally proven in Roc"
+},
+{
+"id": "Constant14.c14_upper_bound",
+"kind": "known",
+"source": "Optimization Constants",
+"difficulty": 42,
+"title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound",
+"excerpt": "The current best known upper bound, from [G2026]. Glazer proved in Rocq, without axioms, that a certain 230-state Turing machine halts if and only if ZFC is inconsistent."
+},
+{
+"id": "Constant7b.c7b_upper_bound",
+"kind": "known",
+"source": "Optimization Constants",
+"difficulty": 42,
+"title": "Tao's Optimization Constant 7b / The Irrationality Measure of Γ(1/4) — c7b upper bound",
+"excerpt": "The first and current best known upper bound, proved by Bruiltet in [Bru2002]. It follows from an explicit lower bound on |Γ(1/4) - p/q| for rational p/q of sufficiently large height."
+},
+{
+"id": "Constant7b.irrational_gamma_one_div_four",
+"kind": "known",
+"source": "Optimization Constants",
+"difficulty": 42,
+"title": "Tao's Optimization Constant 7b / The Irrationality Measure of Γ(1/4) — irrational gamma one div four",
+"excerpt": "Γ(1/4) is irrational, as proven in [C1976]."
+},
+{
+"id": "DeGiorgi.DeGiorgi_ge_nine",
+"kind": "known",
+"source": "Papers",
+"difficulty": 42,
+"title": "De Giorgi's conjecture — DeGiorgi ge nine",
+"excerpt": "In dimension n ≥ 9, the conclusion of De Giorgi's conjecture does not hold."
+},
+{
+"id": "DiophantineTuple.noIntegralDiophantineFiveTuple",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 42,
+"title": "Diophantine m-tuples — noIntegralDiophantineFiveTuple",
+"excerpt": "The Diophantine 5-tuple theorem: there does not exist an integral Diophantine 5-tuple. [HTZ19]"
+},
+{
+"id": "Erdos207.erdos_207",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 43,
+"title": "Erdős Problem 207",
+"excerpt": "For any g≥ 2, if n is sufficiently large and ≡ 1,3 (mod 6) then there exists a 3-uniform hypergraph on n vertices such that - every pair of vertices is contained in exactly one edge (i.e. the graph is"
+},
+{
+"id": "Erdos402.erdos_402",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 43,
+"title": "Erdős Problem 402",
+"excerpt": "Prove that, for any finite set A⊂ℕ, there exist a, b∈ A such that gcd(a, b)≤ a/|A|."
+},
+{
+"id": "Erdos697.erdos_697.parts.i",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 43,
+"title": "Erdős Problem 697 — i",
+"excerpt": "Let β = (1)/(log 2). Then lim_(m→∞) δ (m, α) = 0 if α < β. This is proved in [Ha92]."
+},
+{
+"id": "Erdos697.erdos_697.parts.ii",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 43,
+"title": "Erdős Problem 697 — ii",
+"excerpt": "lim_(m→∞) δ (m, α) = 1 if β < α. This is proved in [Ha92]."
+},
+{
+"id": "Erdos722.erdos_722",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 43,
+"title": "Erdős Problem 722",
+"excerpt": "Let k>r and n be sufficiently large in terms of k and r. Does there always exist a block r-(n,k,1) design (or Steiner system with parameters (n,k,r)), provided the trivial necessary divisibility condi"
+},
+{
+"id": "Erdos985.erdos_985",
+"kind": "known",
+"source": "Erdős Problems",
+"difficulty": 43,
+"title": "Erdős Problem 985",
+"excerpt": "Is it true that, for every prime p, there is a prime q ≤ p which is a primitive root modulo p? The answer is yes. Assuming the Generalized Riemann Hypothesis for Dirichlet L-functions, the least prime"
+},
+{
+"id": "Firoozbakht.firoozbakht_conjecture_consequence",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "Firoozbakht's conjecture — firoozbakht conjecture consequence",
+"excerpt": "The inequality pₙ₊₁-pₙ < (log pₙ)²-log pₙ holds for all n>4. A consequence of Firuzbakht's conjecture."
+},
+{
+"id": "HasseWeil.exists_hasAnalyticContinuation_rat",
+"kind": "known",
+"source": "Wikipedia",
+"difficulty": 43,
+"title": "The Hasse--Weil conjecture for elliptic curves — exists hasAnalyticContinuation rat",
+"excerpt": "The Hasse--Weil conjecture over ℚ: the L-series of an elliptic curve over ℚ has an analytic continuation to ℂ. This follows from the modularity theorem, see [Wikipedia]."
+},
+{
+"id": "HopfAlgebraCohomology.cohomology_finite_of_isCocomm",
+"kind": "known",
+"source": "arXiv papers",
+"difficulty": 43,
+"title": "Friedlander–Suslin",
+"excerpt": "Friedlander–Suslin. If A is a finite-dimensional cocommutative Hopf algebra over a field k and M is a finite-dimensional A-module, then H^(A, M) is a finitely generated module over H^(A, k)."
+}
+]

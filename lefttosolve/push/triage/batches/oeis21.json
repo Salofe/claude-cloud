@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA80101.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of prime powers strictly between n-th prime and (n+1)-th prime",
+"excerpt": "It is conjectured that a(n) ≤ 2 for all n."
+},
+{
+"id": "OeisA80326.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Denominator of ∑_(k=1)ⁿ k^(μ(k))",
+"excerpt": "Conjecture: a(n) = primorial(n) for infinitely many n."
+},
+{
+"id": "OeisA81091.conjectureA81091",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Conjecture (A81091)",
+"excerpt": "Conjecture (A81091): There are infinite primes of the form 2ⁿ + 2ⁱ + 1, with 0 < i < n."
+},
+{
+"id": "OeisA87207.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Binary representation of primes that divide a number, in decimal",
+"excerpt": "Starting at any n and iterating the map n ↦ a(n), we will always reach 0. - _Antti Karttunen_, Jun 18,20 2017"
+},
+{
+"id": "OeisA87455.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Expansion of (1 - x)/(1 - 2 x + 3 x²)",
+"excerpt": "It is an open question whether or not this sequence satisfies Benford's law [Berger-Hill, 2017; Arno Berger, email, Jan 06 2017]. - N. J. A. Sloane, Feb 08 2017"
+},
+{
+"id": "OeisA87571.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest prime formed by concatenation n, n-1, …, n-k",
+"excerpt": "Conjecture: There are infinitely many composite numbers n such that a(n) is nonzero."
+},
+{
+"id": "OeisA91591.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of pairs of twin primes between n² and (n+1)²",
+"excerpt": "It is conjectured that a(n)>0 for all n>122. Proving this would also prove Legendre's conjecture that there is a prime between n² and (n+1)². - _T. D. Noe_, Feb 28 2007"
+},
+{
+"id": "OeisA92243.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Tug of war score between prime gap increases and decreases — conjecture2",
+"excerpt": "Is the score a(n) bounded from below?"
+},
+{
+"id": "OeisA92243.conjecture3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Tug of war score between prime gap increases and decreases — conjecture3",
+"excerpt": "Is the score a(n) bounded from above?"
+},
+{
+"id": "OeisA92243.conjecture4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Tug of war score between prime gap increases and decreases — conjecture4",
+"excerpt": "Is the score a(n) > 0 for infinitely many values of n?"
+},
+{
+"id": "OeisA92243.conjecture5",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Tug of war score between prime gap increases and decreases — conjecture5",
+"excerpt": "Is the score a(n) < 0 for infinitely many values of n?"
+},
+{
+"id": "OeisA93818.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "gcd(numerator(Hₙ), n!)",
+"excerpt": "Conjecture: Every odd prime occurs as a term in the sequence."
+}
+]

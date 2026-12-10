@@ -1,0 +1,101 @@
+{
+ "batch": "oeis00",
+ "results": [
+  {
+   "id": "OeisA153330.conjecture4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every m with |m| not in {1,3,6,16} occurring as a Collatz step difference, count(a i = m, i<=n)/count(a i = -m, i<=n) -> 1 (real division, x/0 = 0). m = 0 is trivial (ratio is x/x), but the theorem quantifies over all m; for m != 0 both proof and disproof need asymptotic densities of Collatz stopping-time differences AND termination of infinitely many trajectories (a i = some .. only if both i and i+1 reach 1). No quirk found. Genuinely open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA237348.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for d=1..10 and every n > N(d) there are k,m>0, k+m=n, with p_k+2d and p_{p_m}+2d prime (indices faithful: nth Prime (k-1) = p_k). Infinite binary additive problem over primes (Sun), no finite reduction. Python (FFT convolution, n <= 60000, primes to 1.2e7): no violation for any d; the non-representable n are exactly those <= N(d), so the bounds are sharp and there is no counterexample or offset quirk; min count for n>1000 is 11. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA238281.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for all n>4 there is 0<k<p_n with pi(kn),pi((k+1)n),pi((k+2)n),pi((k+3)n) in arithmetic progression (Nat subtraction harmless, pi monotone). Infinite statement about primes in short intervals; no proof route. Python (pi table to 3e8): every n in 5..12282 has a valid k (hardest: n=19, k=38 of p_n=67); 113 n in 12283..20000 unresolved only because the table ended at k ~ 3e8/n. Heuristic expected number of valid k grows like (ln n)^2/5, so no counterexample expected. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA262403.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: two distinct index intervals [j,k],[s,t] (1<j<=k, j<=s<=t) with equal fractional part of sum 1/pi(T(i)) must be (2,5),(4,4). Taking j=k=m, s=t=n it implies pi(T(m)) != pi(T(n)) for all 2<=m<n, i.e. a prime in (T(m),T(m+1)] for every m: primes in intervals of length sqrt(2x), open (Legendre/Oppermann strength). Python exact search (two 61/89-bit modular hashes, all j,k,s,t <= 700, integer differences -2..2; total sum converges to about 2.64): only solution is (2,5,4,4). No counterexample, no quirk. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA38098.conjecture2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: (pi(n^2)/n^2 pairwise distinct for n>=1) AND (strictly decreasing for all n>15646). Second part needs primes in (n^2,(n+1)^2] controlled to within about n/(2 ln^2 n): beyond RH. Python segmented sieve to 2.5e9 (n <= 50000): no duplicates; last failure of decrease is exactly n=15646; smallest margin beyond it is 1.25 primes at n=23924, growing after. A later violation is heuristically >4.7 sigma and would anyway need exact pi(x) near 1e9+ inside the kernel. Open.",
+   "points": 42
+  },
+  {
+   "id": "OeisA38552.largestEven_lt_largestOdd_negFundDisc",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for even n, if k is the greatest odd m and k2 the greatest even m with -m a fundamental discriminant of class number n, then k2<k. Definitions are faithful (IsFundamentalDiscr standard; classNumberOfDiscriminant = class number of Q(sqrt(-m)); junk value 0 only at m=0, which is not fundamental, so n=0 is vacuous). Needs the complete list of imaginary quadratic fields of every even class number (known only to h<=100 via Watkins, far outside Mathlib) and a uniform argument for all n. Open, no quirk.",
+   "points": 38
+  },
+  {
+   "id": "OeisA105020.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Exactly Goldbach. a(T_c+t)=(c+1)^2-(c-t)^2, so 2n+1 sits at index T_n and 2n+3 at T_n+n+1; the terms strictly between are (t+1)(2n+1-t), t=1..n, semiprime iff t+1 and 2n+1-t are both prime, and they sum to 2n+2. So the claim for n is: 2n+2 is a sum of two primes. Checked for a formalization gap: other index pairs (i, i+n+1) with a i=2n+1, a j=2n+3 would add cases, but an exhaustive Python search over all factorizations for n<=200000 finds none (and for large n they are impossible by size). Equivalent to strong Goldbach for all even numbers >=4. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA105210.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: an infinite set K of starting values whose trajectories under f(n)=n+1+(sum of distinct prime factors < n) are pairwise disjoint. Proving that even two trajectories never merge needs an invariant; none exists (f depends on the full factorization). Disproof (only finitely many non-merging classes) equally out of reach. Definitions checked (seq k 1 = k, f(prime)=p+1, f(1)=2); no quirk. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA105210.conjecture_disjoint_starting_values",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: trajectories from 1, 393, 412, 668, 932 are pairwise disjoint forever. A proof needs non-merging for all time (no invariant available); a disproof needs an actual merge. Python with exact factorization: the five trajectories (900-1100 terms each) share no term up to 1e14, extending the 1e8 of the source; the merge chance beyond height x is heuristically about (ln x)^2/x, i.e. negligible. Formal definition reproduces the OEIS terms (393, 528, 545, 660, 682). Open in the true direction, no counterexample.",
+   "points": 38
+  },
+  {
+   "id": "OeisA108866.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "F_n = -2/n + sum_{k<=n} 2^k/k; claim n^2 | num(F_n) iff n prime (n>3). Prime direction is provable: F_n = H_{n-1} + n*sum_{k<n} C(n-1,k-1)/k^2, then Wolstenholme and sum (-1)^k/k^2 = 0 mod p (est. 500+ Lean lines). Even n: numerator odd. But the converse needs v_p(F_{p^2}) <= 3 for every prime p: computed v_p(F_{p^2}) = 1 for all 5<=p<=330 except p=7 (v=2), consistent with F_{p^2} = c*p*B_{p-3} mod p^2, so it cannot be bounded at Wolstenholme primes (16843, ...): Wieferich-type, open. Exact check n<=3000: no counterexample; a counterexample needs a p^3-level coincidence. Skip.",
+   "points": 38
+  },
+  {
+   "id": "OeisA110475.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "a(n)=1 iff n is a product of two distinct primes or a prime power p^e with e>=2 (omega-1 in Nat is harmless: a(0)=a(1)=0). Claim: m>0 is a sum of two such numbers iff m is not in {1,2,3,4,5,6,7,9,11}. The exceptional direction is a finite check, but the other is a binary Goldbach-type problem for a zero-density set (e.g. even m = 2p+2q needs Goldbach for m/2); no unconditional theorem covers all m>=12, and nothing formalizable. Python (FFT, m <= 3e6): non-representable m are exactly the nine exceptions; min count for m>1000 is 64. Open.",
+   "points": 38
+  },
+  {
+   "id": "OeisA113213.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: (for all large n there is m with 2^n-m and 2^n+m prime) AND a(n)=O(n^3). First conjunct is Goldbach for 2^(n+1) (Nat subtraction makes m>=2^n useless); second needs prime pairs symmetric around 2^n within distance O(n^3), far beyond known results on primes in short intervals. Negation would need infinitely many Goldbach failures. Asymptotic statement, no finite content, no quirk. Open.",
+   "points": 38
+  }
+ ]
+}

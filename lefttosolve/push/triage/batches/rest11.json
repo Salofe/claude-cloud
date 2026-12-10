@@ -1,0 +1,114 @@
+[
+{
+"id": "BetrothedNumbers.same_parity_betrothed",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Same parity betrothed numbers conjecture.",
+"excerpt": "Same parity betrothed numbers conjecture. Do there exist betrothed numbers (m, n) where both have the same parity (both even or both odd)? All known betrothed pairs consist of one even and one odd num"
+},
+{
+"id": "Buchi.buchi_problem",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Büchi's problem",
+"excerpt": "Büchi's problem There exists a positive integer M such that, for all integers x and a, if (x+n)² + a is a square for M consecutive values of n, then a = 0."
+},
+{
+"id": "Buchi.buchi_problem_M5",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Büchi's problem (first open case, M = 5)",
+"excerpt": "Büchi's problem (first open case, M = 5): For all integers x and a, if (x+n)² + a is a perfect square for n = 0, 1, 2, 3, 4, then a = 0. Non-trivial sequences of length 3 and 4 are known to exist, so "
+},
+{
+"id": "BusyBeaver.BB_6",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Busy Beaver — BB 6",
+"excerpt": "Determine the value of the Busy Beaver function at n = 6."
+},
+{
+"id": "DedekindNumber.M_eq",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Dedekind Numbers — M eq",
+"excerpt": "No closed-form expression that allows efficient computation of Dedekind numbers is currently known."
+},
+{
+"id": "EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Some conjectures about ranks of elliptic curves over ℚ — finite twentyone lt finrank",
+"excerpt": "From [PPVW2016], Section 8.2: \"Our heuristic predicts (a) All but finitely many E ∈ ℰ satisfy rk E(ℚ) ≤ 21\". In other words, there are only finitely many elliptic curves over ℚ (up to isomorphism) wit"
+},
+{
+"id": "Emirp.infinitude_question",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Emirps",
+"excerpt": "[Wikipedia's article on emirps](https://en.wikipedia.org/wiki/Emirp) states: \"It is not known whether there are infinitely many emirps.\""
+},
+{
+"id": "EuclidNumbers.euclid_numbers_are_square_free",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Euclid Numbers conjecture — euclid numbers are square free",
+"excerpt": "It is not known whether every Euclid number is a square-free number."
+},
+{
+"id": "EuclidNumbers.infinite_prime_euclid_numbers",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Euclid Numbers conjecture — infinite prime euclid numbers",
+"excerpt": "It is not known whether there is an infinite number of prime Euclid numbers."
+},
+{
+"id": "FermatCatalanConjecture.fermat_catalan",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Fermat-Catalan conjecture",
+"excerpt": "The Fermat–Catalan conjecture states that the equation a^m + bⁿ = cᵏ has only finitely many solutions (a,b,c,m,n,k) with distinct triplets of values (a^m, bⁿ, cᵏ) where a, b, c are positive coprime in"
+},
+{
+"id": "Firoozbakht.firoozbakht_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Firoozbakht's conjecture — firoozbakht conjecture",
+"excerpt": "Firoozbakht's conjecture The inequality √[n+1]pₙ₊₁ < √[n]pₙ holds for all prime numbers pₙ."
+},
+{
+"id": "InverseGalois.inverse_galois_problem",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Inverse Galois problem",
+"excerpt": "The Inverse Galois Problem: every finite group is isomorphic to the Galois group of a Galois extension of the rationals."
+},
+{
+"id": "Mandelbrot.MLC_general_exponent",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Conjectures about the Mandelbrot and Multibrot sets — MLC general exponent",
+"excerpt": "A stronger version of the MLC conjecture, stating that all multibrots are locally connected. Note that we don't need to require 2 ≤ n because the conjecture holds in the trivial cases n = 0 and n = 1 "
+},
+{
+"id": "Mersenne.catalans_mersenne_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 58,
+"title": "Conjectures about Mersenne primes — catalans mersenne conjecture",
+"excerpt": "The first five Catalan-Mersenne numbers c₀, …, c₄ are known to be prime. Catalan conjectured that they are prime \"up to a certain limit\". Are all Catalan-Mersenne numbers cₙ with n ≥ 5 prime?"
+}
+]

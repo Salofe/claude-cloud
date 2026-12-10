@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA236566.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ordered ways to write 2n = p + q with p, q and pₚ₊₂ + 2 all prime — conjecture 2",
+"excerpt": "Conjecture: (ii) If n > 30, then 2n + 1 can be written as 2p + q with p, q and prime(p + 2) + 2 all prime."
+},
+{
+"id": "OeisA236998.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of 0 < k < n/2 such that φ(k)φ(n-k) is a square — conjecture 2",
+"excerpt": "Conjecture: (ii) If n > 20, then φ(k)φ(n-k) + 1 is a square for some 0 < k < n/2."
+},
+{
+"id": "OeisA236998.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of 0 < k < n/2 such that φ(k)φ(n-k) is a square — conjecture 3",
+"excerpt": "Conjecture: (iii) If n > 1 is not among 4, 7, 60, 199, 267, then kφ(n-k) is a square for some 0 < k < n."
+},
+{
+"id": "OeisA237348.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Ordered ways to write n = k + m with pₖ + 4 and p_(pₘ) + 4 both prime — conjecture 1",
+"excerpt": "Conjecture: For each d = 1, 2, 3, … there is a positive integer N(d) for which any integer n > N(d) can be written as k + m with k > 0 and m > 0 such that pₖ + 2d and p_(pₘ) + 2d are both prime."
+},
+{
+"id": "OeisA237578.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of 0 < k < n such that π(kn) is prime — conjecture 3",
+"excerpt": "Moreover, for each n = 1, 2, 3, …, there is a positive integer k < 3√n + 3 with π(kn) prime."
+},
+{
+"id": "OeisA237720.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of primes p ≤ (n+1)/2 with ⌊√(n-p)⌋ prime — conjecture 3",
+"excerpt": "Conjecture (ii): For any integer n > 2, there is a prime p < n with ⌊√(n+p)⌋ prime."
+},
+{
+"id": "OeisA238568.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of positive integers k < n such that n² - π(k n) is prime — conjecture 3",
+"excerpt": "Conjecture (ii): For any integer n > 6, there is a positive integer k < n with n² + π(k n) - 1 prime."
+},
+{
+"id": "OeisA238568.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of positive integers k < n such that n² - π(k n) is prime — conjecture 4",
+"excerpt": "Conjecture (iii), part 1: If n > 2, then π(n²) - π(k n) is prime for some 0 < k < n."
+},
+{
+"id": "OeisA238568.conjecture_5",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of positive integers k < n such that n² - π(k n) is prime — conjecture 5",
+"excerpt": "Conjecture (iii), part 2: If n > 1, then π(n²) + π(k n) - 1 is prime for some 0 < k < n."
+},
+{
+"id": "OeisA238585.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of primes p < n with prime(p)² + (prime(n) - 1)² prime — conjecture 2",
+"excerpt": "Conjecture (i): a(n) = 1 only for n ∈ {4, 5, 7, 10, 11, 12, 19, 21, 22, 31, 42, 44}."
+},
+{
+"id": "OeisA238585.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of primes p < n with prime(p)² + (prime(n) - 1)² prime — conjecture 3",
+"excerpt": "Conjecture (ii): If n > 2 is not equal to 9, then prime(n)² + (prime(p) - 1)² is prime for some prime p < n."
+},
+{
+"id": "OeisA238585.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of primes p < n with prime(p)² + (prime(n) - 1)² prime — conjecture 4",
+"excerpt": "Conjecture (iii), part 1: For n > 3, there is a prime p < n with prime(p) + prime(n) + 1 prime."
+}
+]

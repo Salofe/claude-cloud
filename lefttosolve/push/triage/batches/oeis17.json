@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA261876.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Refining Lagrange's four-square theorem with (5x² + 7y² + 9z²)yz a square — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 0."
+},
+{
+"id": "OeisA262403.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Additive decompositions of π(T(n)) — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 4."
+},
+{
+"id": "OeisA262403.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Additive decompositions of π(T(n)) — conjecture 2",
+"excerpt": "Conjecture (i): a(n) = 1 only for n = 5, 6, 7, 10, 12, 32, 38, 445, 727."
+},
+{
+"id": "OeisA262446.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Additive decompositions of π((n(n+1))/(2) + 1) — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 3."
+},
+{
+"id": "OeisA262446.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Additive decompositions of π((n(n+1))/(2) + 1) — conjecture 2",
+"excerpt": "Conjecture: a(n) = 1 only for n = 4, 6, 11, 21, 54, 253, 325."
+},
+{
+"id": "OeisA262781.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Representations of n as x² + φ(y²) + φ(z²) — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 6."
+},
+{
+"id": "OeisA262781.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Representations of n as x² + φ(y²) + φ(z²) — conjecture 2",
+"excerpt": "Conjecture (i): a(n) = 1 only for n = 3, 5, 9, 10, 17, 20, 24, 25, 31, 36, 45, 73, 80, 101, 136, 145, 388, 649."
+},
+{
+"id": "OeisA262813.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sums of a cube, a square, and a positive triangular number — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 0."
+},
+{
+"id": "OeisA262813.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sums of a cube, a square, and a positive triangular number — conjecture 2",
+"excerpt": "Conjecture: a(n) = 1 only for n = 1, 9, 21, 35, 98, 152, 306."
+},
+{
+"id": "OeisA262824.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sums of a square and three weighted cubes — conjecture 2",
+"excerpt": "Conjecture (ii): Every nonnegative integer n can be written as w² + x³ + 2y³ + z⁴ for some nonnegative integers w, x, y, z."
+},
+{
+"id": "OeisA280831.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Zhi-Wei Sun's 1680-Conjecture (A280831)",
+"excerpt": "Zhi-Wei Sun's 1680-Conjecture (A280831): Any nonnegative integer can be written as x² + y² + z² + w² with x, y, z, w nonnegative integers such that x⁴ + 1680 y³ z is a square."
+},
+{
+"id": "OeisA280864.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "The cup-of-coffee sequence",
+"excerpt": "Conjectured to be a permutation of the positive integers."
+}
+]

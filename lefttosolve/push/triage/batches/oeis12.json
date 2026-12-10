@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA86766.conjecture3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Smallest r such that (concatenation of n, r times) · 10 + 1 is prime — conjecture3",
+"excerpt": "What is the smallest odd prime p such that (10^(p²)-1)/(10^p-1) is a prime number (and a(10^(p-1)) could be nonzero)? - _Farideh Firoozbakht_, Jan 07 2015"
+},
+{
+"id": "OeisA228591.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinant of odd composite sum indicator matrix",
+"excerpt": "Conjecture: a(n) = 0 for no n > 15."
+},
+{
+"id": "OeisA228623.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinant of prime sum/difference matrix",
+"excerpt": "Conjecture: a(n) is nonzero if n is odd and greater than 120."
+},
+{
+"id": "OeisA228624.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinant of square/cube sum matrix — conjecture 1",
+"excerpt": "Conjecture: a(n) is nonzero for any n > 21."
+},
+{
+"id": "OeisA228624.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinant of square/cube sum matrix — conjecture 2",
+"excerpt": "Conjecture: Let A(n) be the n × n determinant with (i,j)-entry equal to 1 or 0 according as i + j is a cube or not. Then A(n) is nonzero for any n > 176. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA228828.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Numbers n such that n² + π(n) is prime",
+"excerpt": "Conjecture: the sequence A228828 is infinite."
+},
+{
+"id": "OeisA229232.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Undirected circular permutations with adjacent products minus one all prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 5 with n not equal to 13."
+},
+{
+"id": "OeisA229969.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ways to write n = x + y + z with six linear and quadratic forms prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 5."
+},
+{
+"id": "OeisA230241.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partitions n = p + q with p, 3p - 10, and (p - 1)q - 1 prime",
+"excerpt": "Conjecture: a(n) > 0 for all n > 5."
+},
+{
+"id": "OeisA230507.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Triples summing to n with 2m+1 and 2m³+1 prime — conjecture 1",
+"excerpt": "Conjecture (i): a(n) > 0 for all n > 2."
+},
+{
+"id": "OeisA230718.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest n-th power equal to a sum of consecutive immediately preceding positive n-th powers",
+"excerpt": "Is a(n) ≠ 0 for any n > 3?"
+},
+{
+"id": "OeisA231201.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sum of two numbers with prime conditions",
+"excerpt": "The conjecture for sequence A231201: for any n > 1, there exist x, y > 0 such that n = x + y and 2^x + y is prime."
+}
+]

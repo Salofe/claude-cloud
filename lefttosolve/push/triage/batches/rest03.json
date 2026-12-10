@@ -1,0 +1,114 @@
+[
+{
+"id": "Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 60,
+"title": "The 1/3–2/3 conjecture",
+"excerpt": "Does every finite partially ordered set that is not totally ordered contain two elements x and y such that the probability that x appears before y in a random linear extension is between 1/3 and 2/3? "
+},
+{
+"id": "Erdos78.erdos_78.variants.strongly_explicit",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 78 — strongly explicit",
+"excerpt": "The strongly explicit version of erdos₇8: an explicit family of graphs on n vertices with no clique and no independent set of size ≥ c log n, where each adjacency query is answered in time polynomial "
+},
+{
+"id": "MagicSquares.exists_magic_square_squares",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 60,
+"title": "Magic Squares — exists magic square squares",
+"excerpt": "Does there exist a 3 × 3 matrix such that every entry is a distinct square, and all rows, columns, and diagonals add up to the same value? 0 is excluded, as a Magic Square of Squares with 0 and 8 dist"
+},
+{
+"id": "SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 60,
+"title": "Tournament Anti-Sidorenko (TAS) Trees Conjecture.",
+"excerpt": "Tournament Anti-Sidorenko (TAS) Trees Conjecture. For every finite undirected tree T, there exists an orientation vec T of its edges such that for any finite tournament G, the homomorphism density sat"
+},
+{
+"id": "SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture_tournamenton",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 60,
+"title": "Tournament Anti-Sidorenko (TAS) Trees Conjecture (Tournamenton limit version).",
+"excerpt": "Tournament Anti-Sidorenko (TAS) Trees Conjecture (Tournamenton limit version). For every finite undirected tree T, there exists an orientation vec T of its edges such that for every tournamenton W: [0"
+},
+{
+"id": "Arxiv.math.0703548.projective_module_isStablyFree",
+"kind": "open",
+"source": "arXiv papers",
+"difficulty": 60,
+"title": "Vanishing of the reduced projective class group for integral group rings.",
+"excerpt": "Vanishing of the reduced projective class group for integral group rings. If G is torsion-free, that is, if its only element of finite order is 1, then every finitely generated projective module over "
+},
+{
+"id": "Erdos1004.erdos_1004",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 1004",
+"excerpt": "For any fixed c > 0, if x is sufficiently large then there exists n ≤ x such that the values of φ(n+k) are all distinct for 1 ≤ k ≤ (log x)^c. This is an open problem."
+},
+{
+"id": "Erdos1159.erdos_1159",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 1159",
+"excerpt": "Determine whether there exists a constant C>1 such that the following holds. Let P be a finite [projective plane](https://en.wikipedia.org/wiki/Projective_plane). Must there exist a set of points S su"
+},
+{
+"id": "Erdos1167.erdos_1167",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 1167.",
+"excerpt": "Erdős Problem 1167. Let r ≥ 2 be finite, γ ≥ 2, and λ be an infinite cardinal. Let κ_α > r be cardinals for all α < γ. Is it true that 2^λ → (κ_α + 1)_(α < γ)^(r+1) implies λ → (κ_α)_(α < γ)^r? Here +"
+},
+{
+"id": "Erdos274.erdos_274",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 274 — erdos 274",
+"excerpt": "If G is a group, can there exist an exact covering of G by more than one coset of different sizes? (i.e. each element is contained in exactly one of the cosets.) The conjectured answer is no: in every"
+},
+{
+"id": "Erdos274.herzog_schonheim",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 274 — herzog schonheim",
+"excerpt": "Let G be a group, and let A = {a₁G₁, …, aₖGₖ} be a finite system of left cosets of subgroups G₁, …, Gₖ of G. Herzog and Schönheim conjectured that if A forms a partition of G with k > 1, then the indi"
+},
+{
+"id": "Erdos311.erdos_311",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 311 — erdos 311",
+"excerpt": "Let δ(N) be the minimal non-zero value of | 1-∑_(n∈ A)1/n| as A ranges over all subsets of {1,…,N}. Is it true that δ(N)=e^(-(c+o(1))N) for some constant c∈ (0,1)? The formulation in [ErGr80] has the "
+},
+{
+"id": "Erdos33.erdos_33",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 33",
+"excerpt": "Let A ⊆ ℕ be a set such that every integer can be written as n² + a for some a in A and n ≥ 0. What is the smallest possible value of lim sup n → ∞ |A ∩ 1, …, N| / N^(1/2)?"
+},
+{
+"id": "Erdos345.erdos_345",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 60,
+"title": "Erdős Problem 345 — erdos 345",
+"excerpt": "Let A⊆ ℕ be a complete sequence, and define the threshold of completeness T(A) to be the least integer m such that all n≥ m are in P(A) = {∑_(n∈ B)n: B⊆ A finite } (the existence of T(A) is guaranteed"
+}
+]

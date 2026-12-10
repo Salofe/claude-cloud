@@ -1,0 +1,114 @@
+[
+{
+"id": "Green21.green_21.variants.fox_kleitman_sharp",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 47,
+"title": "Ben Green's Open Problem 21 — fox kleitman sharp",
+"excerpt": "Green [Gr24] is not sure that the constant 24 of [FoKl06] is sharp, and remarks that it might be interesting to determine the sharp constant. The largest value of c(a₁, a₂, a₃) is attained, since by g"
+},
+{
+"id": "Green31.green_31.variants.abelian",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 47,
+"title": "Ben Green's Open Problem 31 — abelian",
+"excerpt": "It is not known whether, if G is an abelian group of size n, there always exists a Sidon subset of G of size 0.01√n [Gr24]. Green defines a Sidon set by r_A(n) ≤ 1 [Gr24, Section 4]. Read literally, t"
+},
+{
+"id": "Green31.green_31.variants.zmod_p",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 47,
+"title": "Ben Green's Open Problem 31 — zmod p",
+"excerpt": "It is not known whether or not there exists a Sidon subset of ℤ/pℤ of size (1 + o(1))√p, for all p [Gr24]."
+},
+{
+"id": "Green68.green_68.variants.f_four_little_o",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 47,
+"title": "Ben Green's Open Problem 68 — f four little o",
+"excerpt": "Denote by f_d(p) the size of the largest no-three-in-a-line set in 𝔽ₚ^d. Is f₄(p) = o(p³)? [Gr24] reports that f₂(p) ∼ p and f₃(p) ∼ p², and that the best known upper bound is f₄(p) ≤ (1 - c)p³ for a"
+},
+{
+"id": "Green75.green_75.variants.exists_constant",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 47,
+"title": "Ben Green's Open Problem 75 — exists constant",
+"excerpt": "Is there a constant C such that every finite set X ⊂ ℝ² with at least two points has a line through two points of X whose sides differ by at most C? This is the question of Kupitz in the form of [CL25"
+},
+{
+"id": "Green97.green_97.variants.alpha",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 47,
+"title": "Ben Green's Open Problem 97 — alpha",
+"excerpt": "Find an explicit value for the constant α of green₉7.variants.simkin, that is, the number with Q(n)^(1/n)/n → e^(-α). [Gr24] writes that \"an explicit solution remains an open problem\". The value α is "
+},
+{
+"id": "InvariantSubspaceProblem.Invariant_subspace_problem",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 47,
+"title": "Invariant Subspace Problem",
+"excerpt": "Show that every bounded linear operator T: H → H on a separable Hilbert space H of dimension at least 2 has a non-trivial closed T-invariant subspace: a closed linear subspace W of H, which is differe"
+},
+{
+"id": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 47,
+"title": "Lehmer's Mahler measure problem — best",
+"excerpt": "μ=M(X¹0 + X⁹ - X⁷ - X⁶ - X⁵ - X⁴ - X³ + X + 1) is the best value for lehmer_mahler_measure_problem."
+},
+{
+"id": "Mersenne.new_mersenne_conjecture.variants.prime",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 47,
+"title": "Conjectures about Mersenne primes",
+"excerpt": "The New Mersenne Conjecture statement holds for odd primes."
+},
+{
+"id": "PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow",
+"kind": "open",
+"source": "Papers",
+"difficulty": 47,
+"title": "Pfister's problem on the Pythagoras number of ℝ(X₁, …, Xₙ) — eq two pow",
+"excerpt": "Pfister's problem in its common yes/no form (e.g. Question 0.2 of [Benoist2017]): is p(ℝ(X₁, …, Xₙ)) = 2ⁿ for every n, i.e. is Pfister's bound optimal? This holds for n ≤ 2 and is open for every n ≥ 3"
+},
+{
+"id": "SerreUniformity.serre_uniformity.variants.bound_37",
+"kind": "open",
+"source": "Papers",
+"difficulty": 47,
+"title": "Serre's uniformity conjecture over ℚ, explicit form",
+"excerpt": "Serre's uniformity conjecture over ℚ, explicit form: the bound C = 37 works, i.e. every non-CM elliptic curve over ℚ has surjective mod-p Galois representation for every prime p > 37. From the introdu"
+},
+{
+"id": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 47,
+"title": "Skewes's Number and Sign Changes of π(x) - li(x) — no crossover below known region",
+"excerpt": "Does π(n) ≤ li(n) hold for every integer n ≥ 2 below e^(727.95132), so that no crossover precedes the known crossing region near e^(727.95133)? The rounded threshold e^(727.95132) is a formalization c"
+},
+{
+"id": "CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+"kind": "open",
+"source": "Wikipedia",
+"difficulty": 47,
+"title": "Cramér's Heuristic Limit-Superior Prediction",
+"excerpt": "Cramér's Heuristic Limit-Superior Prediction: limsup_(n → ∞) gₙ / (log pₙ)² = 1. Rather than an explicit conjecture in [Cr36], this stronger statement comes from Cramér's probabilistic prime model and"
+},
+{
+"id": "Erdos103.erdos_103.variants.two_le",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 47,
+"title": "Erdős Problem 103 — two le",
+"excerpt": "It is not even known whether h(n)≥ 2 for all large n."
+}
+]

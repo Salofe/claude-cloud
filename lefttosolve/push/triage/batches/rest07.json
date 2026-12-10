@@ -1,0 +1,114 @@
+[
+{
+"id": "Erdos640.erdos_640",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 640",
+"excerpt": "For every k ≥ 3, does there exist f(k) such that every finite graph of chromatic number at least f(k) has an odd cycle whose vertices induce a graph of chromatic number at least k? The cycle may have "
+},
+{
+"id": "Erdos680.erdos_680.parts.ii",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 680 — ii",
+"excerpt": "Can one prove this is false if we replace k²+1 by e^((1+ε)√k)+C_ε, for all ε>0, where C_ε>0 is some constant?"
+},
+{
+"id": "Erdos70.erdos_70",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 70",
+"excerpt": "Erdős Problem 70: Let c be the order type of the real numbers, let β be a countable ordinal, and let 2 ≤ n < ω. Is it true that c → (β, n)³₂? Note: The cases n ≤ 3 are trivially true (compare omega_th"
+},
+{
+"id": "Erdos706.erdos_706",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 706",
+"excerpt": "Let L(r) be such that if G is a graph formed by taking a finite set of points P in ℝ² and some set A⊂ (0,∞) of size r, where the vertex set is P and there is an edge between two points if and only if "
+},
+{
+"id": "Erdos774.erdos_774",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 774",
+"excerpt": "Is every proportionately dissociated (infinite) set the union of a finite number of dissociated sets?"
+},
+{
+"id": "Erdos876.erdos_876.parts.ii",
+"kind": "open",
+"source": "Erdős Problems",
+"difficulty": 59,
+"title": "Erdős Problem 876 — ii",
+"excerpt": "In [Er75b] and [Er77c] Erdős asks to determine the maximum possible value of ∑_(n∈ A)1/n. Erdős had proved this is <100, and Sullivan had shown that this is <4, and Sullivan conjectured the maximum is"
+},
+{
+"id": "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent",
+"kind": "open",
+"source": "Papers",
+"difficulty": 59,
+"title": "Is a finite locally free group scheme killed by its order?",
+"excerpt": "Determine the function assigning to each positive integer n the least positive integer m such that every finite locally free group scheme of rank n, over every commutative ring, is killed by m. The va"
+},
+{
+"id": "Green18.green_18",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 59,
+"title": "Ben Green's Open Problem 18",
+"excerpt": "Suppose that G is a finite group, and let A ⊂ G × G be a subset of density α. Is it true that there are ≫_α |G|³ triples x, y, g such that (x, y), (gx, y), (x, gy) all lie in A? Note: A is taken as α-"
+},
+{
+"id": "Green28.green_28",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 59,
+"title": "Green's Open Problem 28",
+"excerpt": "Suppose that X, Y are two finitely-supported independent random variables taking integer values, and such that X + Y is uniformly distributed on its range. Are X and Y themselves uniformly distributed"
+},
+{
+"id": "Green46.green_46.improve_lower",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 59,
+"title": "Ben Green's Open Problem 46 — improve lower",
+"excerpt": "We conjecture that the best-known lower bound can be improved."
+},
+{
+"id": "Green5.green_5",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 59,
+"title": "Ben Green's Open Problem 5",
+"excerpt": "Which finite groups have the smallest biggest product-free sets? We formalise this as: determine the supremum of exponents α such that every nontrivial finite group of order n contains a product-free "
+},
+{
+"id": "Green61.green_61",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 59,
+"title": "Ben Green's Open Problem 61",
+"excerpt": "Suppose that A + A contains the first n squares. Is |A| ≥ n^(1 - o(1))? It is known that necessarily |A| ≥ n^(2/3 - o(1)), whilst in the other direction there do exist such A with |A| ≪_C n / log^C n "
+},
+{
+"id": "Green87.green_87.asymptotic",
+"kind": "open",
+"source": "Green's 100 Open Problems",
+"difficulty": 59,
+"title": "Green's Open Problem 87 — asymptotic",
+"excerpt": "Is p(k) = (C + o(1)) k^(-δ) (log k)^(-3/2) for some absolute constant C? Green and Sawhney [GS26] proved p(k) = (1 + o(1)) f({log₂ k}) k^(-δ) (log k)^(-3/2) for an explicit smooth, positive f on ℝ / ℤ"
+},
+{
+"id": "Homogeneous.homogeneousSpace_exists_inj_tendsto",
+"kind": "open",
+"source": "Papers",
+"difficulty": 59,
+"title": "Conjectures around homogeneous topological spaces — homogeneousSpace exists inj tendsto",
+"excerpt": "Problem 13 in [Ar2013]: Is it true that every infinite homogeneous compact hausdorff space contains a non-trivial convergent sequence?"
+}
+]

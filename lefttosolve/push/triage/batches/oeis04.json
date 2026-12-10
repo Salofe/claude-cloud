@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA219023.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Primes p < n with n² - n + p and n² + n - p prime — conjecture 4",
+"excerpt": "Conjecture: For n > 4517, there is a prime p ∈ (n, 2n) such that both n² - n - p and n² + n + p are prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA219055.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations of n using prime pairs with prime gaps of 6 — conjecture 2",
+"excerpt": "Conjecture: For any two multiples d₁ and d₂ of 6, all sufficiently large integers n can be written as p + q(3 - (-1)ⁿ)/2 with p > q and p, q, p - d₁, q + d₂ all prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA219791.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions of n into x + y with (xy)² + 1 prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 if n is different from 1, 6, 16, 24."
+},
+{
+"id": "OeisA219791.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions of n into x + y with (xy)² + 1 prime — conjecture 2",
+"excerpt": "Conjecture: For any positive integer k, each sufficiently large integer n can be written as x + y (x > 0, y > 0) with (xy)^(2ᵏ) + 1 prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA219838.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions of n into x + y with (xy)² + xy + 1 prime — conjecture 2",
+"excerpt": "The author also guesses that any integer n > 1157 can be written as x + y with x and y positive integers, and (xy)² + xy + 1 and (xy)² + xy - 1 twin primes."
+},
+{
+"id": "OeisA219838.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions of n into x + y with (xy)² + xy + 1 prime — conjecture 3",
+"excerpt": "Conjecture: For each prime p, any sufficiently large integer n can be written as x + y, where x and y are positive integers with ((xy)^p - 1)/(xy - 1) prime. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA224.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Number of squares mod n",
+"excerpt": "n² ≡ 1 (mod a(n)(a(n)-1)) if and only if n is an odd prime. - Thomas Ordowski, Jun 08 2017"
+},
+{
+"id": "OeisA227923.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations using Sophie Germain primes and twin prime pairs — conjecture 2",
+"excerpt": "Conjecture (i), second part: Any integer n > 4 not equal to 13 can be written as x + y with x and y distinct and greater than 1 such that 6x - 1 is a Sophie Germain prime and {6y - 1, 6y + 1} is a twi"
+},
+{
+"id": "OeisA227923.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations using Sophie Germain primes and twin prime pairs — conjecture 3",
+"excerpt": "Conjecture (ii), cousin prime variant: Any integer n > 1 can be written as x + y (x, y > 0) such that 6x - 1 is a Sophie Germain prime and {6y + 1, 6y + 5} is a cousin prime pair."
+},
+{
+"id": "OeisA227923.conjecture_4",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Representations using Sophie Germain primes and twin prime pairs — conjecture 4",
+"excerpt": "Conjecture (ii), sexy prime variant: Any integer n > 1 can be written as x + y (x, y > 0) such that 6x - 1 is a Sophie Germain prime and {6y - 1, 6y + 5} is a sexy prime pair."
+},
+{
+"id": "OeisA228425.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions of n into x + y with x(x+1)/2 + y² prime — conjecture 2",
+"excerpt": "We also conjecture that any integer n > 1 can be written as x + y (x, y > 0) with pₖ(x) + pₖ₊₁(y) prime, if and only if k is among 3, 39, 99."
+},
+{
+"id": "OeisA228425.conjecture_3",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 53,
+"title": "Partitions of n into x + y with x(x+1)/2 + y² prime — conjecture 3",
+"excerpt": "The pair (k, m) works if k is among 3, 4, 6, and m > k is not congruent to k modulo 2, in the sense that all sufficiently large integers n can be written as x + y (x, y > 0) with pₖ(x) + pₘ(y) prime. "
+}
+]

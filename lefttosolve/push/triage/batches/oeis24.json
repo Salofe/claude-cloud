@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA115257.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Partial sums of C(2n, n)²",
+"excerpt": "Conjecture: For any positive integer n, the polynomials Sum_(k=0)ⁿ binomial(2k,k)²xᵏ and Sum_(k=0)ⁿ binomial(2k,k)²xᵏ/(k+1) are irreducible over the field of rational numbers. - Zhi-Wei Sun, Mar 23 20"
+},
+{
+"id": "OeisA11545.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "a(n) is the integer whose decimal digits are the first n+1 decimal digits of π — conjecture1",
+"excerpt": "Wolfgang Haken (1977) conjectured that no term of this sequence is a perfect square, and estimated the probability that this conjecture is false to be smaller than 10⁻9."
+},
+{
+"id": "OeisA116150.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "a(n) = ∑_(j=1)ⁿ (3^j + (-2)^j)",
+"excerpt": "First primes are a(11) = 264353 and a(17) = 193622861. Additional primes: a(71), a(91), a(431). What is the next prime?"
+},
+{
+"id": "OeisA117027.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes",
+"excerpt": "This suggests the ratio is approaching a limit close to 0.87. Formalized as: The sequence of ratios P(N)/Neg(N) converges to a limit L, and L is in the interval (0.8, 0.9)."
+},
+{
+"id": "OeisA119563.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sum of Fermat number and Mersenne number minus 1: 2^(2ⁿ) + 2ⁿ - 1",
+"excerpt": "The first 5 entries are primes. Are there infinitely many primes in this sequence?"
+},
+{
+"id": "OeisA119591.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Least k ≥ 1 such that 2 · nᵏ - 1 is prime",
+"excerpt": "Is a(n) defined for all n ≥ 2? That is, does there exist k > 0 such that 2 · nᵏ - 1 is prime?"
+},
+{
+"id": "OeisA120424.conjecture2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Half-Fibonacci sequence — conjecture2",
+"excerpt": "Conjecture (2): There are infinitely many consecutive pairs that differ by 1."
+},
+{
+"id": "OeisA130911.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Odious primes minus evil primes among first n primes",
+"excerpt": "Shevelev conjectures that a(n) ≥ 0 for n > 3."
+},
+{
+"id": "OeisA135508.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Recurrence involving LCM: a(n) = x(n+1)/x(n) - 2",
+"excerpt": "Conjecture: For prime p such that p-2 is not a prime, a(p-1) = p. - _Bill McEachen_, Sep 26 2025"
+},
+{
+"id": "OeisA145355.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Factorial distance to nearest square",
+"excerpt": "This sequence suggests that the distance between a factorial and the closest power is tightly bounded."
+},
+{
+"id": "OeisA1599.eq_one_of_odd_of_a",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Ore's harmonic numbers",
+"excerpt": "\"Ore conjectured that 1 is the only odd harmonic number.\" Reference: [A001599](https://oeis.org/A001599)"
+},
+{
+"id": "OeisA160324.conjecture1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Number of ways to express n as sum of square, pentagonal, and hexagonal numbers — conjecture1",
+"excerpt": "In April 2009, _Zhi-Wei Sun_ conjectured that a(n) > 0 for every n = 0, 1, 2, 3, …."
+}
+]

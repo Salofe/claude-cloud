@@ -1,0 +1,98 @@
+[
+{
+"id": "OeisA245211.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Sum of d · τ(d) over proper divisors d of n",
+"excerpt": "Conjecture: 21 is the only positive integer n such that a(n) = n."
+},
+{
+"id": "OeisA245212.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Difference between n τ(n) and ∑_(d | n, d < n) d τ(d)",
+"excerpt": "Conjecture: a(n) = σ(n) iff n is a power of 2 (A000079)."
+},
+{
+"id": "OeisA249609.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Smallest m ∈ [1, n] such that C(n, m) is evil",
+"excerpt": "Conjecture: there are only five n (0, 1, 2, 7, 8) for which all entries of the n-th Pascal row (A007318) are odious (A000069), which is equivalent to a(n) = 0."
+},
+{
+"id": "OeisA250131.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Odd part of the digital sum of 3ⁿ divided by the maximal power of 3 — conjecture 1",
+"excerpt": "Conjecture: Consider the sequence b(n) such that b(1)=2, b(2)=3, and for n ≥ 3, b(n)=a(n-2). If we apply the Eratosthenes-like sieve to b(n) and remove 1s, then we obtain a sequence of primes. - _Vlad"
+},
+{
+"id": "OeisA250131.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Odd part of the digital sum of 3ⁿ divided by the maximal power of 3 — conjecture 2",
+"excerpt": "Stronger variant: the sieved sequence b(n) yields the set of all primes (in some perturbed order). Note: This stronger statement is not explicitly written on the [A250131](https://oeis.org/A250131) OE"
+},
+{
+"id": "OeisA253187.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Representations of n as the sum of two pentagonal and a generalized decagonal number — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA255916.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Representations of n as a sum of generalized heptagonal, octagonal, and nonagonal numbers — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n. - _Zhi-Wei Sun_"
+},
+{
+"id": "OeisA259667.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Catalan numbers modulo 6 — conjecture 1",
+"excerpt": "It is conjectured that the only k which yield a(2ᵏ - 1) = 1 are k = 0, 1 and 5."
+},
+{
+"id": "OeisA259667.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Catalan numbers modulo 6 — conjecture 2",
+"excerpt": "Conjecture: The only k which yield a(2ᵏ - 1) = 5 are k = 2, 8."
+},
+{
+"id": "OeisA261307.conjecture",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Prime values in recurrence a(n+1) = |a(n) - gcd(a(n), 7n+6)|",
+"excerpt": "It is conjectured that for all n > 2, a(n) = 0 implies that 7n+6 = a(n+1) is prime, cf. A186259."
+},
+{
+"id": "OeisA261627.conjecture_1",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Primes p such that n - (p n' - 1) and n + (p n' - 1) are both prime — conjecture 1",
+"excerpt": "Conjecture: a(n) > 0 for all n > 6."
+},
+{
+"id": "OeisA261627.conjecture_2",
+"kind": "open",
+"source": "OEIS",
+"difficulty": 52,
+"title": "Primes p such that n - (p n' - 1) and n + (p n' - 1) are both prime — conjecture 2",
+"excerpt": "Conjecture: a(n) = 1 only for n = 5, 7, 10, 11, 12, 19, 22, 30, 34, 44, 46, 72, 142."
+}
+]
