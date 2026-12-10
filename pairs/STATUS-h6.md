@@ -1,3 +1,4 @@
+CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-a333886; h6c3=oeis-a064709, oeis-a284815
 # Helper h6 status (10 Dec 2026)
 
 - 00:40 UTC: slice 600..747 of lefttosolve/push/candidates_all.json is exhausted: every id in it (in fact all
