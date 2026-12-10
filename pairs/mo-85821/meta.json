@@ -1,0 +1,1 @@
+{"id": "mo-85821", "kind": "proof", "statement_pr": 165394, "statement_author": "AndrewG179", "check": "accepted (check.sh)", "overlap": "OK", "notes": "Lifted sections give a section X3 -> X2; Splitting.ofExactOfSection; X1 retract of X2, epi_comp with split epi."}
