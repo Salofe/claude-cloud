@@ -1,0 +1,8 @@
+{
+ "id": "mo-200822",
+ "statement_pr": 153616,
+ "statement_on_main": false,
+ "polarity": "proof",
+ "verdict": "accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound; overlap OK",
+ "notes": "Built against statement PR #153616 (statement author). PMF.toOuterMeasure_uniformOfFinset_apply gives the card ratio; positivity iff a proper completion exists (ENNReal.div_pos). Title search at staging: 153616 marcusbuffett mo-200822. Proof PR must wait for the statement to merge."
+}
