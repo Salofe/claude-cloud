@@ -110,3 +110,16 @@ proof. No pairs from this slice.
 - mo-414365: needs Stirling on Re=1/2 + |zeta|^{2k} mean values; feasibility 1; lease released.
 - mo-191347: full characterization of Z(C(x)) = <x> in S_n and A_n; multi-hour; feasibility 2; lease released.
 - oeis-a349044: disproof needs star-chain lower bound for N with M = 2^38; feasibility 1; lease released.
+
+## Task 8 (main 05:21, counterexample hunt) — no desk leases taken (nothing found to prove)
+- arxiv-2306.12713 (Oberwolfach): known verified far beyond any brute-force range; no search.
+- mo-69397 (finite p-groups as F_p-points of connected unipotent groups): structural, not searchable.
+- mo-457553 (vertex-critical tensor product): brute force over all graph pairs with <=5 vertices each: none.
+- mo-282159 (n c(n+1) = c(n)(c(n)+n+d)): |d|<=60, c(1)<400: no sequence survives 25 steps; likely NO but a disproof needs all d.
+- mo-163306 (2-group with M≅N, P/M≅C4, P/N≅C2², isomorphic maximal subgroups over N): GAP, no example of order <=64 (128 running); a 128-element witness would be a heavy Lean proof anyway.
+- arxiv-2511.18952: mixed-graph packing theorem; not small-case decidable as stated (∀ n,e,a,k,d); skipped.
+- mo-302465 (n = w²+x²(1+2y²+2z²), x≠0): holds for all n <= 3e6; no counterexample.
+- mo-342353 (Morley congruence mod n³ ⇒ prime): no odd composite n < 12000 satisfies it.
+- mo-488814: ∀ m ≥ 8 construction; not finite.
+- mo-421334 (eigenvalue interlacing of sinc vs Dirichlet kernels): holds for j=2,3 numerically; j≥4 differences at 1e-17 (double-precision noise, matrices near-singular); Lean side infeasible either way.
+- mo-245644: class-theory axioms; not searchable.
