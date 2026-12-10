@@ -1,0 +1,1 @@
+{"id": "mo-203931", "kind": "proof-only for a RIVAL's pending statement-only PR", "statement_pr": "226711", "lease": "none (statement not on main yet)", "statement_on_main": false, "verdict_proof": "accepted", "notes": "Own proof: part 1 is the fibre-product equation; part 2 takes p = w.1 (f x = t = y u), unique by Subtype.ext. Overlap OK."}
