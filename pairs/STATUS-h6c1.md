@@ -124,3 +124,6 @@ Desk: 65 free, 2 proof_pending, 3 solved elsewhere (oe_desk.txt in scratchpad).
   that Mathlib can't do; released. mo-407089 (maximal Ramsey colorings): every case with some a_i = 2 reduces to 2 colors
   (true); the first real 3-color case (3,3,3) holds (Clebsch colorings, alpha = 5 = R(3,3)-1); any Lean disproof would need
   exact multicolor Ramsey numbers. Released.
+- 06:00 old-PR prebuilds: mo-151545 (#228490, flatness iff relation lifting) and mo-149138 (#228274, bundle metrics imply
+  paracompact; long-line counterexample likely but needs bundle theory): both too hard, not built.
+- oeis-a387760 search (64*3^k +- 1): no hit for k < 4000; the run toward 30000 hit the 2 h limit with no hit printed.
