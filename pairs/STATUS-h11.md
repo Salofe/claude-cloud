@@ -203,3 +203,11 @@ a proof of its own id. All six were skipped as research-level for a 15-min timeb
     connected graphs), mo-73538 (convexity iff Hessian PSD for MvPolynomial), mo-307106 (Jarlskog identity under unitarity).
 - Slice total: 8 ids staged (mo-203931, mo-26294, mo-397275, mo-498332 (+alt 156546), mo-114015, mo-253356 (+alt 110006),
   mo-301548, mo-244240), all accepted by check.sh with the rival statement in place, overlap OK.
+- 07:25-07:35 UTC additions:
+  - STAGED mo-16746 (#226656): angular momentum operators: sum of L_ij^2 = |x|^2 Lap - E^2 - E.
+  - STAGED mo-73538 (#226858): polynomial on R^3 is convex iff its Hessian form is PSD.
+  - Rival re-check at 07:31: mo-203931 only #226711; mo-301548 #228783 + #164152 (statements); mo-244240 only #228466;
+    the rest were blocked by the GitHub secondary rate limit (shared token). Raw main: no staged id has its statement or
+    a proof on main. RE-CHECK RIVALS BEFORE FILING.
+- Slice total: 10 ids staged (mo-203931, mo-26294, mo-397275, mo-498332 (+alt 156546), mo-114015, mo-253356 (+alt
+  110006), mo-301548, mo-244240, mo-16746, mo-73538).
