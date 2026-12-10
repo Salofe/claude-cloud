@@ -104,3 +104,16 @@ No proofs produced.
 - mo-181336 (#225914): spectral gap of iterated zig-zag products, research (rival batch #188094). Skip.
 - mo-178695 (#225914): Hilbert C*-module correspondences, functional analysis. Research. Skip.
 No proofs produced.
+
+## Third snipe batch (8 ids), 02:40 UTC: all research-level, no proofs
+- mo-487354 (#221011): Falconer-type distance-set dimension under real-valued measurability. Research. Skip.
+- mo-514004 (#221011): bounded arithmetic / I-Sigma-1 model theory. Research. Skip.
+- mo-58546 (#221011): smooth rigidity of conjugacies to Diophantine torus translations (KAM). Research. Skip.
+- mo-261512 (#181348): periodic homogenization / geometric-mean cell problem. Research. Skip.
+- mo-419384 (#190792): explicit uniform bound for zeta minus a partial sum on 0 <= Re s, needs
+  analytic continuation estimates Mathlib lacks. Skip.
+- mo-510564 (#198160): complexity of ECDLP with explicit encodings. Research. Skip.
+- mo-55423 (#189387): the algebraic-rank disjunct is easy, but analytic rank >= 2 => a point of
+  infinite order is a BSD-type open problem. Skip.
+- arxiv-1804.01606 (#181666): asymptotic maximum of comparable pairs in fork-free families,
+  extremal combinatorics paper. Skip.
