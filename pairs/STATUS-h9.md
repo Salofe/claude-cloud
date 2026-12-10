@@ -82,3 +82,10 @@ proof. No pairs from this slice.
   (convergence set exactly {|z|<1} ∪ {3}) has no construction in hand and the Lean side (cpow limits,
   path-disconnectedness, Lebesgue measure) is multi-hour; feasibility 2.
 - mo-163563 (prebuild, stmt PR #120513): PROOF staged, check.sh accepted; feasibility 9.
+- Task 5 priority: mo-233882, oeis-a227369, mo-392236 already have proofs on main (skipped).
+- arxiv-2107.06974 (#109714): research (Theta-asymptotic of twin length in permutations); feasibility 0.
+- arxiv-2610.22829 #111043, arxiv-1906.09999 #113191, mo-120593 #146127, mo-387119 #147177: no statements/<id>.lean in the PR head; skipped.
+- mo-510784 (#127313): sharp least constant (1+sqrt n)/2 for Moore-Penrose coordinate growth; Pythagoras part easy, sharpness hard; feasibility 2.
+- mo-365843 (#158170): new graph theorem + sharpness family; feasibility 1.
+- mo-283979 (#160952): midpoint-rule error n/(2m) for expected largest piece; plausible (Lipschitz areas) but multi-hour Lean; feasibility 2.
+- mo-280443 (#155007): 972-line six-part exact counting identities (Nash-Williams-Tutte machinery); feasibility 1.
