@@ -1,0 +1,12 @@
+{
+  "id": "mo-209824",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": 125553,
+  "statement_on_main": false,
+  "polarity": "proof",
+  "lease": "none (statement not on main yet)",
+  "verdict_proof": "accepted (official tools/check.sh with the rival statement from pull/125553/head, byte-identical copy in rival_statement.lean; kernel accepted; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 40,
+  "file_when": "ONLY after statements/mo-209824.lean merges (earlier = filed-early rejection). Single-file PR titled mo-209824. Re-check if the merged statement differs from rival_statement.lean.",
+  "notes": "Lower bound alpha >= 2 via the unit lattice triangle: area <= 1/2 (reflection tiling of the unit square, null line), lattice parallelogram area = |det| (addHaar_image_linearMap), positive hence >= 1. Statement author ignaciobernardo; only the partial answer alpha >= 2 is stated."
+}
