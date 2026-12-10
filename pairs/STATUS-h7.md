@@ -147,3 +147,67 @@ oeis-a036492, oeis-a264155.
 | oeis-a308344 | #163053 (jagraj28) | lesser twin primes = {3} + 6j-1 over twin ranks; count shift gives nth L (k+1) = 6 nth R k - 1 (also when finite: both 0) |
 | oeis-a327910 | #190492 (sia536918-cell) | decide +kernel on listed data rows. Data-check statement; review may flag it. |
 | oeis-a362451 | #190773 (sia536918-cell) | decide +kernel on listed Gilbreath values. Data-check statement; review may flag it. |
+
+## Update 05:00-06:20 UTC: 62 more snipe-prep proofs (same rules: file only after the statement merges)
+
+All passed the local official check (lint + tools/check.sh with the rival statement) and the overlap check.
+Statement merges were at PR ~#114k at 05:57 UTC, so these (PRs 150k-244k) should merge later today; the
+h7 merge watcher (main poll every 40 s) messages the main session when one lands.
+Disproofs here: mo-208354, mo-421011, mo-44704 are genuine counterexamples to the stated claim;
+oeis-a166597 is a formalization-gap disproof (fails at p = 2) and needs the user's OK (U4).
+mo-179340 is a kernel certificate (360 states) whose check takes ~2-3 min (well under the 30-min limit).
+
+| id | rival statement PR | notes |
+|---|---|---|
+| mo-58586 | #153722 (marcusbuffett) | LCP iff support system |
+| mo-281249 | #170141 (AndrewG179) | truncation monotonicity |
+| mo-201004 | #167873 (AndrewG179) | max det + Cramer |
+| mo-452244 | #151464 (marcusbuffett) | comp + tprod dual chars |
+| mo-413591 | #170675 (AndrewG179) | Mathlib category lemmas |
+| mo-334712 | #167762 (AndrewG179) | Mathlib cartesian monoidal |
+| mo-164333 | #152908 (marcusbuffett) | density + toZMod |
+| mo-44893 | #156692 (marcusbuffett) | cocone into const Bool presheaf |
+| mo-186038 | #155495 (marcusbuffett) | f = Set.Infinite |
+| mo-202983 | #169921 (AndrewG179) | naturality at inclusions |
+| mo-152938 | #158390 (marcusbuffett) | f = 1/y |
+| mo-286063 | #167927 (AndrewG179) | Mathlib finite/etale + I^2 |
+| mo-499664 | #156275 (marcusbuffett) | Galois card + ringEquivOfCardEq |
+| mo-103275 | #161177 (romechenko) | positive integral |
+| mo-498046 | #160097 (bry789123-star) | cubic factorization over Q(r) |
+| mo-219705 | #169947 (AndrewG179) | indicator integrals + prod_add |
+| mo-74651 | #165283 (AndrewG179) | evaluate RR at 0 and K |
+| mo-362427 | #170481 (AndrewG179) | cycleGraph 4 + handshake |
+| mo-287127 | #158596 (marcusbuffett) | invariant + boundary point 1 |
+| mo-278995 | #169281 (AndrewG179) | unfold curv |
+| mo-179309 | #160443 (marcusbuffett) | explicit prior |
+| mo-312804 | #157917 (marcusbuffett) | Under zero object + coprod desc |
+| mo-101651 | #157762 (marcusbuffett) | Cramer via adjugate |
+| mo-378802 | #164468 (bry789123-star) | Abel summation + Pascal |
+| mo-144261 | #165472 (AndrewG179) | withDensity + L2 norm |
+| mo-77072 | #169569 (AndrewG179) | compact image vs non-closed set |
+| mo-337541 | #155721 (marcusbuffett) | atom vs finitely many roots |
+| mo-297890 | #168194 (AndrewG179) | case split on |a|<=1 |
+| mo-421814 | #168101 (AndrewG179) | w=0 gives a Dirac mass |
+| mo-252470 | #169246 (AndrewG179) | polarization of J-invariant alternating form |
+| mo-480666 | #158428 (marcusbuffett) | dual separates + evaluate at head |
+| mo-261601 | #170074 (AndrewG179) | explicit wedge computation |
+| mo-284028 | #165130 (AndrewG179) | explicit chart solutions |
+| mo-269440 | #157105 (marcusbuffett) | u = indicator of a point |
+| mo-208354 | #168012 (AndrewG179) | DISPROOF: X0 is degree-one but not invariant (invariants are C[X2]); genuine counterexample to the proposed identity |
+| mo-356092 | #170453 (AndrewG179) | averaging + explicit balancing f |
+| mo-24723 | #226691 (Volkopat) | semidirect product algebra |
+| mo-283730 | #168199 (AndrewG179) | convex interpolation + explicit LP |
+| mo-240051 | #164375 (bry789123-star) | open set has positive measure; subadditivity |
+| mo-44704 | #167994 (AndrewG179) | trivial quandle: universal map not unique |
+| mo-179340 | #157091 (ihor-sokoliuk) | BFS certificate: 360 states, closure + parent chain by decide +kernel (~2 min check) |
+| mo-353425 | #163989 (bry789123-star) | orthogonal unit vector at distance sqrt 2 |
+| mo-153645 | #168226 (AndrewG179) | Mathlib local-global bijectivity |
+| mo-235889 | #168356 (AndrewG179) | U=(0,1)u(1,2), F=1: odd signed sum |
+| mo-421011 | #170717 (AndrewG179) | DISPROOF: Gaussian psi gives f = sqrt(pi) exp(-x^2/4), positive and tending to 0, no minimum. Genuine counterexample to the asserted claim |
+| oeis-a166597 | #165602 (AndrewG179) | FORMALIZATION-GAP DISPROOF (needs user OK, U4): the squared-log bound fails at p=2 (1/(log 2)^2 > 2 > 72/(log 31397)^2); OEIS only means p >= some bound |
+| oeis-a162175 | #170713 (mickeyc17) | w <= m/w gives w <= sqrt m; gap < w |
+| mo-177045 | #150950 (marcusbuffett) | rows span (dual argument), extract basis of rows |
+| mo-256996 | #154340 (DanielSiwecki) | prefix sums: window = difference of prefix sums; max-min attained by scan |
+| mo-194176 | #169901 (bry789123-star) | spectral theorem for g*g, U = gW Sigma^-1 |
+| mo-437069 | #154347 (marcusbuffett) | sphere growth |S_{i+1}| <= (d-1)|S_i| via predecessors; geometric sum arithmetic |
+| mo-161940 | #151263 (marcusbuffett) | walks in induced graph <-> staying words |
