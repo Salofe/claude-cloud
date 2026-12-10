@@ -73,3 +73,11 @@ proof. No pairs from this slice.
 - mo-283476: research (Burns-Knieper; only answer is a heuristic + partial literature); feasibility 0.
 - mo-292652: research (asker's conjecture, 0 answers on MO); feasibility 1 (needs a coarser Hausdorff
   semitopological group topology on every countable Boolean semitop group; no known construction).
+
+## Task 4 (main, 04:15)
+- mo-172584: proof already on main; skipped.
+- mo-86653: research (only directional derivative known); feasibility 0.
+- mo-337798: 4-part Grassmannian CSP statement (Birkhoff polynomials, Moebius, no bivariate CSP); feasibility 1.
+- mo-390702: Q1 doable (pairs a_m(z^r - z^(r+d)) with r,d -> 0, a_m=1/m, zero coeffs elsewhere), but Q2
+  (convergence set exactly {|z|<1} ∪ {3}) has no construction in hand and the Lean side (cpow limits,
+  path-disconnectedness, Lebesgue measure) is multi-hour; feasibility 2.
