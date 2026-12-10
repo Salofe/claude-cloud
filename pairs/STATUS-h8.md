@@ -107,3 +107,14 @@ Turán densities, irrationality of pi's measure and the Gompertz constant, ...).
 - No formalization-gap or trivially-true statements spotted in this batch.
 - Not provable in hours (open): #2, #8, #11 (Novák), #13, #14, #20, #22 (Thm 1.1 of a hard paper), #23, #25, #26, #28
   (iterated harmonic numbers: only numeric evidence), #36, #43 (tightness conjecture), #45, #52, #56, #57, #60, and the rest.
+
+## OEIS on-main batches oe03, oe04, oe05 (main-session message 03:25 UTC): 0 flagged, 0 built
+Skimmed all 210 statements; nearly all are open conjectures (Gilbreath, Carmichael totient, Lychrel 196,
+powerful triples, transcendence, sums of cubes, ...). The bounded-looking ones turned out infeasible:
+- oe03 a347259 (n <= 2701): the 'a n = 0' direction quantifies over all primes (open); a397456 needs primes up to
+  10^12; a338423 is a geometric edge count for n <= 642 (no kernel route); a002106/a003075/a001438 are hard computations.
+- oe04 a052281: g.f. of lex-minimal symmetric 4x4 contingency matrices. Needs the full period-36 quasi-polynomial for all
+  n (Burnside-level proof), far beyond 2 h. a046932 (Bartholdi conjecture) is open.
+- oe05 a077085: the orbits of f(x) = phi(sigma(x)+phi(x)) diverge (534 and 556 merge; past 7*10^18 after 300 steps, no cycle),
+  so there is no finite certificate (open). a072218 needs a reverse-and-add delay check over all 9-digit numbers (infeasible).
+No formalization-gap or trivially-true statements noticed in these three batches.
