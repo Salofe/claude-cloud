@@ -117,3 +117,7 @@
 - Statement-only test (statements/ID.lean 200 in PR head, proofs/ID.lean 404, not on main): 1 (mo-352189, PR #184804, aysms).
 - mo-352189: exhaustion of a smooth manifold by open n-cells implies diffeomorphic to R^n, all n (n = 4 open; n != 4 needs h-cobordism-level theory). Rated 0. Not built.
 - Rated 7+: 0. Staged: 0.
+
+## AndrewG179 1 Dec statement-only PRs (main 06:40 list of 10)
+- Staged proofs (all own, check.sh accepted, overlap OK; statements not on main): mo-226510 (#167924), mo-122340 (#168038), mo-90860 (#169581), mo-409099 (#168247), mo-237879 (#170016), mo-271096 (#169271), mo-220233 (#166067), mo-246829 (#165595), mo-446913 (#167734).
+- mo-466125 (#168453): NOT built. As written it looks false only through a formalization gap: V = span{det} on O(2) (k = 1) is stable, irreducible, continuous and right-invariant under the det-1 block subgroup, but no nonzero multiple of det is right-invariant under the full block group. The intended question (SO(n) / Grassmannian spherical vectors) is not refuted by this; reported only.
