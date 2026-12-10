@@ -1,0 +1,8 @@
+{
+ "id": "mo-332255.R1.H1",
+ "lease": "4cda6e49-157d-4181-96b3-e989c94264ac",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh)",
+ "minutes": 15,
+ "notes": "STEP proof: file as proofs/mo-332255.R1.H1.lean (single-file PR titled with the id). Reduction R1 on main; desk lease held (no pending proof). Old rival PR #121345 (LordMike) is open but desk reports no pending proof."
+}
