@@ -39,3 +39,6 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
   misses many flags), proof_pending, or staged by another helper.
 - Helpers h6c1..h6c3 (branches claude/oma-pairs-h6c1..3): slices exhausted; now watching NEW rival
   statement PRs (h6c1 single, h6c3 [batch]) and prebuilding proofs; h6c2 witness searches.
+- 03:45 oe09 (h6): 0 buildable. a213687 provable but rival PRs (#241586 etc.). FORMALIZATION-GAP for the user:
+  oeis-a212958 (pairCount permutes digits 0..base, one too many; as written false at base 2: 6 vs phi(1)+1 = 2;
+  the intended reading holds for bases 2..9). a215658 vs A192579 sets look equal up to 3000 (claim likely false, unprovable).
