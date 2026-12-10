@@ -100,3 +100,9 @@ Skipped after reading (no lease held; all released at once):
 - mo-332985: SKIP. Open hypergraph coloring (a uniform C for all hypergraphs).
 - mo-368675: SKIP. Would need a multiperfect number with every exponent >= 2; none in the known lists I checked (e.g. 120 = 2^3*3*5, 2178540 has exponent-1 primes); a proof is open.
 - mo-99770: SKIP. Even an n with all extremal girth >= 6 graphs nonbipartite would need a formal extremal-number proof (an exhaustive search over graphs with 20+ vertices): beyond the kernel.
+## Counterexample hunt batch 2 (05:45 UTC), no leases held
+- arxiv-2607.06434: desk proof_pending.
+- mo-475478 (Stanley's e_i(x)e_i(y) positivity): SKIP. Exhaustive check of every lambda for d <= 5 found no negative coefficient (d = 6 run in progress, see below). A disproof would also need uniqueness of the elementary expansion in Lean (fundamental theorem of symmetric polynomials), so it is heavy even if a counterexample appears.
+- mo-415994: SKIP, needs a poly-time Turing-machine construction for spanning-tree-count addition of planar graphs (research and TM engineering).
+- arxiv-2504.19201: SKIP, a Berge-Fulkerson-type covering of cubic bridgeless graphs by 4 odd-degree subgraphs with <= n/10 degree-3 vertices: research.
+- mo-297131: SKIP, Theta(n) permutation covering codes for every fixed k (open for general k; k = 1 is easy via Latin squares, but the statement quantifies over all k).
