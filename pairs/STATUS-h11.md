@@ -170,3 +170,23 @@ a proof of its own id. All six were skipped as research-level for a 15-min timeb
   algebra.
 - oeis-a194696 (PR #227427): eventual equality A194441(2^k+n) = 2 A194693(n). An infinite-stage self-similarity of
   toothpick structures with no finite witness either way.
+
+## Window slice 2026-12-07..08 (main, 06:28 UTC): rival statement-only PRs
+- Listing: 96 half-hour windows, 16 lost to the GitHub rate limit; 3,509 open PRs; 932 single-id titles after excludes and
+  author filters.
+- Statement test (raw refs/pull): 151 STMTONLY, 460 with a proof in the same PR, 131 with no statement file, 69 already
+  on main. Flagged list (content/open_review.json): none of the staged ids appear.
+- Triage: most of the 151 are research-level (analysis, AG, categories with big custom structures, probability).
+  Rated 7+ and built:
+  - STAGED mo-203931 (#226711): fibre-product square is Cartesian.
+  - STAGED mo-26294 (#226088): all triples independent iff 2n <= 2^r. CAUTION: the older, different statement #154166
+    is still pending.
+  - STAGED mo-397275 (#226751): discrete Feynman-Kac formula.
+  - STAGED mo-498332 (#226781): adjunctions between skeletal categories. CAUTION: the older, different statement
+    #156546 is still pending.
+  - STAGED mo-114015 (#226254): Coxeter element of nil-Hecke acting on f(x_m) gives the divided difference.
+  - STAGED mo-253356 (#228791), plus an alternative proof for the older statement #110006; both accepted.
+- Skipped with a rival proof PR: mo-303633 (#147351), mo-212568 (#188465).
+- Looked at and rated < 7: mo-269408 (custom game theory), mo-337233 (needs an irreducible subalgebra; the 1-dim cases
+  fail), mo-155179 (needs a Pruefer direct-summand theorem), mo-463096 (research), mo-16746 (second-derivative calculus),
+  mo-435600 / mo-179798 / mo-342050 (large custom category structures), mo-148627 (W1 lower bound).
