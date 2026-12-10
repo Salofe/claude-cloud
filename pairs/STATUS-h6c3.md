@@ -115,3 +115,19 @@ Slice: pairs/h6_pool/mo_free_unflagged.json, index i % 3 == 2 (534 MO ids). Chec
   (prime gaps below 1e27), a288244/a352305/a046040/a233549 (ranges 1e7..1e16).
 - Watcher: new rival statement-only batch PRs #243869 erdos-1163 (asymptotic) and #243854 mo-285448 (Vinogradov
   error term) are research-level; skipped.
+
+## Counterexample hunt oe68-oe70 (04:00-04:45 UTC machine clock; tools in pairs/h6c3_hunt_tools/)
+Main corrected that lone steps with open-tail siblings pay 0: the three staged steps above are backups only.
+Of 210 ids, most are Goldbach / prime-in-interval / representation conjectures whose counts grow (no finite witness
+plausible). Searches with small or structural margins, all negative:
+- a160595 (composite n > 6 with numerator of phi(n)/(n-1) <= 2): none to 1e8.
+- a110074 (sigma(n) = 2n - 3 phi(phi(n)), composite): only 369, to 1e8.
+- a166945 / a167495 (records of the gcd sequences are greater twin primes): hold for 1e9 steps (last records
+  734482123 / 318508639).
+- a079390 (lpf-product records <=> twin primes): exact match to 1e9.
+- a127977 (evil vs odious prime race): odious lead never below 4 after n = 101, to 1e9; the margin grows.
+- a120292 / a141779 / a141781 (composite det numerators are semiprimes): closed form a(n) = (n-1+sum p_i)/gcd(...,
+  prod(1+p_i)), verified against exact dets for n <= 11; no a(n) with >= 3 prime factors for n <= 1e5. Structural
+  reason: the gcd strips every prime q having some p_i = -1 (mod q), so the remaining factors are > ~p_n.
+- a087318 (n = 55 needs (55^(2^j)+1)/2 prime): composite for j <= 14; the other zeros need square factors.
+No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
