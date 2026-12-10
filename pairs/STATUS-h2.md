@@ -39,3 +39,20 @@ Checked 10 Dec 00:40 UTC.
   a397153).
 * So no pair can be made from either slice. Tip: test `statements/<id>.lean` in a fresh upstream clone; it is
   faster and more reliable than the site API for the has-statement check.
+
+## Update 01:35 UTC: MathOverflow slice (mo_free.json idx 300..599)
+
+* 300 ids; 1 already has proofs/<id>.lean on main. `h2_mo_slice_prs.json` maps the other ids to the PRs whose
+  title names them; 28 of these are also listed in content/open_review.json (statement under review). 101 ids
+  have at least one OPEN PR, and the elementary ones are all taken by valid rival proofs:
+  - mo-114290 (periodic set without 3-APs of step r): rival #122307 (29 Nov) passes our checker.
+  - mo-438697 (sum 1/(n^2+1) = (pi coth pi - 1)/2): rivals #239034, #239126, #239471 all pass our checker.
+  - mo-71234 and mo-172837 (trivial identities): the desk answers 409 statement_under_review (flagged
+    trivial); several rival PRs anyway.
+* The remaining 170 ids with no open PR are research-level or open (Sun-type representation conjectures,
+  topology, category theory, analysis). Numeric screens found no counterexample for mo-181683 (r < 4000),
+  mo-196609 (all < 3000), mo-258197 (n < 20000), mo-443850 (p < 3000), mo-135608 (n < 100000); no witness
+  found for mo-406938 (a, b, c < 40), mo-415350 (x < 40000), mo-450483 (weighted search), mo-450685 (< 3000).
+* Formalization-quirk disproof (NOT filed, needs the user's approval): mo-444233 is false at a = q = 1
+  (and a = 1, q = 2): |2u| < q and |2v| < a force u = v = 0, so a*u + q*v = 0 != 1. It already has open PRs
+  (#121346 and later).
