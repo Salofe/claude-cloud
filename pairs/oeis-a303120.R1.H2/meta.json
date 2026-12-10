@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a303120.R1.H2",
+ "lease": "b91eee66-825d-4863-ac1d-4965387a7007",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh, lean 14 s)",
+ "minutes": 10,
+ "notes": "STEP proof. WARNING: the ROOT oeis-a303120 is already proved on main (ivillar), so steps of oeis-a303120.R1 are probably worthless; file only if the site still lists points for it."
+}

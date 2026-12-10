@@ -4,5 +4,5 @@
  "statement_on_main": true,
  "verdict_proof": "accepted (official check.sh)",
  "minutes": 10,
- "notes": "STEP proof: file as proofs/oeis-a303120.R1.H1.lean (single-file PR titled with the id). Reduction R1 merged ~05:00 UTC; no rival PR at 06:05 UTC; desk lease held."
+ "notes": "STEP proof. WARNING: the ROOT oeis-a303120 is already proved on main (ivillar), so steps of oeis-a303120.R1 are probably worthless; file only if the site still lists points for it."
 }
