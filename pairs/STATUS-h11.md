@@ -55,3 +55,4 @@ GitHub title search right before starting (and before pushing).
   mo-50421 (cardinality remark, question vague). None formalizable as statement+proof in ~1 h. No desk calls made.
 - Rival check of proof_pending ids (validity only): mo-215359 #239576/#127322 and mo-51819 #241123/#113377
   all accepted by our checker (no opening).
+- mo-492780 (#243275): proof staged (accepted). Rival proof PRs #243242/#243245/#243260/#243268 were filed before the statement merged.
