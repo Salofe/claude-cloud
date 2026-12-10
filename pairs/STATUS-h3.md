@@ -61,3 +61,26 @@ No proofs produced.
   representation theory, or soft "reference request" or "why study X" questions.
 - No desk leases were taken (none were needed).
 No pairs produced.
+
+## Snipe assignment h3 (snipe_assign.json), 02:15 UTC: rival statements read, none provable
+- oeis-a104772 (#237172): decode(encode n) = n is equivalent to Goldbach (goldbachLo = 0 when there
+  is no decomposition). Open. Skip.
+- oeis-a099119 (#227247): "greatest k with S(k) = S(k-n)" for n <= 22 needs unbounded
+  Kempner-function claims (the entry itself says conjectured). Skip.
+- oeis-a227281 (#227247): least AP-k difference = k# for all k > 7 is an open conjecture. Skip.
+- oeis-a235453 (#227247): no-three-in-line < 2n for large n (Guy-Kelly) is open. Skip.
+- oeis-a261918 (#227247): every number is a sum of 3 base-5 palindromes is the
+  Cilleruelo-Luca-Baxter theorem, a huge case analysis, far over 45 min. Skip.
+- oeis-a360917 (#227247): longest induced path in P4 x Pn for all n is a structural
+  combinatorics proof plus an extremal bound, too long. Skip.
+- oeis-a363059 (#227247): infinitude of d(k^2) = d(phi(k)) is open (Dickson-conditional). Skip.
+- oeis-a387201 (#227247): (32*3^k -+ 1 both prime) iff k = 4 has no covering set (searched
+  moduli L <= 2880, including the primes 2591 and 2593), so it is open. Skip.
+- oeis-a390367 (#227247): termination of the prime digit-edit walk for every base is open. Skip.
+- mo-347062 (#228955): needs an explicit Artin algebra with reflexive J and fin.dim > 1, and
+  projective-dimension computations Mathlib lacks. Skip.
+- mo-353871 (#228955): Borel rank modulo the zero-dimensional sigma-ideal, descriptive set
+  theory. Skip.
+- mo-362487 (#228955): Borel maps preserving almost disjointness are bitwise on a dense set,
+  a research proof. Skip.
+No proofs produced.
