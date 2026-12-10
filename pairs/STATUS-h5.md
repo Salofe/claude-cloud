@@ -125,3 +125,17 @@ No formalization-gap or trivially-true items were found that are not already cla
 - arxiv-2505.13639: embedding Z^2 * Z into SL_3(Z); the paper states this is open (known only for
   nonarchimedean lattices). Needs a ping-pong construction with no known answer. SKIP.
 No leases held; nothing staged.
+
+## Closable reductions, slice0 lines 41-61 (10 Dec ~04:25 UTC)
+All 21 reductions skipped: each open step is the open core of its problem, not a bounded check.
+- Tail bounds "every element of an infinite set is <= N", where the reduction text calls the step the open tail or
+  remainder conjecture: a121111.R1.H2, a393032, a376118.R3, a338103, a335226, a307542, a293657,
+  a262816 ("remaining global arithmetic conjecture"), a249943 ("H2, the open remainder"), a204844, a379603.R1.H3,
+  a137998.R2.H2, A250131.R3.H3, a072208.R1.H3, a083183.R1.H1 (palindromic primes for all m).
+- a400690.R1.H1: existential prime cluster with span > 111. The desk shows DEAD ENDs: an exact search through
+  m < 10^12 found none, and 111 appears to be the record. Lease taken for triage and released.
+- Green14.W_3_19.R2 H1-H4 and W_3_17.R2.H3: van der Waerden-type statements over 2^348 / 2^280 colourings. They need SAT
+  certificates far beyond the kernel budget, and all four W_3_19 steps would have to be closed.
+- PartitionParity...R2.H1 (prime pairs for all t >= 25), Green93...R1.H2 (asymptotic over M <= 33), Erdos559...R1.H2
+  (random graph construction): research-level.
+No leases held; nothing staged.
