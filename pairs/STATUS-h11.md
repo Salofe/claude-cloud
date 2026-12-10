@@ -62,3 +62,4 @@ GitHub title search right before starting (and before pushing).
 - mo-458595 (#243301): skipped. Functor-of-points isomorphisms, tangent charts, restricted Lie algebras and a UEA functoriality clause: very large.
 - oeis-a307316 (#243301): skipped. Exact finrank of symmetric polynomials modulo momentum ideal = count of leafless multigraphs: research-level linear algebra.
 - mo-171802 (#243351): skipped. Banach-space approximation theory (bounded approximation property, separability, l1(R)); Mathlib lacks it.
+- mo-418953 (#243595): proof staged (accepted).
