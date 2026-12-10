@@ -60,3 +60,6 @@ CHOSEN (hard targets, 03:15 UTC): h6=oeis-a146126; h6c1=oeis-a052281; h6c2=oeis-
 - 06:00 on-main list from main (45 ids, split 4 ways). Mine (12): mo-475748, mo-470827, mo-394457, mo-358002,
   arxiv-2005.01272, arxiv-2408.10728, mo-513379, mo-273412, mo-424343, mo-385747, mo-315804, mo-289562: all research-level
   (no leases taken). h6c3's 11: none feasible (see STATUS-h6c3). h6c1/h6c2 in progress.
+- 06:35 cx hunt (main list, my 2): mo-437635: no counterexample q <= 2e7 (y=1 alone fails only for 13 primes, last 7549,
+  all fixed with y=2,3; margin grows), open (needs prime values of q - x^2). mo-185469: no Lucas value +-L_{6n+1}, +-L_{6n+5}
+  (n up to L_41) represented with |z| <= 3000; other direction not finitely refutable. No leases taken.
