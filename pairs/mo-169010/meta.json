@@ -1,0 +1,8 @@
+{
+ "id": "mo-169010",
+ "statement_pr": 168134,
+ "statement_on_main": false,
+ "polarity": "proof",
+ "verdict": "accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound; overlap OK",
+ "notes": "Built against statement PR #168134 (AndrewG179). payoff p b = p b; the indicator of b is optimal for each b; a policy optimal for all b would need p b >= 1 everywhere, so total mass >= card A >= 2. Title search at staging: 168134 AndrewG179 mo-169010. Proof PR must wait for the statement to merge."
+}
