@@ -69,7 +69,7 @@ so no disproof. A proof needs a structural lattice-point count of a semilinear s
 Desk lease taken at 03:13 and released at once.
 
 ## Task 5 (from parent h6, 03:15): arXiv batch5 lines 1..34 (statements merged on main)
-Desk at 03:20 UTC: 26 free, 5 proof_pending (1901.03787, 1912.08734, 2203.12077, 2210.03789, 2111.13134/... see desk.txt),
+Desk at 03:20 UTC: 26 free, 5 proof_pending (1901.03787, 1912.08734, 2003.06867, 2203.12077, 2210.03789),
 3 reported_solved_elsewhere (1809.05975, 2208.07418, 2308.16885).
 Provable-as-written ones were all already taken:
 - arxiv-2203.12077 (RM(1,4) coset weight enumerators; finite, verified in Python): proof_pending #241821.
