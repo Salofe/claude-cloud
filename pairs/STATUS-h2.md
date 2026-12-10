@@ -169,3 +169,18 @@ No leases taken.
   oeis-a354775 and oeis-a355896 (long-range structure of greedy Two-Up type sequences). The rest are
   permutation/surjectivity claims about lexicographically-earliest sequences, finiteness claims about
   representation exceptions, or Sun-type conjectures: open or research-level.
+
+## OEIS batches oe18-oe23 (420 statements, read docstring + main; 04:xx UTC)
+Nothing provable-as-written and non-trivial; no leases taken, no pairs staged.
+- oe18-oe20: greedy-permutation conjectures, Somu-Tran exception bounds, Sun-type conjectures, Collatz variants: all open/infinite.
+  oeis-a381678 (Nat.find over all k, nonexistence claims): infinite, open. oeis-a394750: limits, skip.
+  oeis-a380455 (polyomino factorisation, area 14-17): finite but far beyond kernel budget. oeis-a392241: ~1e9 greedy steps, infeasible.
+- oe21-oe23: classic open problems (Collatz, Legendre, Brocard, Goldbach, Pillai zeros, Erdos-Straus, Lehmer/Carmichael,
+  Pegg n^3-n=k!, Gilbreath, aliquot), records needing open optimal packings (a084644), finite-looking claims that
+  quantify over all n (a065712/a065714 digit counts of 2^n, a056888 finiteness, a069586/a075788-91 zero lists,
+  a066426/a066435, a072808, a080070, a086469). a065069 needs squarefreeness of Fib(k) for k up to ~10^4: infeasible.
+  a016069, a039824, a062730 (n>=N closed forms over Nat.nth / coefficient sets): open as stated.
+- TRIVIAL as formalized (user decision, not built):
+  - oeis-a382121: `a` is a hard-coded list; main checks the first 8 values against that list (decide/rfl).
+  - oeis-a006415: `a n` is DEFINED as the binomial formula and main restates it verbatim (`fun n => rfl`);
+    the real content (it counts the OEIS objects) is not formalized.
