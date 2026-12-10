@@ -1,0 +1,8 @@
+{
+ "id": "mo-86419",
+ "statement_pr": 165436,
+ "statement_on_main": false,
+ "polarity": "proof",
+ "verdict": "accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound; overlap OK",
+ "notes": "Built against statement PR #165436 (AndrewG179). E = TensorProduct.lift of (s, w) -> (a -> s a . w) composed with SymmetricAlgebra.lift of the evaluation V* -> (V -> R); the product of iota terms maps to the pointwise product. Title search at staging: 165436 AndrewG179 mo-86419. Proof PR must wait for the statement to merge."
+}
