@@ -1,0 +1,10 @@
+{
+ "id": "mo-362481",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "165775",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "polarity": "disproof",
+ "verdict_proof": "accepted (OMA.disproof)",
+ "notes": "DISPROOF, as the docstring signals (it already fails on the real line). Deterministic Markov semigroup x -> k(h(x)+t), h piecewise linear with a kink at 0; for phi = sin the map x -> sin(F_1 x) has one-sided derivatives 1 and 1/2 at x = -1, so it is not differentiable."
+}
