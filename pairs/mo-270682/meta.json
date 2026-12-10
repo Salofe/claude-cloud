@@ -1,0 +1,8 @@
+{
+ "id": "mo-270682",
+ "statement_pr": 170113,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "ultrametric sum bound: |b|^n <= M|b|^2n impossible. Title search rate-limited at staging; recheck before filing"
+}
