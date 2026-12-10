@@ -1,0 +1,9 @@
+{
+ "id": "mo-415175",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "167979",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Statement is the negation (proved, polarity proof): with x = sqrt s - s the gap |Phi 1 - Phi 2| = integral of the density over [1,2] > 0 for every s > 0, contradicting continuity of theta at 0 with theta 0 = 0. check.sh accepted against the #167979 statement."
+}
