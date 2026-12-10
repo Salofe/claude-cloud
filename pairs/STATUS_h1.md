@@ -258,3 +258,4 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 - Candidates: 2,794 single-id titles; 2,610 not excluded; 218 not on main or flagged; 121 single-PR; 55 statement-only; 51 pass lint.
 - STAGED mo-392985 (rival PR #110432): Kummer descent identity, check accepted.
 - mo-466820: built and accepted, but xor2k has an open proof PR #130462 (outside window). Marked do_not_file in meta.json.
+- STAGED mo-159342 (rival PR #110745): Burnside lemma, check accepted; only open PR with this title.
