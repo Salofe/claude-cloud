@@ -75,3 +75,11 @@ combinatorial/NT ones: mo-510933, mo-433156, mo-176061, mo-155179, mo-346450 (an
 bounds 13..18 only), mo-322075, mo-352931, mo-381990 (partial), mo-469142, mo-340273,
 mo-229219, mo-447394, mo-71364, mo-159342. None has a complete answer that Mathlib can
 formalize in about an hour. No desk leases taken (no id passed triage). No pairs staged.
+
+## Snipe prebuilds (snipe_assign.json h1), started 02:10 UTC
+- mo-447306#162530: skipped. Asker found equality with binary codes up to n=8, so the strict
+  inequality needs n >= 9 plus upper bounds on A(n,4); not a 45-min proof.
+- mo-499982#159291: skipped (general extremal statement over all N,K; research).
+- mo-504074#158094: skipped. Q2 existence; no example among Z/n[x]/(f), n < 30, deg f <= 3, d = 2,3.
+- mo-50922#157315: PROOF STAGED (accepted, 21 s check), pairs/mo-50922.
+- mo-328417#225585: skipped, rival proof in [batch] PR #186120 (contains proofs/mo-328417.lean).
