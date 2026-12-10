@@ -132,3 +132,18 @@ No proofs produced.
   so in the file). Skip.
 - Erdos967.two_three_five: 1 + 2^-s + 3^-s + 5^-s != 0 on Re s = 1 is the case Erdős-Ingham could
   not decide (moduli 1, 1/2, 1/3, 1/5 can close a polygon, so no trivial obstruction). Open. Skip.
+
+## Fourth snipe batch (11 ids, PRs #243093/#243206/#243207), 02:55 UTC: all blocked by rival proof PRs
+- mo-480756: provable (pullback criterion via fibers, plus the discrete-to-indiscrete Bool
+  counterexample), but rival PRs #243079 and #243238 are titled exactly mo-480756. Skip.
+- mo-455320: provable (writer monad X x N: R a = (a, 1) is Kleisli-epi but never pure), but
+  rival PRs #243167, #243169, #243181, #243185 and #131035. Skip.
+- oeis-a298674: identity checked numerically (h <= 6, k <= 12, e <= 3, no counterexample), but
+  rival PRs #243114, #243115 and #243117. Skip.
+- mo-361417: constructible example C[x,y]/(xy, y^2) (heavy Lean), rival PRs #243157, #243158,
+  #243160 and #243219. Skip.
+- oeis-a192062: part 2 needs the iterated prime-quotient divisibility (research), rival PR
+  #243182 among others. Skip.
+- mo-124243 (rival #243063), mo-190488 (#243068), mo-207976 (#243085), mo-247953 (#243064,
+  #243071), mo-272965 (#243078, #243087), mo-373917 (#243179): research-level, and they also
+  have rival PRs. Skip.
