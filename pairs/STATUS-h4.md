@@ -56,3 +56,11 @@ Counterexample searches (no counterexample):
 - arxiv-2605.00573 (Euler-brick Master-Hit exponent-one prime): 1778 Master-Hits with a,b,m,n < 450, all have an exponent-one prime coprime to every canonical value.
 Rest of the free ids: open research conjectures (asymptotics, analytic number theory, PDE, C*-algebras, Coxeter groups, random graphs), or claims for all n beyond the paper's verified range (arxiv-1905.05986 caterpillars, proved for k <= 4 and n >= max(22k-11,396); arxiv-2607.23004 t(N), verified N <= 12; arxiv-2610.36179 quivers, verified height <= 3; arxiv-2611.03096 pseudolines; arxiv-2404.02329 least prime in AP, verified to 1e8; arxiv-2503.10504 orthogonal triple of 10x10 Latin squares). Not attempted.
 No formalization-gap or trivially-true ids found among those read.
+## Closable reductions (closable/slice2.jsonl, 60 reductions), 05:10 UTC: none closable
+Triage of every open step: in each reduction at least one step is the open conjecture in disguise, or far beyond any kernel budget. Examples:
+- persistence / Riesel / BB(5) / van der Waerden W(3,16), W(3,24) / Goldbach-type / double Mersenne-Wagstaff / elliptic-curve ranks: open or SAT-scale (oeis-a003001.R1, oeis-a187714.R1, oeis-a288477.R1, BusyBeaver.BB_5.R1, Green14.*, OeisA234246, oeis-a109799, oeis-a386928, EllipticCurveRank.*).
+- "IsGreatest exceptions" families (oeis-a390380, a396363, a352233, a335360, a317688, a293659, a278834, a254130, a182049, a273003, a095811/a096021 H2, a096017): each H2 is an infinite claim equal to the original conjecture. For a390380, the easy representations (x = floor(sqrt k)) fail when k - floor(sqrt k)^2 ≡ 2 mod 4, and the remaining cases need sum-of-two-squares or divisor arguments.
+- oeis-a393024.R1.H3 (33 square shifts hit a higher-power representation, for all q >= 64): an infinite density claim, not elementary.
+- Erdos647.R1.H2, Erdos681.R2, Erdos141.R2, Erdos13.R2: the open Erdős core.
+- Big finite counts (oeis-a288760 counts of about 1e8, oeis-a261177 permutations for n <= 13, oeis-a146126 a(18) about 1.6e7 arrays, oeis-a376118 terms below 100^12): beyond the 1e9-step kernel budget without a new structural idea.
+No leases held.
