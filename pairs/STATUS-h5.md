@@ -294,3 +294,14 @@ No desk leases taken; nothing staged.
     thresholds, PR #214323 in flight), mo-315679 (R1 on main), mo-207236 (prime-gap equivalence; a counterexample needs
     a prime gap of about 2 sqrt(p), beyond any known gap): SKIP.
 Nothing staged; no leases held.
+
+## Old SirMacke/AtTheGallows statement PRs, 10 Dec ~06:10 UTC (no desk calls)
+- mo-39635 (#241015): densities of the reciprocals of binary quadratic series in every dyadic class. Open (MO density
+  conjectures); a limit statement for all k. SKIP.
+- mo-288165 (#235697): GOE truncated linear statistics converge. Random-matrix analysis. SKIP.
+- mo-281065 (#235109): liminf and limsup of a Möbius-tau sum are both +∞. Analytic number theory, open. SKIP.
+- arxiv-1905.00814 (#228274): prescribed-Jacobian Sobolev maps with continuous dependence. PDE research. SKIP.
+- mo-123937 (#227793): every CFL is a finite intersection or union of unambiguous CFLs. Research formal-language
+  theory, with no Mathlib support for inherent ambiguity. SKIP.
+- mo-115022 (#227427): Selberg-class and extended-class L-function axioms. Research. SKIP.
+Nothing staged.
