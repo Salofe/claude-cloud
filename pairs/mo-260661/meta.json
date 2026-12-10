@@ -1,0 +1,8 @@
+{
+ "id": "mo-260661",
+ "statement_pr": 170073,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "2^n-th roots of t are fixed (Frobenius injective); distinct mod K* by degree parity. (mo-85441 title recheck: only #168164)"
+}
