@@ -1,0 +1,9 @@
+{
+ "id": "mo-247474",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "167712",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Each delta is a discrete metric; distance is their sum; distance zero forces equal weak equivalences, cofibrations and fibrations, hence equal model structures (remaining fields are propositions). check.sh accepted against the #167712 statement."
+}
