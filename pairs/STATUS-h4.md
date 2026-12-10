@@ -28,3 +28,4 @@ h6 list exhausted from the end: nothing provable in the time budget. Need more i
 - Erdos125.zero_density: SKIP, open (needs upper density 0; unknown, see above).
 - Erdos125.zero_lower_positive_upper_density: SKIP, open (lower = 0 is known, but positive upper density is unknown).
 - Erdos205.odd_counterexamples: SKIP, open (the catalog says so; the known constructions are divisible by large powers of 2).
+- mo-203989 (#243093): PUSHED DISPROOF (class C1 gives A.D' = 1 = c1[A]); genuine counterexample.
