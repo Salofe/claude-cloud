@@ -78,3 +78,7 @@ No leases taken.
 ## Snipe job 2 (rival batch PRs #243093/#243206/#243207), 10 Dec ~04:10 UTC
 - mo-456040 (#243093): PROVED (check.sh accepted, overlap OK), but open PRs titled exactly the id exist
   (#243065 bigdegenenergy, #243277 Interne52105110), so it is NOT staged; proof kept in pairs-skipped/mo-456040/.
+- Rival PRs titled exactly the id (probable pre-filed proofs) exist for mo-168769, mo-204339, mo-232269,
+  mo-257499, mo-223927, mo-368239, mo-401976, mo-483720 (2-3 accounts each). SKIP all.
+- mo-227791 (#243206): no rival PR, but the statement is a bilinear control problem on SU(n) for n >= 3
+  (differentiability of the endpoint map plus density of singular controls). Research-level. SKIP.
