@@ -165,3 +165,9 @@ No hits, so nothing staged. Gaps / trivial-as-formalized: none noticed.
   presentability), mo-416273 (Bezout-type: > 64 real solutions forces a curve; Bezout is not in Mathlib). All three
   statements are on main and are far beyond ~45 min. Skipped, no leases.
 - Watcher narrowed to odd PRs > #244500, excluding bigdegenenergy.
+- 05:15: seven more kent234535 statement-only PRs (#244507 mo-498672, #244509 mo-49925, #244515 mo-514150,
+  #244521 mo-73029, #244523 mo-77454, #244533 mo-286014, #244535 mo-365843). Only #244509 (mo-49925) is concrete:
+  a pairing lemma plus explicit exterior-algebra facts on R^6. All its parts check numerically (pairs/h6c3_hunt_tools/
+  mo49925_check.py: d^2 = 0, torus HR rank 15, e12 not exact, e12^w = d(-e245), pairing with closed forms = 0), so
+  it is TRUE. A Lean proof needs ~4096 real-valued dBasis facts through an integer transfer, an estimated 3+ h.
+  Not started before the 09:15 stop. The others are 100-1360-line multi-part answers. Skipped.
