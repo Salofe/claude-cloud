@@ -56,3 +56,4 @@ GitHub title search right before starting (and before pushing).
 - Rival check of proof_pending ids (validity only): mo-215359 #239576/#127322 and mo-51819 #241123/#113377
   all accepted by our checker (no opening).
 - mo-492780 (#243275): proof staged (accepted). Rival proof PRs #243242/#243245/#243260/#243268 were filed before the statement merged.
+- mo-85401 (#243275): proof staged (accepted). Rival proof-only PRs were filed before the statement merged.
