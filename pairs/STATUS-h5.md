@@ -340,3 +340,4 @@ Nothing staged.
 - mo-243065 (AG #170026): proof accepted, staged. index-sum parity 2-colours the graph; each class has stationary mass 1/2
 - mo-138698 (AG #169687): proof accepted, staged. saturation: inf 0 gives finitely approximate zero cycle
 - mo-430912 (AG #167750): proof accepted, staged. f = 0 works: V 0 is empty so V 0 in V 1 in V omega (statement looks weak but provable as written)
+- mo-316932 (AG #166282): proof accepted, staged. linear homotopy to 0; open mapping kills entire maps strip -> R

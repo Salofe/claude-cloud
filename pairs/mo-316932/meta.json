@@ -1,0 +1,8 @@
+{
+ "id": "mo-316932",
+ "statement_pr": 166282,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "linear homotopy to 0; open mapping kills entire maps strip -> R"
+}
