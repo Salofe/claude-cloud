@@ -1,6 +1,7 @@
 # STATUS h6c2 (helper; ids i%3==1 of mo_free_unflagged.json + parent priority list)
 
 ## Proofs pushed
+- mo-301340: accepted (12 s), lease 6d9f5e71-810e-4504-add4-908934d671d1. Older rival PRs #136699, #121515 open (desk still free).
 - mo-441037: disproof accepted (15 s). Caveat: caa1982 open PR #120947 (29 Nov) with same title; check before filing.
 
 ## Parent priority list (witness searches, none found)
@@ -14,6 +15,5 @@
 - mo-511399: (1,2,53) and (1,24,97) have 5 x values below 1e5 (K<=100); extending search.
 
 ## Triage of my slice (534 ids, 4 agents): almost all research-level
-- mo-351457: finite check (p<=2161), feasibility 8 -> next.
-- mo-301340: chain identity + Tendsto, feasibility 5.
+- mo-351457: proof built and accepted locally (70 s), but desk says statement_under_review (flagged) and 7 rival PRs: NOT pushed (copy kept in session only).
 - false as formalized: mo-260884 (header says negative; hard counterexample).
