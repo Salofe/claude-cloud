@@ -45,3 +45,6 @@ Triage done for all 150 (15 flagged by review; ~65 have open rival PRs; the rest
   exhaustive search tree of >1e8 nodes. Stopped.
 - n=7 pattern saved in pairs/_work151173/sol7.txt (for the record; the statement is n=9 only).
 - mo-406938 (a^b+b^c+c^a=d^e, distinct): none with a,b,c < 250 (near miss 2^6+6^3+3^2=17^2, e=a). mo-368284: none with odd n <= 5e6. mo-26720: none with b,c < 3000, c^n < 1e60.
+- Update: restricting F2..F9 to periods {1,2,4} and F1 to 2520..10080, n=8 is solved in seconds
+  (pattern in pairs/_work151173/sol8.txt, F1 period 10080) while n=9 dies at degree exactly 69 in
+  every restart. Strong evidence the answer for n=9 is NO. (A lottery run continues in background.)
