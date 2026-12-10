@@ -106,3 +106,9 @@ Skipped after reading (no lease held; all released at once):
 - mo-415994: SKIP, needs a poly-time Turing-machine construction for spanning-tree-count addition of planar graphs (research and TM engineering).
 - arxiv-2504.19201: SKIP, a Berge-Fulkerson-type covering of cubic bridgeless graphs by 4 odd-degree subgraphs with <= n/10 degree-3 vertices: research.
 - mo-297131: SKIP, Theta(n) permutation covering codes for every fixed k (open for general k; k = 1 is easy via Latin squares, but the statement quantifies over all k).
+## SirMacke statement-only PRs (06:05 UTC): nothing staged
+- mo-291587 (#236458), mo-289274 (#235697): SKIP, their statement files FAIL upstream lint (wrong imports/namespace, no single theorem main), so they cannot merge as is.
+- mo-177767 (#229053): SKIP, an open rival PR titled mo-177767 exists (#120312 lightsmite); also research (a group whose subgroup lattice is twisted self-dual).
+- mo-14751 (#228274): SKIP, an open rival PR titled mo-14751 exists (#225997 shubhamphal); also deep algebraic geometry (normal compactifications).
+- mo-132497 (#227793): SKIP, existence of a nontrivial similarity solution of a Hilbert-transform ODE (research analysis).
+- oeis-a291620 (#227427): SKIP, the inverse-tree conjecture for all i >= 3 (open; infinite).
