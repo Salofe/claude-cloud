@@ -1,0 +1,8 @@
+{
+ "id": "mo-247474",
+ "statement_pr": 167712,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "sum of discrete metrics; ModelCategory ext via the three classes"
+}
