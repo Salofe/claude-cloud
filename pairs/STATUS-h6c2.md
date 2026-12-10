@@ -98,3 +98,8 @@
 - arxiv-2210.06768: free; irrationality of the Euler-Gompertz constant (famous open). Skip.
 - mo-449019: free; Liouville rigidity for locally Lipschitz Lorentz maps (research). Skip.
 - mo-184209: free; Erdos-Ulam rational distance density (famous open). Skip.
+
+## Older rival statement-only PRs (3-7 Dec, 223 statement files triaged)
+- mo-466361 (statement PR #187512, harryxo, open): PROOF prebuilt and accepted against their exact file (13.5 s); staged pairs/mo-466361/{proof.lean, rival_statement.lean, meta.json}.
+- oeis-a245713 (#187828): provable (injective order-compatible encoding) but a second open PR #200370 "[batch] 2 files: oeis-a245713" exists: skipped.
+- All other statement-only files: research-level or open (closest: mo-390297 no counterexample to m=8; mo-393231 hinges on RH).
