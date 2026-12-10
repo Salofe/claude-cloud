@@ -190,3 +190,16 @@ Desk: 1801.08071, 1901.03787, 1902.01291, 2003.03889, 2106.11568 = proof_pending
 2101.01100 = reported_solved_elsewhere. Only arxiv-2006.10183 was free: it asks for finite limits of
 (log n!/2 - log maxdim)/sqrt n for Young AND strict (Schur) diagrams. Ordinary half = Aggarwal-Elboim 2026
 (deep), strict half open. Not feasible; lease released (too_hard). Nothing built.
+
+## Closable reductions slice0 lines 1-20 (04:0x UTC)
+No tree closable by us; nothing staged.
+- mo-181683.R2: H2 proof_pending; H1 (finite, h<=2048) has rival PR #190196 (Atlas-did, filed 4 Dec, still "sent").
+  Our checker ACCEPTS #190196 (kernel ok, lean 520 s), so the tree is already closable by others. Our own H1 draft
+  (divisor-pair kernel checker, 32 chunks) kept in scratch only; lease released.
+- Open-in-disguise (steps proved equivalent to the root by a converse in the reduction): oeis-a367646.R1, oeis-a256587.R1.
+- oeis-a391120.R2.H1: false-looking window: a=2,b=1,e=1,d>=11 gives no 9 in the low d+1 digits, so it hinges on the
+  free high digits r = the open conjecture. Same for H2.
+- Infeasible/open: a076438.R1.H3 (Pillai, unbounded q; H1/H2/H4 not_found_or_solved), kissing 5/6/7 (open),
+  multiplicative persistence, A4290 (9k-digit bound = open), a023108 (196), Erdos128, 1-factorization, Green39,
+  elliptic rank <=31, a127208.R2.H1 (Baker-type; H2 pending), a082613, a033919 (dual Sierpinski, huge primes),
+  mse-1803721.H2 (unbounded), arxiv-2610.21210 (planar hypohamiltonian <34 search), Erdos647.R4.H2/A262403 (not open).
