@@ -1,0 +1,178 @@
+{
+ "batch": "site07",
+ "results": [
+  {
+   "id": "oeis-a276517",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Nonvanishing of all coefficients of prod(1-x^(k^2)) beyond 7169: open (tested to 1e7), infinite claim."
+  },
+  {
+   "id": "oeis-a275461",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Christol conjecture instance (diagonal of rational function): open."
+  },
+  {
+   "id": "oeis-a275460",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Christol conjecture instance: open."
+  },
+  {
+   "id": "oeis-a275051",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Christol's original example; open."
+  },
+  {
+   "id": "oeis-a265196",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "First Borwein conjecture: proved (C. Wang 2019) but by long analytic argument; infeasible in Lean."
+  },
+  {
+   "id": "oeis-a259934",
+   "verdict": "prove",
+   "feasibility": 10,
+   "confidence": 10,
+   "plan": "Pure algebra: rec at k+1 and k+2 plus AP hypothesis give d(a(k+2))=d(a(k+1)) by omega, hence a(k+2)=a(k+1)+d(a(k+1)) and goal follows by rewriting. ~10 lines.",
+   "points": 36
+  },
+  {
+   "id": "oeis-a259783",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Minimal recurrence order 92890 for bandwidth-10 derangements: infeasible (huge transfer matrix + minimality)."
+  },
+  {
+   "id": "oeis-a259782",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Minimal recurrence order 24566: infeasible."
+  },
+  {
+   "id": "oeis-a257949",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Modularity of a q-series: open/deep."
+  },
+  {
+   "id": "oeis-a257275",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Finiteness of digit-partial-product numbers: open."
+  },
+  {
+   "id": "oeis-a253179",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Infinitely many sign changes of partial sums: open analytic."
+  },
+  {
+   "id": "mo-396048",
+   "verdict": "prove",
+   "feasibility": 9,
+   "confidence": 9,
+   "plan": "Explicit examples: X-1 irreducible (irreducible_X_sub_C), X^2-1=(X-1)(X+1) reducible, X^2+4 irreducible via irreducible_of_degree_le_three_of_not_isRoot, comp identity by simp+ring, t^4+4 reducible from two degree-2 factors. ~40 lines.",
+   "points": 48
+  },
+  {
+   "id": "mo-332255",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Sun conjecture on prime q with square inverse mod p: open."
+  },
+  {
+   "id": "mo-324100",
+   "verdict": "skip",
+   "feasibility": 2,
+   "confidence": 5,
+   "plan": "Runs of k consecutive n with P(n+i)>sqrt(n+i) for every k: needs analytic number theory; no elementary construction seen."
+  },
+  {
+   "id": "mo-173036",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 5,
+   "plan": "Lucas-type primality test for (2p)^(2^n)+1 for all p,n: iff needs theory; huge numbers block counterexample search in Lean."
+  },
+  {
+   "id": "mo-432133",
+   "verdict": "compute",
+   "feasibility": 10,
+   "confidence": 10,
+   "plan": "Finite: V=(Fin 2->ZMod 2), 16 subsets A; blocking all 6 lines forces |A|>=3, and the two other nonzero vectors sum to v. Close by decide / decide +kernel.",
+   "points": 47
+  },
+  {
+   "id": "mo-389960",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Sun four-cube floor representation for all n: open."
+  },
+  {
+   "id": "mo-350730",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Sun primitive roots from Fibonacci/Lucas products for every prime: open (Artin-type)."
+  },
+  {
+   "id": "mo-25661",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Irrationality of k/m for generalized Erdos-Moser equation; includes integer k case (open Moser-type)."
+  },
+  {
+   "id": "mo-212985",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "plan": "28 unique common sum of integers/primes/nonprimes: infinite claim, open."
+  },
+  {
+   "id": "mo-208743",
+   "verdict": "prove",
+   "feasibility": 10,
+   "confidence": 10,
+   "plan": "Half Gaussian integral: integral_gaussian_Ioi with b=1, simpa. ~3 lines.",
+   "points": 47
+  },
+  {
+   "id": "mo-180697",
+   "verdict": "prove",
+   "feasibility": 9,
+   "confidence": 9,
+   "plan": "|A|^2<=p: pick nonsquare r (FiniteField.exists_nonsquare, p odd); (a,b)->a+r*b is injective on AxA (else r=(a-a')/(b'-b) square); card_le_card_of_injOn into univ, ZMod.card. ~40 lines.",
+   "points": 47
+  },
+  {
+   "id": "mo-145817",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Twin prime conjecture."
+  },
+  {
+   "id": "mo-492147",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "plan": "Sun 1/pi series: needs modular/hypergeometric theory; infeasible in Lean."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "batch": "rest05",
+ "results": [
+  {
+   "id": "SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: R regular local (Mathlib IsRegularLocalRing), P,Q primes, R/P tensor R/Q of finite length, dim R/P + dim R/Q = dim R (WithBot ENat) implies 0 < chi, chi = finsum of (-1)^i * toNat(length Tor_i). Checked the definition: for regular local R the Tor vanish above dim R and have finite length, so no junk value; field and DVR cases give 1. This is Serre positivity for all regular local rings, open in ramified mixed characteristic (Serre: equal char and unramified; Gabber: only nonnegativity). No quirk, no finite route, Mathlib lacks the theory. Skip.",
+   "points": 95
+  },
+  {
+   "id": "SmallCohenMacaulayModules.exists_isSmallCohenMacaulay",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: every complete (IsAdicComplete m R) Noetherian local ring R : Type u has a finitely generated M : Type u with a list rs, length = ringKrullDim R, radical(ofList rs) = m, rs regular on M (Mathlib Sequence.IsRegular, which forces M nonzero). Faithful to Hochster's small Cohen-Macaulay modules conjecture; dimension 0 is trivial (M = R) but dimension >= 3 is open in every characteristic, and Hochster now conjectures it false. A disproof needs a complete local domain with no MCM module, also open. No quirk. Skip.",
+   "points": 83
+  },
+  {
+   "id": "TotalColoringConjecture.total_coloring_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for every finite simple graph, sInf {n | exists c : V + edgeSet -> Fin n proper on adjacent vertices, incident distinct edges, vertex-edge incidences} <= maxDegree + 2. Definitions faithful; empty V gives 0 <= 2, the colourable set is nonempty so sInf is a true minimum. This is the Behzad-Vizing conjecture, open for maxDegree >= 6 (Kostochka <= 5; Molloy-Reed Delta + 10^26). No quirk; a counterexample would be a major result and none exists in searched ranges. Existing reductions only isolate the open degree cores. Skip.",
+   "points": 95
+  },
+  {
+   "id": "TuzaConjecture.tuza_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: V Fintype; tau = sInf of ncard of edge sets C inside G.edgeSet meeting every 3-clique; nu = sSup of ncard of families of 3-cliques pairwise sharing <= 1 vertex; tau <= 2 nu. Checked junk values: both sets are nonempty and bounded (V finite), so sInf/sSup on Nat are the true min/max; cover edges are forced to be real edges. Faithful to Tuza's conjecture, open since 1981 (best constant 66/23 Haxell; true for planar, tripartite, n <= 11 exhaustively per a recorded failure). No quirk, no finite computation settles all graphs. Skip.",
+   "points": 83
+  },
+  {
+   "id": "UnionClosed.union_closed",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: n nonempty type, A : Finset (Finset n) union-closed, A != {empty} implies some i with |A|/2 <= #{x in A | i in x} (rational arithmetic, no truncation). Checked degenerate cases: A = empty gives 0 <= 0 (true, n nonempty), families with one nonempty set are fine; so no quirk in either direction. This is Frankl's union-closed conjecture, open (best constant 0.38234; true for universe <= 12, |A| <= 50). A disproof would need a counterexample beyond all searched ranges. Skip.",
+   "points": 96
+  },
+  {
+   "id": "UntouchableNumber.unique_odd_untouchable_conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 9,
+   "plan": "Formal claim: for odd m, (no n has sum of properDivisors n = m) iff m = 5. m = 1,3,7 are touched (n = 2,4,8) and 5 is untouchable (proved in the file), so the content is: every odd m >= 9 equals s(n). Only known route: m-1 = p+q with distinct primes gives s(pq) = m, i.e. a strengthened binary Goldbach, open; other shapes (even n must be a square or twice a square; odd non-squares) give no unconditional covering of all odd m. Known unconditionally only for almost all odd m. No junk value: n = 0,1 give sum 0. Not a finite computation. Skip.",
+   "points": 51
+  },
+  {
+   "id": "VaughtConjecture.vaught_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal claim: L with countable Symbols, T complete; the cardinal of isomorphism classes (Mathlib equivSetoid) of T.ModelType with countable carrier is <= aleph0 or = continuum. The two occurrences carry independent carrier universes, but the count is universe-invariant (lift along ULift), so this is exactly Vaught's conjecture; finite models are included harmlessly. Trivial under CH, but Lean has no CH; in ZFC only Morley's <= aleph1-or-continuum is known (step R1.H1, already solved by another account). The remaining step is the open conjecture. Not disprovable either (CH is consistent). Skip.",
+   "points": 89
+  },
+  {
+   "id": "VizingConjecture.vizing_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for finite simple graphs G, H (types in Type 0), gamma(G) * gamma(H) <= gamma(G box H), gamma = sInf of sizes of dominating Finsets (nonempty set, true minimum; empty vertex type gives 0 on both sides). Faithful to Vizing's 1968 conjecture, open; best general bound is Clark-Suen 1/2 (Suen-Tarr slight improvement); known when one factor has gamma <= 3 or is decomposable. No quirk, no counterexample in searched ranges, no finite computation. Recorded failure agrees (root reductions isolate the open core). Skip.",
+   "points": 95
+  },
+  {
+   "id": "WieferichPrime.infinite_isWieferichPrimeBase",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for EVERY natural a, infinitely many primes p with p^2 | a^(p-1) - 1 (truncated subtraction; a = 0 and a = 1 trivially give all primes, as the file notes). Because the statement quantifies over all a, it contains a = 2: infinitely many Wieferich primes, open (only 1093 and 3511 known below 2^64). The negation needs one base a >= 2 with provably finitely many Wieferich primes, also open for every a. The truncation quirk only affects a = 0 and does not decide the universal statement. Skip.",
+   "points": 54
+  },
+  {
+   "id": "Erdos1108.erdos_1108.parts.i",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: for every k >= 2 the set of k-th powers among sums of factorials over finite sets of positive integers is finite (0 and 1 are members, harmless). Already k = 2 with S = {1, n} is finiteness of solutions of n! + 1 = m^2 (Brocard's problem), open and known only under ABC; general S is harder (Brindza-Erdos handle only a bounded number of terms). A disproof would need infinitely many such powers, against all evidence. Prime-in-(r/2, r] valuation arguments do not close it: 2^r index subsets beat the product of those primes. No quirk. Skip.",
+   "points": 57
+  },
+  {
+   "id": "Erdos1108.erdos_1108.parts.ii",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: finitely many powerful numbers (Nat.Powerful) among sums of distinct factorials with positive indices. Contains finiteness of powerful values of n! + 1, open. For least index r every prime in (r/2, r] must divide S/r!, but the 2^r choices of indices in (r, 2r] exceed the product of those primes (about e^(r/2)), so no counting contradiction; the large-prime part being powerful is a heuristic, not a proof. Recorded failure: 26 powerful sums found, all <= 15!, density 0 proved, finiteness open. No quirk (0 and 1 are just two elements). Skip.",
+   "points": 57
+  },
+  {
+   "id": "Erdos1113.erdos_1113",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal claim: exists odd k with k*2^n+1 composite for all n >= 0 and no finite prime set P hitting every k*2^n+1. Open (Erdos-Graham). Step R1.H1 (44745755^4 is Sierpinski) is already solved; the rest is: for every B some n = 4u+2 has 4x^4+1, x = t*2^u, free of primes <= B. Tried: any integer limit n = c mod lcm of orders leaves the fixed number k*2^c+1 (trivial only for k = 2^m - 1, which cannot be handled algebraically); 2-adic valuation dodging leaves primes of t^(2^m)+1 with v2(ord_p 2) = m, whose count bound gives a harmonic, divergent measure sum. Numerics: 113 | t^2+1 with v2(ord) = 2 already blocks the natural limit point. No provable k found. Skip.",
+   "points": 57
+  },
+  {
+   "id": "Erdos1142.erdos_1142",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal claim: the set of n > 2 with n - 2^k prime for all k >= 1, 2^k < n is infinite (Infinite on the subtype; no quirk, n = 3 fails since 1 is not prime). Only 4, 7, 15, 21, 45, 75, 105 are known and none else below 2^44 (later searches far beyond); the statement is believed FALSE, but a disproof needs: every n > 105 has some n - 2^k composite. Forced divisibility (p | n for primes p with primitive root 2 and 2^(p-1) < n) gives only n >= about n^0.54 even under Artin, so no contradiction. Neither direction is reachable; existing steps reduce to the same open core. Skip.",
+   "points": 59
+  },
+  {
+   "id": "Erdos1169.erdos_1169",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal claim: not (omega_1^2 -> (omega_1^2, 3)^2): some red/blue complementary pair of graphs on (omega_1^2).ToType has no red clique of order type exactly omega_1^2 and no blue triangle (typeLT s = 3). Definition faithful (IsCompl, order type of the subset). Hajnal proved it under CH; whether ZFC alone proves it is the open Erdos-Hajnal problem (Baumgartner: MA gives positive relations for omega_1*omega), and the site marks it not disprovable. Lean's axioms give no CH, so no proof without solving the ZFC question; no quirk. Skip.",
+   "points": 57
+  }
+ ]
+}

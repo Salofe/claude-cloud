@@ -1,0 +1,133 @@
+{
+ "batch": "known01",
+ "results": [
+  {
+   "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "f n = Nat.card (Subgroup (Perm (Fin n))); claim: exists alpha>0, beta with 2^(n^2/16+alpha n log2 n) <= f n <= 2^(n^2/16+beta n^1.5) for all n>1. No quirk (f>0, no junk). This is the 2025 Roney-Dougal-Tracey theorem (sharpening Pyber), needs the O'Nan-Scott/CFSG-based subgroup enumeration; nothing of it is in Mathlib. Even the lower bound with the n log n gain is research-level. Skip.",
+   "points": 13
+  },
+  {
+   "id": "Erdos697.erdos_697.variants.delta_lt",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Unprovable under the checker: delta m alpha := (density_exists m alpha).choose and density_exists is sorry upstream, so every term whose type mentions delta carries sorryAx (not a catalogued placeholder; placeholders.json has no entry). Confirmed by a recorded failure note (axiom list has sorryAx). The mathematics itself is easy (union bound: density <= sum 1/(km+1) < (1/m)(1+log(e^(m^alpha)/m)) <= (m^alpha+1)/m), so it becomes a 2 h job only if the maintainer changes the audit or restates delta. Flag to owner, do not work on it.",
+   "points": 19
+  },
+  {
+   "id": "Erdos813.erdos_813.variants.erdos_hajnal",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "h n = min clique number over graphs on Fin n in which every 7 vertices contain a triangle; claim n^(1/3)=O(h) AND h=O(n^(1/2)). Lower half is elementary (complement has no disjoint K4+K3, so it is K4-free or K3-free after deleting 4 vertices; greedy/Ramsey gives n^(1/3)); a stronger sibling (variants.lower) is already merged by a rival. The upper half is the blocker: it needs graphs with the 7-property and clique number <= C sqrt n with NO log factor. Complements of triangle-free graphs cannot do it (Ajtai-Komlos-Szemeredi forces >= c sqrt(n log n)); blow-ups are killed by K6 and K4+K3. I found no construction; literal O(sqrt n) may be a loose citation. Skip.",
+   "points": 13
+  },
+  {
+   "id": "Erdos821.erdos_821.variants.lichtman",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "g n = ncard {m | totient m = n}; claim: exists c>0.71568 with n^c < g n infinitely often. No quirk. Needs smooth shifted primes with exponent beyond Baker-Harman (Lichtman 2022), or the full Erdos 821 theorem (g(n)>n^(1-eps) i.o., OpenAI 2026, which implies it at once with c=0.9). Both are deep analytic number theory absent from Mathlib; the only existing formalization is third-party Lean, which we may not port. Upstream erdos_821 is sorry so it cannot be imported. Skip.",
+   "points": 20
+  },
+  {
+   "id": "Erdos827.erdos_827.variants.n_five_le",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "n 5 <= 37 iff every 37-point set in general position (no 3 collinear, no 4 concyclic) has 5 points with 10 distinct circumradii (set is upward closed and nonempty, so no sInf junk route). I read arXiv:1402.6276 sec. 3: the printed pigeonhole is wrong when the two equal-radius triangles share an edge (the 5th point is free, 33 five-sets give the same witness pair). With the only geometric input used (each pair sees a radius at most twice) my exact union bound gives 763236 bad vs C(37,5)=435897; it first closes at m=63. Rivals' notes agree (60-63 reachable, large reduction tree with open dense-case leaves). 37 is a de facto open gap. Skip.",
+   "points": 14
+  },
+  {
+   "id": "Erdos961.erdos_961.variants.erdos_upper_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Unprovable under the checker: f k = Nat.find (well_defined k hk), and well_defined is proved from erdos_961.sylvester_schur, which is sorry upstream, so f carries sorryAx (a recorded failure note shows the audit rejecting exactly this). Mathematically it is also hard: f(k) < 3k/log k needs Chebyshev-type prime counts with sharp constants (Erdos 1955), not in Mathlib. Skip.",
+   "points": 13
+  },
+  {
+   "id": "Erdos961.erdos_961.variants.jutila_ramachandra_shorey_upper_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Same definition f as the sibling: Nat.find over a lemma resting on the upstream sorry sylvester_schur, so sorryAx is unavoidable and the audit rejects any proof. The mathematics (f(k) = O(logloglog k/loglog k * k/log k), Jutila / Ramachandra-Shorey) is deep analytic number theory (exponential sums, large prime factors in short intervals). Skip.",
+   "points": 13
+  },
+  {
+   "id": "Erdos977.erdos_977.variants.stewart",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists c>0 with c*n^(1+1/(104 log log n)) <= maxPrimeFac(2^n-1) for all large n. No quirk (maxPrimeFac junk only at 0,1; eventual statement). This is Stewart's 2013 Acta theorem via p-adic linear forms in logarithms (Yu); far outside Mathlib. The weaker root erdos_977 has a 4000+ line third-party Lean proof which we may not use, and it does not give the quantitative exponent anyway. Skip.",
+   "points": 20
+  },
+  {
+   "id": "Green5.green_5.variants.kedlaya",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists c>0 such that every nontrivial finite group G has a product-free set of size >= c|G|^(11/14) (IsProductFree S := Disjoint (S*S) S, standard). No quirk. Kedlaya's proof needs (a) a product-free set of size c n/sqrt(k) from a subgroup of index k and (b) a proper subgroup of index <= C n^(3/7) in every finite group, which rests on the classification of finite simple groups. (b) is hopeless in Lean/Mathlib. Skip.",
+   "points": 19
+  },
+  {
+   "id": "Green59.green_59.variants.balog",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for every eps>0 every large N is a+b with a,b>0 both N^(4/(9 sqrt e)+eps)-smooth (IsSmooth via primeFactors, 0 excluded by positivity). No quirk. Exponent 0.2695 is Balog's 1989 theorem (smooth numbers in arithmetic progressions/short intervals plus sieve weights); elementary arguments only reach exponents near 1/2. Not in Mathlib, no finite computation. Skip.",
+   "points": 15
+  },
+  {
+   "id": "Green91.green_91.variants.all_friendly",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: P(G(n,1/2) has a set s of size floor(n/2) with every vertex having strictly more neighbours on its own side) tends to 1. No quirk in prob/friendliness. This is Minzer-Sah-Sawhney 2024 (Ann. Probab., 60 pages, second-moment with Gaussian optimisation), and the source itself says it is conditional on a numerically checked hypothesis. Neither provable nor refutable by us. Skip.",
+   "points": 15
+  },
+  {
+   "id": "Green93.green_93.variants.bskk_large",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists c>0, n0: for M>=34, n>=n0, (log M)^3<=n, the monic degree-n polynomial with coefficients uniform in {0..M} (a0 != 0) is irreducible with probability >= 1-n^(-c). Definition is an honest finite count, no junk. Bary-Soroker-Koukoulopoulos-Kozma 2023 (Inventiones): p-adic Fourier analysis of random polynomials modulo several primes plus group theory. No elementary route (Eisenstein only gives exponentially small probability). Skip.",
+   "points": 14
+  },
+  {
+   "id": "Green93.green_93.variants.bskk_small",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists delta>0, n0 with irreducibleProb M n >= delta for all 1<=M<=33, n>=n0. Honest finite count, no junk. Even the weaker Konyagin bound c/log n for M=1 is a hard paper; a constant lower bound is BSKK Theorem 1(b). No elementary or computational route (uniform in n). Skip.",
+   "points": 14
+  },
+  {
+   "id": "Green97.green_97.variants.bowtell_keevash",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: T(n)^(1/n)/n -> e^(-3) along n = 1,5 mod 6, T = number of toroidal n-queens placements (permutations with sigma(i)-i and sigma(i)+i injective in ZMod n). No quirk. Bowtell-Keevash 2021: randomized algebraic construction/absorption for the lower bound plus entropy method for the upper bound. Research-level combinatorics, no Mathlib support. Skip.",
+   "points": 17
+  },
+  {
+   "id": "Green97.green_97.variants.simkin",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists alpha in (1.94,1.9449) with Q(n)^(1/n)/n -> e^(-alpha), Q = number of n-queens placements. No quirk. Simkin 2023: queenon limit objects, entropy optimisation and a random greedy algorithm; the numeric bounds on alpha come from a computer-assisted optimisation. Not formalizable in our budget. Skip.",
+   "points": 17
+  },
+  {
+   "id": "KaplanskyUInvariant.u_invariant_values.variants.karpenko",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: if n+1 and n+3 are not powers of 2 then some field of characteristic not 2 (in Type) has u-invariant n, i.e. IsGreatest (anisotropicDims F) n. No quirk: n=0,1 are excluded by the hypotheses and IsGreatest has no junk. Covers n=2,4,6,8,9,10,11,12,...: needs Merkurjev's index reduction (all even n), Izhboldin (9), Vishik (2^r+1) and Karpenko's 2026 preprint (Chow motives, unrefereed). Hopeless in Mathlib. Skip.",
+   "points": 19
+  }
+ ]
+}

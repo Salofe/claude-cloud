@@ -1,0 +1,101 @@
+{
+ "batch": "oeis26",
+ "results": [
+  {
+   "id": "OeisA196697.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "points": 36,
+   "plan": "Claim: infinitely many n with no prime among 2^n+-2^k+-1 (k<n; a 0 = 0 gives one member only). Needs a 2-D covering on (n,k) for all four sign patterns. I found partial covers by Fermat numbers: n=2^t gives F_{v2(k-1)} | 2^n+2^k+1 for all k>=2; n=1 mod 2^t gives F_{v2(k)} | 2^n+2^k-1. But solving 2^a+2^b=1 mod F_s completely shows Fermat primes cannot cover the four patterns for one n, and the average cover by other primes is ~1/(p-1) per prime. No single n with a(n)=0 is known (heuristic chance ~1e-5 per n). Open; no Lean route."
+  },
+  {
+   "id": "OeisA196698.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "points": 36,
+   "plan": "Claim: for every n>=1 some 3^n+-3^k+-1 (k<n) is prime. A proof needs a prime in a thin set for every n: no method. Likely false (expected ~11 primes per n, so P(zero) ~ 2e-5 per n; OEIS verified n<=7399), but a counterexample would sit near n~5e4 and need ~4n compositeness certificates of 25,000-digit numbers in the kernel: far beyond the 30 min budget, and finding it needs ~1e9 PRP tests. Skip."
+  },
+  {
+   "id": "OeisA196698.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "points": 36,
+   "plan": "Claim: infinitely many n with no prime among 3^n+-3^k+-1. Same structure as A196697 conj 2 in base 3: needs a full 2-D covering system on (n,k) for four sign patterns from primes dividing 3^L-1; rivals report best cover 59 percent, and no single zero is known (positivity verified to n=7399). Not a finite computation (Set.Infinite). Open; skip."
+  },
+  {
+   "id": "OeisA197630.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "points": 41,
+   "plan": "Claim: a n prime implies a n = 13 for n>1 (a 2 = 0 for p=3, fine). I computed L_p for all primes p<=2593: every L_p has a prime factor < 1e5 except p=1093,1237,1381,2137 (all with (p+1)/2 prime), and those four fail the base-2 Fermat test. So no counterexample for p<=2593. For p with (p+1)/2 prime there is no forced small factor, so a proof must show these huge numbers composite for all such p: open (expected number of further prime L_p is ~0.1, not 0). A counterexample would have >8800 digits: no kernel primality proof. Skip."
+  },
+  {
+   "id": "OeisA2.density_one",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 60,
+   "plan": "Claim: natural density of {n | a n = 1} is 1/2 for the Kolakoski sequence. Formalization is faithful (wordPrefix builds 1,2,2,1,1,2,1,2,2,...; a 0 = 0 does not affect density; HasDensity is the usual limit of partial densities). This is the classical open Kolakoski density problem (Chvatal: upper and lower densities within 0.00084 of 1/2, existence of the limit unknown). Skip."
+  },
+  {
+   "id": "OeisA210186.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "points": 36,
+   "plan": "Claim: least m>1 dividing no P_i+P_j (1<=i<j<=n) is prime, n>=1. Computed a(n) for all n<=3000 (C, m<=2e6): always prime; least free composite is always 2*a(n). No structural reason: a prime q<=p_{n-1} always divides P_{n-1}+P_n, so a(n)>p_{n-1}; beyond that freeness of m is a birthday-type coincidence of residues of primorials mod m, and e.g. 3r (r prime) is free iff no pair with i>=2 hits r, which cannot be excluded by argument. Heuristically true (composite failure chance ~n^-6), unprovable. Skip."
+  },
+  {
+   "id": "OeisA210186.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "points": 36,
+   "plan": "Claim: a n < n^2 for n>1. Computed n<=3000: n^2/a(n) ranges 1.3 (n=2) to ~21, no failure; heuristic a(n) ~ n^2/(4 ln n). A proof needs some m<n^2 (effectively a prime q in (p_n, n^2)) with no pair P_i+P_j = 0 mod q. Counting fails: pairs x primes incidences can be ~n^3/6 against only ~n^2/(2 ln n) primes, so pigeonhole loses by a factor n ln n; no control on primorials mod q is known. Open; skip."
+  },
+  {
+   "id": "OeisA212844.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: for every k there is n>=1 with 2^(n+2) mod n = k. Shifted version of the open problem 2^n mod n = k (where k=3 first occurs at n=4700063497). My search n<=2e7: k=25,33,69,91,114 still unhit among k<=120; k=81 first at n=18039353. No obstruction exists for small k (k=1 at n=7, k=4 at n=6), so no disproof; no construction for all k is known. Universally quantified, not a finite computation. Skip."
+  },
+  {
+   "id": "OeisA214497.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 36,
+   "plan": "Claim: for every n>0 some k<3^n makes (3^n-k)2^n-1 and +1 both prime. This gives a twin prime pair >= 2^n-1 for every n, hence implies the twin prime conjecture. A disproof would need all 3^n candidates m*2^n+-1 (m<=3^n) to fail for some n: heuristically impossible and no covering can kill all m. Open; skip."
+  },
+  {
+   "id": "OeisA214560.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "points": 36,
+   "plan": "Claim: zeros in binary n^2 tend to infinity, i.e. for each x only finitely many solutions of n^2 = 2^L-1-sum of <=x powers of 2. Contains uniform Ramanujan-Nagell families (181^2 = 2^15-7 has 2 zeros); squares as signed sums of many powers of 2 are open beyond ~4 terms (Baker / Subspace methods). My scan of odd n<2^32: min zeros per bit length is only 6..10 for 20..32 bits (log-type growth), so no easy linear bound. Elementary only in the sub-case L=2M, 2^M-n < 2^(M/2). Deep; skip."
+  },
+  {
+   "id": "OeisA215926.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 36,
+   "plan": "Claim: a n in {1,3,2^m} for n>=2. I derived: even n: I(n)>=3/2 so 3n is non-deficient when 3 does not divide n, hence a(n)<=3 (true case). Odd n: the minimal k is a power of 2 unless sigma(k)=2k-1 with k not a power of 2 (compare k with the largest 2^b<k via sigma(kn)<=sigma(k)sigma(n)); conversely such a k gives a counterexample n (abundancy indices coprime to 2k are dense). So the statement is equivalent to: every almost perfect number is a power of 2, a classical open problem (Guy B2). No quirk (0 is not deficient). Skip; a solid reduction to that open core is possible."
+  },
+  {
+   "id": "OeisA216265.conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 36,
+   "plan": "Claim: a prime in (n^3-n, n^3] for every n>13. Interval length x^(1/3) is far below what is known (Baker-Harman-Pintz x^0.525; even RH gives only x^(1/2+eps)). Checked n<=3000: zeros only at n=1,3,5,13; count is 1 at n=20,24,32,39,69,81, so no counterexample; beyond n~300 the interval exceeds Cramer-size gaps, so none is expected. Open; skip."
+  }
+ ]
+}

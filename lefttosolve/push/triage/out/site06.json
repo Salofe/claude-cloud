@@ -1,0 +1,186 @@
+{
+ "batch": "site06",
+ "results": [
+  {
+   "id": "oeis-a308818",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "plan": "Hofstadter-like a(n)=a(a(n-1) mod n)+a(a(n-2) mod n); claim some m>1 never appears (missing 4,9,11,.. up to n=2e5 but no structure to prove absence). Open."
+  },
+  {
+   "id": "oeis-a305441",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Nonvanishing of all coefficients of prod(1-x^pentagonal) beyond 10316: infinite open claim."
+  },
+  {
+   "id": "oeis-a305440",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Nonvanishing of all coefficients of prod(1-x^triangular) beyond 3957: open."
+  },
+  {
+   "id": "oeis-a305319",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Irreducibility of charpoly P_n iff n=2,4 mod 5 for all n: open conjecture."
+  },
+  {
+   "id": "oeis-a293929",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Digital-root and growth claims about plus-sign collapse records for all n: open, needs knowing all a(n)."
+  },
+  {
+   "id": "oeis-a290740",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Andrews' conjecture A290735(n) > |A290737+A290739| for all n; q-series positivity, no Lean route."
+  },
+  {
+   "id": "oeis-a290735",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Andrews' positivity conjecture for weighted self-conjugate odd partitions; even if proved in literature, q-series analysis far beyond Lean budget."
+  },
+  {
+   "id": "oeis-a288247",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Minimum area of distinct-direction lattice polygons equals n-2 for all n>15: needs construction plus lower bound for all n; open."
+  },
+  {
+   "id": "oeis-a285004",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Spiro's conjecture: divisor-count +/- iteration eventually periodic for all n: open."
+  },
+  {
+   "id": "oeis-a280443",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Meijer-Abate: ratio A280442/A223067 eventually never 1: open arithmetic of Euler-number exponentials."
+  },
+  {
+   "id": "oeis-a279486",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Nonvanishing of prod(1-x^(k^3)) coefficients beyond 353684: open."
+  },
+  {
+   "id": "mo-514297",
+   "verdict": "compute",
+   "feasibility": 2,
+   "confidence": 4,
+   "plan": "Need positive x^4+3y^4=z^4+t^4. Hash search with x,y,z,t<1500 found nothing (q.py, 2 min); earlier statement PRs closed. Witness, if any, is large; would need elliptic-fibration search. Long shot.",
+   "points": 47
+  },
+  {
+   "id": "mo-509825",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "For all n>2 exist a,b<n with an+b and bn+a prime: prime existence for all n, open.",
+   "points": 47
+  },
+  {
+   "id": "mo-370280",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Chebyshev primality criterion iff: needs no pseudoprimes (verified to 1e10 by asker); open.",
+   "points": 47
+  },
+  {
+   "id": "mo-343847",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Sun's Franel congruences mod p^3 with Bernoulli numbers, for all primes: deep, unproved/far beyond Lean.",
+   "points": 47
+  },
+  {
+   "id": "mo-308964",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "plan": "Need a in Q with y^2=x^n+a having no rational point for all n>4: no local obstruction possible (p-adic and real points exist), needs global results for infinitely many genus>=2 curves.",
+   "points": 47
+  },
+  {
+   "id": "mo-300832",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Every n>1 = a^2+b^2+3^c+5^d: additive-basis conjecture, open.",
+   "points": 47
+  },
+  {
+   "id": "mo-146359",
+   "verdict": "skip",
+   "feasibility": 2,
+   "confidence": 5,
+   "plan": "Signs making every coefficient of prod_k(1+sum_m +-x^{km}) lie in {-1,0,1}: each coefficient gets tau(n) fresh +-1 terms, but bounding the remainder for all n needs an explicit infinite construction; none known (open since 2013).",
+   "points": 48
+  },
+  {
+   "id": "mo-515053",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Nontrivial w^5+x^5+y^5+z^5=1: no witness to 1.45e6 per site failures; open.",
+   "points": 47
+  },
+  {
+   "id": "mo-495403",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Sun's conjectural pi series with harmonic numbers: unproven identity; analytic proof out of reach in Lean.",
+   "points": 47
+  },
+  {
+   "id": "mo-43637",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "ABC conjecture.",
+   "points": 47
+  },
+  {
+   "id": "mo-424665",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Trivial (f=id on ZMod 3, decide), 47 pts, but ~12 open rival proof PRs (e.g. #110756 caa1982, #157766 faddat) since earlier: do not file.",
+   "points": 47
+  },
+  {
+   "id": "mo-424366",
+   "verdict": "taken",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Trivial decidable statement on graphs on Fin 4, 47 pts, but many open rival proof PRs (#157482, #208244 faddat, #210197...): do not file.",
+   "points": 47
+  },
+  {
+   "id": "mo-406938",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 5,
+   "plan": "a^b+b^c+c^a=d^e distinct >1: site failures report exhaustive GMP search a,b,c<=580 with no witness; open.",
+   "points": 47
+  }
+ ]
+}

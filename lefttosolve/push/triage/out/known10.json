@@ -1,0 +1,133 @@
+{
+ "batch": "known10",
+ "results": [
+  {
+   "id": "TernaryGoldbachConjecture.ternaryGoldbach",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: every odd n>5 is p+q+r with p,q,r prime (repeats allowed); no junk case, small n are easy but the claim is for all n. This is Helfgott: circle method for n>=10^27 plus binary Goldbach verified to 4*10^18 plus a prime ladder up to 10^27 (about 2.5*10^8 certified primes). Neither the analytic part nor the computation fits Lean or the kernel budget. Existing reduction R1 has exactly these three open steps, all infeasible. No recorded failures.",
+   "points": 50
+  },
+  {
+   "id": "ZagierMZV.zagier_upper_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Checked defs: multiZeta is the genuine convergent nested sum (n1>n2>...>0), admissible = first entry >=2, rest >=1, span is finite-dimensional so finrank has no junk value, zagierDim = 1,0,1,1,1,2,2,3,... Claim for ALL n is the Terasoma / Deligne-Goncharov motivic upper bound (mixed Tate motives); no elementary proof is known (double shuffle relations are not known to suffice). n<=2 trivial, n=3 needs zeta(2,1)=zeta(3), but all n is out of reach. No quirk.",
+   "points": 43
+  },
+  {
+   "id": "AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: X integral, separated, finite type over a perfect field k (any characteristic), topologicalKrullDim X <= 3, then there is an integral Y smooth over k with a proper birational Y -> X. HasResolution is faithful (proper + BirationalOver the identity, so no trivial open-immersion witness). Needs Hironaka in char 0 and Abhyankar/Lipman/Cossart-Piltant in char p (hundreds of pages, nothing in Mathlib). No reduction, no failures recorded, no quirk.",
+   "points": 37
+  },
+  {
+   "id": "Arxiv.2001.02665.kotzig_conjecture_large",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: for all sufficiently large n, every tree T with n edges (any finite vertex type) has embeddings f_i into Fin(2n+1) with f_i = f_0 + i (cyclic shifts) whose images are pairwise edge-disjoint and cover K_{2n+1}. This is the Montgomery-Pokrovskiy-Sudakov theorem (rainbow embedding of trees in the ND-colouring, absorption, probabilistic method). Eventually-quantified, so no finite computation; no quirk (IsTree forces n+1 vertices). Existing deep reduction tree is itself open.",
+   "points": 31
+  },
+  {
+   "id": "Arxiv.2001.02665.ringel_conjecture_large",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: for all sufficiently large n, every n-edge tree packs 2n+1 times edge-disjointly into K_{2n+1} covering all edges. Montgomery-Pokrovskiy-Sudakov 2020; only known proof goes through the Kotzig cyclic version. Eventually-quantified, no finite computation, no quirk. Reduction R1 exists: H2 and H3 (trivial edge counts) are already solved by ivillar (site steps list is stale), H1 is the whole theorem.",
+   "points": 34
+  },
+  {
+   "id": "Erdos1165.erdos_1165",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Value problem with the answer already fixed upstream (answer r = 1 if r=3 else 0). Exact claim: for the simple random walk on Z^2 (i.i.d. uniform steps on any probability space), P(exactly r favourite sites infinitely often) = 1 for r=3 and 0 for r>=4. This is Hao-Li-Okada-Zheng 2024 (sharp local time asymptotics for planar walk); far beyond Mathlib probability. Hypotheses are satisfiable and favouriteSites is faithful, so no quirk. Remaining reduction steps are the research core.",
+   "points": 26
+  },
+  {
+   "id": "Erdos78.erdos_78.variants.cohen",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: exists C>0 and adj computable in polynomial time by a Mathlib TM2 machine (n in unary) such that eventually the graph on Fin n has no clique or independent set of size ceil(2^((log log n)^C)). IsPolyTime is a genuine TM2ComputableInPolyTime, not vacuous. Brute force plus lexicographic products only gives 2^(~sqrt(log n)) (Frankl-Wilson range); 2^(polyloglog) needs Cohen / Chattopadhyay-Zuckerman two-source dispersers. Deep construction plus Turing-machine engineering. No quirk.",
+   "points": 26
+  },
+  {
+   "id": "Erdos78.erdos_78.variants.li",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: exists C>0 and a polynomial-time (TM2, n unary) adjacency oracle whose graph on Fin n eventually has no homogeneous set of size ceil((log n)^C). C may be large but is fixed, so the bound is still far below anything brute force + products can reach in poly(n) time (those give 2^(~sqrt(log n))). Needs Li 2023 two-source extractors for O(log n) entropy, plus explicit Turing machines. No quirk in IsPolyTime, explicitGraph or NoHomogeneousSet.",
+   "points": 26
+  },
+  {
+   "id": "Erdos78.erdos_78.variants.li_strongly_explicit",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Same as the li variant but with n given in binary (adjacency in time polylog n), so strictly harder: exists C>0 and polynomial-time adj on (n,u,v) in binary such that eventually the graph on Fin n has no clique or independent set of size ceil((log n)^C). Needs the full strongly explicit Li 2023 extractor formalised as a TM2 machine. No quirk found.",
+   "points": 26
+  },
+  {
+   "id": "Green23.green_23",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: for every k and c : N -> Fin k there are x,y>0 of the same colour with x^2+y^2 a perfect square (k=0 vacuous; x=y never works). Partition regularity of Pythagorean pairs, Frantzikinakis-Klurman-Moreira 2025; proof uses Bohr-set/measure-on-multiplicative-functions decomposition and concentration estimates for multiplicative functions. No elementary route: cliques of size 4 in the Pythagorean-pair graph are not known to exist, so chromatic number cannot be bounded combinatorially. No quirk.",
+   "points": 29
+  },
+  {
+   "id": "LocalUniformization.local_uniformization_after_finite_extension",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: for F finitely generated over any field k and a valuation subring O of F containing k, some finite extension E of F (inside the algebraic closure) has a valuation subring over O with a finitely generated k-subalgebra A of fraction field E, regular at the centre. Knaf-Kuhlmann 2009 (or de Jong alterations). The freedom in E does not trivialise it: centre (0) forces the trivial valuation, height-1 centre forces a divisorial valuation; general valuations need real uniformization. No quirk.",
+   "points": 40
+  },
+  {
+   "id": "PartitionParity.ono_swaminathan.odd_bound",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: squarefree D>1, D%24=23 implies some m coprime to 6, m <= 12*h(Q(sqrt(-D)))+2, with p((D*m^2+1)/24) odd (division exact). Checked numerically for all 155 such D<4000 (p mod 2 up to 1.2e6, h by reduced forms): least m is 1..19 against bounds 38..410, so no counterexample and no disproof. Proof needs Ono generalized Borcherds products / mod 2 modular forms plus class numbers of AdjoinRoot fields in Lean; there is no elementary handle on the parity of p(n).",
+   "points": 31
+  },
+  {
+   "id": "SatoTateConjecture.satoTate_conjecture",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: for E over Q with j not in the 13 rational CM j-invariants (list verified correct), the proportion of primes p<N with a_p/(2 sqrt p) in [a,b] tends to the Sato-Tate mass. a_p = p - #affine points mod p is the right trace at good primes; finitely many bad primes are harmless. This is Clozel-Harris-Taylor / Barnet-Lamb-Geraghty-Harris-Taylor potential automorphy. No quirk, no CM curve slips through, hopeless in Lean.",
+   "points": 55
+  },
+  {
+   "id": "Erdos67.erdos_67.variants.complex",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: for every f : N -> unit circle in C and C>0 there are d,m>=1 with |sum_{k=1..m} f(kd)| > C. Tao 2016 Erdos discrepancy theorem; the unit-circle case needs the logarithmically averaged two-point Elliott conjecture (Matomaki-Radziwill-Tao) plus the entropy decrement argument. No finite computation (C arbitrary), no quirk. Existing reduction tree bottoms out in open analytic number theory steps.",
+   "points": 36
+  },
+  {
+   "id": "Erdos138.erdos_138.variants.upper",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: for every k, the 2-colour van der Waerden number W k (sInf of a nonempty set, standard set-AP definition with nonzero difference, W 0 = 0, W 1 = 1, W 2 = 3) is at most 2^2^2^2^2^(k+9). Only Gowers 2001 (quantitative Szemeredi via uniformity norms and Freiman-type inverse theorems, about 120 pages) gives a fixed-height tower; Shelah bounds are far larger. Small k are easy but the statement is for all k. Existing reductions R1/R2 leave the Gowers inverse theorem as open steps. No quirk.",
+   "points": 44
+  },
+  {
+   "id": "Hilbert5.hilbert_smith_conjecture.variants.dimension_three",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Exact claim: a locally compact topological group acting continuously and faithfully on a connected Hausdorff 3-manifold is homeomorphically isomorphic (G ≃ₜ* carrier, a genuine ContinuousMulEquiv, so no discrete-topology trick) to a finite-dimensional real-analytic Lie group, discrete groups allowed. Needs Gleason-Yamabe, Newman theorem and Pardon 2013 (no faithful Z_p action on a 3-manifold). None of this is in Mathlib. No quirk; all 11 reduction steps open.",
+   "points": 44
+  }
+ ]
+}

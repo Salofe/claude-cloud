@@ -1,0 +1,101 @@
+{
+ "batch": "oeis16",
+ "results": [
+  {
+   "id": "OeisA245211.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: n>0, sum over proper d|n of d*tau(d) = n iff n=21. With F(n)=sum_{d|n} d*tau(d) multiplicative, F(p^k)=sum (j+1)p^j, it is F(n)=n(tau(n)+1), i.e. prod F(p^k)/((k+1)p^k) = 1+1/tau(n). Squarefree: prod(2p_i+1)=(2^w+1)prod p_i; w=2 gives (p-2)(q-2)=5, so 21. For unbounded w and exponents it is an odd-perfect-type equation with no finiteness argument (rivals' reduction tree is stuck on the same families). Searched: all n<=3e7; n=m*p with m<=4e7 and any prime p; squarefree w<=5 complete; exponents<=5 with w<=3: only 21. No counterexample, no proof route.",
+   "points": 36
+  },
+  {
+   "id": "OeisA245212.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: n>0, n*tau(n) - sum_{proper d} d*tau(d) = sigma(n) iff n=2^k. Equivalent to F(n)+sigma(n)=2n*tau(n), F as in A245211. Powers of 2 satisfy it (F(2^k)=k*2^(k+1)+1); prime powers p^k with p odd fail by size; every squarefree n>2 fails by parity (F odd, sigma even). The general case is a multiplicative equation H(n)+S(n)=2 with H>1 unbounded and S<1, with no inequality or congruence that closes it (perfect-number type). Searched all n<=3e7 and n=m*p with m<=4e7, any prime p: no counterexample. Only the easy direction is provable; the iff is open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA249609.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: a(n)=0 (no m in 1..n with C(n,m) evil) iff n in {0,1,2,7,8}. Needs: every row n>=9 of Pascal's triangle has an entry with even binary digit sum. Computed n<=2e5: only the five zeros, but a(n) is geometrically distributed with records growing like log n (a=16 at n=134917), so no fixed set of m works and the parity of the digit sum of C(n,m) is not automatic. A proof needs digit-sum control of binomials for arbitrary odious n (special identities such as s(x(2^a-1))=a cover only thin families). Heuristically true, no elementary route found.",
+   "points": 36
+  },
+  {
+   "id": "OeisA250131.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: for every index n surviving the sieve (b(n)!=1, no earlier b(k)!=1 divides it), b(n) is prime; b = 2,3, then the {2,3}-free part of the decimal digit sum of 3^(n-2). Checked n<=12000: 417 sieved values, all prime, no counterexample. A proof needs every composite value to have an earlier divisor in the sequence, i.e. small primes must occur early as digit-sum parts of 3^n: no known method controls digit sums of 3^n. Formal definition is faithful (b(0)=0 excluded by 1<=k), no quirk.",
+   "points": 36
+  },
+  {
+   "id": "OeisA250131.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: the sieved values are exactly the set of all primes. Needs every prime to be the {2,3}-free part of the decimal digit sum of some 3^n before any multiple blocks it: open, digit sums of 3^n are not controllable (recorded dead end of other agents: open for p>=29947). All primes below 300 do occur by n=12000, so no cheap disproof.",
+   "points": 36
+  },
+  {
+   "id": "OeisA253187.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: every n is x(3x-1)/2 + y(3y+1)/2 + m(4m-3), x,y>=0, m in Z (definitions checked: faithful, the square test 16r+9 is exact, no junk). Equivalent to 48n+31 = 2a^2+2b^2+3c^2 with a=6x-1, b=6y+1, c=+-3 mod 8 and sign conditions that separate the two pentagonal branches. Sun's universal-sum conjecture: needs ternary quadratic form theory (genus/spinor genus, three-squares type results) that Mathlib lacks, and the sign condition is not a form condition. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA255916.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: every n is G7(k)+P8(x)+P9(y) with k in Z, x,y>=0 (ranges in the definition cover all solutions; faithful, no quirk). Sun's mixed polygonal conjecture with three different inhomogeneous quadratic polynomials and one-sided variables: no known proof; would need ternary form representation theory absent from Mathlib. Open.",
+   "points": 36
+  },
+  {
+   "id": "OeisA259667.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: catalan(2^k-1) mod 6 = 1 iff k in {0,1,5}. C_(2^k-1) is odd, and by Deutsch-Sagan C_n mod 3 is nonzero iff the base-3 digits of n+1 above the last one avoid 2. So the claim needs: 2^k has a ternary digit 2 above the units place for all k>8, a strengthening of Erdos's open ternary-digits conjecture. No quirk (k=0 gives catalan 0 = 1).",
+   "points": 35
+  },
+  {
+   "id": "OeisA259667.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: catalan(2^k-1) mod 6 = 5 iff k in {2,8}. Same obstruction as conjecture_1: the nonzero residue mod 3 occurs iff 2^k has no ternary digit 2 above the units place; excluding that for all k>8 is the open Erdos ternary-digits problem.",
+   "points": 36
+  },
+  {
+   "id": "OeisA261307.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 7,
+   "plan": "Claim: a(1)=1, a(n+1)=|a(n)-gcd(a(n),7n+6)|; n>2 and a(n)=0 imply 7n+6 prime. Mechanism found: N=7a(n)+7n+6 is constant on unit steps and drops by 7(g-1) on a gcd jump g; a zero is reached by a jump-free run from x_last down to 1, which forces N coprime to 1..x_last, hence prime when x_last>=sqrt(N). Simulated to n~1.3e9: zeros at 23,113,899,6973,55633,444901,3558575,28468585,227735683, all prime; jumps occur only right after a restart. No invariant is restored after a jump (unlike Rowland), so x_last>=sqrt(N) is only heuristic. Zeros grow 8x per cycle: no reachable counterexample either.",
+   "points": 36
+  },
+  {
+   "id": "OeisA261627.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for n>6 there is a prime p with k=p*n'-1<n and n-k, n+k both prime (n'=1 for odd n, 2 for even n). A Goldbach-type statement with an extra prime condition (2n as a sum of two primes at a prescribed prime-shaped distance): open; others scanned to 3e5 with no counterexample. Definition faithful, no quirk.",
+   "points": 36
+  },
+  {
+   "id": "OeisA261627.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: a(n)=1 iff n in the 13 listed values. Needs a(n)>=2 (or 0) for every other n, a pointwise prime-triple statement stronger than conjecture_1; others scanned to 1.5e9. Open, Goldbach-type.",
+   "points": 36
+  }
+ ]
+}

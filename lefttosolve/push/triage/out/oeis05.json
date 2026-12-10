@@ -1,0 +1,101 @@
+{
+ "batch": "oeis05",
+ "results": [
+  {
+   "id": "OeisA228425.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal claim: for EVERY m>5 with m=0 or 4 mod 6, eventually all n split as x+y (x,y>0) with p5(x)+pm(y) prime. Asymptotic (Filter.atTop) and about prime values of a quadratic in x on [1,n-1]: Bunyakovsky/Bateman-Horn territory, no known method. Disproof would need one m failing for infinitely many n; I checked there is no fixed prime divisor (odd p needs p | m+1 and then constant term = 2 mod p; p=3 excluded by the mod 6 condition; parity takes both values). Existing R1 only splits the two residue classes; both steps open. No quirk (polygonalNumber is the standard formula, division exact).",
+   "points": 38
+  },
+  {
+   "id": "OeisA228425.conjecture_5",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Iff over 748 pairs (3<=k<=10, k<m<=100). Unlisted direction is a tiny finite computation (all 717 unlisted pairs fail at some n<=39; checked in C) but it is already absorbed by merged reductions. Remaining: the 31 listed pairs must work for ALL n>1 = prime value of a quadratic on a short range, open. Disproof would need a listed pair failing at some n: none for n<=200000 (C, Miller-Rabin; least witness min(x,y)<=367 everywhere), and list matches the brute-force classification exactly for n<=3000. Only structural obstruction is an odd prime dividing gcd(k-2,m-2), absent for listed pairs. No quirk.",
+   "points": 38
+  },
+  {
+   "id": "OeisA229232.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: for all n>1 a Hamiltonian cycle on {1..n} in the graph u~v iff 2uv-1 prime (n=2 uses edge 1-2 twice, fine). Even degree>=1 of vertex n needs a prime = -1 mod 2n below 2n^2 for every n, i.e. Linnik's theorem with exponent 2, unknown unconditionally. No counterexample: rotation-extension search finds a cycle for every 2<=n<=150. No quirk in the Fin/mod indexing. R1.H1 (small n) already proved by others; H2 is the open core.",
+   "points": 38
+  },
+  {
+   "id": "OeisA229232.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: for all n>=1, n!=4, a Hamiltonian cycle on {1..n} with 2uv+1 prime on every edge (n=1: 3 prime; n=2: 5 prime). Needs for every n a prime = 1 mod 2n below 2n^2 just for vertex n to have a neighbour: Linnik exponent 2, open. Search: cycle found for every n<=150 except n=4 (vertex 4 has degree 1), matching the stated exclusion exactly, so no disproof. No quirk.",
+   "points": 38
+  },
+  {
+   "id": "OeisA229969.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: n>6, x in {3,4,6,10,15}, y,z>0, x+y+z=n, 2y-1, 2z-1, 2xy-1, 2xz-1, 2yz-1 prime. Implies a Goldbach-type statement (one of 2n-8,2n-10,2n-14,2n-22,2n-32 is a sum of two primes with three more coupled primality conditions): open. Exhaustive C search: every 7<=n<=2,200,000 has a solution; fail set below is exactly {1..6}. Solution counts grow (min 1 at n=56 on [20,3000], min 7 near 20000, min 52 near 200000, 78 at the worst case n=455556), so no later counterexample expected. No natural-subtraction quirk (y,z>=1).",
+   "points": 38
+  },
+  {
+   "id": "OeisA229969.conjecture_3a",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: n>6, x in {2,3,4} (2x-1 = 3,5,7 always prime), y,z>0, 2y-1, 2z-1, 2xyz-1 prime. Implies that one of 2n-6, 2n-8, 2n-10 is a sum of two primes for every n, plus a coupled cubic primality: open (binary Goldbach type). Exhaustive C search: no failure for 7<=n<=1,000,000 (least min(y,z) never above 1485); below 7 the fail set is exactly {1..6}, matching the hypothesis. No quirk.",
+   "points": 38
+  },
+  {
+   "id": "OeisA229969.conjecture_3b",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: n>2, x in {1,2,3}, y,z>0, 2y+1, 2z+1, 2xyz+1 prime. Binary Goldbach type with an extra coupled prime; open. My C search: no failure for 3<=n<=1,000,000 (least min(y,z) <= 1520); fail set is exactly {1,2}. Other agents report a search to 1e7 and the same barrier (wiki failures). No quirk. Existing reductions leave only the open core.",
+   "points": 38
+  },
+  {
+   "id": "OeisA229969.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: n>4, x=3 or 6, y,z>0, x+y+z=n, 2y+1 prime and 2xyz-1, 2xyz+1 twin primes. For every n this asserts twin primes of the shape 6yz+-1 or 12yz+-1 inside a bounded set, so it implies infinitude of twin primes of that shape: hopeless. C search: no failure for 5<=n<=1,000,000 (least y <= 2781); fail set exactly {1..4}. x is not required positive but is pinned to {3,6}; no quirk. Wiki: other agents also marked it a dead end.",
+   "points": 42
+  },
+  {
+   "id": "OeisA229969.conjecture_5a",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: n>5, x in {2,6,10}, y,z>0, xy-1, xz-1, yz-1 prime. With x=2 this is 2n-6 = p+q with a third coupled prime yz-1; Goldbach type, open. C search: no failure for 6<=n<=1,000,000 (least min(y,z) <= 2478); fail set exactly {1..5}. No quirk (x*y-1 with x>=2, y>=1 never truncates wrongly: 2*1-1=1 is simply not prime).",
+   "points": 38
+  },
+  {
+   "id": "OeisA229969.conjecture_5b",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: n>2, n!=16, x in {1,2,6}, y,z>0, xy+1, xz+1, yz+1 prime. Goldbach type (x=1: n+1 = p+q with yz+1 prime too), open. C search: fail set on [1,1000000] is exactly {1,2,16}, matching the hypotheses, so no disproof; least min(y,z) <= 5090. No quirk.",
+   "points": 38
+  },
+  {
+   "id": "OeisA230507.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: n>8, x,y,z>0, 2x+1, 2y+1, 2z-1, 2x^4-1, 2y^4-1, 2z^4-1 prime. Since max(x,y,z)>=n/3 it needs infinitely many primes of the form 2m^4-1 (Bunyakovsky for a quartic): open. Sumset check in Python (sets A={m: 2m+1, 2m^4-1 prime}, B={m: 2m-1, 2m^4-1 prime}, 5294 and 5429 elements up to 300000): A+A+B misses exactly {1,2,3,4,5,7,8} on [1,300000], consistent with n>8, so no disproof. No quirk.",
+   "points": 38
+  },
+  {
+   "id": "OeisA232194.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Skip. Formal: n>0, n not in {1,30,54}, x,y>0, x+y=n, nx+y and ny+x prime. The two numbers sum to n(n+1) and nx+y = n mod (n-1), so this is Goldbach for n(n+1) with a prime in the class 1 mod (n-1) below n^2 (Linnik exponent 2): open. C search: fail set on [1,300000] is exactly {1,30,54} (least x <= 1259), matching the exclusions, so no disproof. No quirk.",
+   "points": 38
+  }
+ ]
+}

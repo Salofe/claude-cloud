@@ -1,0 +1,133 @@
+{
+ "batch": "known07",
+ "results": [
+  {
+   "id": "HopfAlgebraCohomology.cohomologyRing_finiteType_monoidAlgebra",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 46,
+   "plan": "Exact claim: for every field k and finite group G (same universe), the graded Yoneda Ext-algebra of the trivial k[G]-module (Ext in ModuleCat, direct sum over n) is a finitely generated k-algebra. Definitions checked (Bialgebra.cohomologyRing, trivialModuleCat via counit): faithful, ring is nontrivial, no junk. This is Evens-Venkov in full modular generality; needs LHS spectral sequence or Evens norm, none of which Mathlib has. No finite or elementary route. Skip."
+  },
+  {
+   "id": "HopfAlgebraCohomology.cohomologyRing_finiteType_of_isCocomm",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 39,
+   "plan": "Exact claim: Friedlander-Suslin finite generation of Ext^*_A(k,k) for every finite-dimensional cocommutative Hopf algebra over any field. Formalization faithful (same definitions as the Evens-Venkov item, no quirk). Proof needs strict polynomial functors and finite group scheme theory; contains Evens-Venkov as a special case. Far outside Mathlib. Skip."
+  },
+  {
+   "id": "HyperbolicGroupsResiduallyFinite.hyperbolic_exists_finiteIndex_ne_top",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 36,
+   "plan": "Exact claim: there is a nontrivial group G : Type, hyperbolic (finite generating family Fin n, word metric satisfies the Gromov four-point condition for some real delta), with no proper finite-index subgroup. Definition checked (Group.Generators, wordLength as sInf of a nonempty set, Metric.IsHyperbolicWith): faithful, finite generation is forced, so no divisible-group trick (Q is not FG). Needs the 2026 non-residually-finite hyperbolic group plus Kapovich-Wise small cancellation over hyperbolic groups. Skip."
+  },
+  {
+   "id": "HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 9,
+   "points": 43,
+   "plan": "Exact claim: (all hyperbolic G : Type residually finite) iff (every nontrivial hyperbolic G has a proper finite-index subgroup). Forward direction is 5 lines (g != 1 lies outside some finite-index normal subgroup). Reverse direction is Kapovich-Wise: needs Olshanskii quotients of hyperbolic groups, or else refuting both sides, which is the 2026 research construction. Definitions faithful, no quirk. Only the trivial half is reachable. Skip."
+  },
+  {
+   "id": "InscribedSquare.exists_inscribed_rectangle_of_smooth",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 33,
+   "plan": "Exact claim: for a smooth embedding of Circle into the Euclidean plane and every r > 0 there are four curve points forming a nondegenerate rectangle (diagonals share midpoint and length, a != b, b != c) with dist a b / dist b c = r. Checked degenerate labelings (a = d with b = c, a = c): all excluded, so a genuine rectangle of the given aspect ratio is needed. Hypothesis is satisfiable (unit circle). This is Greene-Lobb 2020 (Lagrangian embeddings, symplectic rigidity). Skip."
+  },
+  {
+   "id": "Kourovka.8.8.kourovka_8_8a",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 28,
+   "plan": "Exact claim: exists G : Type, a finitely generated non-cyclic group with an element a such that every g is conjugate to an integer power of a. No cheap witness: a finite group is never a union of conjugates of a proper subgroup, so G is infinite; every finite quotient must be cyclic, so a residually finite (hence any linear) example would be abelian and then cyclic; infinite cyclic abelianization also forces cyclic. Only known examples are Guba 1986 and Osin-type groups with two conjugacy classes (graded small cancellation). Not formalizable here. Skip."
+  },
+  {
+   "id": "LatinSquare.oddOrderLeq9LatinSquareTransversal",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "points": 22,
+   "plan": "Exact claim: for n in {1,3,5,7,9} every Latin square (rows and columns injective, symbols in Fin n) has an injective column selector with distinct symbols. Faithful, no quirk. Known only by exhaustive computation (McKay-McLeod-Wanless): order 9 has 1.2e11 isotopy classes and 3.8e17 reduced squares; no pruning rule is known since transversal-freeness is a global property, and no theoretical proof exists (best partial transversal bounds give length 7 of 9). Kernel budget is about 1e7 to 1e9 steps and 512 KiB, so even order 7 (1.7e7 reduced squares) is borderline and order 9 is out of reach. Skip."
+  },
+  {
+   "id": "LegendreConjecture.legendre_conjecture.ferreira_large_n",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 33,
+   "plan": "Exact claim: for all sufficiently large naturals n there is a prime strictly between n^2 and (n+1)^2. No quirk (plain atTop on N, Set.Ioo). Tagged solved from an unrefereed preprint; the mainstream best gap exponent is 0.525 (Baker-Harman-Pintz), while this needs gaps below 2 sqrt(p). Effectively open. Skip."
+  },
+  {
+   "id": "LocalUniformization.local_uniformization_of_charZero",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 39,
+   "plan": "Exact claim: Zariski 1940. For a finitely generated field extension F of a characteristic zero field k and a valuation subring O containing k, some finitely generated k-subalgebra A inside O with fraction field F has regular localization at the centre of O. Definition checked (centerOn, HasLocalUniformization, Mathlib IsRegularLocalRing): faithful; only transcendence degree 0 and O = top are trivial. Even the curve case is a sizeable development. Skip."
+  },
+  {
+   "id": "LocalUniformization.local_uniformization_of_trdeg_le_three",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 43,
+   "plan": "Exact claim: local uniformization for every valuation ring of a function field of transcendence degree at most 3 over an arbitrary field (any characteristic, imperfect fields included). Rests on Abhyankar and Cossart-Piltant resolution of threefolds (hundreds of pages). Definition faithful, no quirk. Skip."
+  },
+  {
+   "id": "NLSCritical.NLS_apriori",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 48,
+   "plan": "Exact claim: one function f bounds the spacetime L^10 integral on [-l,l] of every smooth, Schwartz-in-x solution of i u_t + Laplacian u = |u|^4 u on R^3 by f(energy of u(0)), for all l > 0. Checked for junk: zero is a solution and nonzero ones exist, so the class is nonempty; the two-sided time derivative at the endpoints only shrinks the class; energy is a genuine Bochner integral for Schwartz data. No trivialisation or counterexample. This is Colliander-Keel-Staffilani-Takaoka-Tao (induction on energy, interaction Morawetz). Skip."
+  },
+  {
+   "id": "Oppermann.oppermann_conjecture.ferreira_large_x",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 22,
+   "plan": "Exact claim: for all large naturals x there are primes in the open intervals (x(x-1), x^2) and (x^2, x(x+1)). No quirk (natural subtraction x-1 harmless for large x). Stronger than Legendre for large n; relies on the same unrefereed preprint; needs prime gaps below sqrt(p). Effectively open. Skip."
+  },
+  {
+   "id": "PartitionParity.ahlgren.odd",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 26,
+   "plan": "Exact claim: for all r and t > 0, sqrt(X)/log X is big-O at infinity of the number of n <= X with n = r mod t and p(n) odd (a lower bound on the count; direction checked). partitionNumber is Fintype.card of Nat.Partition, no junk. Needs Radu (every progression has an odd value) and Ahlgren (Hecke operators and Galois representations mod 2). Even t = 1 has no elementary proof: Nicolas-Ruzsa-Sarkozy only reach sqrt(X) exp(-c log X / log log X). Skip."
+  },
+  {
+   "id": "PartitionParity.bellaiche_green_soundararajan.odd",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "points": 26,
+   "plan": "Exact claim: sqrt(X)/log log X is big-O at infinity of the number of n <= X with p(n) odd. Faithful, no quirk. Needs the Nicolas-Serre structure of the mod 2 Hecke algebra and the Bellaiche-Green-Soundararajan count of nonzero coefficients of half-integral weight forms mod 2. No elementary route. Skip."
+  },
+  {
+   "id": "PartitionParity.bellaiche_nicolas.even_explicit",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "points": 28,
+   "plan": "Exact claim: for all real x > 1, 0.069 sqrt(x) log log x <= number of n in [0,x] with p(n) even. Python check to x = 1.2e5: true, worst ratio 7.0 just below x = 8 (count 1); for x < e the left side is <= 0, so no small counterexample. Elementary route (P*T^4 = T^3 mod 2 with T the pentagonal series, count nonzero coefficients) gives about 0.6 sqrt(x), which covers only x up to about exp(exp(8.7)); the unbounded log log factor needs lacunarity of eta powers mod 2 (Nicolas-Serre Hecke nilpotence). Skip."
+  },
+  {
+   "id": "PartitionParity.bellaiche_nicolas.odd_explicit",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "points": 28,
+   "plan": "Exact claim: for all real x >= 2, 0.037 sqrt(x) / (log x)^(7/8) <= number of n in [0,x] with p(n) odd (n = 0 and 1 count). Python check to x = 1.2e5: true, worst ratio 27.7 at x = 2, so no small counterexample. For large x no elementary proof is known (best elementary bound is sqrt(x) exp(-c log x / log log x)); the theorem uses the mod 2 Hecke algebra of level 1 (Nicolas-Serre) and Serre's tables. Skip."
+  }
+ ]
+}

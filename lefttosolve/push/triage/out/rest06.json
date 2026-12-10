@@ -1,0 +1,117 @@
+{
+ "batch": "rest06",
+ "results": [
+  {
+   "id": "Erdos1171.erdos_1171",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for all k, OrdinalMultiColorRamsey (omega_1^2) (omega_1*omega) 3 k (Sym2 colouring into Fin (k+1); colour 0 set of order type omega_1*omega, or a 3-set monochromatic in a positive colour). Definition audited: faithful, no junk; k=0 trivial, k=1 is Erdos-Hajnal 1974, k>=2 open (would follow from omega_1^2 -> (omega_1 omega, 6)^2, also open). Site state 'not disprovable' (consistent under MA), so no disproof exists and a ZFC proof is a set-theory research result. No route.",
+   "points": 57
+  },
+  {
+   "id": "Erdos1175.erdos_1175",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every uncountable kappa there is mu with: every graph (same universe) of chromaticCardinal = mu has a triangle-free subgraph of chromaticCardinal exactly kappa. chromaticCardinal is an sInf over a nonempty set, every mu is realised (complete graph), all universes coincide: no vacuous choice of mu, no junk. Open Erdos-Hajnal problem; Komjath-Shelah show the mu = kappa = aleph_1 case consistently fails, so any proof needs large mu and new infinite combinatorics. No route.",
+   "points": 57
+  },
+  {
+   "id": "Erdos153.erdos_153",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: Tendsto f atTop atTop, f n = real iInf over Sidon A (card n) of (sum of squared consecutive gaps of A+A)/card(A+A). Index set nonempty for every n, bounded below, IsSidon standard, coercions to R at leaves: no junk. Cauchy-Schwarz with diameter >= n^2(1-o(1)) only gives a bounded lower bound (about 16), so divergence needs genuine second-moment gap statistics of Sidon sumsets (Erdos-Sarkozy-Sos, open). Root already reduced on main (R1.H2 = same open core). No route.",
+   "points": 57
+  },
+  {
+   "id": "Erdos302.erdos_302.parts.i",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: Tendsto (f N / N) (nhds answer) with answer : R := sorry; f is uniquely fixed by IsGreatest. Needs an explicit real c and a proof that f(N)/N -> c. Only 5/8 <= liminf and limsup <= 0.8462 are known; neither the value nor existence of the limit is known. Linter forbids limits/sup or the problem's own definitions in OMA.answer. No admissible answer.",
+   "points": 57
+  },
+  {
+   "id": "Erdos420.erdos_420.parts.ii",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: Ioi 1 is inside closure(range (n -> tau((n+floor(log n))!)/tau(n!))). Definitions faithful (natural floor, n=0 gives 1). Values near 1 need about log n consecutive integers after n with all prime factors o(n) weighted, i.e. very long strings of consecutive smooth numbers; density of all values needs exact control of large prime factors in a window of length log n. Open (Erdos-Graham; EGIP96 only get F(c log n,n)<2 infinitely often). Root reduced on main; R2.H2 is the same open core.",
+   "points": 57
+  },
+  {
+   "id": "Erdos436.erdos_436.parts.ii",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for all odd k >= 3, limsup over primes of r(k,3,p) < top in ENat. Audited: r is an iInf in ENat, filter atTop inf principal(primes) is proper, for fixed k the residue group has index gcd(k,p-1) <= k so no small-prime junk. Needs, for EVERY odd k, a uniform bound for three consecutive k-th power residues; known only for k=3 (LLMS62, 23532) by a machine search; k >= 5 open and an infinite family, so no finite certificate covers the statement. Hildebrand's method covers pairs only.",
+   "points": 57
+  },
+  {
+   "id": "Erdos472.erdos_472",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: exists m>0 and q: N->N, first m terms increasing primes, and for all t>=m, q t is the least prime r>q(t-1) with r = q(t-1)+q i-1 for some i<t (natural subtraction harmless, i ranges over all earlier terms: faithful). Truth needs the candidate set to be nonempty for every t forever: for each n a prime r in (q_n, 2q_n) with r-q_n+1 in the sequence, a Goldbach/difference-of-primes type statement, unprovable today. Simulated starts [2], [3,5], [2,3], [3,5,7,11]: alive after 3000 steps (q about 46300), [5,7] dies at 29. Numerics prove nothing; no disproof either (would need all initial segments).",
+   "points": 57
+  },
+  {
+   "id": "Erdos495.erdos_495",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Littlewood conjecture: for all real alpha, beta, liminf n*||n alpha||*||n beta|| = 0. distToNearestInt = |x - round x|; the real liminf is not junk (f >= 0 and f < 1/2 infinitely often by Dirichlet). Famous open problem (EKL: exceptions have Hausdorff dimension 0 only). Steps on main are the open badly-approximable cases (even (sqrt 2, sqrt 3) is unknown). No route.",
+   "points": 57
+  },
+  {
+   "id": "Erdos508.HadwigerNelsonProblem",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 10,
+   "plan": "Value problem: chromaticNumber (UnitDistancePlaneGraph univ) = answer : ENat (sorry). Graph definition faithful (Adj iff dist = 1). An honest answer must be the explicit numeral, i.e. decide the Hadwiger-Nelson problem (upstream file records 6 <= chi <= 7; classically 5 <= chi <= 7). Restating the chromatic number as the answer passes the regex but is exactly the restatement a human reviewer rejects; do not use.",
+   "points": 101
+  },
+  {
+   "id": "Erdos513.erdos_513",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Value problem: maxTermConstant = answer : R (sorry), the sup over transcendental entire f of liminf mu(r,f)/M(r,f). Definitions sane (bounded sups, ratio in [0,1]). The constant is unknown: only 4/7 < B < 2/pi - c (Clunie-Hayman). Linter bans iSup/liminf and Erdos513.* in OMA.answer, so no admissible answer.",
+   "points": 57
+  },
+  {
+   "id": "Erdos517.erdos_517",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: f(z) = sum a_k z^(n_k), all a_k != 0, HasFabryGaps n (StrictMono and n_k/k -> infinity, so no repeated-exponent cancellation quirk), HasSum for every z; then every value is taken infinitely often. Known for Fejer gaps (Biernacki, on main) and finite order (Fuchs) or stronger gaps (Hayman, Murai); general Fabry gaps with infinite order is open and needs Nevanlinna/Wiman-Valiron theory absent from Mathlib. Six steps on main are open cores of the same kind. No route.",
+   "points": 59
+  },
+  {
+   "id": "Erdos596.erdos_596",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Value problem: for all finite graphs on Type-0 vertex sets, IsErdosHajnalExceptional G1 G2 <-> answer G1 G2, answer := sorry (a predicate with implicit type arguments). A genuine characterisation is open and contains Erdos 595 ((K4,K3): is every K4-free graph a countable union of triangle-free graphs). Definitions audited (Free, containment, disjoint edge colourings): no degeneracy; (C4,C6) is exceptional so 'always False' is wrong. Only loophole: answer := SimpleGraph.IsErdosHajnalExceptional (not blocked by the regex, but a pure restatement a person rejects; the required hypothesis form also leaves the implicit types unresolved). Do not use.",
+   "points": 57
+  },
+  {
+   "id": "Erdos626.erdos_626.parts.ii",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: for every m, log h(m,n)/log n converges, h = max chromatic number of an n-vertex graph of girth > m (sSup over a nonempty bounded set: no junk). m <= 2 gives L = 1 trivially and m = 3 gives 1/2 (Kim/Ajtai-Komlos-Szemeredi), but m = 4 and all larger m are open (bounds 2/(m+2)..2/m only); the universal statement needs every m. A disproof would need non-existence of a limit: hopeless. Root reduced twice on main; open steps are the same cores.",
+   "points": 57
+  },
+  {
+   "id": "Erdos627.erdos_627",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: maxChromaticCliqueRatio n / (n / (log_2 n)^2) converges (sup over the finite set of graphs on Fin n: no junk; n = 0 irrelevant). Only 1/4 <= liminf and limsup <= 3.72 are known; AFM25 show the limit exists if lim log R(k)/k exists plus a Ramsey monotonicity conjecture, both open. Existence of the limit is tied to the diagonal Ramsey exponent. No route.",
+   "points": 57
+  }
+ ]
+}

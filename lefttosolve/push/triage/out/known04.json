@@ -1,0 +1,133 @@
+{
+ "batch": "known04",
+ "results": [
+  {
+   "id": "Erdos1095.erdos_1095.variants.lower_solved",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: exists c>0 with exp(c log^2 k) = O(g k), g k = sInf{m | k+1<m and k < minFac(C(m,k))}. Definition is faithful (g 0 = 2, no junk at infinity), so this is Konyagin 1999 (superpolynomial lower bound; elementary methods only reach about k^2/log k). A rival reduction already isolates the core as a positive proportion of primes in intervals (x, x+x^0.73], i.e. Huxley-type zero-density input that Mathlib lacks. No quirk, no disproof. Skip.",
+   "points": 23
+  },
+  {
+   "id": "Erdos1165.erdos_1165.variants.hao_li_okada_zheng",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for i.i.d. uniform steps on the 4 unit vectors of Z^2, a.s. limsup of the number of favourite sites equals 3. Hypothesis is satisfiable (uniform = cond count steps; i.i.d. sequences exist), so not vacuous; favouriteSites and localTime are faithful. This is the Hao-Li-Okada-Zheng 2024 theorem (fine local-time estimates for planar SRW); the open core left by a rival reduction is summability of P(4 or more favourites at level m). No Mathlib route. Skip.",
+   "points": 12
+  },
+  {
+   "id": "Erdos1182.erdos_1182.variants.small_values",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: 22 exact values F(n), f(n), n=2..12, defined by sSup over connected graphs on Fin n with R(K3,G)=2n-1 (graphRamsey is the standard sInf, non-induced containment). I checked n=2,3,4 by hand against the definitions (values 1,2,5 and 1,2,5 hold: no junk-value disproof). Proof needs R(K3,G) for every connected graph up to order 12 (about 1.5e11 graphs at n=12, each a Ramsey computation on 23 vertices): a Brandt-Brinkmann-Harmuth scale computation, far beyond one 30-minute kernel file. A rival tree with 35 steps (bitmask certificates) is under way. Skip.",
+   "points": 22
+  },
+  {
+   "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for H(N)->infinity, H(N)<=N eventually, (1/H) sum_{h<=H} |(1/N) sum_{n<=N} lambda(n) lambda(n+h)| -> 0, with Mathlib's Liouville function. Exactly Matomaki-Radziwill-Tao 2015 Theorem 1.1; needs the Matomaki-Radziwill short-interval theorem and Fourier uniformity of lambda in short intervals. The remaining rival step is precisely that uniformity bound. No quirk (absolute values inside, hypotheses are the genuine ones). Skip.",
+   "points": 33
+  },
+  {
+   "id": "Erdos11.erdos_11.variants.finite_bound2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Claim: every odd 1<n<2^50 is k+2^l with k squarefree (k>=1). True by literature but only via exhaustive search: 5.6e14 odd n. For p>=11 each prime square kills at most one l<50 and 3,5,7 kill at most 15, so a counterexample needs 34 distinct prime squares, but this does not bound the search: any tree over prime-square residues must still touch all n with n-2 non-squarefree (about 1e14) or factor 50-bit numbers at millions of leaves. Kernel budget is about 1e9 steps per file. Rival reductions R1, R2 (13 prime squares for l=1..13) are all unsolved. No structural shortcut found. Skip.",
+   "points": 16
+  },
+  {
+   "id": "ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: a planar rational-distance set with infinitely many points on a line or a circle has all but finitely many points on one line or one circle. Even the finite-exception form needs Faltings: with 3 off-line points the on-line points are rational points of an intersection of three quadrics (genus 5); with 2 it is genus 1 and can be infinite, so no Anning-Erdos style elementary argument exists. Rival steps reduce exactly to finiteness of rational points on y^2 = sextic curves (unsolved). Mathlib has no Faltings. No quirk in PairwiseRationalDistances. Skip.",
+   "points": 18
+  },
+  {
+   "id": "Erdos233.erdos_233.variants.upper_bound_unconditional",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: sum_{n<N} (p_{n+1}-p_n)^2 = O(N log^4 N) with no hypothesis (primeGap n = nth prime (n+1) - nth prime n, faithful). This is Cramer's bound, known only under RH; the repo justifies it by citing a 2026 RH note. Unconditionally the best known is about x^{1.23}. A proof would need RH itself (rival trees have the bare hypothesis RiemannHypothesis as an unsolved step). No quirk, no disproof (the bound is believed true). Skip.",
+   "points": 15
+  },
+  {
+   "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Claim: no odd weird number below 10^21 (Mathlib Nat.Weird = abundant and not pseudoperfect; no quirk). Fang 2022 is a large tree search over odd primitive abundant numbers with subset-sum certificates. A rival tree already has 1536 steps (69 solved; the branch for n coprime to 3 is closed, the 3 | n branch is open and deeply nested, 1-point leaves). One file (512 KiB, 30 min, about 1e9 kernel steps) cannot hold it, and nested steps pay almost nothing. Our own notes list only the R2.H2 search tree as resumable if rivals stall. Skip the root.",
+   "points": 31
+  },
+  {
+   "id": "Erdos19.erdos_19.variants.large_n",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: for all large n, every EFLConfig V n (n sets of size n, pairwise meeting in at most 1 point, covering V) has chromatic number exactly n. This is the Kang-Kelly-Kuhn-Methuku-Osthus proof of Erdos-Faber-Lovasz for large n (absorption, nibble, 100+ pages). Formalization is faithful (cover forces V finite; lower bound n is an in-file lemma), no eventual-n loophole. Rival trees (20 steps) split by large or small edges and remain open at the cores. Skip.",
+   "points": 28
+  },
+  {
+   "id": "Green14.W_3_15",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 9,
+   "plan": "Claim W 3 15 = 218: exact 2-colour van der Waerden number: W 3 r = sInf of N such that every colouring of {1..N} has a colour-0 3-AP or a colour-1 r-AP; IsAPOfLength is faithful (ENat.card = length forces d>0), value matches the literature. Lower bound is an explicit colouring (cheap). Upper bound is an UNSAT instance on 218 variables that took SAT solvers about a CPU-day natively (roughly 10x per step in r); the kernel is about 1e3 to 1e4 times slower, so thousands of 30-minute files. Rival tree: 272 steps, 106 solved, 1-point leaves. Skip.",
+   "points": 24
+  },
+  {
+   "id": "Green14.W_3_16",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim W 3 16 = 238: exact 2-colour van der Waerden number: W 3 r = sInf of N such that every colouring of {1..N} has a colour-0 3-AP or a colour-1 r-AP; IsAPOfLength is faithful (ENat.card = length forces d>0), value matches the literature. Lower bound is an explicit colouring (cheap). Upper bound is an UNSAT instance on 238 variables, about 10 CPU-days natively (Kouril, FPGA or cube-and-conquer); far beyond kernel checking in one file. Rival tree with 25 steps, partly solved. Skip.",
+   "points": 21
+  },
+  {
+   "id": "Green14.W_3_17",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim W 3 17 = 279: exact 2-colour van der Waerden number: W 3 r = sInf of N such that every colouring of {1..N} has a colour-0 3-AP or a colour-1 r-AP; IsAPOfLength is faithful (ENat.card = length forces d>0), value matches the literature. Lower bound is an explicit colouring (cheap). Upper bound is an UNSAT instance on 279 variables; Ahmed's original computation took on the order of a CPU-year. Hopeless for kernel-checked search or an embedded certificate (512 KiB file limit). Rival tree with 17 steps. Skip.",
+   "points": 21
+  },
+  {
+   "id": "Green14.W_3_18",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim W 3 18 = 312: exact 2-colour van der Waerden number: W 3 r = sInf of N such that every colouring of {1..N} has a colour-0 3-AP or a colour-1 r-AP; IsAPOfLength is faithful (ENat.card = length forces d>0), value matches the literature. Lower bound is an explicit colouring (cheap). Upper bound is an UNSAT instance on 312 variables; original run on the order of a CPU-year or more. Rival reductions (extension lemmas from W(3,17)=279, palindromic splits) all unsolved. Not feasible in the kernel. Skip.",
+   "points": 25
+  },
+  {
+   "id": "Green14.W_3_19",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim W 3 19 = 349: exact 2-colour van der Waerden number: W 3 r = sInf of N such that every colouring of {1..N} has a colour-0 3-AP or a colour-1 r-AP; IsAPOfLength is faithful (ENat.card = length forces d>0), value matches the literature. Lower bound is an explicit colouring (cheap). Upper bound is an UNSAT instance on 349 variables; solved by Ahmed-Kullmann-Snevily with cube-and-conquer in hundreds of CPU-days. Rival tree with 49 steps. Not feasible in the kernel. Skip.",
+   "points": 19
+  },
+  {
+   "id": "Green14.W_3_20",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim W 3 20 = 389: exact 2-colour van der Waerden number: W 3 r = sInf of N such that every colouring of {1..N} has a colour-0 3-AP or a colour-1 r-AP; IsAPOfLength is faithful (ENat.card = length forces d>0), value matches the literature. Lower bound is an explicit colouring (cheap). Upper bound is an UNSAT instance on 389 variables, settled only by Kouril 2015 on FPGA clusters. The lower bound 389 is a separate, already formally proved statement; the upper bound is out of reach for any kernel computation. Rival reduction R1 (3 steps by position of the central red point) unsolved. Skip.",
+   "points": 29
+  },
+  {
+   "id": "Idoneal.idoneal_numbers_completeness",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Claim: every n>0 that is not ab+bc+ca with 0<a<b<c lies in Euler's list of 65. This equivalent form of idoneal completeness is known only under GRH (Weinberger); unconditionally one further idoneal number (beyond about 1e11) cannot be excluded. A rival step already certifies all n<10^8 outside the list are representable, so there is no small counterexample and no formalization quirk; their remaining step is GRH for Dirichlet L-functions as a bare hypothesis. Genuinely open without GRH. Skip.",
+   "points": 33
+  }
+ ]
+}

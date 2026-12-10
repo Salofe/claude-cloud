@@ -1,0 +1,101 @@
+{
+ "batch": "oeis04",
+ "results": [
+  {
+   "id": "OeisA219023.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: all n>4517 have a prime p in (n,2n) with n^2-n-p and n^2+n+p prime (no truncation: n^2-n-p>0). Open Sun conjecture: three simultaneous primes for every n, implies infinitude of prime triples of this shape; no sieve result gives existence. No quirk. Only a counterexample could score: C search (deterministic Miller-Rabin) n=4518..400000 found none, and the count of solutions grows, so none expected. Dead.",
+   "points": 38
+  },
+  {
+   "id": "OeisA219055.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for ALL integer multiples d1,d2 of 6 (incl. 0 and negatives) there is N with every n>=N equal to p+(1+n%2)q, q<p, with p,q,p-d1,q+d2 prime. The case d1=d2=0 is binary Goldbach for large even n plus Lemoine for large odd n: open, so no proof. No disproof either: every (d1,d2) is locally admissible (mod 3 one excluded class each, mod l>=5 at most two, Cauchy-Davenport covers all residues; mod 2 fine), so no fixed pair fails provably. No quirk.",
+   "points": 38
+  },
+  {
+   "id": "OeisA219791.conjecture_1",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: a(n)>0 for n>0, n not in {1,6,16,24}, a(n)=#{x in [1,n/2]: (x(n-x))^2+1 prime}. No junk (n=2 gives 2). Implies infinitely many primes m^2+1 (Landau), open; matches the recorded failure. Disproof search: C check n<=130000 gives exactly the failures 1,6,16,24 (OEIS claims 10^7), representation counts grow. Dead.",
+   "points": 38
+  },
+  {
+   "id": "OeisA219791.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for every k>0, all large n split as x+y with (xy)^(2^k)+1 prime. Already k=1 needs infinitely many primes m^2+1; larger k needs infinitely many generalized Fermat primes b^(2^k)+1. Open, and no finite or local disproof exists (x(n-x) can be 0 mod any prime, value then 1 mod l). No quirk. Dead.",
+   "points": 38
+  },
+  {
+   "id": "OeisA219838.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every n>1157 splits as x+y (x,y>0) with t=xy, t^2+t-1 and t^2+t+1 both prime (t>=1 so the natural subtraction is harmless). Twin-prime-type open conjecture, no proof route. Disproof search: C check n<=130000 found 41 failing n, the largest exactly 1157, none above; counts grow, so no counterexample expected. No quirk. Dead.",
+   "points": 38
+  },
+  {
+   "id": "OeisA219838.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for every prime p, all large n split as x+y with ((xy)^p-1)/(xy-1) prime (xy=1 gives 0/0=0, only at n=2, harmless). For p=2 this says x(n-x)+1 is prime for some x, i.e. N^2+1 = prime + square for all large N: open (Hardy-Littlewood type on a thin set). No local obstruction for any p (x=0 mod l gives value 1), so no disproof. Matches recorded dead ends. Dead.",
+   "points": 38
+  },
+  {
+   "id": "OeisA224.conjecture",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 8,
+   "plan": "Formal: for n>1, (n odd prime) iff a(n)(a(n)-1) divides n^2-1, a = number of squares mod n. Forward is easy (a=(p+1)/2, modulus (p^2-1)/4). Reverse: even n by parity; prime powers by gcd (p divides a-1 for even e; for odd e>=3 gcd(p^(e+1)-1,p^(2e)-1)=p^2-1 is too small). General odd composite n is the open core: for n=p1..pk one gets c*a(a-1)=n^2-1 with c<4^k, a finite search for each fixed k (smallest prime bounded) but k is unbounded and non-squarefree n add families; no uniform argument found. C search with multiplicative a(n): no counterexample for n<=10^8. Deep reduction tree already exists upstream.",
+   "points": 38
+  },
+  {
+   "id": "OeisA227923.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every n>4, n!=13 is x+y with x,y>1, x!=y, 6x-1 and 12x-1 prime, 6y-1 and 6y+1 prime (x>=2, no truncation). Needs infinitely many Sophie Germain primes and twin primes plus a binary additive statement over thin sets: open. Sieve check n<=3*10^7: failures of the x,y>1, x!=y form are exactly n=2,3,4,13, so the exception list is right and no counterexample. No quirk. Dead.",
+   "points": 38
+  },
+  {
+   "id": "OeisA227923.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every n>1 is x+y (x,y>0) with 6x-1, 12x-1 prime and 6y+1, 6y+5 prime. Sophie Germain plus cousin-prime infinitude and thin-set binary additive problem: open; recorded failures agree (others checked n<200000). My sieve check n<=3*10^7: no counterexample. No quirk. Dead.",
+   "points": 42
+  },
+  {
+   "id": "OeisA227923.conjecture_4",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: every n>1 is x+y (x,y>0) with 6x-1, 12x-1 prime and 6y-1, 6y+5 prime. Sophie Germain plus sexy-prime infinitude and thin-set binary additive problem: open; recorded failures agree (others checked n<262144). My sieve check n<=3*10^7: no counterexample. No quirk. Dead.",
+   "points": 38
+  },
+  {
+   "id": "OeisA228425.conjecture_2",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "plan": "Formal: for k>=3, (every n>1 is x+y with p_k(x)+p_(k+1)(y) prime) iff k in {3,39,99}; Nat.polygonalNumber m x=(m-2)x(x-1)/2+x is standard. Backward needs k=3 (open). Disproof needs a failing n for k=3,39,99: none for n<=10^6 (k=3) and n<=2*10^6 (k=39,99). Forward for ALL k is not provable: no prime l divides all values (constant term is 2 when the x^2, x coefficients vanish), and covering arguments cannot treat k=3 mod L. Scan k<=3000, n<=3000: only 3,39,99 survive, consistent. Dead.",
+   "points": 38
+  },
+  {
+   "id": "OeisA228425.conjecture_3",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 9,
+   "plan": "Formal: for k in {3,4,6}, m>k of opposite parity, eventually every n is x+y with p_k(x)+p_m(y) prime (standard polygonal numbers). Includes (3,4), i.e. conjecture_1 of the file for large n: a quadratic in x taking a prime value on [1,n-1] for every n, open. No disproof: 2f(x)=(k+m-4)x^2-Bx+C vanishes identically mod odd l only if l divides 2(k-2) (never), both parities occur mod 2, and the discriminant is negative for large n, so no factorization. No quirk. Dead.",
+   "points": 38
+  }
+ ]
+}
