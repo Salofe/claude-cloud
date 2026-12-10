@@ -1,0 +1,8 @@
+{
+ "id": "oeis-a235363.R1.H2.R2.H1",
+ "lease": "411c34ad-081e-48f3-8022-95e257b18bbd",
+ "statement_on_main": true,
+ "verdict_proof": "accepted (official check.sh)",
+ "minutes": 20,
+ "notes": "STEP proof (Giuga's lemma for Agoh-Giuga, power sums over (ZMod p) units): file as proofs/oeis-a235363.R1.H2.R2.H1.lean (single-file PR titled with the id). Reduction R1.H2.R2 merged ~07:03 UTC; no rival PR at 07:15 UTC; desk lease held. Root open."
+}
