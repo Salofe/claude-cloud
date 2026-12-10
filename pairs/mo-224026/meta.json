@@ -1,0 +1,1 @@
+{"id": "mo-224026", "kind": "open", "statement_pr": 165908, "lease": "none (statement not on main yet)", "statement_on_main": false, "polarity": "proof", "verdict_proof": "accepted (local check.sh, axioms propext/Classical.choice/Quot.sound)", "notes": "u = v rescaled so coordinate i is 1 where nonzero, w = 2u: laws differ at {1}."}
