@@ -1,0 +1,9 @@
+{
+ "id": "mo-220498",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "169956",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "FTC: the Steklov average has derivative h^-1 (j u(t+h) - j u(t)); the integrated equation and linearity of the integral (A t pulled out) give the stated commutator form. check.sh accepted against the #169956 statement."
+}
