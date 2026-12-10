@@ -1,0 +1,69 @@
+{
+ "batch": "arx8_06",
+ "results": [
+  {
+   "id": "arxiv-2610.06141",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Faithful statement of the full conjecture (all codimensions): lambda(V)<4/3 implies d(V,l_inf^k) <= lambda/(4-3 lambda) for subspaces of sup-normed Fin N -> R. Paper proves only codimension 1 and 2. No slip found (sInf sets nonempty, V=top gives 1<=1, V=bot excluded). Open."
+  },
+  {
+   "id": "arxiv-2610.32694",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Needs existence of certified roots of a zeta-derived discriminant plus irrationality of two period ratios and Picard rank 5 (Q-span dimension of period minors). Open transcendence-type claims; no Mathlib theory, no finite computation."
+  },
+  {
+   "id": "arxiv-2610.41155",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Faithful: P_lambda(t) = sum b_mu(t) P_mu(t+1) with b_mu in Z>=0[t], for every weight d and every lambda (d+1 variables, standard symmetrization formula, normalization correct). Paper proves hooks and two-column shapes only; general positivity open."
+  },
+  {
+   "id": "arxiv-2611.07082",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Faithful asymptotic conjecture: K4-free graphs have a balanced bipartition with both parts <= (425/6498+eps) n^2 edges for n >= N(eps). Paper proves only 0.0671; random bisection gives 1/12. Open extremal constant."
+  },
+  {
+   "id": "arxiv-2611.22003",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "known-theorem",
+   "plan": "Three-part PDE theorem of the paper (finite-time blow-up of negative-energy radial fractional NLS solutions in strong and energy class, plus instability of ground states, which needs local well-posedness). Needs Strichartz/virial/Balakrishnan theory absent from Mathlib; no vacuity found."
+  },
+  {
+   "id": "arxiv-1803.11168",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "nature": "real-open-conjecture",
+   "plan": "Faithful Gaetz conjecture for all r (proved only r=1 or prime); hypothesis satisfiable (wreath towers), so not vacuous. Research note: V4 inside extraspecial 2^{1+4}_+ (F_2^3 x| V4, centre order 2, not V4 wr S2) satisfies the level-0/1 duality (checked by computer), so composite r is subtle; a refutation needs an infinite such tower (G_3 of order 384 with non-normal Sylow 2-subgroup N(G_2)); not found. Open PR #240108 by cdev9."
+  },
+  {
+   "id": "arxiv-2005.09989",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "nature": "real-open-conjecture",
+   "plan": "Uniqueness of continuous, locally Lipschitz viscosity solutions of the impulse-control QVI with terminal constraint, all finite-dim E and admissible data. Admissible is satisfiable (E=R, D=(-1,1), h=c x^2, cost l0+a|xi|) and V=Psi(x) solves it when f=g=0, where uniqueness does hold by a hand argument; general case needs viscosity/characteristics theory. No cheap slip. Open PR #140918 by marcusbuffett."
+  },
+  {
+   "id": "arxiv-2107.09272",
+   "verdict": "prove",
+   "feasibility": 8,
+   "confidence": 9,
+   "nature": "known-theorem",
+   "plan": "Dynamic realization of a countable left-ordered group. L = G x_lex Q is countable dense without endpoints, so L iso Q (Order.iso_of_countable_dense); G acts on L by (h,q) -> (gh,q); extend each order automorphism s of Q to R by x -> sSup {s q | q<x} (agrees with s on Q, strictly monotone, functorial); N = e(1,0), orbit of g is e(g,0), so order recovered and rho injective. About 150-220 Lean lines; plan file written. RIVAL: open PR #241819 (bigdegenenergy, 9 Dec) must be checked first."
+  }
+ ]
+}

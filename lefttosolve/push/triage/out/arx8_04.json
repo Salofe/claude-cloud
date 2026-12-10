@@ -1,0 +1,69 @@
+{
+ "batch": "arx8_04",
+ "results": [
+  {
+   "id": "arxiv-2501.09455",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Faithful to Conj 4.2 (CDH def is the standard one; finite dense sets impossible since G is T1 without isolated points). Polish case is classical but non-Polish Baire CDH groups are exactly the open case; for spaces MA gives CDH Bernstein sets, so a ZFC proof needs new set-theoretic topology. No slip found."
+  },
+  {
+   "id": "arxiv-2504.04897",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Honest NP-hardness claim: FinTM2 has finite K, labels, states; statement adds finite stack alphabets; InNP is the usual verifier definition; valid TTSP yes and no instances both exist (K2 with budget 1 / 0), so not vacuous or trivially false. Proof needs a real NP-hardness reduction plus Cook-Levin for TM2 in Lean; refutation needs P != NP."
+  },
+  {
+   "id": "arxiv-2504.17184",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Faithful (designs exist in the formal sense; normalized toSphere average is correct). Stiff => Gauss-Gegenbauer quadrature with rational Christoffel weights, hence (weights monotone, Galois) all squared zeros of C_m^((d-2)/2) rational: a two-parameter Diophantine problem the paper only settles asymptotically; also needs sphere-measure/quadrature theory absent from Mathlib."
+  },
+  {
+   "id": "arxiv-2509.12902",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Hypotheses are consistent (cocompact lifted surface group with diagonal hyperbolic element, strict measurable fundamental domain, finite small-eigenvalue basis incl. constants; gammaFactor(1)=1). Claim is the conjectured O(X^(1/2+eps)) error for double-coset counting; needs spectral theory of automorphic forms, far beyond Mathlib, and is open."
+  },
+  {
+   "id": "arxiv-2510.11723",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "x -> ceil(px/q) residues mod q^k equidistributed for every start x>0: trivial only for q=1 or k=0; for q>=2 it is normality of AFS minimal words (p/q=3/2 parity is a Mahler-type open problem). Numerics for 11 (p,q) pairs, N=6000, show no bias, so no cheap counterexample; universal statement is unprovable."
+  },
+  {
+   "id": "arxiv-2512.17451",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 7,
+   "nature": "real-open-conjecture",
+   "plan": "Faithful FK(q=2) free-boundary encoding of the 1/r^2 Dyson model on [0,n] vs [-n,n] (same beta rescaling both sides; beta=0 gives no percolation; sets not trivially all/none). Equality of the two critical betas at alpha=2 is the paper's open problem (discontinuous transition blocks the alpha<2 proof); needs FKG/long-range percolation theory absent from Mathlib."
+  },
+  {
+   "id": "arxiv-2601.17314",
+   "verdict": "skip",
+   "feasibility": 1,
+   "confidence": 6,
+   "nature": "real-open-conjecture",
+   "plan": "Character-value encoding via w-fixed flats checks out (Boolean with S_n gives sgn*perm characters; U_{2,n} gives std, perm, std; D exists and is unique on the used intervals by KLS theory for the P-kernel mu*t^rho). Claim is strong equivariant log-concavity of inverse Z-polynomials: open; rank 2-3 and Boolean cases hold by hand, no cheap counterexample, and even existence of D is a large Lean job."
+  },
+  {
+   "id": "arxiv-2603.08510",
+   "verdict": "skip",
+   "feasibility": 0,
+   "confidence": 8,
+   "nature": "real-open-conjecture",
+   "plan": "Conjunction of four overpartition congruence families (mod 7, 19, 17, 23). Re-verified in Python to 6*10^5 (2008, 14, 16, 7 instances, no failures; statement cites 3*10^6), so no counterexample; a proof needs half-integral weight modular forms mod p with Sturm bounds for all four, which Mathlib lacks. No elementary route found."
+  }
+ ]
+}
