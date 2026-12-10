@@ -20,7 +20,7 @@ mo-144261	165472	AndrewG179	proof	ready	pairs/mo-144261/proof.lean
 mo-152938	158390	marcusbuffett	proof	ready	pairs/mo-152938/proof.lean
 mo-153645	168226	AndrewG179	proof	ready	pairs/mo-153645/proof.lean
 mo-153929	165267	AndrewG179	proof	ready	pairs/mo-153929/proof.lean
-mo-161940	151263	marcusbuffett	proof	ready	pairs/mo-161940/proof.lean
+mo-161940	151263	marcusbuffett	proof	LOST(rival #245366 first)	pairs/mo-161940/proof.lean
 mo-164333	152908	marcusbuffett	proof	ready	pairs/mo-164333/proof.lean
 mo-16655	167820	AndrewG179	proof	ready	pairs/mo-16655/proof.lean
 mo-177045	150950	marcusbuffett	proof	ready	pairs/mo-177045/proof.lean
@@ -38,7 +38,7 @@ mo-202983	169921	AndrewG179	proof	ready	pairs/mo-202983/proof.lean
 mo-206998	155318	marcusbuffett	proof	ready	pairs/mo-206998/proof.lean
 mo-208354	168012	AndrewG179	disproof	ready	pairs/mo-208354/proof.lean
 mo-214476	169198	AndrewG179	proof	ready	pairs/mo-214476/proof.lean
-mo-219360	151597	marcusbuffett	proof	ready	pairs/mo-219360/proof.lean
+mo-219360	151597	marcusbuffett	proof	FILED#245365(first,1s ahead of rival #245367)	pairs/mo-219360/proof.lean
 mo-219705	169947	AndrewG179	proof	ready	pairs/mo-219705/proof.lean
 mo-220736	169204	AndrewG179	proof	ready	pairs/mo-220736/proof.lean
 mo-224658	167717	AndrewG179	proof	ready	pairs/mo-224658/proof.lean
