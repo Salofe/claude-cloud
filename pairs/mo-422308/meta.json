@@ -1,0 +1,3 @@
+{"id": "mo-422308", "statement_pr": 170727, "statement_on_main": false, "polarity": "proof",
+ "verdict_proof": "accepted (kernel; axioms propext, Classical.choice, Quot.sound); overlap OK",
+ "notes": "Built against statement PR #170727 (AndrewG179). FPDim C = 2+d with d^2 = 1+d. A non-simple F needs unit, i in S, j not in S; a fourth object pushes FPDim to >= 4. With three objects, i(x)i stays in S and has total multiplicity 1, so dim i = 1; then dim j^2 = d and j(x)j cannot decompose. Proof PR must wait for the statement to merge."}
