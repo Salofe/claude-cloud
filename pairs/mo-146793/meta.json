@@ -1,0 +1,8 @@
+{
+ "id": "mo-146793",
+ "statement_pr": 167941,
+ "statement_on_main": false,
+ "verdict": "accepted",
+ "kind": "proof",
+ "notes": "e central idempotent (IJ=JI=0); lift separability elements via e and 1-e"
+}

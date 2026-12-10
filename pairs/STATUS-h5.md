@@ -342,3 +342,4 @@ Nothing staged.
 - mo-430912 (AG #167750): proof accepted, staged. f = 0 works: V 0 is empty so V 0 in V 1 in V omega (statement looks weak but provable as written)
 - mo-316932 (AG #166282): proof accepted, staged. linear homotopy to 0; open mapping kills entire maps strip -> R
 - mo-504227 (AG #168465): DISPROOF accepted, staged. L = exp(y+v) has EL = exp(y+v)(a+v-1), so hypothesis holds while conclusion (periodic phi with phi'=1) is impossible. FLAG: docstring says 'Test the proposed necessity' (no explicit refute wording); genuine counterexample, main decides
+- mo-146793 (AG #167941): proof accepted, staged. e central idempotent (IJ=JI=0); lift separability elements via e and 1-e
