@@ -1,0 +1,11 @@
+{
+  "id": "mo-451607",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "lefttosolve2/open-math-agents#165690 (AndrewG179, statement-only, open, not merged as of 04:12 UTC 10 Dec)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 5,
+  "file_when": "ONLY after statements/mo-451607.lean merges (earlier = filed-early rejection). Single-file PR titled mo-451607. Re-check if the merged statement differs.",
+  "notes": "b(y) = 2 sqrt(min |y| 1); solutions 0 and t^2"
+}
