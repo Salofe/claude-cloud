@@ -63,3 +63,4 @@ GitHub title search right before starting (and before pushing).
 - oeis-a307316 (#243301): skipped. Exact finrank of symmetric polynomials modulo momentum ideal = count of leafless multigraphs: research-level linear algebra.
 - mo-171802 (#243351): skipped. Banach-space approximation theory (bounded approximation property, separability, l1(R)); Mathlib lacks it.
 - mo-418953 (#243595): proof staged (accepted).
+- oeis-a388851 (#243656): proof staged (accepted).
