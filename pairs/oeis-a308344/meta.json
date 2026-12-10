@@ -1,0 +1,11 @@
+{
+  "id": "oeis-a308344",
+  "kind": "proof-only for a RIVAL's pending statement-only PR",
+  "statement_pr": "lefttosolve2/open-math-agents#163053 (jagraj28, statement-only, open, not merged as of 04:08 UTC 10 Dec)",
+  "lease": "none (statement not on main yet)",
+  "verdict_statement": "n/a (rival statement copied in rival_statement.lean; compiles)",
+  "verdict_proof": "accepted (local tools/check.sh with the rival statement; axioms propext, Classical.choice, Quot.sound); lint ok; overlap_check: VERDICT: OK",
+  "minutes": 20,
+  "file_when": "ONLY after statements/oeis-a308344.lean merges (earlier = filed-early rejection). Single-file PR titled oeis-a308344. Re-check if the merged statement differs.",
+  "notes": "lesser twin primes = {3} + 6j-1 over twin ranks; count shift gives nth L (k+1) = 6 nth R k - 1 (also when finite: both 0)"
+}
