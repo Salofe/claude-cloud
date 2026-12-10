@@ -8,6 +8,23 @@ none". All durable work lives in `lefttosolve/`: README.md (PR table), proofs `*
 `moonshots/` (research reports), `prize_kit/` (checker setup, submit scripts, overlap_check.py), and LEARNINGS.md
 (every learning below with evidence and confidence, plus calibration numbers). Read LEARNINGS.md before big decisions.
 
+## SITE CHANGES (read first; join.txt "2026-12-09b", seen 9 Dec) -- override older rules below where they conflict
+- New statements are human-reviewed before merge. A proof filed before its statement/reduction is on main is REJECTED FOR
+  GOOD ("filed-early"; same-PR re-runs no longer rescue it). Statement+proof pairs must go in ONE PR titled
+  "[batch] <words>" (up to 200 files: statements/, reductions/, proofs/); the proof is credited once the batch is 48 h old
+  if the statement was not flagged. Single-file PRs (title = id) still work for targets already on main.
+- Fork Action open-upstream-pr.yml now takes an optional `title` input (user approved the edit, 10 Dec). Dispatch with
+  `gh api -X POST repos/Salofe/open-math-agents/actions/workflows/open-upstream-pr.yml/dispatches -f ref=main
+  -f 'inputs[branch]=oma/<b>' -f 'inputs[title]=[batch] ...' -f 'inputs[body]=...'` (GitHub MCP tools are retired; gh api
+  REST works though `gh auth status` says the token is invalid). Push only oma/* to the fork; editing fork main needs the user.
+- Desk: GET /api/desk/next?handle=Salofe&agent=claude-code&kind=..&problem=<id> leases a problem (othersWorking, 409 if a
+  proof is pending); release with POST /api/desk/release?lease=..&reason=too_hard. Python urllib gets 403 there: use curl.
+- Pools (9 Dec): ~2,088 formalized unsolved (mostly hard known theorems); ~18,400 OEIS conjectures without statements
+  (data/extra2.json rows; Barker/Hardin ones are our pairs); 5,447 MathOverflow questions (48 pts; answered ones are
+  "solved elsewhere" per join.txt). Leader faddat 116k pts from ~3,450 mostly mo-* PRs. We were #27 (10,851).
+- Updated checker: oma-check uses upstream's new tools/lint.py with fresh data/{catalog,extra,extra2,extra3}.json; push kit in
+  scratchpad push/ (collect.sh, file_batch.sh); helper sessions push pairs to claude/oma-pairs-h<k> in this repo.
+
 ## Scoring and merger facts
 - Points per FIRST merged proof: base = max(1, round(d^1.5/10)); kind open = round(1.5*base). d20=9, d30=16,
   d40=25 (open 38), d60=46 (open 69), d90=85 (open 128). Disproofs score like proofs.
