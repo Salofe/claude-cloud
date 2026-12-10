@@ -123,3 +123,12 @@ proof. No pairs from this slice.
 - mo-488814: ∀ m ≥ 8 construction; not finite.
 - mo-421334 (eigenvalue interlacing of sinc vs Dirichlet kernels): holds for j=2,3 numerically; j≥4 differences at 1e-17 (double-precision noise, matrices near-singular); Lean side infeasible either way.
 - mo-245644: class-theory axioms; not searchable.
+
+## Task 9 (main 06:00, SirMacke batch statement files, not on main)
+- mo-126195 (#227427): Duncan-Howie scl >= 1/2 in free groups; research-level formalization; feasibility 1.
+- mo-143277 (#228274): is C[W⁻¹] regular? deep category theory, possibly false; feasibility 1.
+- mo-288976 (#235697): sum over L-function zeros of |X^ρ/ρ| << X; needs zero-density estimates; feasibility 0.
+- mo-275808 (#236458): limit/Euler-product interchange for quartic CM fields; feasibility 0.
+- mo-282821 (#235109): weighted Korn/Poincaré inequality (Corvino-Schoen); feasibility 0.
+- mo-124209 (#227793): regular closed subscheme of a projective limit of excellent schemes; feasibility 0.
+No proofs staged from this slice.
