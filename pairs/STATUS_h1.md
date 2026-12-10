@@ -257,9 +257,10 @@ formalize in about an hour. No desk leases taken (no id passed triage). No pairs
 ## Old rival statement-only PRs, window 29 Nov (06:28 UTC slice)
 - Candidates: 2,794 single-id titles; 2,610 not excluded; 218 not on main or flagged; 121 single-PR; 55 statement-only; 51 pass lint.
 - STAGED mo-392985 (rival PR #110432): Kummer descent identity, check accepted.
-- mo-466820: built and accepted, but xor2k has an open proof PR #130462 (outside window). Marked do_not_file in meta.json.
+- mo-466820: built and accepted, but xor2k has an open proof PR #130462. Moved to pairs-skipped/ (do_not_file).
 - STAGED mo-159342 (rival PR #110745): Burnside lemma, check accepted; only open PR with this title.
 - STAGED mo-360554 (rival PR #110898): Poisson scan measure decomposition, check accepted; only open PR with this title.
 - STAGED mo-106359 (rival PR #108965): finite Legendre-sum/class-number table, check accepted; only open PR with this title.
 - STAGED mo-307106 (rival PR #108664): Jarlskog invariant symmetries, check accepted. Competing statement-only PR #226268 (Volkopat): adapt if that merges instead.
 - STAGED mo-452736 (rival PR #110571): divided-difference/braid identities, check accepted. PR #110624 (same author) has no file and a missing head ref.
+- mo-375620: disproof built and accepted (the coefficientwise inner sums diverge), but xor2k has an open proof PR #130326. In pairs-skipped/ (do_not_file).
