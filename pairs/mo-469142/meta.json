@@ -1,0 +1,9 @@
+{
+ "id": "mo-469142",
+ "kind": "proof-only for a RIVAL's pending statement-only PR",
+ "statement_pr": "151375",
+ "lease": "none (statement not on main yet)",
+ "statement_on_main": false,
+ "verdict_proof": "accepted",
+ "notes": "Words built by the same recursion as enumerate (biUnion over allowed first letters, cons-images); membership by induction with a count lemma, card by disjoint biUnion; check.sh accepted against the rival statement."
+}
