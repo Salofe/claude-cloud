@@ -110,3 +110,18 @@ No open PR titled with any of these ids; all skipped as research-level (no hour-
 | Erdos1050.transcendental | skip: transcendence of sum 1/(2^n+t) is open (only Borwein's irrationality) |
 | Erdos1044.fixed_degree | skip: Tang's conjecture that z^n - 1 minimizes the boundary length for every fixed degree n is open (proved only for n <= 2, which is the separate variant fixed_degree_of_le_two) |
 No leases taken.
+
+## Update 02:55 UTC: snipe batch #243093 / #243206 / #243207
+| id | result |
+|---|---|
+| oeis-a165686 (#243207) | provable (identity checked to 60 terms; plan: expand the denominator, omega on the floor-division quasi-polynomial for n >= 19), but rival PROOF PRs #243168 (vadimloginov) and #243171 (Masquer) already contain proofs/oeis-a165686.lean: skipped |
+| mo-373039 (#243207) | rival PRs #243162, #243173, #243191 titled with the id: skipped (it would be provable: a non-free invertible ideal of Z[sqrt(-5)]) |
+| mo-361304 (#243207) | rival PR #243188: skipped (2D fundamental solution of the Laplacian; polar coordinates + Green, hours) |
+| mo-450034 (#243207) | rival PRs #243170, #243180, #243192: skipped |
+| mo-337777 (#243206) | rival PRs #105469, #243116: skipped (inertia groups of an Artin-Schreier-type extension, research-level) |
+| mo-112471 (#243093) | rival PR #243066: skipped (Hilbert schemes, research-level) |
+| mo-176517 (#243093) | rival PRs #243061, #243077: skipped (simplicial homotopy colimits) |
+| mo-204690 (#243093) | rival PR #243086: skipped (homotopy colimits in model categories) |
+| mo-242599 (#243093) | rival PR #243074: skipped (strictly singular operators on Lp, C[0,1]) |
+| mo-261680 (#243093) | rival PRs #243062, #243070: skipped (Galois cohomology of the cyclotomic tower) |
+| mo-457111 (#243093) | no rival PR; skipped: three claims on L2 operator norms (n/2 bound for every Hermitian matrix, an exact value for J - I, and equality with half the spectral spread under transitive symmetry) need eigenvalue and operator-norm machinery, well over the 1.5 h limit |
