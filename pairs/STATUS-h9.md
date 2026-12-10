@@ -148,3 +148,4 @@ No proofs staged from this slice.
 - mo-277841 (AG #166112): PROOF staged, check.sh accepted.
 - mo-439215 (AG #167936): PROOF staged, check.sh accepted.
 - mo-467110 (PR #168295 AndrewG179): PROOF accepted locally, staged pairs/mo-467110 (07:0x UTC)
+- mo-218327 (PR #168152 AndrewG179): PROOF accepted locally, staged pairs/mo-218327 (07:01 UTC)

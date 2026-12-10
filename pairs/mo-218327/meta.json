@@ -1,0 +1,1 @@
+{"id":"mo-218327","kind":"open","statement_pr":168152,"lease":"none (statement not on main yet)","statement_on_main":false,"polarity":"proof","verdict_proof":"accepted (local check.sh, axioms propext/Classical.choice/Quot.sound)","notes":"Retraction (y,g) -> k(1,y); homotopies via k(t,.) and (k(s,y), h(s,g .))."}
